@@ -8,6 +8,7 @@ format: pdf
 
 {{< pagebreak >}}
 
+<!-- NOTE: This will be for the final project
 # Introduction
 
 Why do political parties decide to (de)centralize their campaigns?
@@ -27,10 +28,28 @@ and decentralization in single-member district electoral systems. Then,
 we introduce the model of this paper. The following sections present
 the dataset, the pipeline, and preliminary results. Finally, we lay out
 the deliverables for the next steps.
+-->
 
-# Theory {#sec-theory}
+# Background and Motivations
 
-## Literature {#sec-literature}
+This project sets up the pipeline for the construction of a novel dataset to
+study Japanese politics. The main motivation is that previous research
+has not taken full advantage of text-as-data to study various questions
+about elections and parties in Japan. The most comprehensive dataset at the
+moment is the one from @smith_reed18, which contains a lot of information
+about individual candidates, but no information about their electoral
+bulletins, and it stops at 2018. The most similar dataset that exists is
+the one from @catalinac18. However, the dataset does not contain the text
+from the electoral bulletins, and stops at 2009. The new dataset built
+by this project will be a new and updated "merge"
+of the Smith and Reed and Catalinac datasets. For this semester, I will
+focus on the text extraction as it is the most challenging part of the
+construction of this dataset. To build the pipeline, I will focus on
+the last two lower house elections (2024 and 2026). I will introduce
+this dataset using a substantive question from political science to
+illustrate why this dataset is important and how it can be useful.
+
+# Literature {#sec-literature}
 
 Why do political parties decide to (de)centralize their political
 campaigns? Arguably, the answer to this question depends on many factors,
@@ -38,7 +57,7 @@ most importantly the structures under which elections take
 place. Rather than trying to find an answer that would be applicable to
 every electoral system, political system, and state structure (federal
 vs. unitary), we focus on parliamentary single-member district
-(SMD) systems.  The argument concerns national-level elections; therefore, it
+(SMD) systems. The argument concerns national-level elections; therefore, it
 might not extend to subnational elections.
 
 These initial scope conditions are also justified by the existing
@@ -122,7 +141,7 @@ Structure:
 Few
 -->
 
-## Model {#sec-model}
+# Model {#sec-model}
 
 <!-- The previous model tries to answer this question by starting -->
 <!-- from the assumption that party leader wants to win an election, and to -->
@@ -182,20 +201,21 @@ candidate $d$ chooses $x_d \in \mathcal{D}$.
 # Data
 
 This project collects an original dataset using electoral bulletins
-in Japan for the 2024 and 2026 lower house elections. The pipeline
-is illustrated in @fig-pipeline. We first collected a sample of electoral
-bulletins from 5 prefectures from the `go2senkyo` website. The website
-compiles all the election bulletins across all districts, retrieved
-from each prefecture's electoral commission. Once the files were
-downloaded, we used the Claude API to identify the boundaries of each
-candidate within the original file (see @sec-bulletin-ex in [the
-Appendix](#sec-appendix) for an example).  Once the boundaries were identified,
-we used pymupdf to segment the district file into separate
+in Japan for the 2024 and 2026 lower house elections. The pipeline is
+illustrated in @fig-pipeline. We first collected a sample of electoral
+bulletins from 5 prefectures from the `go2senkyo` website. The
+website compiles all the election bulletins across all districts,
+retrieved from each prefecture's electoral commission. Once the files
+were downloaded, we used the Claude API to identify the boundaries of
+each candidate within the original file (see @sec-bulletin-ex in [the
+Appendix](#sec-appendix) for an example).  Once the boundaries were
+identified, we used pymupdf to segment the district file into separate
 candidate files, such as @fig-candidate-example.  From there, we used
 [Yomitoku](https://kotaro-kinoshita.github.io/yomitoku/en/), a Python
-library optimized for Japanese text and documents, to parse and OCR the
-individual bulletins. Yomitoku's models are all available on the Hugging
-Face website.^[The maintainer's Hugging Face page is available at
+library optimized for Japanese text and documents, to parse and OCR
+the individual bulletins, such as @fig-candidate-example. Yomitoku's
+models are all available on the Hugging Face website.^[The
+maintainer's Hugging Face page is available at
 [https://huggingface.co/KotaroKinoshita](https://huggingface.co/KotaroKinoshita).]
 
 ```{mermaid}
@@ -216,12 +236,9 @@ of each candidate's bulletin. @fig-bulletin-ex shows an example of the
 structure of the PDF files containing all the candidates within a district.
 Some tests with Yomitoku on the complete PDF, like @fig-bulletin-ex,
 introduced parsing errors: some text was attributed to the wrong
-candidate, images and layout tended to have more influence on the parsing,
-potentially due to their size relative to the text, and some aspects
+candidate; images and layout tended to have more influence on the parsing,
+potentially due to their size relative to the text; and some aspects
 of the layout tended to be overlooked by the parser.
-
-@fig-candidate-example presents an example of an electoral bulletin for one
-candidate.
 
 ![Political candidate in Aichi prefecture](../data/cleaned_bulletins/test/01_大西雅人_社民党.pdf){#fig-candidate-example width="80%"}
 
@@ -238,12 +255,17 @@ to show what the dataset will allow us to do. After randomly selecting a
 few bulletins and manually comparing them with the pymupdf cropping and
 the Yomitoku OCR output, the extraction appears to work very well and is
 quite accurate (above 95\%). Later on, I also want to perform structural
-topic modeling [@roberts_etal13] using individual-level covariates of
-the candidates and district-level covariates to study centralization
-and how different characteristics are associated with the presence or
-absence of certain topics. Finally, I used Claude Code to help me revise
-and debug my code. I also used it to correct the grammar of this proposal,
-but not to generate any of its text.
+topic modeling [@roberts_etal13] using individual-level covariates of the
+candidates and district-level covariates to study centralization and how
+different characteristics are associated with the presence or absence of
+certain topics. This method allows us to use covariates, such as candidates'
+and districts' characteristics, to predict the prevalence of certain words
+and/or topics. Coupled with @catalinac18's approach of using variance to
+measure how dispersed candidates are relative to the mean of their party,
+this will allow us to identify if certain individual characteristics are
+associated with greater deviation from the mean. Finally, I used
+Claude Code to help me revise and debug my code. I also used it to
+correct the grammar of this proposal, but not to generate any of its text.
 
 ::: {#fig-prelim-results layout-ncol=2 fig-cap="Descriptive statistics about the electoral bulletins by political party. Points represent means, and horizontal bars are 95\% confidence intervals. The Liberal and Hoshuto parties do not have CIs, as they only have one candidate each in our sample."}
 ![Average number of characters](figures/avg_char.pdf){#fig-avg-char height="30%"}
@@ -256,11 +278,11 @@ but not to generate any of its text.
 For the rest of the semester, I will create a complete dataset covering the
 2024 and 2026 lower house elections. I will try to finish the scraper that
 will download all the electoral bulletins from each prefectural electoral
-commission (week 1-2).^[If this does not work, I will complement it with,
+commission (weeks 1-2).^[If this does not work, I will complement it with,
 or fall back on, the `go2senkyo` website.] Once they are downloaded, I can
 run the pipeline on all of these bulletins and complement the preliminary
-analyses with a larger sample of bulletins (week 3-4). Finally, I will
-complete further analyses of the text and of party centralization (week 4-5).
+analyses with a larger sample of bulletins (weeks 3-4). Finally, I will
+complete further analyses of the text and of party centralization (weeks 4-5).
 
 # References
 

@@ -29,7 +29,7 @@ execute:
 format:
   pdf:
     documentclass: article
-    fontsize: 12pt
+    fontsize: 11pt
     cite-method: biblatex
     biblatexoptions:
       - authordate
