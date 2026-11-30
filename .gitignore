@@ -10,3 +10,5 @@ notes/websites.md
 **/*.quarto_ipynb
 
 indent.log
+
+ieee_template/*

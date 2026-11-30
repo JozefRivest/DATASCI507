@@ -1,0 +1,696 @@
+% *** Authors should verify (and, if needed, correct) their LaTeX system  ***
+% *** with the testflow diagnostic prior to trusting their LaTeX platform ***
+% *** with production work. IEEE's font choices can trigger bugs that do  ***
+% *** not appear when using other class files.                            ***
+% The testflow support page is at:
+% http://www.michaelshell.org/tex/testflow/
+
+
+%%*************************************************************************
+%% Legal Notice:
+%% This code is offered as-is without any warranty either expressed or
+%% implied; without even the implied warranty of MERCHANTABILITY or
+%% FITNESS FOR A PARTICULAR PURPOSE!
+%% User assumes all risk.
+%% In no event shall IEEE or any contributor to this code be liable for
+%% any damages or losses, including, but not limited to, incidental,
+%% consequential, or any other damages, resulting from the use or misuse
+%% of any information contained here.
+%%
+%% All comments are the opinions of their respective authors and are not
+%% necessarily endorsed by the IEEE.
+%%
+%% This work is distributed under the LaTeX Project Public License (LPPL)
+%% ( http://www.latex-project.org/ ) version 1.3, and may be freely used,
+%% distributed and modified. A copy of the LPPL, version 1.3, is included
+%% in the base LaTeX documentation of all distributions of LaTeX released
+%% 2003/12/01 or later.
+%% Retain all contribution notices and credits.
+%% ** Modified files should be clearly indicated as such, including  **
+%% ** renaming them and changing author support contact information. **
+%%
+%% File list of work: IEEEtran.cls, New_IEEEtran_how-to.pdf, bare_jrnl_new_sample4.tex,
+%%*************************************************************************
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+% Note that the a4paper option is mainly intended so that authors in
+% countries using A4 can easily print to A4 and see how their papers will
+% look in print - the typesetting of the document will not typically be
+% affected with changes in paper size (but the bottom and side margins will).
+% Use the testflow package mentioned above to verify correct handling of
+% both paper sizes by the user's LaTeX system.
+%
+% Also note that the "draftcls" or "draftclsnofoot", not "draft", option
+% should be used if it is desired that the figures are to be displayed in
+% draft mode.
+%
+\documentclass[
+  journal,
+]{IEEEtran}%
+% If IEEEtran.cls has not been installed into the LaTeX system files,
+% manually specify the path to it like:
+% \documentclass[journal]{../sty/IEEEtran}
+\usepackage[cmex10]{amsmath}
+\usepackage{amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+%\usepackage{lmodern}
+\ifPDFTeX\else
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\parindent    1.0em
+\ifCLASSOPTIONcompsoc
+  \parindent    1.5em
+\fi
+\makeatother
+\usepackage{xcolor}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\setcounter{secnumdepth}{5}
+% Make \paragraph and \subparagraph free-standing
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\usepackage{physics}
+\usepackage[version=3]{mhchem}
+\usepackage{orcidlink}
+\usepackage{float}
+\floatplacement{table}{htb}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Fig.}
+\else
+  \newcommand\figurename{Fig.}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage[skip=2pt,font=footnotesize]{caption}
+%\captionsetup{format=myformat}
+\makeatletter
+%\setlength{\cslhangindent}{0pt plus .5pt}
+\providecommand{\bibfont}{\footnotesize}
+\let\CSLReferences@rig=\CSLReferences
+\renewcommand{\CSLReferences}[2]{
+\bibfont\settowidth\csllabelwidth{[999]}
+\CSLReferences@rig{#1}{#2}
+\vskip 0.3\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip%
+}
+\makeatother
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  pdftitle={DATASCI507: Proposal},
+  pdfauthor={Jozef Rivest},
+  pdfkeywords={IEEE, IEEEtran, journal, Quarto, Pandoc, template},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+% *** Do not adjust lengths that control margins, column widths, etc. ***
+% *** Do not use packages that alter fonts (such as pslatex).         ***
+% There should be no need to do such things with IEEEtran.cls V1.6 and later.
+% (Unless specifically asked to do so by the journal or conference you plan
+% to submit to, of course. )
+
+
+% correct bad hyphenation here
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+%
+% paper title
+% can use linebreaks \\ within to get better formatting as desired
+% Do not put math or special symbols in the title.
+% paper title
+% can use linebreaks \\ within to get better formatting as desired
+% Do not put math or special symbols in the title.
+\title{DATASCI507: Proposal}
+
+\author{
+Jozef Rivest\orcidlink{0000-0002-3195-3838}%
+\thanks{Jozef Rivest is with Political Science, University of
+Michigan, Ann Arbor, 48109 United States%
+  Corresponding author: jrivest@umich.edu
+}
+
+}
+\begin{document}
+
+% The paper headers
+
+% use for special paper notices
+
+% make the title area
+\maketitle
+
+% As a general rule, do not put math, special symbols or citations
+% in the abstract or keywords.
+\begin{abstract}
+\textbf{Placeholder}
+\end{abstract}
+% Note that keywords are not normally used for peerreview papers.
+\begin{IEEEkeywords}
+IEEE, IEEEtran, journal, Quarto, Pandoc, template
+\end{IEEEkeywords}
+
+% For peer review papers, you can put extra information on the cover
+% page as needed:
+% \ifCLASSOPTIONpeerreview
+% \begin{center} \bfseries EDICS Category: 3-BBND \end{center}
+% \fi
+%
+% For peerreview papers, this IEEEtran command inserts a page break and
+% creates the second title. It will be ignored for other modes.
+% \IEEEpeerreviewmaketitle
+
+
+\section{Background and Motivations}\label{background-and-motivations}
+
+This project sets up the pipeline for the construction of a novel
+dataset to study Japanese politics. The main motivation is that previous
+research has not taken full advantage of text-as-data to study various
+questions about elections and parties in Japan. The most comprehensive
+dataset at the moment is the one from
+\citeproc{ref-smith_reed18}{{[}1{]}}, which contains a lot of
+information about individual candidates, but no information about their
+electoral bulletins, and it stops at 2018. The most similar dataset that
+exists is the one from \citeproc{ref-catalinac18}{{[}2{]}}. However, the
+dataset does not contain the text from the electoral bulletins, and
+stops at 2009. The new dataset built by this project will be a new and
+updated ``merge'' of the Smith and Reed and Catalinac datasets. For this
+semester, I will focus on the text extraction as it is the most
+challenging part of the construction of this dataset. To build the
+pipeline, I will focus on the last two lower house elections (2024 and
+2026). I will introduce this dataset using a substantive question from
+political science to illustrate why this dataset is important and how it
+can be useful.
+
+\section{Literature}\label{sec-literature}
+
+Why do political parties decide to (de)centralize their political
+campaigns? Arguably, the answer to this question depends on many
+factors, most importantly the structures under which elections take
+place. Rather than trying to find an answer that would be applicable to
+every electoral system, political system, and state structure (federal
+vs.~unitary), we focus on parliamentary single-member district (SMD)
+systems. The argument concerns national-level elections; therefore, it
+might not extend to subnational elections.
+
+These initial scope conditions are also justified by the existing
+literature. Previous research has highlighted that, as political and
+economic power lies at different levels in federal versus unitary
+states, these structures change how parties and voters make their
+strategic choices \citeproc{ref-chhibber_etal04}{{[}3{]}},
+\citeproc{ref-mendozagomez26}{{[}4{]}}.
+
+Why do parties (de)centralize campaigns? Some previous explanations
+focused on the incentives of candidates to cultivate a personal
+reputation that is distinct from the party's reputation
+\citeproc{ref-carey_shugart95}{{[}5{]}}. While this account situates the
+candidate as the decision-maker, rather than the party deciding how much
+discretion candidates can have, some elements are useful for thinking
+about this question. Among the most important factors is the electoral
+system, as it shapes the control party leaders have over the ballot, how
+pooled the votes are, and how votes are allocated. In the case of
+interest here, SMD, personal reputation is the least important.
+
+\begin{itemize}
+\item[\textbf{H1}]: Individual candidates' bulletins are aligned with the
+party (little discretionary power).
+\end{itemize}
+
+However, while informative about the strategic choices of candidates in
+SMD systems, this prediction does not seem adequate. A key feature of
+Japanese politics is the centrality of personal support networks known
+as Kōenkai. Therefore, it is unrealistic to expect personal ties to have
+little to no effect on campaigns in Japan. Accounts of the LDP's
+historic loss in 2009 highlight the role of party centralization and
+cutbacks in particularistic spending, which was the core of the
+clientelistic foundation of the LDP's electoral dominance
+\citeproc{ref-reed_etal12}{{[}6{]}}, \citeproc{ref-scheiner06}{{[}7{]}}.
+While \citeproc{ref-reed_etal12}{{[}6{]}} predict that the shift toward
+a less discretionary and more nationalized LDP would lead to the end of
+single-party dominance in Japan after 2009, this prediction has yet to
+be realized. They further add that the days of strong Kōenkai are also
+mostly over. If this is the case, then we should expect candidates to
+run more nationalized campaigns and rely less on personal positions.
+
+\begin{itemize}
+\item[\textbf{H2}]: Candidates are increasingly campaigning on a national
+platform.
+\end{itemize}
+
+There are still some reasons to believe that this is not the case. The
+above prediction has yet to be realized: the LDP returned to power in
+2012 and has remained in office since then.
+\citeproc{ref-catalinac18}{{[}2{]}} provides empirical evidence that
+parties became more unified after the 1994 electoral reform: the
+variance in within-party candidate positioning decreased substantially
+after the reform. While these results are compelling, they stop in 2009,
+when the DPJ won the election. As highlighted above by
+\citeproc{ref-reed_etal12}{{[}6{]}}, the LDP changed its campaign style
+between 2005 and 2009 to a more nationalized one. Therefore, what we
+still lack is an understanding of how the LDP responded \emph{after} its
+electoral defeat in 2009. Given that the less decentralized campaign
+appears to be associated with worse electoral results and a loss of
+power for the LDP, it is important to see how the party responded to
+this defeat. The fundamental question is whether it returned to a more
+decentralized campaign, leaving more discretion to its candidates. This
+could potentially explain why the party has not lost another election
+since returning to power in 2012.
+
+\begin{itemize}
+\item[\textbf{H3}]: Within-party candidate dispersion increases post-2009.
+\end{itemize}
+
+\section{Model}\label{sec-model}
+
+The setup is as follows. A national party \(P\) seeks to gain as many
+votes as possible in order to win an election. To achieve this, it has
+to convince the local population across the whole country to i) turn out
+on election day, and ii) vote for party \(P\). To do this, the party has
+resources that it can allocate across the different constituencies to
+help promote certain candidates. Party \(P\) also needs to decide how
+much \emph{discretion} its candidates can have in their campaigns. For
+simplicity, we treat the allocation of resources as fixed in this model
+and focus exclusively on the \emph{centralization} choice of party
+\(P\).
+
+The problem of centralization is as follows. The leader (\(L\)) of party
+\(P\) does not know the local needs and issues of all the
+constituencies. Therefore, by granting little discretionary power to the
+candidates (\(C\)) running for the party, he runs the risk of alienating
+part of the electorate: his priorities might be far from those of the
+local population in constituency \(d\).
+
+On the other hand, the party leader cannot delegate all power and
+discretionary choices to the candidates. Doing so would be suboptimal,
+as his preferences might not be aligned with those of all the
+candidates. Delegating all of his power to the local candidates thus
+runs the risk of letting these candidates run on ``unwanted platforms''.
+The party still wants to campaign on a relatively similar platform.
+Therefore, the choice is how far from the party's national platform
+candidates can run.
+
+The formalization is as follows. In this game, there is one party leader
+\(L\) and \(N\) candidates, one per constituency
+\(d \in \{1, \dots, N\}\). The party leader \(L\) has preferences
+represented by the utility function
+\(u_L(\mathbf{x}, \boldsymbol{\theta}) = -\sum_{d=1}^{N} (x_d - \theta_d)^2\).
+Here, \(x_d\) represents the platform chosen by the candidate in
+constituency \(d\), and \(\theta_d\) is the optimal point of
+constituency \(d\). Each constituency's optimal point is drawn i.i.d.
+from a distribution \(F\), \(\theta_d \sim F\). The party leader does
+not observe the realization of \(\theta_d\), but he does know the
+distribution \(F\).
+
+The candidate in constituency \(d\) has preferences represented by the
+utility function
+\(u_{C_d}(x_d, \theta_d, b) = -(x_d - \theta_d - b)^2\), where \(x_d\)
+is the candidate's platform, \(\theta_d\) is the local optimal point,
+and \(b\) is the bias, or disagreement, of the candidates with the party
+leader, assumed to be common to all candidates. Each candidate observes
+\(\theta_d\) before choosing their own platform \(x_d\).
+
+The game follows this timing: \(L\) commits to a set of permitted
+platforms \(\mathcal{D}\); Nature draws \(\theta_d\); candidate \(d\)
+observes \(\theta_d\); candidate \(d\) chooses \(x_d \in \mathcal{D}\).
+
+\section{Data}\label{data}
+
+This project collects an original dataset using electoral bulletins in
+Japan for the 2024 and 2026 lower house elections. The pipeline is
+illustrated in Fig.~\ref{fig-pipeline}. We first collected a sample of
+electoral bulletins from 5 prefectures from the \texttt{go2senkyo}
+website. The website compiles all the election bulletins across all
+districts, retrieved from each prefecture's electoral commission. Once
+the files were downloaded, we used the Claude API to identify the
+boundaries of each candidate within the original file (see
+Section~\ref{sec-bulletin-ex} in \hyperref[sec-appendix]{the Appendix}
+for an example). Once the boundaries were identified, we used pymupdf to
+segment the district file into separate candidate files, such as
+Fig.~\ref{fig-candidate-example}. From there, we used
+\href{https://kotaro-kinoshita.github.io/yomitoku/en/}{Yomitoku}, a
+Python library optimized for Japanese text and documents, to parse and
+OCR the individual bulletins, such as Fig.~\ref{fig-candidate-example}.
+Yomitoku's models are all available on the Hugging Face
+website.\footnote{The maintainer's Hugging Face page is available at
+  \url{https://huggingface.co/KotaroKinoshita}.}
+
+\begin{figure}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{paper_files/figure-latex/mermaid-figure-1.png}}
+
+}
+
+\caption{\label{fig-pipeline}Pipeline of the project and future
+extension}
+
+\end{figure}%
+
+Once the parsing is done, we store the information in a Pandas
+dataframe. Each candidate (row) has the following information attached:
+1) the text of their election bulletin, 2) the number of paragraphs, 3)
+the number of headings, and 4) the total number of characters (including
+both Kanji and Kana).
+
+The main challenge is to find an efficient way to extract the content of
+each candidate's bulletin. Fig.~\ref{fig-bulletin-ex} shows an example
+of the structure of the PDF files containing all the candidates within a
+district. Some tests with Yomitoku on the complete PDF, like
+Fig.~\ref{fig-bulletin-ex}, introduced parsing errors: some text was
+attributed to the wrong candidate; images and layout tended to have more
+influence on the parsing, potentially due to their size relative to the
+text; and some aspects of the layout tended to be overlooked by the
+parser.
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{../data/cleaned_bulletins/test/01_大西雅人_社民党.pdf}
+
+}
+
+\caption{\label{fig-candidate-example}Political candidate in Aichi
+prefecture}
+
+\end{figure}%
+
+\section{Results}\label{sec-results}
+
+This section presents some preliminary results from running the pipeline
+described above on the sample of electoral bulletins.
+Fig.~\ref{fig-prelim-results} presents preliminary descriptive results.
+It plots the average number of characters and paragraphs within parties.
+I used seaborn to make the graphs. The horizontal bars are 95\%
+confidence intervals. We can see that there is fair variation between
+parties on both of these metrics. It is still too early to answer the
+question; these results serve primarily to show what the dataset will
+allow us to do. After randomly selecting a few bulletins and manually
+comparing them with the pymupdf cropping and the Yomitoku OCR output,
+the extraction appears to work very well and is quite accurate (above
+95\%). Later on, I also want to perform structural topic modeling
+\citeproc{ref-roberts_etal13}{{[}8{]}} using individual-level covariates
+of the candidates and district-level covariates to study centralization
+and how different characteristics are associated with the presence or
+absence of certain topics. This method allows us to use covariates, such
+as candidates' and districts' characteristics, to predict the prevalence
+of certain words and/or topics. Coupled with
+\citeproc{ref-catalinac18}{{[}2{]}}'s approach of using variance to
+measure how dispersed candidates are relative to the mean of their
+party, this will allow us to identify if certain individual
+characteristics are associated with greater deviation from the mean.
+Finally, I used Claude Code to help me revise and debug my code. I also
+used it to correct the grammar of this proposal, but not to generate any
+of its text.
+
+\begin{figure}
+
+\begin{minipage}[t]{0.50\linewidth}
+
+\centering{
+
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{figures/avg_char.pdf}
+
+}
+
+\subcaption{\label{fig-avg-char}Average number of characters}
+
+\end{minipage}%
+%
+\begin{minipage}[t]{0.50\linewidth}
+
+\centering{
+
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{figures/avg_par.pdf}
+
+}
+
+\subcaption{\label{fig-avg-par}Average number of paragraphs}
+
+\end{minipage}%
+
+\caption{\label{fig-prelim-results}Descriptive statistics about the
+electoral bulletins by political party. Points represent means, and
+horizontal bars are 95\% confidence intervals. The Liberal and Hoshuto
+parties do not have CIs, as they only have one candidate each in our
+sample.}
+
+\end{figure}%
+
+\section{Deliverables}\label{sec-deliverable}
+
+For the rest of the semester, I will create a complete dataset covering
+the 2024 and 2026 lower house elections. I will try to finish the
+scraper that will download all the electoral bulletins from each
+prefectural electoral commission (weeks 1-2).\footnote{If this does not
+  work, I will complement it with, or fall back on, the
+  \texttt{go2senkyo} website.} Once they are downloaded, I can run the
+pipeline on all of these bulletins and complement the preliminary
+analyses with a larger sample of bulletins (weeks 3-4). Finally, I will
+complete further analyses of the text and of party centralization (weeks
+4-5).
+
+\section{References}\label{references}
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{0}{0}
+\bibitem[\citeproctext]{ref-smith_reed18}
+\CSLLeftMargin{{[}1{]} }%
+\CSLRightInline{D. M. Smith and S. R. Reed, {``The reed-smith japanese
+house of representatives elections dataset.''} 2018 {[}Online{]}.
+Available:
+\url{https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QFEPXD}}
+
+\bibitem[\citeproctext]{ref-catalinac18}
+\CSLLeftMargin{{[}2{]} }%
+\CSLRightInline{A. Catalinac, {``Positioning under alternative electoral
+systems: Evidence from japanese candidate election manifestos,''}
+\emph{American Political Science Review}, vol. 112, no. 1, pp. 31--48,
+2018 {[}Online{]}. Available:
+\url{https://www.cambridge.org/core/journals/american-political-science-review/article/positioning-under-alternative-electoral-systems-evidence-from-japanese-candidate-election-manifestos/D0D7EE4EEDBDEED88F6550AEA2841870}}
+
+\bibitem[\citeproctext]{ref-chhibber_etal04}
+\CSLLeftMargin{{[}3{]} }%
+\CSLRightInline{P. K. Chhibber and K. Kollman, \emph{The formation of
+national party systems : Federalism and party competition in canada,
+great britain, india, and the united states}. Princeton, N.J.: Princeton
+University Press, 2004. }
+
+\bibitem[\citeproctext]{ref-mendozagomez26}
+\CSLLeftMargin{{[}4{]} }%
+\CSLRightInline{J. Mendoza Gómez, {``Party system nationalization, party
+centralization and legislative de/centralization in federal
+democracies,''} \emph{Party Politics}, vol. 32, no. 2, pp. 197--218,
+2026 {[}Online{]}. Available:
+\url{https://doi.org/10.1177/13540688251321308}}
+
+\bibitem[\citeproctext]{ref-carey_shugart95}
+\CSLLeftMargin{{[}5{]} }%
+\CSLRightInline{J. M. Carey and M. S. Shugart, {``Incentives to
+cultivate a personal vote: A rank ordering of electoral formulas,''}
+\emph{Electoral Studies}, vol. 14, no. 4, pp. 417--439, 1995
+{[}Online{]}. Available:
+\url{https://www.sciencedirect.com/science/article/pii/0261379494000352}}
+
+\bibitem[\citeproctext]{ref-reed_etal12}
+\CSLLeftMargin{{[}6{]} }%
+\CSLRightInline{S. R. Reed, E. Scheiner, and M. F. Thies, {``The end of
+LDP dominance and the rise of party-oriented politics in japan,''}
+\emph{The Journal of Japanese Studies}, vol. 38, no. 2, pp. 353--376,
+2012 {[}Online{]}. Available:
+\url{https://www.jstor.org/stable/24242548}}
+
+\bibitem[\citeproctext]{ref-scheiner06}
+\CSLLeftMargin{{[}7{]} }%
+\CSLRightInline{E. Scheiner, \emph{Democracy without competition in
+japan : Opposition failure in a one-party dominant state}. Cambridge:
+Cambridge University Press, 2006 {[}Online{]}. Available:
+\url{https://research.ebsco.com/linkprocessor/plink?id=e34f08d2-3e2f-3226-a7d1-c9ba0b4a1e8d}}
+
+\bibitem[\citeproctext]{ref-roberts_etal13}
+\CSLLeftMargin{{[}8{]} }%
+\CSLRightInline{M. E. Roberts, B. M. Stewart, D. Tingley, and E. M.
+Airoldi, {``The {Structural Topic Model} and {Applied Social
+Science},''} \emph{NIPS 2013 Workshop on Topic Models: Computation,
+Application, and Evaluation}, 2013. }
+
+\end{CSLReferences}
+
+\pagebreak
+
+\section{Appendix}\label{sec-appendix}
+
+\subsection{Example of electoral bulletin}\label{sec-bulletin-ex}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{../data/raw_bulletins/aichi/23_公報_第51回衆院選_愛知6区.pdf}
+
+}
+
+\caption{\label{fig-bulletin-ex}Electoral bulletin example}
+
+\end{figure}%
+
+
+% Can use something like this to put references on a page
+% by themselves when using endfloat and the captionsoff option.
+\ifCLASSOPTIONcaptionsoff
+  \newpage
+\fi
+
+% trigger a \newpage just before the given reference
+% number - used to balance the columns on the last page
+% adjust value as needed - may need to be readjusted if
+% the document is modified later
+%\IEEEtriggeratref{8}
+% The "triggered" command can be changed if desired:
+%\IEEEtriggercmd{\enlargethispage{-5in}}
+
+% Uncomment when use biblatex with style=ieee
+%\renewcommand{\bibfont}{\footnotesize} % for IEEE bibfont size
+
+\pagebreak[3]
+% that's all folks
+\end{document}
+
