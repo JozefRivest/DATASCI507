@@ -69,6 +69,17 @@ for url in data["url"]:
         print(url, "ERROR", type(e).__name__)
 
 # NOTE: Hyogo and Nagasaki return 403 and 404
+# Nagasaki doesn't have the electoral bulletins
+
+test = data
+
+data["prefecure"]
+
+# TODO: Replace the url for hygo prefecture
+
+hyogo_url = data["prefecure"].loc("兵庫県")
+
+data.replace(to_replace)
 
 # =============================================================================
 # Stage 3: page_links(url)
