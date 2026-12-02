@@ -9,6 +9,9 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (academic research; DATASCI507)"}
 
 KEYWORDS = ("衆議院", "総選挙", "選挙公報", "過去の選挙", "選挙結果")
 
+# NOTE: this line only works if the url dataset has been made at step 2
+# data = pd.read_csv("data/raw_bulletins/electoral_commission_url.csv")
+
 
 # =============================================================================
 # Stage 1: prefecture_homepages()
@@ -85,6 +88,34 @@ data.loc[data["prefecture"] == "長崎県", "source"] = "go2senkyo"
 # - Use urljoin so relative links become absolute
 # TEST: run on the 福島 homepage; all URLs start with http(s)://
 # =============================================================================
+
+# TODO: Finish this part
+
+
+def page_links(url):
+    return
+
+
+test_url = "http://www.pref.chiba.lg.jp/senkan/index.html"
+
+response = requests.get(url=test_url, headers=HEADERS)
+response.encoding = response.apparent_encoding
+text = BeautifulSoup(response.text, "html.parser")
+
+items = text.find_all("a", href=True)
+
+test_list = []
+
+items[1]
+
+text.get_text(skip=True)
+
+links = []
+for link in text.find_all("a", href=True):
+    key = link.get_text(strip=True)
+    links[key] = link.get_attribute_list("href")
+
+print(links)
 
 
 # =============================================================================
