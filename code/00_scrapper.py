@@ -71,15 +71,12 @@ for url in data["url"]:
 # NOTE: Hyogo and Nagasaki return 403 and 404
 # Nagasaki doesn't have the electoral bulletins
 
-test = data
+hyogo_url = "https://web.pref.hyogo.lg.jp/si01/pa25_000000001.html"
+data.loc[data["prefecture"] == "兵庫県", "url"] = hyogo_url
 
-data["prefecure"]
-
-# TODO: Replace the url for hygo prefecture
-
-hyogo_url = data["prefecure"].loc("兵庫県")
-
-data.replace(to_replace)
+# Identifying if the url works
+data["source"] = "crawl"
+data.loc[data["prefecture"] == "長崎県", "source"] = "go2senkyo"
 
 # =============================================================================
 # Stage 3: page_links(url)
