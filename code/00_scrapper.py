@@ -425,8 +425,6 @@ data.loc[data["prefecture"] == "兵庫県", "bulletin_page"] = (
 
 report = dry_run(data)
 
-# TODO: Run this line ##################
-
 missing = report.loc[report["note"] == "nothing found", "prefecture"]
 report3 = dry_run(
     data[data["prefecture"].isin(missing)],
@@ -438,7 +436,6 @@ report3.columns
 
 report3["page"]
 
-########################
 
 report.columns
 
