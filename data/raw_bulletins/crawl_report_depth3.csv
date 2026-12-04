@@ -1,0 +1,37 @@
+pref_code,prefecture,page,election,n_districts,note
+3,岩手県,,,0,nothing found
+6,山形県,http://www.pref.yamagata.jp/910001/kensei/senkyo/kakushu_kekka/shuugiinsangiiin/r06syusenkyokekka.html,50.0,3,
+6,山形県,http://www.pref.yamagata.jp/910001/kensei/senkyo/kakushu_kekka/shuugiinsangiiin/r03syusenkyokekka.html,49.0,3,
+6,山形県,http://www.pref.yamagata.jp/910001/kensei/senkyo/kakushu_kekka/shuugiinsangiiin/r8syusenkyokekka.html,51.0,3,
+9,栃木県,,,0,nothing found
+11,埼玉県,https://www.pref.saitama.lg.jp/e1701/49shuu-sokuhou.html,51.0,15,
+11,埼玉県,https://www.pref.saitama.lg.jp/e1701/50shuu-sokuhou.html,50.0,16,
+13,東京都,,,0,nothing found
+15,新潟県,,,0,nothing found
+19,富山県,,,0,nothing found
+20,石川県,http://www.pref.ishikawa.lg.jp/senkan/46shugi/46kouhoshajouhou.html,,3,
+20,石川県,http://www.pref.ishikawa.lg.jp/senkan/47shugi/kouhoshajyouhou.html,,3,
+20,石川県,http://www.pref.ishikawa.lg.jp/senkan/48shugi/kouhoshajyouhou.html,,3,
+22,岐阜県,,,0,nothing found
+23,愛知県,,,0,nothing found
+24,三重県,,,0,nothing found
+26,京都府,,,0,nothing found
+27,大阪府,,,0,nothing found
+28,兵庫県,https://web.pref.hyogo.lg.jp/si01/senkyokoho.html,51.0,12,
+29,奈良県,,,0,nothing found
+30,和歌山県,,,0,nothing found
+32,島根県,http://www.pref.shimane.lg.jp/admin/commission/senkyo/shimane_senkyo/shugiin_jouhou/syuugi_51.html,,2,
+32,島根県,http://www.pref.shimane.lg.jp/admin/commission/senkyo/shimane_senkyo/shugiin_jouhou/syuugi_50.html,,2,
+32,島根県,http://www.pref.shimane.lg.jp/admin/commission/senkyo/shimane_senkyo/shugiin_jouhou/syuugi_1031.html,,2,
+32,島根県,http://www.pref.shimane.lg.jp/admin/commission/senkyo/shimane_senkyo/shugiin_jouhou/syugi_0229.html,,2,
+33,岡山県,,,0,nothing found
+35,山口県,,,0,nothing found
+36,徳島県,,,0,nothing found
+37,香川県,,,0,nothing found
+39,高知県,,,0,nothing found
+40,福岡県,,,0,nothing found
+41,佐賀県,,,0,nothing found
+42,長崎県,,,0,source=go2senkyo
+43,熊本県,,,0,nothing found
+45,宮崎県,,,0,nothing found
+46,鹿児島県,,,0,nothing found

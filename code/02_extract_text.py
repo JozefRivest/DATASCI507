@@ -17,8 +17,8 @@ class Parser:
         img = load_image(file)  # one image, no loop
         results, _, _ = self.analyzer(img)
 
-        stem = Path(file).stem  # e.g. 01_愛知県第10区_若山しんじ_自民党
-        district = stem.split("_")[1]  # e.g. 愛知県第10区
+        stem = Path(file).stem  # e.g. 01_51_23_10_若山しんじ_自民党
+        district = Path(file).parent.name  # crop's folder, e.g. 51_23_10
 
         out_dir = self.output / district
         out_dir.mkdir(parents=True, exist_ok=True)  # creates folder if missing
@@ -31,9 +31,9 @@ if __name__ == "__main__":
     failed = []
 
     for png in sorted(
-        Path("data/test/crops").rglob("0*.png")
+        Path("data/crops").rglob("[0-9]*.png")
     ):  # every district subfolder; crops only, skips page*.png
-        district = png.stem.split("_")[1]
+        district = png.parent.name
 
         # Skip crops already OCR'd, so reruns pick up where they left off
         if (p.output / district / f"{png.stem}.json").exists():

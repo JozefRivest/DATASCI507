@@ -23,10 +23,12 @@ def dataset_maker(path, output):
     paras.head()
 
     # Transform the metadata from the file name into variables
-    paras[["ballot_no", "district", "candidate", "party"]] = paras["file"].str.split(
-        "_", expand=True
-    )
-    paras.groupby("district")["candidate"].nunique()  # candidates per district
+    # e.g. 01_51_23_10_若山しんじ_自民党 -> ballot_no, election, pref_code, district, ...
+    cols = ["ballot_no", "election", "pref_code", "district", "candidate", "party"]
+    paras[cols] = paras["file"].str.split("_", n=5, expand=True)
+    for c in ["ballot_no", "election", "pref_code", "district"]:
+        paras[c] = paras[c].astype(int)
+    paras.groupby(["pref_code", "district"])["candidate"].nunique()  # per district
 
     # Clean the text
     paras["contents"].isna().sum()  # how many empty paragraphs?
@@ -35,7 +37,7 @@ def dataset_maker(path, output):
     # paras["contents"] = paras["contents"].str.normalize("NFKC")
 
     # Collapse to one row per candidate
-    ids = ["file", "ballot_no", "district", "candidate", "party"]
+    ids = ["file", "election", "pref_code", "district", "ballot_no", "candidate", "party"]
 
     cands = (
         paras.sort_values(ids + ["order"])
@@ -43,12 +45,14 @@ def dataset_maker(path, output):
         .agg(text=("contents", "\n".join), n_paragraphs=("contents", "size"))
     )
     cands["n_chars"] = cands["text"].str.len()
-    len(cands)  # expect 68
+    print(len(cands), "candidates")
     print(cands.loc[0, "text"])  # read this next to the crop
 
+    Path("data/clean_data").mkdir(parents=True, exist_ok=True)
     output_path = f"data/clean_data/{output}.csv"
     cands.to_csv(output_path, index=False, encoding="utf-8-sig")
     return cands
 
 
-dataset_maker(path="data/results", output="candidates_proposal")
+if __name__ == "__main__":
+    dataset_maker(path="data/results", output="candidates_proposal")

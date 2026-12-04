@@ -112,11 +112,17 @@ def page_links(test_url):
         container = link.find_parent("tr") or link.find_parent("li") or link.parent
         context = container.get_text(" ", strip=True) if container else ""
 
+        # Nearest text ABOVE the link mentioning a district or 比例.
+        # Some sites (e.g. Niigata) put "新潟県第1区" in a heading above the links.
+        above = link.find_previous(string=re.compile(r"\d+\s*区|比例"))
+        label = above.strip() if above else ""
+
         links.append(
             {
                 "text": key,
                 "url": urljoin(test_url, link["href"]),
                 "context": context,
+                "label": label,
             }
         )
 
@@ -204,6 +210,11 @@ def extract_bulletins(links):
         m = re.search(r"(\d+)区", text)
         if m is None:  # not in the link text -> look in the table row / list item
             m = re.search(r"(\d+)区", link.get("context", ""))
+        if m is None:  # still nothing -> nearest heading above the link
+            label = link.get("label", "")
+            if "比例" in label:  # the closest heading is the 比例 section
+                continue
+            m = re.search(r"(\d+)\s*区", label)
         if m is None:
             print("NO DISTRICT:", text, url)  # check these by hand
             continue
@@ -414,6 +425,7 @@ data.loc[data["prefecture"] == "兵庫県", "bulletin_page"] = (
 
 report = dry_run(data)
 
+# TODO: Run this line ##################
 
 missing = report.loc[report["note"] == "nothing found", "prefecture"]
 report3 = dry_run(
@@ -421,6 +433,12 @@ report3 = dry_run(
     max_depth=3,
     out_csv="data/raw_bulletins/crawl_report_depth3.csv",
 )
+
+report3.columns
+
+report3["page"]
+
+########################
 
 report.columns
 
