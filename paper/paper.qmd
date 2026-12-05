@@ -227,20 +227,22 @@ candidate $d$ chooses $x_d \in \mathcal{D}$.
 
 This project collects an original dataset using electoral bulletins
 in Japan for the 2024 and 2026 lower house elections. The pipeline is
-illustrated in @fig-pipeline. We first collected a sample of electoral
-bulletins from 5 prefectures from the `go2senkyo` website. The
-website compiles all the election bulletins across all districts,
-retrieved from each prefecture's electoral commission. Once the files
-were downloaded, we used the Claude API to identify the boundaries of
-each candidate within the original file (see @sec-bulletin-ex in [the
-Appendix](#sec-appendix) for an example).  Once the boundaries were
-identified, we used pymupdf to segment the district file into separate
-candidate files, such as @fig-candidate-example.  From there, we used
-[Yomitoku](https://kotaro-kinoshita.github.io/yomitoku/en/), a Python
-library optimized for Japanese text and documents, to parse and OCR
-the individual bulletins, such as @fig-candidate-example. Yomitoku's
-models are all available on the Hugging Face website.^[The
-maintainer's Hugging Face page is available at
+illustrated in @fig-pipeline. Using a crawler and and scrapper, I was
+able to retrieve the electoral bulletins for 17 prefectures out of 
+47. The remaining we manually downloaded from the `go2senkyo` website.
+The website compiles all the election bulletins across all districts,
+retrieved from each prefecture's electoral commission. 
+
+Once the files were downloaded, we used the Claude API to identify the
+boundaries of each candidate within the original file (see @sec-bulletin-ex
+in [the Appendix](#sec-appendix) for an example). Once the boundaries
+were identified, we used pymupdf to segment the district file into
+separate candidate files, such as @fig-candidate-example. From there,
+we used [Yomitoku](https://kotaro-kinoshita.github.io/yomitoku/en/), a
+Python library optimized for Japanese text and documents,
+to parse and OCR the individual bulletins, such as
+@fig-candidate-example. Yomitoku's models are all available on the
+Hugging Face website.^[The maintainer's Hugging Face page is available at
 [https://huggingface.co/KotaroKinoshita](https://huggingface.co/KotaroKinoshita).]
 
 ```{mermaid}
