@@ -16,8 +16,8 @@ client = Anthropic(
     api_key=api_key,
 )
 
-input_dir = Path("data/raw_bulletins")
-output_root = Path("data/test/crops")
+input_dir = Path("data/raw_bulletins/51")  # 51_<pref_code>_<district>.pdf
+output_root = Path("data/crops")
 
 prompt = """
 This image is one page of a Japanese electoral bulletin (選挙公報).
@@ -34,24 +34,27 @@ Respond with JSON only, no other text, in this format:
 
 
 def split_pdf(pdf_path):
-    district = pdf_path.stem.split("_")[-1]  # e.g. 愛知10区, taken from the filename
+    district = pdf_path.stem  # e.g. 51_28_01 = election_prefcode_district
 
     out_dir = output_root / district
     out_dir.mkdir(parents=True, exist_ok=True)  # creates folder if missing
 
-    # --- Step 1: PDF -> PNGs (the only PyMuPDF part) ---
+    # --- Step 1: PDF -> images (the only PyMuPDF part) ---
+    # Two renders per page: a small JPEG for Claude (under the API's 5 MB limit)
+    # and a 300 dpi PNG to crop from, so YomiToku gets enough resolution.
+    # Claude's coordinates are normalized (0-1), so they fit both.
     doc = pymupdf.open(pdf_path)
     page_images = []
     for i, page in enumerate(doc, start=1):
-        png_path = (
-            out_dir / f"page{i}.jpg"
-        )  # JPEG keeps pages under the API's 5 MB limit
+        png_path = out_dir / f"page{i}.jpg"
         page.get_pixmap(dpi=150).save(png_path)
-        page_images.append(png_path)
+        hires_path = out_dir / f"page{i}_hires.png"
+        page.get_pixmap(dpi=300).save(hires_path)
+        page_images.append((png_path, hires_path))
 
     # --- Steps 2 and 3, once per page ---
     count = 0
-    for png_path in page_images:
+    for png_path, hires_path in page_images:
 
         # Step 2: send the PNG to Claude, get boxes back
         png_b64 = base64.standard_b64encode(png_path.read_bytes()).decode("utf-8")
@@ -75,10 +78,12 @@ def split_pdf(pdf_path):
                 }
             ],
         )
-        boxes = json.loads(message.content[0].text)
+        reply = message.content[0].text.strip()
+        reply = reply.removeprefix("```json").removeprefix("```").removesuffix("```")
+        boxes = json.loads(reply)  # tolerate a ```json ... ``` wrapper
 
-        # Step 3: crop each box with Pillow
-        img = Image.open(png_path)
+        # Step 3: crop each box with Pillow, from the high-resolution render
+        img = Image.open(hires_path)
         width, height = img.size
 
         for candidate in boxes:
@@ -89,18 +94,20 @@ def split_pdf(pdf_path):
             bottom = candidate["y1"] * height
 
             crop = img.crop((left, top, right, bottom))
-            filename = (
-                f"{count:02d}_{district}_{candidate['name']}_{candidate['party']}.png"
-            )
+            name = str(candidate["name"]).replace("/", "／").replace("_", "＿")
+            party = str(candidate["party"]).replace("/", "／").replace("_", "＿")
+            filename = f"{count:02d}_{district}_{name}_{party}.png"
             crop.save(out_dir / filename)
             print("saved", filename)
+
+        hires_path.unlink()  # only needed for cropping; saves disk space
 
 
 if __name__ == "__main__":
     failed = []
 
-    for pdf_path in sorted(input_dir.rglob("*.pdf")):
-        district = pdf_path.stem.split("_")[-1]
+    for pdf_path in sorted(input_dir.glob("*.pdf")):
+        district = pdf_path.stem
 
         # Skip districts that already have crops, so reruns don't pay for API calls twice
         if any((output_root / district).glob("0*.png")):

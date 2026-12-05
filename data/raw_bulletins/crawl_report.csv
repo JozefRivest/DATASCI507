@@ -1,0 +1,69 @@
+pref_code,prefecture,page,election,n_districts,note
+1,北海道,https://www.pref.hokkaido.lg.jp/hs/246629.html,51.0,12,
+2,青森県,http://www.pref.aomori.lg.jp/soshiki/senkan/shuugiin51_00.html,51.0,3,
+2,青森県,http://www.pref.aomori.lg.jp/soshiki/senkan/shuugiin50_02.html,50.0,3,
+2,青森県,http://www.pref.aomori.lg.jp/soshiki/senkan/syuugiin49_00.html,49.0,3,
+2,青森県,http://www.pref.aomori.lg.jp/soshiki/senkan/syugiin48_keltuka.html,,3,
+2,青森県,http://www.pref.aomori.lg.jp/soshiki/senkan/syugiin47_keltuka.html,,4,
+2,青森県,http://www.pref.aomori.lg.jp/soshiki/senkan/syugiin45.html,,4,
+3,岩手県,,,0,nothing found
+4,宮城県,http://www.pref.miyagi.jp/soshiki/senkyo/51syugi.html,51.0,5,
+4,宮城県,http://www.pref.miyagi.jp/soshiki/senkyo/50syugi.html,50.0,5,
+4,宮城県,http://www.pref.miyagi.jp/soshiki/senkyo/2021syugi.html,49.0,6,
+4,宮城県,http://www.pref.miyagi.jp/soshiki/senkyo/50syugi.html#content_top_002,50.0,5,
+5,秋田県,https://www.pref.akita.lg.jp/pages/archive/93420,51.0,3,
+5,秋田県,https://www.pref.akita.lg.jp/pages/archive/63036,,4,
+6,山形県,,,0,nothing found
+7,福島県,https://www.pref.fukushima.lg.jp/sec/62010a/51syu-kouhosyajyouhou.html,51.0,4,
+7,福島県,https://www.pref.fukushima.lg.jp/sec/62010a/50syu-kouhosyajyouhou.html,50.0,4,
+7,福島県,https://www.pref.fukushima.lg.jp/sec/62010a/syu-kouhosyajyouhou.html,49.0,5,
+8,茨城県,http://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/r8shuugi/kouhosyatoujouhou.html,51.0,7,
+9,栃木県,,,0,nothing found
+10,群馬県,http://www.pref.gunma.jp/page/633365.html,,5,
+11,埼玉県,,,0,nothing found
+12,千葉県,http://www.pref.chiba.lg.jp/senkan/kakokekka/r8-0208-kako.html,51.0,14,
+12,千葉県,http://www.pref.chiba.lg.jp/senkan/kakokekka/r6-1027-kako.html,50.0,14,
+12,千葉県,http://www.pref.chiba.lg.jp/senkan/kakokekka/r3-1031.html,49.0,13,
+12,千葉県,http://www.pref.chiba.lg.jp/senkan/kakokekka/h29-1010.html,,13,
+13,東京都,,,0,nothing found
+14,神奈川県,http://www.pref.kanagawa.jp/docs/em7/cnt/f5/syuugikekka.html,,20,
+15,新潟県,,,0,nothing found
+16,山梨県,http://www.pref.yamanashi.jp/senkyo/r7_51shu_kouhosyajouhou.html,51.0,2,
+16,山梨県,https://www.pref.yamanashi.jp/senkyo/r6_50shu_kouhosyajouhou.html,50.0,2,
+16,山梨県,https://www.pref.yamanashi.jp/senkyo/r3_49_kouho.html,49.0,2,
+17,長野県,http://www.pref.nagano.lg.jp/senkan/kensei/soshiki/soshiki/kencho/senkyo/senkyo/senkyokoho.html,,5,
+17,長野県,http://www.pref.nagano.lg.jp/senkan/shu2026/kouhosha.html,50.0,5,
+18,静岡県,https://www.pref.shizuoka.jp/kensei/senkyo/kakosenkyo/shugiin2026/kouhosha.html,51.0,8,
+18,静岡県,https://www.pref.shizuoka.jp/kensei/senkyo/kakosenkyo/shugiin2024/kouhosha.html,50.0,8,
+18,静岡県,https://www.pref.shizuoka.jp/kensei/senkyo/kakosenkyo/1040569/1032199.html,49.0,9,
+19,富山県,,,0,nothing found
+20,石川県,,,0,nothing found
+21,福井県,https://www.pref.fukui.lg.jp/doc/senkan/50syuugisen/50kouhosha-jyohou.html,50.0,2,
+22,岐阜県,,,0,nothing found
+23,愛知県,,,0,nothing found
+24,三重県,,,0,nothing found
+25,滋賀県,http://www.pref.shiga.lg.jp/senkyo/23093.html,51.0,3,
+25,滋賀県,http://www.pref.shiga.lg.jp/senkyo/14270.html,50.0,3,
+25,滋賀県,http://www.pref.shiga.lg.jp/senkyo/14274.html,49.0,4,
+26,京都府,,,0,nothing found
+27,大阪府,,,0,nothing found
+28,兵庫県,,,0,nothing found
+29,奈良県,,,0,nothing found
+30,和歌山県,,,0,nothing found
+31,鳥取県,http://www.pref.tottori.lg.jp/326934.htm,51.0,2,
+32,島根県,,,0,nothing found
+33,岡山県,,,0,nothing found
+34,広島県,http://www.pref.hiroshima.lg.jp/soshiki/117/51shuugi-senkyokouhou.html,51.0,6,
+35,山口県,,,0,nothing found
+36,徳島県,,,0,nothing found
+37,香川県,,,0,nothing found
+38,愛媛県,https://www.pref.ehime.jp/page/12145.html,,3,
+39,高知県,,,0,nothing found
+40,福岡県,,,0,nothing found
+41,佐賀県,,,0,nothing found
+42,長崎県,,,0,nothing found
+43,熊本県,,,0,nothing found
+44,大分県,http://www.pref.oita.jp/site/senkyo/kouhosha-51shugiin.html,51.0,3,
+45,宮崎県,,,0,nothing found
+46,鹿児島県,,,0,nothing found
+47,沖縄県,http://www.pref.okinawa.lg.jp/kensei/senkyo/1004925/1004927.html,49.0,8,

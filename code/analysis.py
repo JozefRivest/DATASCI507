@@ -2,8 +2,6 @@ import json
 
 import pandas as pd
 
-catalinac18 = pd.read_csv(
-    "data/catalinac_2018/all.1986-2009.reduced.csv", encoding="cp932"
-)
+data = pd.read_csv("data/raw_bulletins/hyogo/manifest.csv")
 
-catalinac18.head()
+data.columns
