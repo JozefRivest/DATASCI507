@@ -1,7 +1,7 @@
 # Omitting the venv and relying on requirements.txt for the librairies
 venv
 00_guidelines
-data/raw_bulletins/*
+# data/raw_bulletins/*
 
 # Remove unecessary files
 output
