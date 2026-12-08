@@ -38,6 +38,9 @@ def split_pdf(pdf_path):
 
     out_dir = output_root / district
     out_dir.mkdir(parents=True, exist_ok=True)  # creates folder if missing
+    for old in out_dir.glob("[0-9]*.png"):  # leftovers from an interrupted run
+        old.unlink()
+    records = []  # everything Claude returned, saved to boxes.json at the end
 
     # --- Step 1: PDF -> images (the only PyMuPDF part) ---
     # Two renders per page: a small JPEG for Claude (under the API's 5 MB limit)
@@ -54,13 +57,13 @@ def split_pdf(pdf_path):
 
     # --- Steps 2 and 3, once per page ---
     count = 0
-    for png_path, hires_path in page_images:
+    for page_no, (png_path, hires_path) in enumerate(page_images, start=1):
 
         # Step 2: send the PNG to Claude, get boxes back
         png_b64 = base64.standard_b64encode(png_path.read_bytes()).decode("utf-8")
         message = client.messages.create(
             model="claude-opus-5-5",
-            max_tokens=1024,
+            max_tokens=8000,  # thinking counts toward this; too low cuts the JSON off
             messages=[
                 {
                     "role": "user",
@@ -78,7 +81,10 @@ def split_pdf(pdf_path):
                 }
             ],
         )
-        reply = message.content[0].text.strip()
+        # The reply can start with a thinking block, so take the first TEXT block
+        if message.stop_reason != "end_turn":  # e.g. "max_tokens" (cut off), "refusal"
+            raise RuntimeError(f"page {page_no}: stop_reason={message.stop_reason}")
+        reply = next(b.text for b in message.content if b.type == "text").strip()
         reply = reply.removeprefix("```json").removeprefix("```").removesuffix("```")
         boxes = json.loads(reply)  # tolerate a ```json ... ``` wrapper
 
@@ -88,19 +94,34 @@ def split_pdf(pdf_path):
 
         for candidate in boxes:
             count += 1
-            left = candidate["x0"] * width
-            top = candidate["y0"] * height
-            right = candidate["x1"] * width
-            bottom = candidate["y1"] * height
+            # keep the box inside the page (0-1) and the right way round
+            clamp = lambda v: min(max(float(v), 0.0), 1.0)
+            x0, x1 = sorted([clamp(candidate["x0"]), clamp(candidate["x1"])])
+            y0, y1 = sorted([clamp(candidate["y0"]), clamp(candidate["y1"])])
 
-            crop = img.crop((left, top, right, bottom))
+            crop = img.crop((x0 * width, y0 * height, x1 * width, y1 * height))
             name = str(candidate["name"]).replace("/", "／").replace("_", "＿")
             party = str(candidate["party"]).replace("/", "／").replace("_", "＿")
             filename = f"{count:02d}_{district}_{name}_{party}.png"
             crop.save(out_dir / filename)
             print("saved", filename)
 
+            records.append({
+                "ballot_no": count, "page": page_no,
+                "name": candidate["name"], "party": candidate["party"],
+                "x0": x0, "y0": y0, "x1": x1, "y1": y1, "file": filename,
+            })
+
+        records.append({  # one row per page with the API usage, for the cost
+            "page": page_no, "n_boxes": len(boxes),
+            "input_tokens": message.usage.input_tokens,
+            "output_tokens": message.usage.output_tokens,
+        })
         hires_path.unlink()  # only needed for cropping; saves disk space
+
+    # Written LAST: its existence means this district finished completely
+    with open(out_dir / "boxes.json", "w", encoding="utf-8") as f:
+        json.dump(records, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
@@ -109,8 +130,9 @@ if __name__ == "__main__":
     for pdf_path in sorted(input_dir.glob("*.pdf")):
         district = pdf_path.stem
 
-        # Skip districts that already have crops, so reruns don't pay for API calls twice
-        if any((output_root / district).glob("0*.png")):
+        # Skip districts that finished, so reruns don't pay for API calls twice.
+        # (boxes.json is only written once every page is done.)
+        if (output_root / district / "boxes.json").exists():
             print("skip", district)
             continue
 
