@@ -1,0 +1,59 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "許斐亮太郎",
+    "party": "国民民主党",
+    "x0": 0.058,
+    "y0": 0.135,
+    "x1": 0.942,
+    "y1": 0.548,
+    "file": "01_51_40_04_許斐亮太郎_国民民主党.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 1,
+    "name": "宮内秀樹",
+    "party": "自民党",
+    "x0": 0.058,
+    "y0": 0.548,
+    "x1": 0.942,
+    "y1": 0.968,
+    "file": "02_51_40_04_宮内秀樹_自民党.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 2,
+    "input_tokens": 4934,
+    "output_tokens": 122
+  },
+  {
+    "ballot_no": 3,
+    "page": 2,
+    "name": "原田ゆういち",
+    "party": "参政党",
+    "x0": 0.062,
+    "y0": 0.135,
+    "x1": 0.94,
+    "y1": 0.545,
+    "file": "03_51_40_04_原田ゆういち_参政党.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 61
+  },
+  {
+    "page": 3,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  }
+]

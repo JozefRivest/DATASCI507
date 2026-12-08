@@ -1,0 +1,59 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "はとやま二郎",
+    "party": "自民党",
+    "x0": 0.059,
+    "y0": 0.135,
+    "x1": 0.939,
+    "y1": 0.547,
+    "file": "01_51_40_06_はとやま二郎_自民党.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 1,
+    "name": "近藤まさひこ",
+    "party": "国民民主党",
+    "x0": 0.059,
+    "y0": 0.547,
+    "x1": 0.939,
+    "y1": 0.966,
+    "file": "02_51_40_06_近藤まさひこ_国民民主党.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 2,
+    "input_tokens": 4934,
+    "output_tokens": 122
+  },
+  {
+    "ballot_no": 3,
+    "page": 2,
+    "name": "河野かずひろ",
+    "party": "日本共産党",
+    "x0": 0.063,
+    "y0": 0.135,
+    "x1": 0.94,
+    "y1": 0.545,
+    "file": "03_51_40_06_河野かずひろ_日本共産党.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 63
+  },
+  {
+    "page": 3,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "page": 1,
+    "n_boxes": 0,
+    "input_tokens": 5009,
+    "output_tokens": 4
+  },
+  {
+    "ballot_no": 1,
+    "page": 2,
+    "name": "及川泰輔",
+    "party": "参政党",
+    "x0": 0.025,
+    "y0": 0.152,
+    "x1": 0.975,
+    "y1": 0.522,
+    "file": "01_51_03_03_及川泰輔_参政党.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 2,
+    "name": "小沢一郎",
+    "party": "中道改革連合",
+    "x0": 0.025,
+    "y0": 0.522,
+    "x1": 0.975,
+    "y1": 0.891,
+    "file": "02_51_03_03_小沢一郎_中道改革連合.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 2,
+    "input_tokens": 5009,
+    "output_tokens": 120
+  },
+  {
+    "ballot_no": 3,
+    "page": 3,
+    "name": "藤原たかし",
+    "party": "",
+    "x0": 0.025,
+    "y0": 0.142,
+    "x1": 0.971,
+    "y1": 0.485,
+    "file": "03_51_03_03_藤原たかし_.png"
+  },
+  {
+    "page": 3,
+    "n_boxes": 1,
+    "input_tokens": 5009,
+    "output_tokens": 234
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 5009,
+    "output_tokens": 4
+  }
+]

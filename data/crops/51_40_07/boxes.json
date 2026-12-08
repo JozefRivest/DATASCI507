@@ -1,0 +1,48 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "かめだ晃尚",
+    "party": "中道改革連合",
+    "x0": 0.058,
+    "y0": 0.135,
+    "x1": 0.94,
+    "y1": 0.548,
+    "file": "01_51_40_07_かめだ晃尚_中道改革連合.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 1,
+    "name": "藤丸さとし",
+    "party": "自民党",
+    "x0": 0.058,
+    "y0": 0.548,
+    "x1": 0.94,
+    "y1": 0.963,
+    "file": "02_51_40_07_藤丸さとし_自民党.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 2,
+    "input_tokens": 4934,
+    "output_tokens": 123
+  },
+  {
+    "page": 2,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 3,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  }
+]

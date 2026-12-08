@@ -1,0 +1,105 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "川裕一郎",
+    "party": "参政党",
+    "x0": 0.076,
+    "y0": 0.135,
+    "x1": 0.925,
+    "y1": 0.862,
+    "file": "01_51_17_01_川裕一郎_参政党.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 60
+  },
+  {
+    "ballot_no": 2,
+    "page": 2,
+    "name": "こばやし誠",
+    "party": "日本維新の会",
+    "x0": 0.077,
+    "y0": 0.135,
+    "x1": 0.925,
+    "y1": 0.853,
+    "file": "02_51_17_01_こばやし誠_日本維新の会.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 63
+  },
+  {
+    "ballot_no": 3,
+    "page": 3,
+    "name": "おだけかい",
+    "party": "国民民主党",
+    "x0": 0.076,
+    "y0": 0.136,
+    "x1": 0.925,
+    "y1": 0.862,
+    "file": "03_51_17_01_おだけかい_国民民主党.png"
+  },
+  {
+    "page": 3,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 61
+  },
+  {
+    "ballot_no": 4,
+    "page": 4,
+    "name": "小森たくお",
+    "party": "自由民主党",
+    "x0": 0.076,
+    "y0": 0.135,
+    "x1": 0.924,
+    "y1": 0.857,
+    "file": "04_51_17_01_小森たくお_自由民主党.png"
+  },
+  {
+    "page": 4,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 61
+  },
+  {
+    "ballot_no": 5,
+    "page": 5,
+    "name": "村田しげる",
+    "party": "日本共産党",
+    "x0": 0.077,
+    "y0": 0.137,
+    "x1": 0.925,
+    "y1": 0.893,
+    "file": "05_51_17_01_村田しげる_日本共産党.png"
+  },
+  {
+    "page": 5,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 61
+  },
+  {
+    "page": 6,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 7,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 8,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  }
+]

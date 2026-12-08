@@ -1,0 +1,48 @@
+[
+  {
+    "page": 1,
+    "n_boxes": 0,
+    "input_tokens": 5009,
+    "output_tokens": 4
+  },
+  {
+    "ballot_no": 1,
+    "page": 2,
+    "name": "すずき俊一",
+    "party": "自民党",
+    "x0": 0.025,
+    "y0": 0.148,
+    "x1": 0.975,
+    "y1": 0.508,
+    "file": "01_51_03_02_すずき俊一_自民党.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 2,
+    "name": "佐々木まこと",
+    "party": "国民民主党",
+    "x0": 0.025,
+    "y0": 0.508,
+    "x1": 0.975,
+    "y1": 0.845,
+    "file": "02_51_03_02_佐々木まこと_国民民主党.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 2,
+    "input_tokens": 5009,
+    "output_tokens": 120
+  },
+  {
+    "page": 3,
+    "n_boxes": 0,
+    "input_tokens": 5009,
+    "output_tokens": 4
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 5009,
+    "output_tokens": 4
+  }
+]

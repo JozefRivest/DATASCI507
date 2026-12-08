@@ -1,0 +1,59 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "にしだ昭二",
+    "party": "自民党",
+    "x0": 0.076,
+    "y0": 0.135,
+    "x1": 0.924,
+    "y1": 0.862,
+    "file": "01_51_17_03_にしだ昭二_自民党.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 61
+  },
+  {
+    "ballot_no": 2,
+    "page": 2,
+    "name": "南しょうじ",
+    "party": "日本共産党",
+    "x0": 0.076,
+    "y0": 0.135,
+    "x1": 0.924,
+    "y1": 0.853,
+    "file": "02_51_17_03_南しょうじ_日本共産党.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 62
+  },
+  {
+    "ballot_no": 3,
+    "page": 3,
+    "name": "近藤和也",
+    "party": "中道改革連合",
+    "x0": 0.076,
+    "y0": 0.134,
+    "x1": 0.924,
+    "y1": 0.883,
+    "file": "03_51_17_03_近藤和也_中道改革連合.png"
+  },
+  {
+    "page": 3,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 62
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  }
+]

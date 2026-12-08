@@ -1,0 +1,36 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "福原じゅんじ",
+    "party": "自民党",
+    "x0": 0.03,
+    "y0": 0.155,
+    "x1": 0.97,
+    "y1": 0.435,
+    "file": "01_51_05_02_福原じゅんじ_自民党.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 1,
+    "name": "緑川たかし",
+    "party": "",
+    "x0": 0.03,
+    "y0": 0.44,
+    "x1": 0.97,
+    "y1": 0.705,
+    "file": "02_51_05_02_緑川たかし_.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 2,
+    "input_tokens": 4986,
+    "output_tokens": 116
+  },
+  {
+    "page": 2,
+    "n_boxes": 0,
+    "input_tokens": 4986,
+    "output_tokens": 4
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "ballot_no": 1,
+    "page": 1,
+    "name": "あそう太郎",
+    "party": "自由民主党",
+    "x0": 0.058,
+    "y0": 0.137,
+    "x1": 0.938,
+    "y1": 0.548,
+    "file": "01_51_40_08_あそう太郎_自由民主党.png"
+  },
+  {
+    "ballot_no": 2,
+    "page": 1,
+    "name": "森田としふみ",
+    "party": "無所属",
+    "x0": 0.058,
+    "y0": 0.548,
+    "x1": 0.938,
+    "y1": 0.958,
+    "file": "02_51_40_08_森田としふみ_無所属.png"
+  },
+  {
+    "page": 1,
+    "n_boxes": 2,
+    "input_tokens": 4934,
+    "output_tokens": 119
+  },
+  {
+    "ballot_no": 3,
+    "page": 2,
+    "name": "沖園リエ",
+    "party": "れいわ新選組",
+    "x0": 0.062,
+    "y0": 0.136,
+    "x1": 0.942,
+    "y1": 0.548,
+    "file": "03_51_40_08_沖園リエ_れいわ新選組.png"
+  },
+  {
+    "page": 2,
+    "n_boxes": 1,
+    "input_tokens": 4934,
+    "output_tokens": 64
+  },
+  {
+    "page": 3,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  },
+  {
+    "page": 4,
+    "n_boxes": 0,
+    "input_tokens": 4934,
+    "output_tokens": 4
+  }
+]
