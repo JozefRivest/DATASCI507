@@ -13,3 +13,5 @@ notes/websites.md
 indent.log
 
 ieee_template/*
+data/crops/**/*.png
+data/crops/**/*.jpg
