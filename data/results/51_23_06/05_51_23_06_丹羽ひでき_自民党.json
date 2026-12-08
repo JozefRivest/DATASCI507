@@ -1,0 +1,2215 @@
+{
+    "figures": [
+        {
+            "box": [
+                951,
+                280,
+                1492,
+                637
+            ],
+            "direction": "horizontal",
+            "order": 28,
+            "paragraphs": [
+                {
+                    "box": [
+                        1330,
+                        581,
+                        1462,
+                        597
+                    ],
+                    "contents": "KASUGAI & SETO",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                825,
+                222,
+                948,
+                354
+            ],
+            "direction": "horizontal",
+            "order": 30,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1956,
+                20,
+                2103,
+                146
+            ],
+            "direction": "horizontal",
+            "order": 36,
+            "paragraphs": [
+                {
+                    "box": [
+                        1959,
+                        114,
+                        2101,
+                        145
+                    ],
+                    "contents": "自民党公認",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2139,
+                24,
+                2389,
+                290
+            ],
+            "direction": "horizontal",
+            "order": 44,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                66,
+                34,
+                297,
+                86
+            ],
+            "contents": "丹羽ひでき",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                69,
+                88,
+                180,
+                112
+            ],
+            "contents": "プロフィール",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                70,
+                117,
+                147,
+                137
+            ],
+            "contents": "昭和47年",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                75,
+                146,
+                323,
+                160
+            ],
+            "contents": "12月20日愛知県春日井市に生まれる",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                70,
+                166,
+                136,
+                186
+            ],
+            "contents": "平成3年",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                70,
+                190,
+                180,
+                213
+            ],
+            "contents": "東海高校 卒業",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                70,
+                216,
+                136,
+                236
+            ],
+            "contents": "平成7年",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                240,
+                231,
+                258
+            ],
+            "contents": "玉川大学文学部 卒業",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                264,
+                147,
+                284
+            ],
+            "contents": "平成17年",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                288,
+                405,
+                306
+            ],
+            "contents": "第44回衆議院議員総選挙で初当選(現在7期目)",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                311,
+                148,
+                330
+            ],
+            "contents": "平成26年",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                336,
+                188,
+                354
+            ],
+            "contents": "文部科学副大臣",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                360,
+                147,
+                378
+            ],
+            "contents": "平成29年",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                384,
+                188,
+                402
+            ],
+            "contents": "文部科学副大臣",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                408,
+                139,
+                426
+            ],
+            "contents": "令和元年",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                71,
+                432,
+                280,
+                450
+            ],
+            "contents": "衆議院議院運営委員会 理事",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                457,
+                135,
+                474
+            ],
+            "contents": "令和3年",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                71,
+                480,
+                326,
+                522
+            ],
+            "contents": "文部科学副大臣(教育·スポーツ担当)\n内閣府副大臣(東京オリパラ)",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                528,
+                185,
+                546
+            ],
+            "contents": "令和4年~現在",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                552,
+                295,
+                570
+            ],
+            "contents": "自民党愛知県支部連合会 会長",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                73,
+                576,
+                185,
+                594
+            ],
+            "contents": "令和7年~現在",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                71,
+                600,
+                435,
+                642
+            ],
+            "contents": "衆議院 地域活性化·こども政策·デジタル社会形成に\n関する特別委員会 委員長",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                73,
+                657,
+                340,
+                748
+            ],
+            "contents": "丹羽ひでき\n公式ホームページ",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1034,
+                36,
+                1400,
+                106
+            ],
+            "contents": "子どもたちと一緒に,",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                409,
+                49,
+                1131,
+                247
+            ],
+            "contents": "共に新しい」",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                483,
+                250,
+                591,
+                270
+            ],
+            "contents": "子育て·教育)",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                473,
+                285,
+                796,
+                357
+            ],
+            "contents": "新たな時代を切り拓く\n教育改革",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1034,
+                60,
+                1653,
+                306
+            ],
+            "contents": "未来へ!",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1198,
+                659,
+                1489,
+                722
+            ],
+            "contents": "「積極経済」",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                477,
+                367,
+                951,
+                508
+            ],
+            "contents": "少人数学級の推進と情報教育の抜本的な強化をし、\n新たな時代を切り拓きます。\n誰もが質の高い教育を受けられるよう、\nさらなる教育の無償化·負担軽減などの\n支援策を推進します。",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                484,
+                534,
+                671,
+                555
+            ],
+            "contents": "物価高対策·成長投資",
+            "direction": "horizontal",
+            "order": 32,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                476,
+                567,
+                797,
+                640
+            ],
+            "contents": "さらなる物価高対策と\n社会保険負担の軽減",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                475,
+                649,
+                1127,
+                761
+            ],
+            "contents": "「食料品消費税ゼロ」を含む強力な物価高対策等をすみやかに実施し、\n予算の作り方を抜本的に改め、力強い物価高対策を推進します。\n大胆な成長投資を行うとともに、給付付き税額控除の導入による\n社会保険負担率緩和を目指します。",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1685,
+                168,
+                1767,
+                187
+            ],
+            "contents": "政治改革",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1662,
+                203,
+                2086,
+                334
+            ],
+            "contents": "誠実な政治改革をさらに前へ\n政治資金の透明性確保を徹底するとともに、\n国民目線の政治資金規正法改正に\n全力を尽くします。",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                1599,
+                359,
+                1720,
+                379
+            ],
+            "contents": "危機管理投資",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                1585,
+                393,
+                2076,
+                427
+            ],
+            "contents": "危機を成長へ、日本の自立を強化",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                1585,
+                442,
+                2013,
+                525
+            ],
+            "contents": "リスクを最小化する危機管理投資を行います。\n資源等の国産化を強化し、今ここにある\n目の前の危機を経済成長へと転換します。",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                1626,
+                553,
+                1666,
+                572
+            ],
+            "contents": "国際",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                1583,
+                588,
+                1968,
+                661
+            ],
+            "contents": "不測の事態にも対応できる\n力強い外交·安全保障",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                1583,
+                672,
+                2097,
+                756
+            ],
+            "contents": "いかなる不測の事能にも対応できるよう\n態勢構築や能力向上を進めます。関係各国との連携を\nさらに深め、情報収集·分析に全力を挙げてまいります。",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                2164,
+                317,
+                2381,
+                745
+            ],
+            "contents": "53才\n自民党公認\nわ\n1.\n丹羽ひでき",
+            "direction": "vertical",
+            "order": 45,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "社会保険負担率緩和を目指します。",
+            "det_score": 0.900255391504781,
+            "direction": "horizontal",
+            "points": [
+                [
+                    477,
+                    738
+                ],
+                [
+                    798,
+                    738
+                ],
+                [
+                    798,
+                    761
+                ],
+                [
+                    477,
+                    761
+                ]
+            ],
+            "rec_score": 0.9993129372596741
+        },
+        {
+            "content": "さらに深め、情報収集·分析に全力を挙げてまいります。",
+            "det_score": 0.8490464143188936,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1584,
+                    732
+                ],
+                [
+                    2094,
+                    732
+                ],
+                [
+                    2094,
+                    755
+                ],
+                [
+                    1584,
+                    755
+                ]
+            ],
+            "rec_score": 0.9993827939033508
+        },
+        {
+            "content": "公式ホームページ",
+            "det_score": 0.8296395064780006,
+            "direction": "horizontal",
+            "points": [
+                [
+                    176,
+                    721
+                ],
+                [
+                    338,
+                    721
+                ],
+                [
+                    338,
+                    744
+                ],
+                [
+                    176,
+                    744
+                ]
+            ],
+            "rec_score": 0.9995710253715515
+        },
+        {
+            "content": "大胆な成長投資を行うとともに、給付付き税額控除の導入による",
+            "det_score": 0.8463553907662755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    479,
+                    710
+                ],
+                [
+                    1072,
+                    710
+                ],
+                [
+                    1072,
+                    729
+                ],
+                [
+                    479,
+                    729
+                ]
+            ],
+            "rec_score": 0.9968291521072388
+        },
+        {
+            "content": "態勢構築や能力向上を進めます。関係各国との連携を",
+            "det_score": 0.8333640542684817,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1586,
+                    704
+                ],
+                [
+                    2081,
+                    704
+                ],
+                [
+                    2081,
+                    723
+                ],
+                [
+                    1586,
+                    723
+                ]
+            ],
+            "rec_score": 0.4790942668914795
+        },
+        {
+            "content": "丹羽ひでき",
+            "det_score": 0.9075618990067112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    176,
+                    698
+                ],
+                [
+                    278,
+                    698
+                ],
+                [
+                    278,
+                    721
+                ],
+                [
+                    176,
+                    721
+                ]
+            ],
+            "rec_score": 0.9993469715118408
+        },
+        {
+            "content": "53才",
+            "det_score": 0.7950321783697997,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2264,
+                    662
+                ],
+                [
+                    2411,
+                    667
+                ],
+                [
+                    2408,
+                    753
+                ],
+                [
+                    2261,
+                    748
+                ]
+            ],
+            "rec_score": 0.9873476028442383
+        },
+        {
+            "content": "予算の作り方を抜本的に改め、力強い物価高対策を推進します。",
+            "det_score": 0.8509584759252621,
+            "direction": "horizontal",
+            "points": [
+                [
+                    480,
+                    681
+                ],
+                [
+                    1068,
+                    681
+                ],
+                [
+                    1068,
+                    700
+                ],
+                [
+                    480,
+                    700
+                ]
+            ],
+            "rec_score": 0.9799364805221558
+        },
+        {
+            "content": "いかなる不測の事能にも対応できるよう",
+            "det_score": 0.90136225231023,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1587,
+                    675
+                ],
+                [
+                    1964,
+                    675
+                ],
+                [
+                    1964,
+                    693
+                ],
+                [
+                    1587,
+                    693
+                ]
+            ],
+            "rec_score": 0.6863531470298767
+        },
+        {
+            "content": "「積極経済」",
+            "det_score": 0.9138483726725602,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1190,
+                    656
+                ],
+                [
+                    1494,
+                    656
+                ],
+                [
+                    1494,
+                    723
+                ],
+                [
+                    1190,
+                    723
+                ]
+            ],
+            "rec_score": 0.9989048838615417
+        },
+        {
+            "content": "「食料品消費税ゼロ」を含む強力な物価高対策等をすみやかに実施し、",
+            "det_score": 0.8320695579007533,
+            "direction": "horizontal",
+            "points": [
+                [
+                    479,
+                    649
+                ],
+                [
+                    1127,
+                    649
+                ],
+                [
+                    1127,
+                    672
+                ],
+                [
+                    479,
+                    672
+                ]
+            ],
+            "rec_score": 0.9982051253318787
+        },
+        {
+            "content": "力強い外交·安全保障",
+            "det_score": 0.8830194909634185,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1584,
+                    627
+                ],
+                [
+                    1906,
+                    627
+                ],
+                [
+                    1906,
+                    660
+                ],
+                [
+                    1584,
+                    660
+                ]
+            ],
+            "rec_score": 0.9992863535881042
+        },
+        {
+            "content": "関する特別委員会 委員長",
+            "det_score": 0.7965755708415154,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    624
+                ],
+                [
+                    255,
+                    624
+                ],
+                [
+                    255,
+                    643
+                ],
+                [
+                    73,
+                    643
+                ]
+            ],
+            "rec_score": 0.9992241263389587
+        },
+        {
+            "content": "社会保険負担の軽減",
+            "det_score": 0.8747414900144569,
+            "direction": "horizontal",
+            "points": [
+                [
+                    476,
+                    607
+                ],
+                [
+                    769,
+                    607
+                ],
+                [
+                    769,
+                    640
+                ],
+                [
+                    476,
+                    640
+                ]
+            ],
+            "rec_score": 0.9999668598175049
+        },
+        {
+            "content": "衆議院 地域活性化·こども政策·デジタル社会形成に",
+            "det_score": 0.7647922631861299,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    599
+                ],
+                [
+                    434,
+                    599
+                ],
+                [
+                    434,
+                    618
+                ],
+                [
+                    72,
+                    618
+                ]
+            ],
+            "rec_score": 0.9977704882621765
+        },
+        {
+            "content": "不測の事態にも対応できる",
+            "det_score": 0.8540335101052755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1586,
+                    590
+                ],
+                [
+                    1964,
+                    590
+                ],
+                [
+                    1964,
+                    618
+                ],
+                [
+                    1586,
+                    618
+                ]
+            ],
+            "rec_score": 0.9994412660598755
+        },
+        {
+            "content": "KASUGAI & SETO",
+            "det_score": 0.876651621418085,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1327,
+                    576
+                ],
+                [
+                    1460,
+                    575
+                ],
+                [
+                    1461,
+                    598
+                ],
+                [
+                    1328,
+                    600
+                ]
+            ],
+            "rec_score": 0.9984720349311829
+        },
+        {
+            "content": "令和7年~現在",
+            "det_score": 0.8097425200921647,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    573
+                ],
+                [
+                    185,
+                    573
+                ],
+                [
+                    185,
+                    596
+                ],
+                [
+                    70,
+                    596
+                ]
+            ],
+            "rec_score": 0.9996712803840637
+        },
+        {
+            "content": "さらなる物価高対策と",
+            "det_score": 0.8600754706961353,
+            "direction": "horizontal",
+            "points": [
+                [
+                    480,
+                    567
+                ],
+                [
+                    797,
+                    567
+                ],
+                [
+                    797,
+                    599
+                ],
+                [
+                    480,
+                    599
+                ]
+            ],
+            "rec_score": 0.9994140267372131
+        },
+        {
+            "content": "自民党愛知県支部連合会 会長",
+            "det_score": 0.7845488057903132,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    552
+                ],
+                [
+                    294,
+                    552
+                ],
+                [
+                    294,
+                    570
+                ],
+                [
+                    72,
+                    570
+                ]
+            ],
+            "rec_score": 0.9998085498809814
+        },
+        {
+            "content": "国際",
+            "det_score": 0.8432007501335265,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1623,
+                    549
+                ],
+                [
+                    1669,
+                    549
+                ],
+                [
+                    1669,
+                    575
+                ],
+                [
+                    1623,
+                    575
+                ]
+            ],
+            "rec_score": 0.9968320727348328
+        },
+        {
+            "content": "物価高対策·成長投資",
+            "det_score": 0.90800344907465,
+            "direction": "horizontal",
+            "points": [
+                [
+                    485,
+                    535
+                ],
+                [
+                    671,
+                    535
+                ],
+                [
+                    671,
+                    553
+                ],
+                [
+                    485,
+                    553
+                ]
+            ],
+            "rec_score": 0.9972203969955444
+        },
+        {
+            "content": "令和4年~現在",
+            "det_score": 0.7876743508213547,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    525
+                ],
+                [
+                    185,
+                    525
+                ],
+                [
+                    185,
+                    549
+                ],
+                [
+                    70,
+                    549
+                ]
+            ],
+            "rec_score": 0.9997818470001221
+        },
+        {
+            "content": "内閣府副大臣(東京オリパラ)",
+            "det_score": 0.7662769595337151,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    504
+                ],
+                [
+                    271,
+                    504
+                ],
+                [
+                    271,
+                    522
+                ],
+                [
+                    72,
+                    522
+                ]
+            ],
+            "rec_score": 0.997582733631134
+        },
+        {
+            "content": "目の前の危機を経済成長へと転換します。",
+            "det_score": 0.794586136141666,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1587,
+                    501
+                ],
+                [
+                    1971,
+                    501
+                ],
+                [
+                    1971,
+                    524
+                ],
+                [
+                    1587,
+                    524
+                ]
+            ],
+            "rec_score": 0.999811053276062
+        },
+        {
+            "content": "支援策を推進します。",
+            "det_score": 0.845066283324989,
+            "direction": "horizontal",
+            "points": [
+                [
+                    480,
+                    485
+                ],
+                [
+                    674,
+                    485
+                ],
+                [
+                    674,
+                    509
+                ],
+                [
+                    480,
+                    509
+                ]
+            ],
+            "rec_score": 0.999847412109375
+        },
+        {
+            "content": "文部科学副大臣(教育·スポーツ担当)",
+            "det_score": 0.8660733481204457,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    479
+                ],
+                [
+                    327,
+                    479
+                ],
+                [
+                    327,
+                    498
+                ],
+                [
+                    72,
+                    498
+                ]
+            ],
+            "rec_score": 0.9985688924789429
+        },
+        {
+            "content": "資源等の国産化を強化し、今ここにある",
+            "det_score": 0.8162698442074455,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1587,
+                    472
+                ],
+                [
+                    1951,
+                    472
+                ],
+                [
+                    1951,
+                    495
+                ],
+                [
+                    1587,
+                    495
+                ]
+            ],
+            "rec_score": 0.9991821050643921
+        },
+        {
+            "content": "さらなる教育の無償化·負担軽減などの",
+            "det_score": 0.8180822804509574,
+            "direction": "horizontal",
+            "points": [
+                [
+                    480,
+                    455
+                ],
+                [
+                    850,
+                    455
+                ],
+                [
+                    850,
+                    478
+                ],
+                [
+                    480,
+                    478
+                ]
+            ],
+            "rec_score": 0.9996821880340576
+        },
+        {
+            "content": "令和3年",
+            "det_score": 0.8311828239143175,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    453
+                ],
+                [
+                    138,
+                    453
+                ],
+                [
+                    138,
+                    478
+                ],
+                [
+                    70,
+                    478
+                ]
+            ],
+            "rec_score": 0.9992474913597107
+        },
+        {
+            "content": "リスクを最小化する危機管理投資を行います。",
+            "det_score": 0.8489318139211842,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1586,
+                    441
+                ],
+                [
+                    2008,
+                    441
+                ],
+                [
+                    2008,
+                    464
+                ],
+                [
+                    1586,
+                    464
+                ]
+            ],
+            "rec_score": 0.9988496899604797
+        },
+        {
+            "content": "衆議院議院運営委員会 理事",
+            "det_score": 0.8078609763785184,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    431
+                ],
+                [
+                    278,
+                    431
+                ],
+                [
+                    278,
+                    450
+                ],
+                [
+                    72,
+                    450
+                ]
+            ],
+            "rec_score": 0.9993458986282349
+        },
+        {
+            "content": "誰もが質の高い教育を受けられるよう、",
+            "det_score": 0.8810064196322638,
+            "direction": "horizontal",
+            "points": [
+                [
+                    483,
+                    428
+                ],
+                [
+                    840,
+                    428
+                ],
+                [
+                    840,
+                    447
+                ],
+                [
+                    483,
+                    447
+                ]
+            ],
+            "rec_score": 0.7398129105567932
+        },
+        {
+            "content": "わ",
+            "det_score": 0.6782159416481506,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2254,
+                    418
+                ],
+                [
+                    2294,
+                    418
+                ],
+                [
+                    2294,
+                    468
+                ],
+                [
+                    2254,
+                    468
+                ]
+            ],
+            "rec_score": 0.9983950257301331
+        },
+        {
+            "content": "令和元年",
+            "det_score": 0.8611489533700726,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    407
+                ],
+                [
+                    139,
+                    407
+                ],
+                [
+                    139,
+                    427
+                ],
+                [
+                    72,
+                    427
+                ]
+            ],
+            "rec_score": 0.9999215602874756
+        },
+        {
+            "content": "危機を成長へ、日本の自立を強化",
+            "det_score": 0.8602779291311005,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1587,
+                    396
+                ],
+                [
+                    2072,
+                    396
+                ],
+                [
+                    2072,
+                    424
+                ],
+                [
+                    1587,
+                    424
+                ]
+            ],
+            "rec_score": 0.9842040538787842
+        },
+        {
+            "content": "新たな時代を切り拓きます。",
+            "det_score": 0.8688724607651461,
+            "direction": "horizontal",
+            "points": [
+                [
+                    482,
+                    398
+                ],
+                [
+                    734,
+                    398
+                ],
+                [
+                    734,
+                    421
+                ],
+                [
+                    482,
+                    421
+                ]
+            ],
+            "rec_score": 0.968361496925354
+        },
+        {
+            "content": "文部科学副大臣",
+            "det_score": 0.8709766690640949,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    384
+                ],
+                [
+                    188,
+                    384
+                ],
+                [
+                    188,
+                    402
+                ],
+                [
+                    72,
+                    402
+                ]
+            ],
+            "rec_score": 0.998081386089325
+        },
+        {
+            "content": "少人数学級の推進と情報教育の抜本的な強化をし、",
+            "det_score": 0.85709044906497,
+            "direction": "horizontal",
+            "points": [
+                [
+                    483,
+                    370
+                ],
+                [
+                    953,
+                    370
+                ],
+                [
+                    953,
+                    388
+                ],
+                [
+                    483,
+                    388
+                ]
+            ],
+            "rec_score": 0.6766800880432129
+        },
+        {
+            "content": "危機管理投資",
+            "det_score": 0.9208524064096387,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1597,
+                    358
+                ],
+                [
+                    1719,
+                    358
+                ],
+                [
+                    1719,
+                    381
+                ],
+                [
+                    1597,
+                    381
+                ]
+            ],
+            "rec_score": 0.9999445676803589
+        },
+        {
+            "content": "平成29年",
+            "det_score": 0.9075261417044896,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    359
+                ],
+                [
+                    148,
+                    359
+                ],
+                [
+                    148,
+                    379
+                ],
+                [
+                    72,
+                    379
+                ]
+            ],
+            "rec_score": 0.9999436140060425
+        },
+        {
+            "content": "丹羽ひでき",
+            "det_score": 0.8545879415659424,
+            "direction": "vertical",
+            "points": [
+                [
+                    2163,
+                    316
+                ],
+                [
+                    2257,
+                    316
+                ],
+                [
+                    2257,
+                    746
+                ],
+                [
+                    2163,
+                    746
+                ]
+            ],
+            "rec_score": 0.9889857172966003
+        },
+        {
+            "content": "1.",
+            "det_score": 0.5900531683666298,
+            "direction": "vertical",
+            "points": [
+                [
+                    2251,
+                    327
+                ],
+                [
+                    2300,
+                    327
+                ],
+                [
+                    2300,
+                    439
+                ],
+                [
+                    2251,
+                    439
+                ]
+            ],
+            "rec_score": 0.12643271684646606
+        },
+        {
+            "content": "文部科学副大臣",
+            "det_score": 0.8640452002412763,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    336
+                ],
+                [
+                    188,
+                    336
+                ],
+                [
+                    188,
+                    354
+                ],
+                [
+                    72,
+                    354
+                ]
+            ],
+            "rec_score": 0.9982463717460632
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.852803547408495,
+            "direction": "vertical",
+            "points": [
+                [
+                    2311,
+                    317
+                ],
+                [
+                    2372,
+                    317
+                ],
+                [
+                    2372,
+                    618
+                ],
+                [
+                    2311,
+                    618
+                ]
+            ],
+            "rec_score": 0.9991485476493835
+        },
+        {
+            "content": "教育改革",
+            "det_score": 0.9084788224708412,
+            "direction": "horizontal",
+            "points": [
+                [
+                    474,
+                    321
+                ],
+                [
+                    610,
+                    321
+                ],
+                [
+                    610,
+                    359
+                ],
+                [
+                    474,
+                    359
+                ]
+            ],
+            "rec_score": 0.9998781681060791
+        },
+        {
+            "content": "全力を尽くします。",
+            "det_score": 0.8670686803080818,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1665,
+                    308
+                ],
+                [
+                    1837,
+                    308
+                ],
+                [
+                    1837,
+                    336
+                ],
+                [
+                    1665,
+                    336
+                ]
+            ],
+            "rec_score": 0.9998360872268677
+        },
+        {
+            "content": "平成26年",
+            "det_score": 0.9183891853450035,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    311
+                ],
+                [
+                    148,
+                    311
+                ],
+                [
+                    148,
+                    330
+                ],
+                [
+                    72,
+                    330
+                ]
+            ],
+            "rec_score": 0.9999306201934814
+        },
+        {
+            "content": "新たな時代を切り拓く",
+            "det_score": 0.8707233652307538,
+            "direction": "horizontal",
+            "points": [
+                [
+                    479,
+                    287
+                ],
+                [
+                    792,
+                    287
+                ],
+                [
+                    792,
+                    314
+                ],
+                [
+                    479,
+                    314
+                ]
+            ],
+            "rec_score": 0.9948567748069763
+        },
+        {
+            "content": "第44回衆議院議員総選挙で初当選(現在7期目)",
+            "det_score": 0.8347362382120864,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    288
+                ],
+                [
+                    405,
+                    288
+                ],
+                [
+                    405,
+                    307
+                ],
+                [
+                    72,
+                    307
+                ]
+            ],
+            "rec_score": 0.9982985258102417
+        },
+        {
+            "content": "国民目線の政治資金規正法改正に",
+            "det_score": 0.828400988958411,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1669,
+                    280
+                ],
+                [
+                    1990,
+                    280
+                ],
+                [
+                    1990,
+                    304
+                ],
+                [
+                    1669,
+                    304
+                ]
+            ],
+            "rec_score": 0.9989253878593445
+        },
+        {
+            "content": "平成17年",
+            "det_score": 0.8795700530643049,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    264
+                ],
+                [
+                    147,
+                    264
+                ],
+                [
+                    147,
+                    284
+                ],
+                [
+                    72,
+                    284
+                ]
+            ],
+            "rec_score": 0.9999678134918213
+        },
+        {
+            "content": "政治資金の透明性確保を徹底するとともに、",
+            "det_score": 0.8299453435632649,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1669,
+                    251
+                ],
+                [
+                    2074,
+                    251
+                ],
+                [
+                    2074,
+                    274
+                ],
+                [
+                    1669,
+                    274
+                ]
+            ],
+            "rec_score": 0.9994975924491882
+        },
+        {
+            "content": "子育て·教育)",
+            "det_score": 0.8016502960342781,
+            "direction": "horizontal",
+            "points": [
+                [
+                    479,
+                    245
+                ],
+                [
+                    607,
+                    245
+                ],
+                [
+                    607,
+                    273
+                ],
+                [
+                    479,
+                    273
+                ]
+            ],
+            "rec_score": 0.4698105454444885
+        },
+        {
+            "content": "玉川大学文学部 卒業",
+            "det_score": 0.8084416914731264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    237
+                ],
+                [
+                    232,
+                    237
+                ],
+                [
+                    232,
+                    260
+                ],
+                [
+                    70,
+                    260
+                ]
+            ],
+            "rec_score": 0.9954158067703247
+        },
+        {
+            "content": "平成7年",
+            "det_score": 0.9335326477885247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    216
+                ],
+                [
+                    136,
+                    216
+                ],
+                [
+                    136,
+                    236
+                ],
+                [
+                    70,
+                    236
+                ]
+            ],
+            "rec_score": 0.9999306201934814
+        },
+        {
+            "content": "誠実な政治改革をさらに前へ",
+            "det_score": 0.8555221040986177,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1669,
+                    205
+                ],
+                [
+                    2086,
+                    205
+                ],
+                [
+                    2086,
+                    233
+                ],
+                [
+                    1669,
+                    233
+                ]
+            ],
+            "rec_score": 0.9992203712463379
+        },
+        {
+            "content": "東海高校 卒業",
+            "det_score": 0.8405911648480953,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    190
+                ],
+                [
+                    180,
+                    190
+                ],
+                [
+                    180,
+                    213
+                ],
+                [
+                    70,
+                    213
+                ]
+            ],
+            "rec_score": 0.9997018575668335
+        },
+        {
+            "content": "政治改革",
+            "det_score": 0.8595705978104988,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1684,
+                    165
+                ],
+                [
+                    1766,
+                    165
+                ],
+                [
+                    1766,
+                    190
+                ],
+                [
+                    1684,
+                    190
+                ]
+            ],
+            "rec_score": 0.999000608921051
+        },
+        {
+            "content": "平成3年",
+            "det_score": 0.8258657340552205,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    166
+                ],
+                [
+                    136,
+                    166
+                ],
+                [
+                    136,
+                    186
+                ],
+                [
+                    70,
+                    186
+                ]
+            ],
+            "rec_score": 0.9998873472213745
+        },
+        {
+            "content": "12月20日愛知県春日井市に生まれる",
+            "det_score": 0.8959947089893749,
+            "direction": "horizontal",
+            "points": [
+                [
+                    75,
+                    146
+                ],
+                [
+                    323,
+                    146
+                ],
+                [
+                    323,
+                    160
+                ],
+                [
+                    75,
+                    160
+                ]
+            ],
+            "rec_score": 0.9926007390022278
+        },
+        {
+            "content": "未来へ!",
+            "det_score": 0.7623733517520187,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1038,
+                    60
+                ],
+                [
+                    1653,
+                    71
+                ],
+                [
+                    1649,
+                    306
+                ],
+                [
+                    1034,
+                    296
+                ]
+            ],
+            "rec_score": 0.8022473454475403
+        },
+        {
+            "content": "昭和47年",
+            "det_score": 0.7987877286559953,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    117
+                ],
+                [
+                    147,
+                    117
+                ],
+                [
+                    147,
+                    137
+                ],
+                [
+                    70,
+                    137
+                ]
+            ],
+            "rec_score": 0.9995015859603882
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8662414006282424,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1958,
+                    112
+                ],
+                [
+                    2101,
+                    112
+                ],
+                [
+                    2101,
+                    146
+                ],
+                [
+                    1958,
+                    146
+                ]
+            ],
+            "rec_score": 0.9998123645782471
+        },
+        {
+            "content": "共に新しい」",
+            "det_score": 0.8244678478269755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    415,
+                    49
+                ],
+                [
+                    1131,
+                    71
+                ],
+                [
+                    1125,
+                    247
+                ],
+                [
+                    409,
+                    225
+                ]
+            ],
+            "rec_score": 0.3131472170352936
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.821773089468479,
+            "direction": "horizontal",
+            "points": [
+                [
+                    69,
+                    88
+                ],
+                [
+                    180,
+                    88
+                ],
+                [
+                    180,
+                    112
+                ],
+                [
+                    69,
+                    112
+                ]
+            ],
+            "rec_score": 0.9999035596847534
+        },
+        {
+            "content": "丹羽ひでき",
+            "det_score": 0.8929550388941362,
+            "direction": "horizontal",
+            "points": [
+                [
+                    66,
+                    34
+                ],
+                [
+                    297,
+                    34
+                ],
+                [
+                    297,
+                    86
+                ],
+                [
+                    66,
+                    86
+                ]
+            ],
+            "rec_score": 0.9989967942237854
+        },
+        {
+            "content": "子どもたちと一緒に,",
+            "det_score": 0.8019133963431339,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1061,
+                    57
+                ],
+                [
+                    1375,
+                    28
+                ],
+                [
+                    1380,
+                    80
+                ],
+                [
+                    1066,
+                    109
+                ]
+            ],
+            "rec_score": 0.5231053829193115
+        }
+    ]
+}

@@ -1,0 +1,1244 @@
+{
+    "figures": [
+        {
+            "box": [
+                3377,
+                59,
+                3886,
+                683
+            ],
+            "direction": "horizontal",
+            "order": 30,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3407,
+                744,
+                3894,
+                1463
+            ],
+            "direction": "vertical",
+            "order": 31,
+            "paragraphs": [
+                {
+                    "box": [
+                        3410,
+                        741,
+                        3888,
+                        1463
+                    ],
+                    "contents": "自民党公認\nなか たに しんいち\n中谷真",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                183,
+                70,
+                284,
+                128
+            ],
+            "contents": "なか",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                484,
+                70,
+                582,
+                131
+            ],
+            "contents": "たに",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                787,
+                70,
+                883,
+                131
+            ],
+            "contents": "しん",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                1083,
+                70,
+                1179,
+                128
+            ],
+            "contents": "いち",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                74,
+                101,
+                1209,
+                397
+            ],
+            "contents": "中谷真一",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                100,
+                401,
+                911,
+                606
+            ],
+            "contents": "●昭和51年9月30日生まれ 49歳\n甲府市出身\n妻と子(男2人·女2人)の6人家族",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                648,
+                670,
+                704
+            ],
+            "contents": "●甲府北西中学校(H4年卒)",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                714,
+                724,
+                770
+            ],
+            "contents": "●甲府第一高等学校(H7年卒)",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                782,
+                596,
+                836
+            ],
+            "contents": "● 防衛大学校(H12年卒)",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                846,
+                939,
+                904
+            ],
+            "contents": "●陸上自衛隊第一空艇団(在隊期間10年)",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                92,
+                912,
+                897,
+                968
+            ],
+            "contents": "● 参議院議員 佐藤正久(ヒゲの隊長)秘書",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                980,
+                679,
+                1034
+            ],
+            "contents": "● 衆議院選挙当選(現在5期)",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                1046,
+                885,
+                1101
+            ],
+            "contents": "●外務大臣政務官(R元年9月~R2年9月)",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                89,
+                1112,
+                884,
+                1167
+            ],
+            "contents": "●経済産業副大臣(R4年8月~R5年9月)",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                1178,
+                735,
+                1234
+            ],
+            "contents": "● 財務副大臣(R7年10月~現在)",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                392,
+                1410,
+                432,
+                1448
+            ],
+            "contents": "×",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                727,
+                1416,
+                851,
+                1444
+            ],
+            "contents": "Web site",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                1418,
+                292,
+                1445
+            ],
+            "contents": "Facebook",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                527,
+                1414,
+                673,
+                1443
+            ],
+            "contents": "Instagram",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1480,
+                1,
+                2045,
+                1528
+            ],
+            "contents": "                                                                                       ",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1433,
+                78,
+                1640,
+                390
+            ],
+            "contents": "早苗",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1243,
+                173,
+                1446,
+                327
+            ],
+            "contents": "+",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1988,
+                82,
+                3272,
+                345
+            ],
+            "contents": "日本の山梨を",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1993,
+                334,
+                3264,
+                598
+            ],
+            "contents": "強く豊かに。",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1982,
+                668,
+                3205,
+                765
+            ],
+            "contents": "物価高から暮らし、職場を守る",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1982,
+                804,
+                3306,
+                903
+            ],
+            "contents": "危機管理投資、成長投資で強い経済",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1989,
+                941,
+                3305,
+                1040
+            ],
+            "contents": "国民の安全と繁栄を支える外交安全保障",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1984,
+                1078,
+                3001,
+                1178
+            ],
+            "contents": "全世代へ届ける社会保障",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1981,
+                1216,
+                3245,
+                1316
+            ],
+            "contents": "新たな時代を切り開く憲法改正",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1985,
+                1354,
+                2889,
+                1452
+            ],
+            "contents": "故郷山梨を強く豊かに",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Facebook",
+            "det_score": 0.9465831482257598,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    1417
+                ],
+                [
+                    289,
+                    1417
+                ],
+                [
+                    289,
+                    1440
+                ],
+                [
+                    155,
+                    1440
+                ]
+            ],
+            "rec_score": 0.9996264576911926
+        },
+        {
+            "content": "Web site",
+            "det_score": 0.9502829016106469,
+            "direction": "horizontal",
+            "points": [
+                [
+                    728,
+                    1417
+                ],
+                [
+                    849,
+                    1417
+                ],
+                [
+                    849,
+                    1440
+                ],
+                [
+                    728,
+                    1440
+                ]
+            ],
+            "rec_score": 0.9996777772903442
+        },
+        {
+            "content": "Instagram",
+            "det_score": 0.8363293560634132,
+            "direction": "horizontal",
+            "points": [
+                [
+                    521,
+                    1412
+                ],
+                [
+                    676,
+                    1412
+                ],
+                [
+                    676,
+                    1443
+                ],
+                [
+                    521,
+                    1443
+                ]
+            ],
+            "rec_score": 0.9992699027061462
+        },
+        {
+            "content": "×",
+            "det_score": 0.7828117427917628,
+            "direction": "horizontal",
+            "points": [
+                [
+                    392,
+                    1410
+                ],
+                [
+                    432,
+                    1410
+                ],
+                [
+                    432,
+                    1448
+                ],
+                [
+                    392,
+                    1448
+                ]
+            ],
+            "rec_score": 0.5078397989273071
+        },
+        {
+            "content": "故郷山梨を強く豊かに",
+            "det_score": 0.9035922995181296,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1991,
+                    1357
+                ],
+                [
+                    2884,
+                    1357
+                ],
+                [
+                    2884,
+                    1448
+                ],
+                [
+                    1991,
+                    1448
+                ]
+            ],
+            "rec_score": 0.999128520488739
+        },
+        {
+            "content": "新たな時代を切り開く憲法改正",
+            "det_score": 0.9105442369546745,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1993,
+                    1224
+                ],
+                [
+                    3237,
+                    1224
+                ],
+                [
+                    3237,
+                    1307
+                ],
+                [
+                    1993,
+                    1307
+                ]
+            ],
+            "rec_score": 0.8966051936149597
+        },
+        {
+            "content": "● 財務副大臣(R7年10月~現在)",
+            "det_score": 0.8370007530995264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    1179
+                ],
+                [
+                    735,
+                    1181
+                ],
+                [
+                    735,
+                    1234
+                ],
+                [
+                    89,
+                    1231
+                ]
+            ],
+            "rec_score": 0.9959865212440491
+        },
+        {
+            "content": "●経済産業副大臣(R4年8月~R5年9月)",
+            "det_score": 0.8566214701198802,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    1113
+                ],
+                [
+                    886,
+                    1113
+                ],
+                [
+                    886,
+                    1166
+                ],
+                [
+                    91,
+                    1166
+                ]
+            ],
+            "rec_score": 0.9967700242996216
+        },
+        {
+            "content": "全世代へ届ける社会保障",
+            "det_score": 0.896998759603189,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1993,
+                    1083
+                ],
+                [
+                    2995,
+                    1083
+                ],
+                [
+                    2995,
+                    1174
+                ],
+                [
+                    1993,
+                    1174
+                ]
+            ],
+            "rec_score": 0.9977179169654846
+        },
+        {
+            "content": "●外務大臣政務官(R元年9月~R2年9月)",
+            "det_score": 0.8406196295914024,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    1045
+                ],
+                [
+                    888,
+                    1048
+                ],
+                [
+                    888,
+                    1101
+                ],
+                [
+                    91,
+                    1098
+                ]
+            ],
+            "rec_score": 0.995553731918335
+        },
+        {
+            "content": "● 衆議院選挙当選(現在5期)",
+            "det_score": 0.8878802054733582,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    980
+                ],
+                [
+                    676,
+                    980
+                ],
+                [
+                    676,
+                    1033
+                ],
+                [
+                    91,
+                    1033
+                ]
+            ],
+            "rec_score": 0.993418276309967
+        },
+        {
+            "content": "国民の安全と繁栄を支える外交安全保障",
+            "det_score": 0.8984670718237171,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1996,
+                    947
+                ],
+                [
+                    3298,
+                    947
+                ],
+                [
+                    3298,
+                    1030
+                ],
+                [
+                    1996,
+                    1030
+                ]
+            ],
+            "rec_score": 0.9838427901268005
+        },
+        {
+            "content": "● 参議院議員 佐藤正久(ヒゲの隊長)秘書",
+            "det_score": 0.8209534722993143,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    915
+                ],
+                [
+                    888,
+                    915
+                ],
+                [
+                    888,
+                    960
+                ],
+                [
+                    94,
+                    960
+                ]
+            ],
+            "rec_score": 0.8599002361297607
+        },
+        {
+            "content": "●陸上自衛隊第一空艇団(在隊期間10年)",
+            "det_score": 0.8709370544324625,
+            "direction": "horizontal",
+            "points": [
+                [
+                    87,
+                    842
+                ],
+                [
+                    945,
+                    847
+                ],
+                [
+                    945,
+                    907
+                ],
+                [
+                    86,
+                    902
+                ]
+            ],
+            "rec_score": 0.1223040297627449
+        },
+        {
+            "content": "危機管理投資、成長投資で強い経済",
+            "det_score": 0.9056563070466561,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1991,
+                    812
+                ],
+                [
+                    3301,
+                    812
+                ],
+                [
+                    3301,
+                    895
+                ],
+                [
+                    1991,
+                    895
+                ]
+            ],
+            "rec_score": 0.9896975755691528
+        },
+        {
+            "content": "中谷真",
+            "det_score": 0.8362409140266936,
+            "direction": "vertical",
+            "points": [
+                [
+                    3389,
+                    714
+                ],
+                [
+                    3700,
+                    714
+                ],
+                [
+                    3700,
+                    1445
+                ],
+                [
+                    3389,
+                    1445
+                ]
+            ],
+            "rec_score": 0.8936485052108765
+        },
+        {
+            "content": "● 防衛大学校(H12年卒)",
+            "det_score": 0.8877827387924473,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    784
+                ],
+                [
+                    595,
+                    784
+                ],
+                [
+                    595,
+                    837
+                ],
+                [
+                    91,
+                    837
+                ]
+            ],
+            "rec_score": 0.997723400592804
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8654505057082631,
+            "direction": "vertical",
+            "points": [
+                [
+                    3797,
+                    761
+                ],
+                [
+                    3888,
+                    761
+                ],
+                [
+                    3888,
+                    1184
+                ],
+                [
+                    3797,
+                    1184
+                ]
+            ],
+            "rec_score": 0.9986013770103455
+        },
+        {
+            "content": "なか たに しんいち",
+            "det_score": 0.8102198028849353,
+            "direction": "vertical",
+            "points": [
+                [
+                    3681,
+                    751
+                ],
+                [
+                    3772,
+                    751
+                ],
+                [
+                    3772,
+                    1463
+                ],
+                [
+                    3681,
+                    1463
+                ]
+            ],
+            "rec_score": 0.9956203699111938
+        },
+        {
+            "content": "●甲府第一高等学校(H7年卒)",
+            "det_score": 0.834801694800575,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    716
+                ],
+                [
+                    720,
+                    716
+                ],
+                [
+                    720,
+                    769
+                ],
+                [
+                    91,
+                    769
+                ]
+            ],
+            "rec_score": 0.9952204823493958
+        },
+        {
+            "content": "物価高から暮らし、職場を守る",
+            "det_score": 0.8827433369147233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1993,
+                    674
+                ],
+                [
+                    3197,
+                    674
+                ],
+                [
+                    3197,
+                    756
+                ],
+                [
+                    1993,
+                    756
+                ]
+            ],
+            "rec_score": 0.8161284923553467
+        },
+        {
+            "content": "●甲府北西中学校(H4年卒)",
+            "det_score": 0.8912603212083625,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    651
+                ],
+                [
+                    666,
+                    651
+                ],
+                [
+                    666,
+                    704
+                ],
+                [
+                    91,
+                    704
+                ]
+            ],
+            "rec_score": 0.9956873655319214
+        },
+        {
+            "content": "妻と子(男2人·女2人)の6人家族",
+            "det_score": 0.8625691667265807,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    550
+                ],
+                [
+                    807,
+                    550
+                ],
+                [
+                    807,
+                    603
+                ],
+                [
+                    136,
+                    603
+                ]
+            ],
+            "rec_score": 0.9956648349761963
+        },
+        {
+            "content": "甲府市出身",
+            "det_score": 0.8595208249913836,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    472
+                ],
+                [
+                    429,
+                    472
+                ],
+                [
+                    429,
+                    535
+                ],
+                [
+                    136,
+                    535
+                ]
+            ],
+            "rec_score": 0.9999662637710571
+        },
+        {
+            "content": "●昭和51年9月30日生まれ 49歳",
+            "det_score": 0.8241720469267296,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    405
+                ],
+                [
+                    908,
+                    405
+                ],
+                [
+                    908,
+                    457
+                ],
+                [
+                    94,
+                    457
+                ]
+            ],
+            "rec_score": 0.9895449280738831
+        },
+        {
+            "content": "強く豊かに。",
+            "det_score": 0.8977315010997656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1993,
+                    334
+                ],
+                [
+                    3264,
+                    334
+                ],
+                [
+                    3264,
+                    598
+                ],
+                [
+                    1993,
+                    598
+                ]
+            ],
+            "rec_score": 0.9996771216392517
+        },
+        {
+            "content": "+",
+            "det_score": 0.5633391447870829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1243,
+                    173
+                ],
+                [
+                    1446,
+                    173
+                ],
+                [
+                    1446,
+                    327
+                ],
+                [
+                    1243,
+                    327
+                ]
+            ],
+            "rec_score": 0.8401199579238892
+        },
+        {
+            "content": "中谷真一",
+            "det_score": 0.7999142680095439,
+            "direction": "horizontal",
+            "points": [
+                [
+                    74,
+                    101
+                ],
+                [
+                    1209,
+                    101
+                ],
+                [
+                    1209,
+                    397
+                ],
+                [
+                    74,
+                    397
+                ]
+            ],
+            "rec_score": 0.9538508057594299
+        },
+        {
+            "content": "                                                                                       ",
+            "det_score": 0.7608177917501653,
+            "direction": "vertical",
+            "points": [
+                [
+                    1555,
+                    1
+                ],
+                [
+                    2045,
+                    26
+                ],
+                [
+                    1971,
+                    1528
+                ],
+                [
+                    1480,
+                    1528
+                ]
+            ],
+            "rec_score": 5.92010095676116e-26
+        },
+        {
+            "content": "日本の山梨を",
+            "det_score": 0.8817970420691253,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1988,
+                    91
+                ],
+                [
+                    3270,
+                    82
+                ],
+                [
+                    3272,
+                    336
+                ],
+                [
+                    1989,
+                    345
+                ]
+            ],
+            "rec_score": 0.7833464741706848
+        },
+        {
+            "content": "早苗",
+            "det_score": 0.7897912075881864,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1433,
+                    78
+                ],
+                [
+                    1640,
+                    78
+                ],
+                [
+                    1640,
+                    390
+                ],
+                [
+                    1433,
+                    390
+                ]
+            ],
+            "rec_score": 0.9983513951301575
+        },
+        {
+            "content": "いち",
+            "det_score": 0.8419477597001147,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1083,
+                    70
+                ],
+                [
+                    1179,
+                    70
+                ],
+                [
+                    1179,
+                    128
+                ],
+                [
+                    1083,
+                    128
+                ]
+            ],
+            "rec_score": 0.9977698922157288
+        },
+        {
+            "content": "しん",
+            "det_score": 0.8185521402647571,
+            "direction": "horizontal",
+            "points": [
+                [
+                    787,
+                    70
+                ],
+                [
+                    883,
+                    70
+                ],
+                [
+                    883,
+                    131
+                ],
+                [
+                    787,
+                    131
+                ]
+            ],
+            "rec_score": 0.9988070130348206
+        },
+        {
+            "content": "たに",
+            "det_score": 0.8398114256858826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    484,
+                    70
+                ],
+                [
+                    582,
+                    70
+                ],
+                [
+                    582,
+                    131
+                ],
+                [
+                    484,
+                    131
+                ]
+            ],
+            "rec_score": 0.9997303485870361
+        },
+        {
+            "content": "なか",
+            "det_score": 0.8424926315576343,
+            "direction": "horizontal",
+            "points": [
+                [
+                    183,
+                    70
+                ],
+                [
+                    284,
+                    70
+                ],
+                [
+                    284,
+                    128
+                ],
+                [
+                    183,
+                    128
+                ]
+            ],
+            "rec_score": 0.9979739785194397
+        }
+    ]
+}

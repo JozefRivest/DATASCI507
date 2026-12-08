@@ -1,0 +1,2329 @@
+{
+    "figures": [
+        {
+            "box": [
+                97,
+                96,
+                640,
+                404
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        114,
+                        116,
+                        617,
+                        344
+                    ],
+                    "contents": "国民 こく\nみん\n民主党",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                112,
+                1795,
+                1324,
+                2207
+            ],
+            "direction": "horizontal",
+            "order": 9,
+            "paragraphs": [
+                {
+                    "box": [
+                        156,
+                        1819,
+                        701,
+                        1895
+                    ],
+                    "contents": "2 手取りを増やす",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": "section_headings"
+                },
+                {
+                    "box": [
+                        157,
+                        1974,
+                        573,
+                        2028
+                    ],
+                    "contents": "■ 電気料金を値下げ",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        158,
+                        2049,
+                        554,
+                        2102
+                    ],
+                    "contents": "■インボイスを廃止",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        157,
+                        2123,
+                        1075,
+                        2179
+                    ],
+                    "contents": "■賞与(ボーナス)への社会保険料徴収の見直し",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1065,
+                2346,
+                1313,
+                2623
+            ],
+            "direction": "horizontal",
+            "order": 15,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1124,
+                2776,
+                1252,
+                3141
+            ],
+            "direction": "horizontal",
+            "order": 19,
+            "paragraphs": [
+                {
+                    "box": [
+                        1154,
+                        2841,
+                        1224,
+                        2941
+                    ],
+                    "contents": "(*",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1136,
+                        3019,
+                        1164,
+                        3069
+                    ],
+                    "contents": "!!",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1647,
+                89,
+                2172,
+                823
+            ],
+            "direction": "horizontal",
+            "order": 20,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2282,
+                1501,
+                2497,
+                1715
+            ],
+            "direction": "horizontal",
+            "order": 32,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2375,
+                2359,
+                2519,
+                2662
+            ],
+            "direction": "horizontal",
+            "order": 34,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                2580,
+                55,
+                2675,
+                640
+            ],
+            "contents": "国民民主党公認",
+            "direction": "vertical",
+            "order": 0,
+            "role": "page_header"
+        },
+        {
+            "box": [
+                114,
+                382,
+                622,
+                421
+            ],
+            "contents": "Democratic Party For the People",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                696,
+                108,
+                1516,
+                362
+            ],
+            "contents": "比例代表は\n国民民主党へ",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                238,
+                518,
+                880,
+                791
+            ],
+            "contents": "未来は",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                596,
+                773,
+                1384,
+                1059
+            ],
+            "contents": "動かせる!",
+            "direction": "horizontal",
+            "order": 5,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                103,
+                1185,
+                1118,
+                1315
+            ],
+            "contents": "どんな数字よりも、いま切実なのは「物価言」です。\n私たちは前回の選挙で、",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                102,
+                1334,
+                1386,
+                1392
+            ],
+            "contents": "所得の壁を動かし、ガソリン価格を下げる道を切り開きました。",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                100,
+                1416,
+                1215,
+                1693
+            ],
+            "contents": "そして今回は、国民生活を守るための選挙です。\n組織のためでも、地位のためでもありません。\n国民のための政治に真正面から刻むのは私たちです。\n確かな「政策力で、あなたの暮らしを本気で守ります。",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                156,
+                2288,
+                885,
+                2365
+            ],
+            "contents": "国土と生活を守り抜く",
+            "direction": "horizontal",
+            "order": 10,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                158,
+                2450,
+                929,
+                2504
+            ],
+            "contents": "■外国人による土地取得規制法の制定",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                159,
+                2525,
+                1055,
+                2579
+            ],
+            "contents": "■ 災害関連死ゼロへ、避難所の在り方を見直す",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                2601,
+                1028,
+                2655
+            ],
+            "contents": "■ 予防保全型でインフラのメンテナンス投資",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                156,
+                2773,
+                778,
+                2850
+            ],
+            "contents": "税制の歪みを正す",
+            "direction": "horizontal",
+            "order": 14,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                157,
+                2922,
+                1099,
+                2976
+            ],
+            "contents": "■一律での基礎控除引き上げを引き続き目指す",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                2997,
+                807,
+                3051
+            ],
+            "contents": "■外国人消費税免税制度の廃止",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                3072,
+                625,
+                3127
+            ],
+            "contents": "■ 年少扶養控除の復活",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1633,
+                929,
+                1783,
+                974
+            ],
+            "contents": "Profile",
+            "direction": "horizontal",
+            "order": 21,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1458,
+                1822,
+                2086,
+                1898
+            ],
+            "contents": "2人や未来への投資",
+            "direction": "horizontal",
+            "order": 23,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1459,
+                1971,
+                1926,
+                2025
+            ],
+            "contents": "■ 公教育の完全無償化",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1460,
+                2046,
+                2043,
+                2099
+            ],
+            "contents": "■ さまざまな所得制限の撤廃",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1459,
+                2121,
+                2060,
+                2175
+            ],
+            "contents": "■科学·技術·研究予算を倍増",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1458,
+                2293,
+                2068,
+                2368
+            ],
+            "contents": "2 正直な政治を貫く",
+            "direction": "horizontal",
+            "order": 27,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1459,
+                2447,
+                2194,
+                2501
+            ],
+            "contents": "■「非公開·非課税のお金」を許さない",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1460,
+                2522,
+                2139,
+                2652
+            ],
+            "contents": "■ 国保逃れの脱法行為を許さない\nまじめな納付者を守る",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1458,
+                2674,
+                2103,
+                2726
+            ],
+            "contents": "1 再審法改正を議員方法で実現",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2226,
+                61,
+                2562,
+                1711
+            ],
+            "contents": "おだけかい、\n27\n歳",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2340,
+                1894,
+                2529,
+                1953
+            ],
+            "contents": "up",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1398,
+                2808,
+                2408,
+                2917
+            ],
+            "contents": "おだけかい選挙事務所",
+            "direction": "horizontal",
+            "order": 35,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2328,
+                3171,
+                2630,
+                3217
+            ],
+            "contents": "各種SNSはこちら",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                1399,
+                2969,
+                2235,
+                3179
+            ],
+            "contents": "〒920-0014 金沢市諸江町6-24\nTEL.076-225-4770\nFAX.076-225-4771",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                377,
+                3297,
+                2317,
+                3416
+            ],
+            "contents": "未来を動かすため、期日前投票へ行こう!",
+            "direction": "horizontal",
+            "order": 38,
+            "role": "page_footer"
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                1620,
+                985,
+                2215,
+                1529
+            ],
+            "cells": [
+                {
+                    "box": [
+                        1620,
+                        985,
+                        1777,
+                        1046
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        985,
+                        2214,
+                        1046
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "出 身 地 金沢市出身/割出町在住",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1045,
+                        1777,
+                        1098
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1045,
+                        2214,
+                        1098
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "生年月日 1998年5月17日",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1098,
+                        1777,
+                        1152
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "学歴/職歴",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1098,
+                        2214,
+                        1152
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1151,
+                        1777,
+                        1206
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2011年",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1151,
+                        2214,
+                        1206
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": ": 米丸小学校卒業",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1206,
+                        1777,
+                        1260
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2014年",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1206,
+                        2214,
+                        1260
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "高岡中学校卒業",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1259,
+                        1777,
+                        1367
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2019年",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1259,
+                        2214,
+                        1367
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "石川高専建築学科卒業\n大手ゼネコン入社",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1366,
+                        1777,
+                        1421
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2023年",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1366,
+                        2214,
+                        1421
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "国民民主党石川県連青年局長",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1421,
+                        1777,
+                        1475
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1421,
+                        2214,
+                        1475
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "2024年 衆議院議員総選挙にて初当選",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1620,
+                        1475,
+                        1777,
+                        1528
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1778,
+                        1475,
+                        2214,
+                        1528
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "2025年 国民民主党石川県連代表",
+                    "row": 9,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 2,
+            "n_row": 9,
+            "order": 22
+        }
+    ],
+    "words": [
+        {
+            "content": "未来を動かすため、期日前投票へ行こう!",
+            "det_score": 0.8918699811728793,
+            "direction": "horizontal",
+            "points": [
+                [
+                    385,
+                    3305
+                ],
+                [
+                    2310,
+                    3305
+                ],
+                [
+                    2310,
+                    3403
+                ],
+                [
+                    385,
+                    3403
+                ]
+            ],
+            "rec_score": 0.958138644695282
+        },
+        {
+            "content": "各種SNSはこちら",
+            "det_score": 0.8356624497515815,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2326,
+                    3172
+                ],
+                [
+                    2626,
+                    3172
+                ],
+                [
+                    2626,
+                    3211
+                ],
+                [
+                    2326,
+                    3211
+                ]
+            ],
+            "rec_score": 0.9997138381004333
+        },
+        {
+            "content": "FAX.076-225-4771",
+            "det_score": 0.9186374181668268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1448,
+                    3131
+                ],
+                [
+                    1964,
+                    3131
+                ],
+                [
+                    1964,
+                    3170
+                ],
+                [
+                    1448,
+                    3170
+                ]
+            ],
+            "rec_score": 0.8986256122589111
+        },
+        {
+            "content": "■ 年少扶養控除の復活",
+            "det_score": 0.8681811518232587,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    3076
+                ],
+                [
+                    622,
+                    3076
+                ],
+                [
+                    622,
+                    3122
+                ],
+                [
+                    162,
+                    3122
+                ]
+            ],
+            "rec_score": 0.9921090602874756
+        },
+        {
+            "content": "TEL.076-225-4770",
+            "det_score": 0.8369368732704559,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1443,
+                    3057
+                ],
+                [
+                    1962,
+                    3057
+                ],
+                [
+                    1962,
+                    3103
+                ],
+                [
+                    1443,
+                    3103
+                ]
+            ],
+            "rec_score": 0.5662999749183655
+        },
+        {
+            "content": "!!",
+            "det_score": 0.5387511043730429,
+            "direction": "vertical",
+            "points": [
+                [
+                    1142,
+                    3019
+                ],
+                [
+                    1164,
+                    3022
+                ],
+                [
+                    1157,
+                    3069
+                ],
+                [
+                    1136,
+                    3066
+                ]
+            ],
+            "rec_score": 0.36374765634536743
+        },
+        {
+            "content": "■外国人消費税免税制度の廃止",
+            "det_score": 0.8737254792058762,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    3004
+                ],
+                [
+                    802,
+                    3004
+                ],
+                [
+                    802,
+                    3044
+                ],
+                [
+                    162,
+                    3044
+                ]
+            ],
+            "rec_score": 0.8686060309410095
+        },
+        {
+            "content": "〒920-0014 金沢市諸江町6-24",
+            "det_score": 0.8494628069784473,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1404,
+                    2976
+                ],
+                [
+                    2229,
+                    2976
+                ],
+                [
+                    2229,
+                    3022
+                ],
+                [
+                    1404,
+                    3022
+                ]
+            ],
+            "rec_score": 0.9698846340179443
+        },
+        {
+            "content": "■一律での基礎控除引き上げを引き続き目指す",
+            "det_score": 0.869884599244277,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    2926
+                ],
+                [
+                    1095,
+                    2926
+                ],
+                [
+                    1095,
+                    2972
+                ],
+                [
+                    162,
+                    2972
+                ]
+            ],
+            "rec_score": 0.9929265975952148
+        },
+        {
+            "content": "(*",
+            "det_score": 0.5442400284278126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1154,
+                    2841
+                ],
+                [
+                    1224,
+                    2841
+                ],
+                [
+                    1224,
+                    2941
+                ],
+                [
+                    1154,
+                    2941
+                ]
+            ],
+            "rec_score": 0.3865880072116852
+        },
+        {
+            "content": "おだけかい選挙事務所",
+            "det_score": 0.8986681329537936,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1404,
+                    2815
+                ],
+                [
+                    2402,
+                    2815
+                ],
+                [
+                    2402,
+                    2909
+                ],
+                [
+                    1404,
+                    2909
+                ]
+            ],
+            "rec_score": 0.9978198409080505
+        },
+        {
+            "content": "税制の歪みを正す",
+            "det_score": 0.9064602536285541,
+            "direction": "horizontal",
+            "points": [
+                [
+                    234,
+                    2776
+                ],
+                [
+                    775,
+                    2771
+                ],
+                [
+                    775,
+                    2839
+                ],
+                [
+                    235,
+                    2843
+                ]
+            ],
+            "rec_score": 0.9855243563652039
+        },
+        {
+            "content": "1 再審法改正を議員方法で実現",
+            "det_score": 0.8823635018458988,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1465,
+                    2680
+                ],
+                [
+                    2098,
+                    2680
+                ],
+                [
+                    2098,
+                    2719
+                ],
+                [
+                    1465,
+                    2719
+                ]
+            ],
+            "rec_score": 0.4330812096595764
+        },
+        {
+            "content": "■ 予防保全型でインフラのメンテナンス投資",
+            "det_score": 0.8496848564891137,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    2608
+                ],
+                [
+                    1023,
+                    2608
+                ],
+                [
+                    1023,
+                    2647
+                ],
+                [
+                    162,
+                    2647
+                ]
+            ],
+            "rec_score": 0.9457039833068848
+        },
+        {
+            "content": "まじめな納付者を守る",
+            "det_score": 0.8536170641204406,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1513,
+                    2601
+                ],
+                [
+                    1942,
+                    2601
+                ],
+                [
+                    1942,
+                    2647
+                ],
+                [
+                    1513,
+                    2647
+                ]
+            ],
+            "rec_score": 0.998974621295929
+        },
+        {
+            "content": "■ 災害関連死ゼロへ、避難所の在り方を見直す",
+            "det_score": 0.8982499896851721,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    2530
+                ],
+                [
+                    1056,
+                    2530
+                ],
+                [
+                    1056,
+                    2575
+                ],
+                [
+                    160,
+                    2575
+                ]
+            ],
+            "rec_score": 0.9782911539077759
+        },
+        {
+            "content": "■ 国保逃れの脱法行為を許さない",
+            "det_score": 0.8776421246838059,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1465,
+                    2530
+                ],
+                [
+                    2135,
+                    2530
+                ],
+                [
+                    2135,
+                    2569
+                ],
+                [
+                    1465,
+                    2569
+                ]
+            ],
+            "rec_score": 0.356873095035553
+        },
+        {
+            "content": "■外国人による土地取得規制法の制定",
+            "det_score": 0.8708991518335857,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    2455
+                ],
+                [
+                    924,
+                    2455
+                ],
+                [
+                    924,
+                    2501
+                ],
+                [
+                    160,
+                    2501
+                ]
+            ],
+            "rec_score": 0.992307722568512
+        },
+        {
+            "content": "■「非公開·非課税のお金」を許さない",
+            "det_score": 0.8749094172882879,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1461,
+                    2451
+                ],
+                [
+                    2190,
+                    2451
+                ],
+                [
+                    2190,
+                    2497
+                ],
+                [
+                    1461,
+                    2497
+                ]
+            ],
+            "rec_score": 0.995964765548706
+        },
+        {
+            "content": "2 正直な政治を貫く",
+            "det_score": 0.8218974564795127,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1463,
+                    2296
+                ],
+                [
+                    2063,
+                    2296
+                ],
+                [
+                    2063,
+                    2362
+                ],
+                [
+                    1463,
+                    2362
+                ]
+            ],
+            "rec_score": 0.32570338249206543
+        },
+        {
+            "content": "国土と生活を守り抜く",
+            "det_score": 0.8711882800665013,
+            "direction": "horizontal",
+            "points": [
+                [
+                    250,
+                    2296
+                ],
+                [
+                    878,
+                    2296
+                ],
+                [
+                    878,
+                    2355
+                ],
+                [
+                    250,
+                    2355
+                ]
+            ],
+            "rec_score": 0.8734313249588013
+        },
+        {
+            "content": "■賞与(ボーナス)への社会保険料徴収の見直し",
+            "det_score": 0.844702196194947,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    2126
+                ],
+                [
+                    1075,
+                    2126
+                ],
+                [
+                    1075,
+                    2172
+                ],
+                [
+                    160,
+                    2172
+                ]
+            ],
+            "rec_score": 0.9984913468360901
+        },
+        {
+            "content": "■科学·技術·研究予算を倍増",
+            "det_score": 0.8735848017610036,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1463,
+                    2124
+                ],
+                [
+                    2056,
+                    2124
+                ],
+                [
+                    2056,
+                    2170
+                ],
+                [
+                    1463,
+                    2170
+                ]
+            ],
+            "rec_score": 0.9939020276069641
+        },
+        {
+            "content": "■インボイスを廃止",
+            "det_score": 0.8433449370248003,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    2052
+                ],
+                [
+                    550,
+                    2052
+                ],
+                [
+                    550,
+                    2098
+                ],
+                [
+                    160,
+                    2098
+                ]
+            ],
+            "rec_score": 0.9993863701820374
+        },
+        {
+            "content": "■ さまざまな所得制限の撤廃",
+            "det_score": 0.8612762870313919,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1461,
+                    2052
+                ],
+                [
+                    2034,
+                    2052
+                ],
+                [
+                    2034,
+                    2092
+                ],
+                [
+                    1461,
+                    2092
+                ]
+            ],
+            "rec_score": 0.9233052134513855
+        },
+        {
+            "content": "■ 電気料金を値下げ",
+            "det_score": 0.9014361031693446,
+            "direction": "horizontal",
+            "points": [
+                [
+                    158,
+                    1974
+                ],
+                [
+                    574,
+                    1974
+                ],
+                [
+                    574,
+                    2026
+                ],
+                [
+                    158,
+                    2026
+                ]
+            ],
+            "rec_score": 0.9988719820976257
+        },
+        {
+            "content": "■ 公教育の完全無償化",
+            "det_score": 0.9373785191420239,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1461,
+                    1972
+                ],
+                [
+                    1925,
+                    1972
+                ],
+                [
+                    1925,
+                    2024
+                ],
+                [
+                    1461,
+                    2024
+                ]
+            ],
+            "rec_score": 0.996871829032898
+        },
+        {
+            "content": "up",
+            "det_score": 0.7586326760550339,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2328,
+                    1885
+                ],
+                [
+                    2429,
+                    1885
+                ],
+                [
+                    2429,
+                    1974
+                ],
+                [
+                    2328,
+                    1974
+                ]
+            ],
+            "rec_score": 0.8894381523132324
+        },
+        {
+            "content": "2人や未来への投資",
+            "det_score": 0.8262777136281929,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1458,
+                    1826
+                ],
+                [
+                    2080,
+                    1824
+                ],
+                [
+                    2081,
+                    1891
+                ],
+                [
+                    1459,
+                    1893
+                ]
+            ],
+            "rec_score": 0.3145384192466736
+        },
+        {
+            "content": "2 手取りを増やす",
+            "det_score": 0.8548459495646461,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    1824
+                ],
+                [
+                    696,
+                    1824
+                ],
+                [
+                    696,
+                    1889
+                ],
+                [
+                    160,
+                    1889
+                ]
+            ],
+            "rec_score": 0.30026814341545105
+        },
+        {
+            "content": "確かな「政策力で、あなたの暮らしを本気で守ります。",
+            "det_score": 0.8609043556504159,
+            "direction": "horizontal",
+            "points": [
+                [
+                    107,
+                    1643
+                ],
+                [
+                    1209,
+                    1643
+                ],
+                [
+                    1209,
+                    1682
+                ],
+                [
+                    107,
+                    1682
+                ]
+            ],
+            "rec_score": 0.8915421962738037
+        },
+        {
+            "content": "歳",
+            "det_score": 0.8506942591384837,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2350,
+                    1630
+                ],
+                [
+                    2426,
+                    1630
+                ],
+                [
+                    2426,
+                    1708
+                ],
+                [
+                    2350,
+                    1708
+                ]
+            ],
+            "rec_score": 0.9834688305854797
+        },
+        {
+            "content": "国民のための政治に真正面から刻むのは私たちです。",
+            "det_score": 0.8586198708369182,
+            "direction": "horizontal",
+            "points": [
+                [
+                    112,
+                    1569
+                ],
+                [
+                    1180,
+                    1569
+                ],
+                [
+                    1180,
+                    1608
+                ],
+                [
+                    112,
+                    1608
+                ]
+            ],
+            "rec_score": 0.5732654333114624
+        },
+        {
+            "content": "27",
+            "det_score": 0.8513789287384819,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2299,
+                    1514
+                ],
+                [
+                    2466,
+                    1514
+                ],
+                [
+                    2466,
+                    1651
+                ],
+                [
+                    2299,
+                    1651
+                ]
+            ],
+            "rec_score": 0.9998191595077515
+        },
+        {
+            "content": "組織のためでも、地位のためでもありません。",
+            "det_score": 0.8638817166432826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    107,
+                    1490
+                ],
+                [
+                    1016,
+                    1490
+                ],
+                [
+                    1016,
+                    1536
+                ],
+                [
+                    107,
+                    1536
+                ]
+            ],
+            "rec_score": 0.9995540380477905
+        },
+        {
+            "content": "2025年 国民民主党石川県連代表",
+            "det_score": 0.8125999412495827,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1632,
+                    1475
+                ],
+                [
+                    2160,
+                    1484
+                ],
+                [
+                    2159,
+                    1530
+                ],
+                [
+                    1631,
+                    1520
+                ]
+            ],
+            "rec_score": 0.9991209506988525
+        },
+        {
+            "content": "2024年 衆議院議員総選挙にて初当選",
+            "det_score": 0.8425179048242981,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1636,
+                    1427
+                ],
+                [
+                    2214,
+                    1427
+                ],
+                [
+                    2214,
+                    1466
+                ],
+                [
+                    1636,
+                    1466
+                ]
+            ],
+            "rec_score": 0.9995911121368408
+        },
+        {
+            "content": "そして今回は、国民生活を守るための選挙です。",
+            "det_score": 0.8746143756463456,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    1416
+                ],
+                [
+                    1071,
+                    1416
+                ],
+                [
+                    1071,
+                    1462
+                ],
+                [
+                    109,
+                    1462
+                ]
+            ],
+            "rec_score": 0.9952367544174194
+        },
+        {
+            "content": "国民民主党石川県連青年局長",
+            "det_score": 0.8068959849632753,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1767,
+                    1377
+                ],
+                [
+                    2205,
+                    1377
+                ],
+                [
+                    2205,
+                    1410
+                ],
+                [
+                    1767,
+                    1410
+                ]
+            ],
+            "rec_score": 0.997208297252655
+        },
+        {
+            "content": "2023年",
+            "det_score": 0.8542054031247054,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1636,
+                    1373
+                ],
+                [
+                    1765,
+                    1373
+                ],
+                [
+                    1765,
+                    1414
+                ],
+                [
+                    1636,
+                    1414
+                ]
+            ],
+            "rec_score": 0.9999281167984009
+        },
+        {
+            "content": "所得の壁を動かし、ガソリン価格を下げる道を切り開きました。",
+            "det_score": 0.8721193547267563,
+            "direction": "horizontal",
+            "points": [
+                [
+                    103,
+                    1338
+                ],
+                [
+                    1382,
+                    1340
+                ],
+                [
+                    1382,
+                    1386
+                ],
+                [
+                    103,
+                    1383
+                ]
+            ],
+            "rec_score": 0.9175423979759216
+        },
+        {
+            "content": "大手ゼネコン入社",
+            "det_score": 0.8798717160741766,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1785,
+                    1320
+                ],
+                [
+                    2059,
+                    1320
+                ],
+                [
+                    2059,
+                    1360
+                ],
+                [
+                    1785,
+                    1360
+                ]
+            ],
+            "rec_score": 0.9987865090370178
+        },
+        {
+            "content": "石川高専建築学科卒業",
+            "det_score": 0.8552227295530598,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1785,
+                    1266
+                ],
+                [
+                    2140,
+                    1266
+                ],
+                [
+                    2140,
+                    1305
+                ],
+                [
+                    1785,
+                    1305
+                ]
+            ],
+            "rec_score": 0.9994274377822876
+        },
+        {
+            "content": "2019年",
+            "det_score": 0.8429879317120912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1638,
+                    1268
+                ],
+                [
+                    1765,
+                    1268
+                ],
+                [
+                    1765,
+                    1303
+                ],
+                [
+                    1638,
+                    1303
+                ]
+            ],
+            "rec_score": 0.9999066591262817
+        },
+        {
+            "content": "私たちは前回の選挙で、",
+            "det_score": 0.9270672381589733,
+            "direction": "horizontal",
+            "points": [
+                [
+                    105,
+                    1264
+                ],
+                [
+                    583,
+                    1264
+                ],
+                [
+                    583,
+                    1309
+                ],
+                [
+                    105,
+                    1309
+                ]
+            ],
+            "rec_score": 0.9996575117111206
+        },
+        {
+            "content": "高岡中学校卒業",
+            "det_score": 0.9022532925362835,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1765,
+                    1216
+                ],
+                [
+                    2032,
+                    1216
+                ],
+                [
+                    2032,
+                    1248
+                ],
+                [
+                    1765,
+                    1248
+                ]
+            ],
+            "rec_score": 0.9750450253486633
+        },
+        {
+            "content": "2014年",
+            "det_score": 0.8174311877976002,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1636,
+                    1211
+                ],
+                [
+                    1767,
+                    1211
+                ],
+                [
+                    1767,
+                    1253
+                ],
+                [
+                    1636,
+                    1253
+                ]
+            ],
+            "rec_score": 0.9999052286148071
+        },
+        {
+            "content": "どんな数字よりも、いま切実なのは「物価言」です。",
+            "det_score": 0.8931740429786023,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    1190
+                ],
+                [
+                    1112,
+                    1190
+                ],
+                [
+                    1112,
+                    1235
+                ],
+                [
+                    109,
+                    1235
+                ]
+            ],
+            "rec_score": 0.39314332604408264
+        },
+        {
+            "content": ": 米丸小学校卒業",
+            "det_score": 0.7657344134845435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1752,
+                    1159
+                ],
+                [
+                    2028,
+                    1159
+                ],
+                [
+                    2028,
+                    1198
+                ],
+                [
+                    1752,
+                    1198
+                ]
+            ],
+            "rec_score": 0.7456096410751343
+        },
+        {
+            "content": "2011年",
+            "det_score": 0.8836816728559893,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1636,
+                    1161
+                ],
+                [
+                    1763,
+                    1161
+                ],
+                [
+                    1763,
+                    1196
+                ],
+                [
+                    1636,
+                    1196
+                ]
+            ],
+            "rec_score": 0.9999778270721436
+        },
+        {
+            "content": "学歴/職歴",
+            "det_score": 0.8831079226966572,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1621,
+                    1100
+                ],
+                [
+                    1765,
+                    1100
+                ],
+                [
+                    1765,
+                    1148
+                ],
+                [
+                    1621,
+                    1148
+                ]
+            ],
+            "rec_score": 0.997140645980835
+        },
+        {
+            "content": "生年月日 1998年5月17日",
+            "det_score": 0.8219811274560497,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1625,
+                    1052
+                ],
+                [
+                    2045,
+                    1052
+                ],
+                [
+                    2045,
+                    1092
+                ],
+                [
+                    1625,
+                    1092
+                ]
+            ],
+            "rec_score": 0.9977513551712036
+        },
+        {
+            "content": "出 身 地 金沢市出身/割出町在住",
+            "det_score": 0.869529328591933,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1625,
+                    998
+                ],
+                [
+                    2164,
+                    998
+                ],
+                [
+                    2164,
+                    1037
+                ],
+                [
+                    1625,
+                    1037
+                ]
+            ],
+            "rec_score": 0.9970602989196777
+        },
+        {
+            "content": "Profile",
+            "det_score": 0.8834987961807841,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1629,
+                    928
+                ],
+                [
+                    1785,
+                    928
+                ],
+                [
+                    1785,
+                    976
+                ],
+                [
+                    1629,
+                    976
+                ]
+            ],
+            "rec_score": 0.9995670318603516
+        },
+        {
+            "content": "動かせる!",
+            "det_score": 0.8065563405874978,
+            "direction": "horizontal",
+            "points": [
+                [
+                    567,
+                    804
+                ],
+                [
+                    1407,
+                    723
+                ],
+                [
+                    1436,
+                    1019
+                ],
+                [
+                    596,
+                    1101
+                ]
+            ],
+            "rec_score": 0.9417175650596619
+        },
+        {
+            "content": "未来は",
+            "det_score": 0.8395924778694265,
+            "direction": "horizontal",
+            "points": [
+                [
+                    224,
+                    541
+                ],
+                [
+                    895,
+                    481
+                ],
+                [
+                    919,
+                    746
+                ],
+                [
+                    249,
+                    807
+                ]
+            ],
+            "rec_score": 0.988878607749939
+        },
+        {
+            "content": "Democratic Party For the People",
+            "det_score": 0.8106742787552647,
+            "direction": "horizontal",
+            "points": [
+                [
+                    116,
+                    386
+                ],
+                [
+                    620,
+                    386
+                ],
+                [
+                    620,
+                    418
+                ],
+                [
+                    116,
+                    418
+                ]
+            ],
+            "rec_score": 0.9985072016716003
+        },
+        {
+            "content": "民主党",
+            "det_score": 0.8888369949125662,
+            "direction": "horizontal",
+            "points": [
+                [
+                    112,
+                    246
+                ],
+                [
+                    370,
+                    246
+                ],
+                [
+                    370,
+                    344
+                ],
+                [
+                    112,
+                    344
+                ]
+            ],
+            "rec_score": 0.9988832473754883
+        },
+        {
+            "content": "国民民主党へ",
+            "det_score": 0.9027078557281367,
+            "direction": "horizontal",
+            "points": [
+                [
+                    710,
+                    227
+                ],
+                [
+                    1507,
+                    227
+                ],
+                [
+                    1507,
+                    353
+                ],
+                [
+                    710,
+                    353
+                ]
+            ],
+            "rec_score": 0.9962044358253479
+        },
+        {
+            "content": "みん",
+            "det_score": 0.7971851858578316,
+            "direction": "horizontal",
+            "points": [
+                [
+                    377,
+                    233
+                ],
+                [
+                    615,
+                    233
+                ],
+                [
+                    615,
+                    346
+                ],
+                [
+                    377,
+                    346
+                ]
+            ],
+            "rec_score": 0.998176634311676
+        },
+        {
+            "content": "国民 こく",
+            "det_score": 0.7782675859738104,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    110
+                ],
+                [
+                    618,
+                    102
+                ],
+                [
+                    620,
+                    248
+                ],
+                [
+                    111,
+                    256
+                ]
+            ],
+            "rec_score": 0.452719509601593
+        },
+        {
+            "content": "比例代表は",
+            "det_score": 0.8970208406394617,
+            "direction": "horizontal",
+            "points": [
+                [
+                    696,
+                    111
+                ],
+                [
+                    1093,
+                    111
+                ],
+                [
+                    1093,
+                    198
+                ],
+                [
+                    696,
+                    198
+                ]
+            ],
+            "rec_score": 0.9995860457420349
+        },
+        {
+            "content": "おだけかい、",
+            "det_score": 0.8402410278626617,
+            "direction": "vertical",
+            "points": [
+                [
+                    2146,
+                    0
+                ],
+                [
+                    2647,
+                    0
+                ],
+                [
+                    2608,
+                    1583
+                ],
+                [
+                    2107,
+                    1571
+                ]
+            ],
+            "rec_score": 0.29639530181884766
+        },
+        {
+            "content": "国民民主党公認",
+            "det_score": 0.867856104847558,
+            "direction": "vertical",
+            "points": [
+                [
+                    2586,
+                    59
+                ],
+                [
+                    2667,
+                    59
+                ],
+                [
+                    2667,
+                    627
+                ],
+                [
+                    2586,
+                    627
+                ]
+            ],
+            "rec_score": 0.8170890212059021
+        }
+    ]
+}

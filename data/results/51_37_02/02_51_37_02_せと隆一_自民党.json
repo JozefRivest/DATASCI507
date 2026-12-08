@@ -1,0 +1,2600 @@
+{
+    "figures": [
+        {
+            "box": [
+                1679,
+                38,
+                2092,
+                706
+            ],
+            "direction": "horizontal",
+            "order": 49,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1702,
+                890,
+                2104,
+                2120
+            ],
+            "direction": "vertical",
+            "order": 51,
+            "paragraphs": [
+                {
+                    "box": [
+                        1705,
+                        893,
+                        2105,
+                        2111
+                    ],
+                    "contents": "せと隆",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                84,
+                0,
+                1622,
+                309
+            ],
+            "contents": "新時代を拓く!\n日本をもう一度!\n世界をリードする",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                79,
+                347,
+                838,
+                658
+            ],
+            "contents": "地方から\n「強く豊かな日本」を\n取り戻すために",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                114,
+                725,
+                553,
+                801
+            ],
+            "contents": "1 物価高対策",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                95,
+                835,
+                671,
+                878
+            ],
+            "contents": "●燃料·電気·食料の価格高騰対策",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                94,
+                881,
+                820,
+                923
+            ],
+            "contents": "●地域の実情に応じたきめ細かい物価高対策",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                93,
+                926,
+                822,
+                969
+            ],
+            "contents": "●適正な価格転嫁の推進と賃上げ環境の整備",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                108,
+                1010,
+                829,
+                1086
+            ],
+            "contents": "2 成長型経済への転換",
+            "direction": "horizontal",
+            "order": 6,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                94,
+                1118,
+                803,
+                1162
+            ],
+            "contents": "●中小企業の生産性向上投資·省力化投資",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                93,
+                1166,
+                760,
+                1209
+            ],
+            "contents": "●「貯蓄から投資」の推進と資産形成支援",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                93,
+                1212,
+                394,
+                1254
+            ],
+            "contents": "●対日投資の促進",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                108,
+                1288,
+                795,
+                1365
+            ],
+            "contents": "3 2\n安全保障·危機管理",
+            "direction": "horizontal",
+            "order": 10,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                93,
+                1398,
+                833,
+                1443
+            ],
+            "contents": "●防衛力の着実な整備(装備品·人員·国際連携〉",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                94,
+                1445,
+                836,
+                1489
+            ],
+            "contents": "●新領域対応の強化(サイバー·宇宙·電磁波",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                94,
+                1493,
+                400,
+                1533
+            ],
+            "contents": "●経済安保の強化",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                93,
+                1537,
+                478,
+                1580
+            ],
+            "contents": "●拉致問題の早期解決",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                128,
+                1664,
+                545,
+                1802
+            ],
+            "contents": "「デジタル香川」の\n実現",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                115,
+                1826,
+                559,
+                2091
+            ],
+            "contents": "AIデータセンター誘致\n(県内3箇所に約330億円)\nAlの社会実装の加速\n(坂出市内自動運転バス実証)\n四国への光海底ケーブル陸上局設置\n(データセンターの通信遅延解消",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                91,
+                2165,
+                252,
+                2200
+            ],
+            "contents": "[プロフィール]",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                887,
+                291,
+                1507,
+                369
+            ],
+            "contents": "防災·国土強靭化",
+            "direction": "horizontal",
+            "order": 18,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                873,
+                402,
+                1332,
+                445
+            ],
+            "contents": "●防災庁の設置準備の加速",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                873,
+                447,
+                1561,
+                491
+            ],
+            "contents": "●広域避難·支援体制の強化(避難·物流)",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                874,
+                495,
+                1567,
+                537
+            ],
+            "contents": "●生活再建支援の充実(住まい·事業継続)",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                889,
+                580,
+                1391,
+                656
+            ],
+            "contents": "5 子ども子育て",
+            "direction": "horizontal",
+            "order": 22,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                873,
+                691,
+                1365,
+                733
+            ],
+            "contents": "●児童手当拡充の着実な実行",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                872,
+                736,
+                1608,
+                780
+            ],
+            "contents": "●授業料負担軽減の拡充(高校就学·大学等支援)",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                873,
+                783,
+                1350,
+                824
+            ],
+            "contents": "●保育士·教員等の待遇改善",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                888,
+                859,
+                1616,
+                935
+            ],
+            "contents": "農林水産業·食料安全保障",
+            "direction": "horizontal",
+            "order": 26,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                872,
+                970,
+                1513,
+                1013
+            ],
+            "contents": "●資材高騰への対応と国内供給力強化",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                873,
+                1017,
+                1608,
+                1060
+            ],
+            "contents": "●兼業農家支援による営農継続と耕作放棄地対策",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                873,
+                1062,
+                1611,
+                1105
+            ],
+            "contents": "●海洋環境変化を踏まえた水産業の収益向上支援",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                889,
+                1138,
+                1331,
+                1216
+            ],
+            "contents": "外国人対策",
+            "direction": "horizontal",
+            "order": 30,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                873,
+                1249,
+                1355,
+                1291
+            ],
+            "contents": "●外国人による土地取得制限",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                872,
+                1296,
+                1500,
+                1339
+            ],
+            "contents": "●外国人との秩序ある共生社会の実現",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                890,
+                1379,
+                1620,
+                1449
+            ],
+            "contents": ": 憲法改正(国を守り、機能させる)",
+            "direction": "horizontal",
+            "order": 33,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                871,
+                1486,
+                1579,
+                1530
+            ],
+            "contents": "●緊急事態条項を設け、自衛隊を9条に明記",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                872,
+                1534,
+                1523,
+                1575
+            ],
+            "contents": "●できるだけ早期の憲法改正法案を発議",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                661,
+                1665,
+                1054,
+                1801
+            ],
+            "contents": "くらしを支える\nインフラ等整備",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                655,
+                1825,
+                1054,
+                2092
+            ],
+            "contents": "高松空港の悪天候時の\n利便性向上(CAT III)\n垂水橋の架け替え\n土地改良の推進やため池の改修\n高松東道路のトンネル延伸\n(三木町から志度町)",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                2209,
+                695,
+                2246
+            ],
+            "contents": "香川県坂出市出身(昭和40年8月2日生まれ)",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                2251,
+                479,
+                2288
+            ],
+            "contents": "香川県立丸亀高等学校卒業",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                89,
+                2291,
+                443,
+                2328
+            ],
+            "contents": "東京工業大学大学院修了",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                89,
+                2333,
+                477,
+                2370
+            ],
+            "contents": "平成 3年 4月 郵政省入省",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                89,
+                2372,
+                607,
+                2410
+            ],
+            "contents": "平成 9年 7月 熊本県山鹿郵便局長",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                89,
+                2411,
+                673,
+                2450
+            ],
+            "contents": "平成18年 8月 岩手県警察本部警務部長",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                1215,
+                1663,
+                1517,
+                1800
+            ],
+            "contents": "香川発の\n地域活性化",
+            "direction": "horizontal",
+            "order": 44,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1168,
+                1823,
+                1582,
+                2074
+            ],
+            "contents": "坂出駅前及び緑地帯開発\nクルーズ船誘致の港湾整備\n黒松盆栽の米国への輸出解禁\n四国新幹線の整備計画への格上げ\n四国八十八ヶ所の世界遺産登録\n居畜場の合併·改修(約200億円規模事業",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                734,
+                2174,
+                1359,
+                2447
+            ],
+            "contents": "平成24年 8月 総務省退官\n平成24年12月 衆議院議員選挙初当選(現在4期)\n令和 5年 9月 財務大臣政務官\n令和 6年11月 内閣府副大臣\n令和 7年10月 復興副大臣兼内閣府副大臣\n元インテル株式会社事業開発部長(出向)\n元ヤフー株式会社アドバイザー",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                114,
+                2635,
+                1600,
+                2786
+            ],
+            "contents": "「もっと」手取りを増やす",
+            "direction": "horizontal",
+            "order": 47,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                133,
+                2803,
+                1583,
+                2862
+            ],
+            "contents": "手取りが増えることで消費が伸び、さらなる賃上げにつながり、年金も",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                1721,
+                789,
+                2074,
+                867
+            ],
+            "contents": "自民党公認",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                1723,
+                2316,
+                2071,
+                2407
+            ],
+            "contents": "たかかず",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "手取りが増えることで消費が伸び、さらなる賃上げにつながり、年金も",
+            "det_score": 0.8981097806827716,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    2809
+                ],
+                [
+                    1581,
+                    2809
+                ],
+                [
+                    1581,
+                    2857
+                ],
+                [
+                    136,
+                    2857
+                ]
+            ],
+            "rec_score": 0.9892193675041199
+        },
+        {
+            "content": "「もっと」手取りを増やす",
+            "det_score": 0.9045139443812459,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    2633
+                ],
+                [
+                    1602,
+                    2633
+                ],
+                [
+                    1602,
+                    2780
+                ],
+                [
+                    109,
+                    2780
+                ]
+            ],
+            "rec_score": 0.9989937543869019
+        },
+        {
+            "content": "平成18年 8月 岩手県警察本部警務部長",
+            "det_score": 0.8324937076608012,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    2414
+                ],
+                [
+                    670,
+                    2414
+                ],
+                [
+                    670,
+                    2447
+                ],
+                [
+                    91,
+                    2447
+                ]
+            ],
+            "rec_score": 0.9988756775856018
+        },
+        {
+            "content": "元ヤフー株式会社アドバイザー",
+            "det_score": 0.8637762734395638,
+            "direction": "horizontal",
+            "points": [
+                [
+                    738,
+                    2413
+                ],
+                [
+                    1143,
+                    2413
+                ],
+                [
+                    1143,
+                    2445
+                ],
+                [
+                    738,
+                    2445
+                ]
+            ],
+            "rec_score": 0.983394980430603
+        },
+        {
+            "content": "平成 9年 7月 熊本県山鹿郵便局長",
+            "det_score": 0.8848435770165899,
+            "direction": "horizontal",
+            "points": [
+                [
+                    93,
+                    2377
+                ],
+                [
+                    605,
+                    2377
+                ],
+                [
+                    605,
+                    2404
+                ],
+                [
+                    93,
+                    2404
+                ]
+            ],
+            "rec_score": 0.9949469566345215
+        },
+        {
+            "content": "元インテル株式会社事業開発部長(出向)",
+            "det_score": 0.8678660017700249,
+            "direction": "horizontal",
+            "points": [
+                [
+                    738,
+                    2373
+                ],
+                [
+                    1294,
+                    2373
+                ],
+                [
+                    1294,
+                    2406
+                ],
+                [
+                    738,
+                    2406
+                ]
+            ],
+            "rec_score": 0.9951568245887756
+        },
+        {
+            "content": "平成 3年 4月 郵政省入省",
+            "det_score": 0.8559504453952496,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    2334
+                ],
+                [
+                    476,
+                    2334
+                ],
+                [
+                    476,
+                    2366
+                ],
+                [
+                    91,
+                    2366
+                ]
+            ],
+            "rec_score": 0.9988439679145813
+        },
+        {
+            "content": "たかかず",
+            "det_score": 0.9129467190990286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1719,
+                    2312
+                ],
+                [
+                    2075,
+                    2312
+                ],
+                [
+                    2075,
+                    2407
+                ],
+                [
+                    1719,
+                    2407
+                ]
+            ],
+            "rec_score": 0.9772828817367554
+        },
+        {
+            "content": "令和 7年10月 復興副大臣兼内閣府副大臣",
+            "det_score": 0.8557945589916501,
+            "direction": "horizontal",
+            "points": [
+                [
+                    739,
+                    2332
+                ],
+                [
+                    1352,
+                    2332
+                ],
+                [
+                    1352,
+                    2364
+                ],
+                [
+                    739,
+                    2364
+                ]
+            ],
+            "rec_score": 0.9395433664321899
+        },
+        {
+            "content": "東京工業大学大学院修了",
+            "det_score": 0.8045000163152495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    2293
+                ],
+                [
+                    443,
+                    2293
+                ],
+                [
+                    443,
+                    2325
+                ],
+                [
+                    91,
+                    2325
+                ]
+            ],
+            "rec_score": 0.9997931718826294
+        },
+        {
+            "content": "令和 6年11月 内閣府副大臣",
+            "det_score": 0.8909445948746278,
+            "direction": "horizontal",
+            "points": [
+                [
+                    738,
+                    2291
+                ],
+                [
+                    1157,
+                    2291
+                ],
+                [
+                    1157,
+                    2323
+                ],
+                [
+                    738,
+                    2323
+                ]
+            ],
+            "rec_score": 0.9967062473297119
+        },
+        {
+            "content": "香川県立丸亀高等学校卒業",
+            "det_score": 0.9223369997353649,
+            "direction": "horizontal",
+            "points": [
+                [
+                    93,
+                    2255
+                ],
+                [
+                    474,
+                    2255
+                ],
+                [
+                    474,
+                    2282
+                ],
+                [
+                    93,
+                    2282
+                ]
+            ],
+            "rec_score": 0.9964916110038757
+        },
+        {
+            "content": "令和 5年 9月 財務大臣政務官",
+            "det_score": 0.8217556728559852,
+            "direction": "horizontal",
+            "points": [
+                [
+                    738,
+                    2251
+                ],
+                [
+                    1190,
+                    2251
+                ],
+                [
+                    1190,
+                    2284
+                ],
+                [
+                    738,
+                    2284
+                ]
+            ],
+            "rec_score": 0.9988537430763245
+        },
+        {
+            "content": "香川県坂出市出身(昭和40年8月2日生まれ)",
+            "det_score": 0.8393667817146618,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    2212
+                ],
+                [
+                    692,
+                    2212
+                ],
+                [
+                    692,
+                    2244
+                ],
+                [
+                    91,
+                    2244
+                ]
+            ],
+            "rec_score": 0.9981402158737183
+        },
+        {
+            "content": "平成24年12月 衆議院議員選挙初当選(現在4期)",
+            "det_score": 0.8512036302266476,
+            "direction": "horizontal",
+            "points": [
+                [
+                    738,
+                    2210
+                ],
+                [
+                    1359,
+                    2210
+                ],
+                [
+                    1359,
+                    2242
+                ],
+                [
+                    738,
+                    2242
+                ]
+            ],
+            "rec_score": 0.99590003490448
+        },
+        {
+            "content": "平成24年 8月 総務省退官",
+            "det_score": 0.9034004559572215,
+            "direction": "horizontal",
+            "points": [
+                [
+                    738,
+                    2171
+                ],
+                [
+                    1125,
+                    2171
+                ],
+                [
+                    1125,
+                    2203
+                ],
+                [
+                    738,
+                    2203
+                ]
+            ],
+            "rec_score": 0.9980674982070923
+        },
+        {
+            "content": "[プロフィール]",
+            "det_score": 0.8600808894160853,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    2165
+                ],
+                [
+                    253,
+                    2165
+                ],
+                [
+                    253,
+                    2199
+                ],
+                [
+                    91,
+                    2199
+                ]
+            ],
+            "rec_score": 0.9997662305831909
+        },
+        {
+            "content": "(三木町から志度町)",
+            "det_score": 0.8420835729637837,
+            "direction": "horizontal",
+            "points": [
+                [
+                    709,
+                    2054
+                ],
+                [
+                    1001,
+                    2054
+                ],
+                [
+                    1001,
+                    2092
+                ],
+                [
+                    709,
+                    2092
+                ]
+            ],
+            "rec_score": 0.9994549751281738
+        },
+        {
+            "content": "(データセンターの通信遅延解消",
+            "det_score": 0.8678618984470833,
+            "direction": "horizontal",
+            "points": [
+                [
+                    120,
+                    2054
+                ],
+                [
+                    552,
+                    2054
+                ],
+                [
+                    552,
+                    2086
+                ],
+                [
+                    120,
+                    2086
+                ]
+            ],
+            "rec_score": 0.9915482997894287
+        },
+        {
+            "content": "居畜場の合併·改修(約200億円規模事業",
+            "det_score": 0.8559563412244017,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1172,
+                    2038
+                ],
+                [
+                    1573,
+                    2038
+                ],
+                [
+                    1573,
+                    2070
+                ],
+                [
+                    1172,
+                    2070
+                ]
+            ],
+            "rec_score": 0.36794915795326233
+        },
+        {
+            "content": "高松東道路のトンネル延伸",
+            "det_score": 0.8851064979963139,
+            "direction": "horizontal",
+            "points": [
+                [
+                    658,
+                    2011
+                ],
+                [
+                    1052,
+                    2009
+                ],
+                [
+                    1052,
+                    2047
+                ],
+                [
+                    658,
+                    2049
+                ]
+            ],
+            "rec_score": 0.9581946730613708
+        },
+        {
+            "content": "四国への光海底ケーブル陸上局設置",
+            "det_score": 0.8235911746751001,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    2013
+                ],
+                [
+                    556,
+                    2013
+                ],
+                [
+                    556,
+                    2045
+                ],
+                [
+                    118,
+                    2045
+                ]
+            ],
+            "rec_score": 0.9856641292572021
+        },
+        {
+            "content": "四国八十八ヶ所の世界遺産登録",
+            "det_score": 0.8488470683954428,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1174,
+                    1995
+                ],
+                [
+                    1581,
+                    1995
+                ],
+                [
+                    1581,
+                    2027
+                ],
+                [
+                    1174,
+                    2027
+                ]
+            ],
+            "rec_score": 0.9691887497901917
+        },
+        {
+            "content": "土地改良の推進やため池の改修",
+            "det_score": 0.8557184162427064,
+            "direction": "horizontal",
+            "points": [
+                [
+                    656,
+                    1966
+                ],
+                [
+                    1048,
+                    1966
+                ],
+                [
+                    1048,
+                    1999
+                ],
+                [
+                    656,
+                    1999
+                ]
+            ],
+            "rec_score": 0.9984920024871826
+        },
+        {
+            "content": "(坂出市内自動運転バス実証)",
+            "det_score": 0.922576601264053,
+            "direction": "horizontal",
+            "points": [
+                [
+                    122,
+                    1961
+                ],
+                [
+                    554,
+                    1961
+                ],
+                [
+                    554,
+                    1999
+                ],
+                [
+                    122,
+                    1999
+                ]
+            ],
+            "rec_score": 0.9880244135856628
+        },
+        {
+            "content": "四国新幹線の整備計画への格上げ",
+            "det_score": 0.8479187339233639,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1170,
+                    1950
+                ],
+                [
+                    1573,
+                    1950
+                ],
+                [
+                    1573,
+                    1988
+                ],
+                [
+                    1170,
+                    1988
+                ]
+            ],
+            "rec_score": 0.9973386526107788
+        },
+        {
+            "content": "Alの社会実装の加速",
+            "det_score": 0.8909950884742746,
+            "direction": "horizontal",
+            "points": [
+                [
+                    180,
+                    1918
+                ],
+                [
+                    494,
+                    1918
+                ],
+                [
+                    494,
+                    1956
+                ],
+                [
+                    180,
+                    1956
+                ]
+            ],
+            "rec_score": 0.8185500502586365
+        },
+        {
+            "content": "垂水橋の架け替え",
+            "det_score": 0.8823412016403577,
+            "direction": "horizontal",
+            "points": [
+                [
+                    712,
+                    1914
+                ],
+                [
+                    985,
+                    1914
+                ],
+                [
+                    985,
+                    1952
+                ],
+                [
+                    712,
+                    1952
+                ]
+            ],
+            "rec_score": 0.9996594786643982
+        },
+        {
+            "content": "黒松盆栽の米国への輸出解禁",
+            "det_score": 0.897678061253784,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1172,
+                    1911
+                ],
+                [
+                    1571,
+                    1911
+                ],
+                [
+                    1571,
+                    1943
+                ],
+                [
+                    1172,
+                    1943
+                ]
+            ],
+            "rec_score": 0.9302711486816406
+        },
+        {
+            "content": "(県内3箇所に約330億円)",
+            "det_score": 0.9101032941224892,
+            "direction": "horizontal",
+            "points": [
+                [
+                    144,
+                    1870
+                ],
+                [
+                    534,
+                    1870
+                ],
+                [
+                    534,
+                    1907
+                ],
+                [
+                    144,
+                    1907
+                ]
+            ],
+            "rec_score": 0.998365581035614
+        },
+        {
+            "content": "クルーズ船誘致の港湾整備",
+            "det_score": 0.8514346365593166,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1170,
+                    1870
+                ],
+                [
+                    1570,
+                    1870
+                ],
+                [
+                    1570,
+                    1902
+                ],
+                [
+                    1170,
+                    1902
+                ]
+            ],
+            "rec_score": 0.9986950159072876
+        },
+        {
+            "content": "利便性向上(CAT III)",
+            "det_score": 0.9031614332872888,
+            "direction": "horizontal",
+            "points": [
+                [
+                    687,
+                    1868
+                ],
+                [
+                    1008,
+                    1868
+                ],
+                [
+                    1008,
+                    1905
+                ],
+                [
+                    687,
+                    1905
+                ]
+            ],
+            "rec_score": 0.6263933181762695
+        },
+        {
+            "content": "高松空港の悪天候時の",
+            "det_score": 0.8927226642041665,
+            "direction": "horizontal",
+            "points": [
+                [
+                    681,
+                    1827
+                ],
+                [
+                    1032,
+                    1827
+                ],
+                [
+                    1032,
+                    1864
+                ],
+                [
+                    681,
+                    1864
+                ]
+            ],
+            "rec_score": 0.9996869564056396
+        },
+        {
+            "content": "AIデータセンター誘致",
+            "det_score": 0.855697116356566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    182,
+                    1827
+                ],
+                [
+                    494,
+                    1827
+                ],
+                [
+                    494,
+                    1864
+                ],
+                [
+                    182,
+                    1864
+                ]
+            ],
+            "rec_score": 0.6867431998252869
+        },
+        {
+            "content": "坂出駅前及び緑地帯開発",
+            "det_score": 0.8532031056060811,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1183,
+                    1825
+                ],
+                [
+                    1570,
+                    1825
+                ],
+                [
+                    1570,
+                    1862
+                ],
+                [
+                    1183,
+                    1862
+                ]
+            ],
+            "rec_score": 0.9918270111083984
+        },
+        {
+            "content": "インフラ等整備",
+            "det_score": 0.9142845993371387,
+            "direction": "horizontal",
+            "points": [
+                [
+                    665,
+                    1737
+                ],
+                [
+                    1052,
+                    1737
+                ],
+                [
+                    1052,
+                    1798
+                ],
+                [
+                    665,
+                    1798
+                ]
+            ],
+            "rec_score": 0.9995453357696533
+        },
+        {
+            "content": "地域活性化",
+            "det_score": 0.9029075596020558,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1214,
+                    1733
+                ],
+                [
+                    1517,
+                    1733
+                ],
+                [
+                    1517,
+                    1800
+                ],
+                [
+                    1214,
+                    1800
+                ]
+            ],
+            "rec_score": 0.9999358654022217
+        },
+        {
+            "content": "実現",
+            "det_score": 0.8866964574352268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    267,
+                    1732
+                ],
+                [
+                    407,
+                    1732
+                ],
+                [
+                    407,
+                    1809
+                ],
+                [
+                    267,
+                    1809
+                ]
+            ],
+            "rec_score": 0.9997740983963013
+        },
+        {
+            "content": "くらしを支える",
+            "det_score": 0.9275653615419424,
+            "direction": "horizontal",
+            "points": [
+                [
+                    669,
+                    1667
+                ],
+                [
+                    1046,
+                    1667
+                ],
+                [
+                    1046,
+                    1723
+                ],
+                [
+                    669,
+                    1723
+                ]
+            ],
+            "rec_score": 0.9990121126174927
+        },
+        {
+            "content": "「デジタル香川」の",
+            "det_score": 0.912073320464408,
+            "direction": "horizontal",
+            "points": [
+                [
+                    133,
+                    1665
+                ],
+                [
+                    543,
+                    1665
+                ],
+                [
+                    543,
+                    1726
+                ],
+                [
+                    133,
+                    1726
+                ]
+            ],
+            "rec_score": 0.9875830411911011
+        },
+        {
+            "content": "香川発の",
+            "det_score": 0.920183467631789,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1250,
+                    1662
+                ],
+                [
+                    1495,
+                    1662
+                ],
+                [
+                    1495,
+                    1728
+                ],
+                [
+                    1250,
+                    1728
+                ]
+            ],
+            "rec_score": 0.9990471601486206
+        },
+        {
+            "content": "●拉致問題の早期解決",
+            "det_score": 0.9061148371247664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    1540
+                ],
+                [
+                    476,
+                    1540
+                ],
+                [
+                    476,
+                    1577
+                ],
+                [
+                    94,
+                    1577
+                ]
+            ],
+            "rec_score": 0.9976769089698792
+        },
+        {
+            "content": "●できるだけ早期の憲法改正法案を発議",
+            "det_score": 0.8563539371550871,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    1534
+                ],
+                [
+                    1522,
+                    1534
+                ],
+                [
+                    1522,
+                    1572
+                ],
+                [
+                    874,
+                    1572
+                ]
+            ],
+            "rec_score": 0.9523882269859314
+        },
+        {
+            "content": "●経済安保の強化",
+            "det_score": 0.8745812310019682,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    1492
+                ],
+                [
+                    401,
+                    1488
+                ],
+                [
+                    402,
+                    1532
+                ],
+                [
+                    91,
+                    1536
+                ]
+            ],
+            "rec_score": 0.9994998574256897
+        },
+        {
+            "content": "●緊急事態条項を設け、自衛隊を9条に明記",
+            "det_score": 0.8492971057263304,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    1490
+                ],
+                [
+                    1577,
+                    1490
+                ],
+                [
+                    1577,
+                    1527
+                ],
+                [
+                    874,
+                    1527
+                ]
+            ],
+            "rec_score": 0.9944344162940979
+        },
+        {
+            "content": "●新領域対応の強化(サイバー·宇宙·電磁波",
+            "det_score": 0.8390619580614499,
+            "direction": "horizontal",
+            "points": [
+                [
+                    96,
+                    1450
+                ],
+                [
+                    830,
+                    1450
+                ],
+                [
+                    830,
+                    1482
+                ],
+                [
+                    96,
+                    1482
+                ]
+            ],
+            "rec_score": 0.9839112758636475
+        },
+        {
+            "content": "●防衛力の着実な整備(装備品·人員·国際連携〉",
+            "det_score": 0.8485014223500904,
+            "direction": "horizontal",
+            "points": [
+                [
+                    93,
+                    1400
+                ],
+                [
+                    830,
+                    1396
+                ],
+                [
+                    830,
+                    1439
+                ],
+                [
+                    93,
+                    1443
+                ]
+            ],
+            "rec_score": 0.5381727814674377
+        },
+        {
+            "content": ": 憲法改正(国を守り、機能させる)",
+            "det_score": 0.7992742294454233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    867,
+                    1366
+                ],
+                [
+                    1633,
+                    1366
+                ],
+                [
+                    1633,
+                    1464
+                ],
+                [
+                    867,
+                    1464
+                ]
+            ],
+            "rec_score": 0.6751358509063721
+        },
+        {
+            "content": "安全保障·危機管理",
+            "det_score": 0.905081238720215,
+            "direction": "horizontal",
+            "points": [
+                [
+                    198,
+                    1294
+                ],
+                [
+                    792,
+                    1294
+                ],
+                [
+                    792,
+                    1359
+                ],
+                [
+                    198,
+                    1359
+                ]
+            ],
+            "rec_score": 0.9980354905128479
+        },
+        {
+            "content": "●外国人との秩序ある共生社会の実現",
+            "det_score": 0.8851332872086524,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    1298
+                ],
+                [
+                    1499,
+                    1298
+                ],
+                [
+                    1499,
+                    1335
+                ],
+                [
+                    874,
+                    1335
+                ]
+            ],
+            "rec_score": 0.9970048666000366
+        },
+        {
+            "content": "3 2",
+            "det_score": 0.5080407313338131,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    1282
+                ],
+                [
+                    233,
+                    1282
+                ],
+                [
+                    233,
+                    1373
+                ],
+                [
+                    91,
+                    1373
+                ]
+            ],
+            "rec_score": 0.314687043428421
+        },
+        {
+            "content": "●外国人による土地取得制限",
+            "det_score": 0.8725206634107973,
+            "direction": "horizontal",
+            "points": [
+                [
+                    872,
+                    1253
+                ],
+                [
+                    1355,
+                    1249
+                ],
+                [
+                    1355,
+                    1287
+                ],
+                [
+                    872,
+                    1291
+                ]
+            ],
+            "rec_score": 0.9983665347099304
+        },
+        {
+            "content": "●対日投資の促進",
+            "det_score": 0.8668179336526861,
+            "direction": "horizontal",
+            "points": [
+                [
+                    93,
+                    1212
+                ],
+                [
+                    392,
+                    1212
+                ],
+                [
+                    392,
+                    1255
+                ],
+                [
+                    93,
+                    1255
+                ]
+            ],
+            "rec_score": 0.9992837905883789
+        },
+        {
+            "content": "●「貯蓄から投資」の推進と資産形成支援",
+            "det_score": 0.8571992531088207,
+            "direction": "horizontal",
+            "points": [
+                [
+                    96,
+                    1169
+                ],
+                [
+                    758,
+                    1169
+                ],
+                [
+                    758,
+                    1206
+                ],
+                [
+                    96,
+                    1206
+                ]
+            ],
+            "rec_score": 0.9754238724708557
+        },
+        {
+            "content": "外国人対策",
+            "det_score": 0.905956312435522,
+            "direction": "horizontal",
+            "points": [
+                [
+                    968,
+                    1138
+                ],
+                [
+                    1330,
+                    1138
+                ],
+                [
+                    1330,
+                    1210
+                ],
+                [
+                    968,
+                    1210
+                ]
+            ],
+            "rec_score": 0.9998961687088013
+        },
+        {
+            "content": "●中小企業の生産性向上投資·省力化投資",
+            "det_score": 0.8489002669809531,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    1122
+                ],
+                [
+                    803,
+                    1122
+                ],
+                [
+                    803,
+                    1160
+                ],
+                [
+                    94,
+                    1160
+                ]
+            ],
+            "rec_score": 0.9983521699905396
+        },
+        {
+            "content": "●海洋環境変化を踏まえた水産業の収益向上支援",
+            "det_score": 0.8471876491593694,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    1065
+                ],
+                [
+                    1610,
+                    1065
+                ],
+                [
+                    1610,
+                    1102
+                ],
+                [
+                    874,
+                    1102
+                ]
+            ],
+            "rec_score": 0.9774320721626282
+        },
+        {
+            "content": "●兼業農家支援による営農継続と耕作放棄地対策",
+            "det_score": 0.8910862534965306,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    1018
+                ],
+                [
+                    1606,
+                    1018
+                ],
+                [
+                    1606,
+                    1056
+                ],
+                [
+                    874,
+                    1056
+                ]
+            ],
+            "rec_score": 0.9825708270072937
+        },
+        {
+            "content": "2 成長型経済への転換",
+            "det_score": 0.831520407995982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    82,
+                    993
+                ],
+                [
+                    839,
+                    993
+                ],
+                [
+                    839,
+                    1102
+                ],
+                [
+                    82,
+                    1102
+                ]
+            ],
+            "rec_score": 0.9972994327545166
+        },
+        {
+            "content": "●資材高騰への対応と国内供給力強化",
+            "det_score": 0.8682848309475065,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    973
+                ],
+                [
+                    1512,
+                    973
+                ],
+                [
+                    1512,
+                    1011
+                ],
+                [
+                    874,
+                    1011
+                ]
+            ],
+            "rec_score": 0.9952683448791504
+        },
+        {
+            "content": "せと隆",
+            "det_score": 0.7080798770293832,
+            "direction": "vertical",
+            "points": [
+                [
+                    1581,
+                    776
+                ],
+                [
+                    2151,
+                    776
+                ],
+                [
+                    2151,
+                    2217
+                ],
+                [
+                    1581,
+                    2217
+                ]
+            ],
+            "rec_score": 0.4803198575973511
+        },
+        {
+            "content": "●適正な価格転嫁の推進と賃上げ環境の整備",
+            "det_score": 0.8362905341322846,
+            "direction": "horizontal",
+            "points": [
+                [
+                    96,
+                    929
+                ],
+                [
+                    819,
+                    929
+                ],
+                [
+                    819,
+                    966
+                ],
+                [
+                    96,
+                    966
+                ]
+            ],
+            "rec_score": 0.9911764860153198
+        },
+        {
+            "content": "●地域の実情に応じたきめ細かい物価高対策",
+            "det_score": 0.8047733865441209,
+            "direction": "horizontal",
+            "points": [
+                [
+                    98,
+                    885
+                ],
+                [
+                    818,
+                    885
+                ],
+                [
+                    818,
+                    918
+                ],
+                [
+                    98,
+                    918
+                ]
+            ],
+            "rec_score": 0.6590755581855774
+        },
+        {
+            "content": "農林水産業·食料安全保障",
+            "det_score": 0.8916281051828989,
+            "direction": "horizontal",
+            "points": [
+                [
+                    977,
+                    864
+                ],
+                [
+                    1613,
+                    864
+                ],
+                [
+                    1613,
+                    929
+                ],
+                [
+                    977,
+                    929
+                ]
+            ],
+            "rec_score": 0.9955121278762817
+        },
+        {
+            "content": "●燃料·電気·食料の価格高騰対策",
+            "det_score": 0.8799542313245805,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    837
+                ],
+                [
+                    667,
+                    837
+                ],
+                [
+                    667,
+                    875
+                ],
+                [
+                    94,
+                    875
+                ]
+            ],
+            "rec_score": 0.9963957071304321
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.9217068095226203,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1719,
+                    787
+                ],
+                [
+                    2077,
+                    787
+                ],
+                [
+                    2077,
+                    869
+                ],
+                [
+                    1719,
+                    869
+                ]
+            ],
+            "rec_score": 0.9971688985824585
+        },
+        {
+            "content": "●保育士·教員等の待遇改善",
+            "det_score": 0.8625239674243562,
+            "direction": "horizontal",
+            "points": [
+                [
+                    876,
+                    785
+                ],
+                [
+                    1348,
+                    785
+                ],
+                [
+                    1348,
+                    823
+                ],
+                [
+                    876,
+                    823
+                ]
+            ],
+            "rec_score": 0.9951355457305908
+        },
+        {
+            "content": "●授業料負担軽減の拡充(高校就学·大学等支援)",
+            "det_score": 0.8898126037121297,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    739
+                ],
+                [
+                    1604,
+                    739
+                ],
+                [
+                    1604,
+                    776
+                ],
+                [
+                    874,
+                    776
+                ]
+            ],
+            "rec_score": 0.9561702013015747
+        },
+        {
+            "content": "1 物価高対策",
+            "det_score": 0.8140538377006822,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    713
+                ],
+                [
+                    560,
+                    713
+                ],
+                [
+                    560,
+                    812
+                ],
+                [
+                    91,
+                    812
+                ]
+            ],
+            "rec_score": 0.9983382225036621
+        },
+        {
+            "content": "●児童手当拡充の着実な実行",
+            "det_score": 0.879144312420479,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    692
+                ],
+                [
+                    1362,
+                    690
+                ],
+                [
+                    1363,
+                    729
+                ],
+                [
+                    874,
+                    731
+                ]
+            ],
+            "rec_score": 0.9917340874671936
+        },
+        {
+            "content": "5 子ども子育て",
+            "det_score": 0.8259438742929112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    870,
+                    570
+                ],
+                [
+                    1397,
+                    570
+                ],
+                [
+                    1397,
+                    669
+                ],
+                [
+                    870,
+                    669
+                ]
+            ],
+            "rec_score": 0.9899706840515137
+        },
+        {
+            "content": "取り戻すために",
+            "det_score": 0.8904646402558267,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    572
+                ],
+                [
+                    667,
+                    572
+                ],
+                [
+                    667,
+                    649
+                ],
+                [
+                    85,
+                    649
+                ]
+            ],
+            "rec_score": 0.9996695518493652
+        },
+        {
+            "content": "●生活再建支援の充実(住まい·事業継続)",
+            "det_score": 0.8721952285858684,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    497
+                ],
+                [
+                    1562,
+                    495
+                ],
+                [
+                    1562,
+                    532
+                ],
+                [
+                    874,
+                    534
+                ]
+            ],
+            "rec_score": 0.864611804485321
+        },
+        {
+            "content": "「強く豊かな日本」を",
+            "det_score": 0.8923954771923887,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    459
+                ],
+                [
+                    836,
+                    459
+                ],
+                [
+                    836,
+                    541
+                ],
+                [
+                    91,
+                    541
+                ]
+            ],
+            "rec_score": 0.9914877414703369
+        },
+        {
+            "content": "●広域避難·支援体制の強化(避難·物流)",
+            "det_score": 0.8676703489297379,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    450
+                ],
+                [
+                    1557,
+                    450
+                ],
+                [
+                    1557,
+                    488
+                ],
+                [
+                    874,
+                    488
+                ]
+            ],
+            "rec_score": 0.9844986796379089
+        },
+        {
+            "content": "●防災庁の設置準備の加速",
+            "det_score": 0.8793204592599518,
+            "direction": "horizontal",
+            "points": [
+                [
+                    872,
+                    403
+                ],
+                [
+                    1332,
+                    401
+                ],
+                [
+                    1332,
+                    441
+                ],
+                [
+                    872,
+                    443
+                ]
+            ],
+            "rec_score": 0.9954146146774292
+        },
+        {
+            "content": "地方から",
+            "det_score": 0.9067820438060415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    76,
+                    346
+                ],
+                [
+                    416,
+                    346
+                ],
+                [
+                    416,
+                    441
+                ],
+                [
+                    76,
+                    441
+                ]
+            ],
+            "rec_score": 0.9999470710754395
+        },
+        {
+            "content": "防災·国土強靭化",
+            "det_score": 0.8831445327070024,
+            "direction": "horizontal",
+            "points": [
+                [
+                    976,
+                    296
+                ],
+                [
+                    1501,
+                    296
+                ],
+                [
+                    1501,
+                    362
+                ],
+                [
+                    976,
+                    362
+                ]
+            ],
+            "rec_score": 0.9675561785697937
+        },
+        {
+            "content": "日本をもう一度!",
+            "det_score": 0.8686417754101663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1184,
+                    100
+                ],
+                [
+                    1579,
+                    70
+                ],
+                [
+                    1584,
+                    142
+                ],
+                [
+                    1190,
+                    172
+                ]
+            ],
+            "rec_score": 0.9989794492721558
+        },
+        {
+            "content": "新時代を拓く!",
+            "det_score": 0.8446159226777732,
+            "direction": "horizontal",
+            "points": [
+                [
+                    28,
+                    0
+                ],
+                [
+                    1232,
+                    0
+                ],
+                [
+                    1242,
+                    327
+                ],
+                [
+                    38,
+                    358
+                ]
+            ],
+            "rec_score": 0.42233240604400635
+        },
+        {
+            "content": "世界をリードする",
+            "det_score": 0.8647884398543648,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1186,
+                    29
+                ],
+                [
+                    1612,
+                    0
+                ],
+                [
+                    1617,
+                    65
+                ],
+                [
+                    1192,
+                    97
+                ]
+            ],
+            "rec_score": 0.9992645382881165
+        }
+    ]
+}

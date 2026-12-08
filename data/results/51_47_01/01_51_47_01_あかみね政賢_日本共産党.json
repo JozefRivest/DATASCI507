@@ -1,0 +1,3100 @@
+{
+    "figures": [
+        {
+            "box": [
+                47,
+                28,
+                1035,
+                848
+            ],
+            "direction": "vertical",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        811,
+                        37,
+                        1024,
+                        838
+                    ],
+                    "contents": "横一線の大接戦!まわりに声をかけ\n支持を広げに広げて押し上げてください\nあかみねさんを必ず勝たせてください",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        770,
+                        259,
+                        837,
+                        748
+                    ],
+                    "contents": "県知事 玉城デニー",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        446,
+                        277,
+                        659,
+                        737
+                    ],
+                    "contents": "2015年4月\n沖縄の未来ひらく",
+                    "direction": "vertical",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        245,
+                        353,
+                        370,
+                        723
+                    ],
+                    "contents": "1区オール沖縄の代表\nあかみね政賢",
+                    "direction": "vertical",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        249,
+                        751,
+                        801,
+                        838
+                    ],
+                    "contents": "清潔 誠実 不眠",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        186,
+                        45,
+                        235,
+                        815
+                    ],
+                    "contents": "プロフィール 1947年那覇市宇栄原生まれ。",
+                    "direction": "vertical",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        51,
+                        46,
+                        208,
+                        848
+                    ],
+                    "contents": "那覇高校19期·東京教育大学卒業。八重山で高\n校教師。那覇市議3期。日本共産党衆議院議員9期。\n妻·多美子(元高校教師)。子ども3人。孫1人。",
+                    "direction": "vertical",
+                    "order": 6,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                857,
+                864,
+                1135,
+                1170
+            ],
+            "direction": "horizontal",
+            "order": 4,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                51,
+                1344,
+                234,
+                1556
+            ],
+            "direction": "horizontal",
+            "order": 8,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2250,
+                787,
+                2539,
+                1057
+            ],
+            "direction": "horizontal",
+            "order": 21,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2879,
+                512,
+                3207,
+                892
+            ],
+            "direction": "horizontal",
+            "order": 23,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3609,
+                1349,
+                3790,
+                1558
+            ],
+            "direction": "horizontal",
+            "order": 35,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3841,
+                63,
+                4398,
+                763
+            ],
+            "direction": "horizontal",
+            "order": 49,
+            "paragraphs": [
+                {
+                    "box": [
+                        4080,
+                        585,
+                        4116,
+                        618
+                    ],
+                    "contents": "(4)",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4050,
+                        731,
+                        4086,
+                        762
+                    ],
+                    "contents": "(5)",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                1141,
+                89,
+                3705,
+                374
+            ],
+            "contents": "沖縄を二度と戦場にさせない! 命どっ宝·反戦平和の沖縄の心で\n団結して自民党政治を変えよう!",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1257,
+                438,
+                2735,
+                509
+            ],
+            "contents": "1区·オール沖縄の代表 あかみね政賢の主な公約",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                1113,
+                555,
+                1672,
+                804
+            ],
+            "contents": "廃止をめざし\n消費税 5%\n一律減税 インボイス廃止",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                1198,
+                866,
+                1634,
+                1112
+            ],
+            "contents": "PFAS\n米軍·国の責任で\n水汚染\n対策 基地内立入調査",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                888,
+                926,
+                1102
+            ],
+            "contents": "軟弱地盤、県民投票の民意を否定する\n辺野古新基地は中止\n普天間基地閉鎖·撤去",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                91,
+                1136,
+                1155,
+                1328
+            ],
+            "contents": "沖縄経済の自立的発展と雇用創出\n那覇新都心のように基地をなくし\n「美ら島 沖縄」 持続可能な観光地域づくり",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                1794,
+                560,
+                2288,
+                827
+            ],
+            "contents": "賃上げ\n中小企業への直接支援で\n最低賃金は\n時給 1500 円以上に",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1695,
+                868,
+                2138,
+                913
+            ],
+            "contents": "4兆円医療費削減中止",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1707,
+                925,
+                2186,
+                1035
+            ],
+            "contents": "医療·介護",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1688,
+                1048,
+                2182,
+                1120
+            ],
+            "contents": "充実\n減らない年金へ",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1244,
+                1149,
+                2179,
+                1343
+            ],
+            "contents": "大軍拡·軍事要率化ノー\n万国津梁·憲法9条をいかした\n平和外交で戦争の心配のない",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                274,
+                1356,
+                1356,
+                1538
+            ],
+            "contents": "保守·中道·革新·無党派の立場をこえた",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1445,
+                1285,
+                2180,
+                1401
+            ],
+            "contents": "平和外交で戦争の心配のない\n沖縄·アジアを",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                259,
+                1376,
+                1589,
+                1889
+            ],
+            "contents": "神奈川県横浜市",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                207,
+                1560,
+                266,
+                1836
+            ],
+            "contents": "那覇高校同級生",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                169,
+                1597,
+                216,
+                1681
+            ],
+            "contents": "医師",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                33,
+                1607,
+                178,
+                1848
+            ],
+            "contents": "原國 政治\n前那覇市議\n宮平のり子",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                2433,
+                561,
+                2868,
+                798
+            ],
+            "contents": "ただく\n学費はいますぐ半額\n給食費\nちに\nゼロに",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                2341,
+                1067,
+                2519,
+                1398
+            ],
+            "contents": "伝統文化の継承\n沖縄の歴史と\n自然を大切に",
+            "direction": "vertical",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                2602,
+                952,
+                3188,
+                1130
+            ],
+            "contents": "男女賃金格差の是正\nジェンダー平等推進\n選択的夫婦別姓制度実現",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                2609,
+                1170,
+                3197,
+                1363
+            ],
+            "contents": "子ども貧困·ひとり親対策拡充\n誰一人取り残さない\nやさしい社会づくり",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                3237,
+                437,
+                3399,
+                1314
+            ],
+            "contents": "私·あかみねを必ず勝たせてください。\nオール沖縄の全員勝利を勝ち取らせてください。\n力をあわせて、沖縄の未来を切り開きましょう。",
+            "direction": "vertical",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                3424,
+                431,
+                3777,
+                1343
+            ],
+            "contents": "ハイサイ グスーヨーチューウガナビラ\nこんどの総選挙は、自民党政治そのものを変え、\n新しい政治を実現するチャンスです。\n暮らし第一の政治、基地のない平和で語りある\n豊かな沖縄を築くために、玉城デニー知事と力を\nあわせて、引き続き全力でがんばります。\n1票を争う大接戦!支持を広げに広げて、1区で",
+            "direction": "vertical",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                268,
+                1413,
+                3559,
+                1542
+            ],
+            "contents": "子や孫、沖縄を愛する 1票、「チムグクル」をオール沖縄·あかみねへ",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                762,
+                1569,
+                814,
+                1611
+            ],
+            "contents": "弁",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1537,
+                1560,
+                1596,
+                1861
+            ],
+            "contents": "県民医連会長·医師",
+            "direction": "vertical",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1582,
+                1594,
+                1643,
+                1836
+            ],
+            "contents": "久手堅幸子",
+            "direction": "vertical",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2643,
+                1566,
+                2692,
+                1608
+            ],
+            "contents": "那",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2914,
+                1569,
+                2969,
+                1622
+            ],
+            "contents": "前",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2908,
+                1687,
+                3066,
+                1748
+            ],
+            "contents": "議 地",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                3551,
+                1560,
+                3612,
+                1734
+            ],
+            "contents": "参院議員",
+            "direction": "vertical",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                3645,
+                1563,
+                3706,
+                1734
+            ],
+            "contents": "県副知事",
+            "direction": "vertical",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                3582,
+                1580,
+                3670,
+                1844
+            ],
+            "contents": "池田 竹州",
+            "direction": "vertical",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                3749,
+                1574,
+                3788,
+                1682
+            ],
+            "contents": "県知事",
+            "direction": "vertical",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                3690,
+                1594,
+                3751,
+                1836
+            ],
+            "contents": "玉城デニー",
+            "direction": "vertical",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                299,
+                1560,
+                357,
+                1867
+            ],
+            "contents": "シンガーソングライター",
+            "direction": "vertical",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                255,
+                1594,
+                316,
+                1838
+            ],
+            "contents": "海勢頭 豊",
+            "direction": "vertical",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                341,
+                1591,
+                410,
+                1841
+            ],
+            "contents": "城間えり子",
+            "direction": "vertical",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                1424,
+                1554,
+                1512,
+                1791
+            ],
+            "contents": "長野県",
+            "direction": "vertical",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                1370,
+                1578,
+                1478,
+                1851
+            ],
+            "contents": "穴井 輝明",
+            "direction": "vertical",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                1490,
+                1594,
+                1551,
+                1838
+            ],
+            "contents": "嘉陽 真美",
+            "direction": "vertical",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                2000,
+                1569,
+                2050,
+                1611
+            ],
+            "contents": "前",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                942,
+                1774,
+                1003,
+                1836
+            ],
+            "contents": "潤",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                4013,
+                864,
+                4234,
+                1650
+            ],
+            "contents": "あかみね",
+            "direction": "vertical",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                4030,
+                1686,
+                4213,
+                1829
+            ],
+            "contents": "政賢\nSEIKEN",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                4261,
+                1508,
+                4326,
+                1778
+            ],
+            "contents": "日本共産党",
+            "direction": "vertical",
+            "order": 52,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "SEIKEN",
+            "det_score": 0.8733973320250769,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4030,
+                    1777
+                ],
+                [
+                    4210,
+                    1777
+                ],
+                [
+                    4210,
+                    1830
+                ],
+                [
+                    4030,
+                    1830
+                ]
+            ],
+            "rec_score": 0.9995337724685669
+        },
+        {
+            "content": "潤",
+            "det_score": 0.6043026029305943,
+            "direction": "horizontal",
+            "points": [
+                [
+                    942,
+                    1774
+                ],
+                [
+                    1003,
+                    1774
+                ],
+                [
+                    1003,
+                    1836
+                ],
+                [
+                    942,
+                    1836
+                ]
+            ],
+            "rec_score": 0.9028449058532715
+        },
+        {
+            "content": "議 地",
+            "det_score": 0.6067123019159046,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2908,
+                    1687
+                ],
+                [
+                    3066,
+                    1687
+                ],
+                [
+                    3066,
+                    1748
+                ],
+                [
+                    2908,
+                    1748
+                ]
+            ],
+            "rec_score": 0.7347374558448792
+        },
+        {
+            "content": "政賢",
+            "det_score": 0.8276404969167778,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4020,
+                    1665
+                ],
+                [
+                    4215,
+                    1674
+                ],
+                [
+                    4210,
+                    1787
+                ],
+                [
+                    4015,
+                    1778
+                ]
+            ],
+            "rec_score": 0.9758503437042236
+        },
+        {
+            "content": "宮平のり子",
+            "det_score": 0.8043406110322266,
+            "direction": "vertical",
+            "points": [
+                [
+                    28,
+                    1611
+                ],
+                [
+                    80,
+                    1611
+                ],
+                [
+                    80,
+                    1847
+                ],
+                [
+                    28,
+                    1847
+                ]
+            ],
+            "rec_score": 0.9959685206413269
+        },
+        {
+            "content": "原國 政治",
+            "det_score": 0.7308300652927776,
+            "direction": "vertical",
+            "points": [
+                [
+                    111,
+                    1602
+                ],
+                [
+                    180,
+                    1602
+                ],
+                [
+                    180,
+                    1855
+                ],
+                [
+                    111,
+                    1855
+                ]
+            ],
+            "rec_score": 0.7094628214836121
+        },
+        {
+            "content": "玉城デニー",
+            "det_score": 0.7939256925174522,
+            "direction": "vertical",
+            "points": [
+                [
+                    3690,
+                    1594
+                ],
+                [
+                    3751,
+                    1594
+                ],
+                [
+                    3751,
+                    1836
+                ],
+                [
+                    3690,
+                    1836
+                ]
+            ],
+            "rec_score": 0.9978306889533997
+        },
+        {
+            "content": "久手堅幸子",
+            "det_score": 0.7134291331072252,
+            "direction": "vertical",
+            "points": [
+                [
+                    1582,
+                    1594
+                ],
+                [
+                    1643,
+                    1594
+                ],
+                [
+                    1643,
+                    1836
+                ],
+                [
+                    1582,
+                    1836
+                ]
+            ],
+            "rec_score": 0.9882217645645142
+        },
+        {
+            "content": "嘉陽 真美",
+            "det_score": 0.7443641162726469,
+            "direction": "vertical",
+            "points": [
+                [
+                    1490,
+                    1594
+                ],
+                [
+                    1551,
+                    1594
+                ],
+                [
+                    1551,
+                    1838
+                ],
+                [
+                    1490,
+                    1838
+                ]
+            ],
+            "rec_score": 0.979333221912384
+        },
+        {
+            "content": "穴井 輝明",
+            "det_score": 0.7112801624295105,
+            "direction": "vertical",
+            "points": [
+                [
+                    1381,
+                    1578
+                ],
+                [
+                    1478,
+                    1582
+                ],
+                [
+                    1467,
+                    1851
+                ],
+                [
+                    1370,
+                    1847
+                ]
+            ],
+            "rec_score": 0.2507174611091614
+        },
+        {
+            "content": "城間えり子",
+            "det_score": 0.7348695424367797,
+            "direction": "vertical",
+            "points": [
+                [
+                    341,
+                    1591
+                ],
+                [
+                    410,
+                    1591
+                ],
+                [
+                    410,
+                    1841
+                ],
+                [
+                    341,
+                    1841
+                ]
+            ],
+            "rec_score": 0.9860305190086365
+        },
+        {
+            "content": "海勢頭 豊",
+            "det_score": 0.7095457308571717,
+            "direction": "vertical",
+            "points": [
+                [
+                    255,
+                    1594
+                ],
+                [
+                    316,
+                    1594
+                ],
+                [
+                    316,
+                    1838
+                ],
+                [
+                    255,
+                    1838
+                ]
+            ],
+            "rec_score": 0.9826786518096924
+        },
+        {
+            "content": "医師",
+            "det_score": 0.7561993811138068,
+            "direction": "horizontal",
+            "points": [
+                [
+                    169,
+                    1597
+                ],
+                [
+                    216,
+                    1597
+                ],
+                [
+                    216,
+                    1681
+                ],
+                [
+                    169,
+                    1681
+                ]
+            ],
+            "rec_score": 0.9985812902450562
+        },
+        {
+            "content": "池田 竹州",
+            "det_score": 0.6679157421401725,
+            "direction": "vertical",
+            "points": [
+                [
+                    3582,
+                    1580
+                ],
+                [
+                    3670,
+                    1580
+                ],
+                [
+                    3670,
+                    1844
+                ],
+                [
+                    3582,
+                    1844
+                ]
+            ],
+            "rec_score": 0.44226425886154175
+        },
+        {
+            "content": "前那覇市議",
+            "det_score": 0.7598266364791646,
+            "direction": "vertical",
+            "points": [
+                [
+                    75,
+                    1591
+                ],
+                [
+                    127,
+                    1591
+                ],
+                [
+                    127,
+                    1799
+                ],
+                [
+                    75,
+                    1799
+                ]
+            ],
+            "rec_score": 0.996159553527832
+        },
+        {
+            "content": "県知事",
+            "det_score": 0.8130335468691564,
+            "direction": "vertical",
+            "points": [
+                [
+                    3740,
+                    1566
+                ],
+                [
+                    3792,
+                    1566
+                ],
+                [
+                    3792,
+                    1692
+                ],
+                [
+                    3740,
+                    1692
+                ]
+            ],
+            "rec_score": 0.9702669382095337
+        },
+        {
+            "content": "県副知事",
+            "det_score": 0.7326877140823532,
+            "direction": "vertical",
+            "points": [
+                [
+                    3645,
+                    1563
+                ],
+                [
+                    3706,
+                    1563
+                ],
+                [
+                    3706,
+                    1734
+                ],
+                [
+                    3645,
+                    1734
+                ]
+            ],
+            "rec_score": 0.988250732421875
+        },
+        {
+            "content": "参院議員",
+            "det_score": 0.68577642147911,
+            "direction": "vertical",
+            "points": [
+                [
+                    3551,
+                    1560
+                ],
+                [
+                    3612,
+                    1560
+                ],
+                [
+                    3612,
+                    1734
+                ],
+                [
+                    3551,
+                    1734
+                ]
+            ],
+            "rec_score": 0.9648913741111755
+        },
+        {
+            "content": "前",
+            "det_score": 0.6878366637561056,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2914,
+                    1569
+                ],
+                [
+                    2969,
+                    1569
+                ],
+                [
+                    2969,
+                    1622
+                ],
+                [
+                    2914,
+                    1622
+                ]
+            ],
+            "rec_score": 0.9865090250968933
+        },
+        {
+            "content": "長野県",
+            "det_score": 0.7209765779002065,
+            "direction": "vertical",
+            "points": [
+                [
+                    1424,
+                    1554
+                ],
+                [
+                    1512,
+                    1554
+                ],
+                [
+                    1512,
+                    1791
+                ],
+                [
+                    1424,
+                    1791
+                ]
+            ],
+            "rec_score": 0.13304808735847473
+        },
+        {
+            "content": "前",
+            "det_score": 0.7194984101730845,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2000,
+                    1569
+                ],
+                [
+                    2050,
+                    1569
+                ],
+                [
+                    2050,
+                    1611
+                ],
+                [
+                    2000,
+                    1611
+                ]
+            ],
+            "rec_score": 0.9773957133293152
+        },
+        {
+            "content": "県民医連会長·医師",
+            "det_score": 0.7520730009866418,
+            "direction": "vertical",
+            "points": [
+                [
+                    1537,
+                    1560
+                ],
+                [
+                    1596,
+                    1560
+                ],
+                [
+                    1596,
+                    1861
+                ],
+                [
+                    1537,
+                    1861
+                ]
+            ],
+            "rec_score": 0.9048532247543335
+        },
+        {
+            "content": "神奈川県横浜市",
+            "det_score": 0.5394027441602788,
+            "direction": "horizontal",
+            "points": [
+                [
+                    264,
+                    1376
+                ],
+                [
+                    1589,
+                    1388
+                ],
+                [
+                    1583,
+                    1889
+                ],
+                [
+                    259,
+                    1889
+                ]
+            ],
+            "rec_score": 0.33457380533218384
+        },
+        {
+            "content": "弁",
+            "det_score": 0.6434453426058903,
+            "direction": "horizontal",
+            "points": [
+                [
+                    762,
+                    1569
+                ],
+                [
+                    814,
+                    1569
+                ],
+                [
+                    814,
+                    1611
+                ],
+                [
+                    762,
+                    1611
+                ]
+            ],
+            "rec_score": 0.9997581243515015
+        },
+        {
+            "content": "シンガーソングライター",
+            "det_score": 0.7184350883840641,
+            "direction": "vertical",
+            "points": [
+                [
+                    299,
+                    1560
+                ],
+                [
+                    357,
+                    1560
+                ],
+                [
+                    357,
+                    1867
+                ],
+                [
+                    299,
+                    1867
+                ]
+            ],
+            "rec_score": 0.997639536857605
+        },
+        {
+            "content": "那覇高校同級生",
+            "det_score": 0.8005220473160539,
+            "direction": "vertical",
+            "points": [
+                [
+                    214,
+                    1560
+                ],
+                [
+                    266,
+                    1561
+                ],
+                [
+                    260,
+                    1836
+                ],
+                [
+                    207,
+                    1835
+                ]
+            ],
+            "rec_score": 0.9943505525588989
+        },
+        {
+            "content": "那",
+            "det_score": 0.8220899085203807,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2643,
+                    1566
+                ],
+                [
+                    2692,
+                    1566
+                ],
+                [
+                    2692,
+                    1608
+                ],
+                [
+                    2643,
+                    1608
+                ]
+            ],
+            "rec_score": 0.9927642345428467
+        },
+        {
+            "content": "日本共産党",
+            "det_score": 0.8390654842564447,
+            "direction": "vertical",
+            "points": [
+                [
+                    4263,
+                    1507
+                ],
+                [
+                    4324,
+                    1507
+                ],
+                [
+                    4324,
+                    1782
+                ],
+                [
+                    4263,
+                    1782
+                ]
+            ],
+            "rec_score": 0.9998637437820435
+        },
+        {
+            "content": "子や孫、沖縄を愛する 1票、「チムグクル」をオール沖縄·あかみねへ",
+            "det_score": 0.8703861794073675,
+            "direction": "horizontal",
+            "points": [
+                [
+                    263,
+                    1420
+                ],
+                [
+                    3551,
+                    1420
+                ],
+                [
+                    3551,
+                    1538
+                ],
+                [
+                    263,
+                    1538
+                ]
+            ],
+            "rec_score": 0.7820475101470947
+        },
+        {
+            "content": "保守·中道·革新·無党派の立場をこえた",
+            "det_score": 0.8921891465225685,
+            "direction": "horizontal",
+            "points": [
+                [
+                    277,
+                    1355
+                ],
+                [
+                    1307,
+                    1355
+                ],
+                [
+                    1307,
+                    1414
+                ],
+                [
+                    277,
+                    1414
+                ]
+            ],
+            "rec_score": 0.9465505480766296
+        },
+        {
+            "content": "沖縄·アジアを",
+            "det_score": 0.8713124402268134,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1778,
+                    1341
+                ],
+                [
+                    2183,
+                    1341
+                ],
+                [
+                    2183,
+                    1400
+                ],
+                [
+                    1778,
+                    1400
+                ]
+            ],
+            "rec_score": 0.9971047639846802
+        },
+        {
+            "content": "やさしい社会づくり",
+            "det_score": 0.8889228804896557,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2612,
+                    1293
+                ],
+                [
+                    3191,
+                    1293
+                ],
+                [
+                    3191,
+                    1361
+                ],
+                [
+                    2612,
+                    1361
+                ]
+            ],
+            "rec_score": 0.9998645782470703
+        },
+        {
+            "content": "平和外交で戦争の心配のない",
+            "det_score": 0.8376773738667127,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1440,
+                    1287
+                ],
+                [
+                    2174,
+                    1287
+                ],
+                [
+                    2174,
+                    1338
+                ],
+                [
+                    1440,
+                    1338
+                ]
+            ],
+            "rec_score": 0.9977978467941284
+        },
+        {
+            "content": "「美ら島 沖縄」 持続可能な観光地域づくり",
+            "det_score": 0.903316701214997,
+            "direction": "horizontal",
+            "points": [
+                [
+                    102,
+                    1268
+                ],
+                [
+                    1155,
+                    1265
+                ],
+                [
+                    1155,
+                    1324
+                ],
+                [
+                    103,
+                    1327
+                ]
+            ],
+            "rec_score": 0.9961746335029602
+        },
+        {
+            "content": "誰一人取り残さない",
+            "det_score": 0.9014526205104694,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2612,
+                    1223
+                ],
+                [
+                    3197,
+                    1223
+                ],
+                [
+                    3197,
+                    1290
+                ],
+                [
+                    2612,
+                    1290
+                ]
+            ],
+            "rec_score": 0.9927780032157898
+        },
+        {
+            "content": "万国津梁·憲法9条をいかした",
+            "det_score": 0.874596215771622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1255,
+                    1228
+                ],
+                [
+                    2047,
+                    1228
+                ],
+                [
+                    2047,
+                    1279
+                ],
+                [
+                    1255,
+                    1279
+                ]
+            ],
+            "rec_score": 0.7915188074111938
+        },
+        {
+            "content": "沖縄経済の自立的発展と雇用創出",
+            "det_score": 0.8577526538422416,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    1192
+                ],
+                [
+                    1105,
+                    1192
+                ],
+                [
+                    1105,
+                    1259
+                ],
+                [
+                    91,
+                    1259
+                ]
+            ],
+            "rec_score": 0.9979623556137085
+        },
+        {
+            "content": "子ども貧困·ひとり親対策拡充",
+            "det_score": 0.9042325249117107,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2615,
+                    1167
+                ],
+                [
+                    3197,
+                    1167
+                ],
+                [
+                    3197,
+                    1217
+                ],
+                [
+                    2615,
+                    1217
+                ]
+            ],
+            "rec_score": 0.995881199836731
+        },
+        {
+            "content": "大軍拡·軍事要率化ノー",
+            "det_score": 0.8926460756208568,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1252,
+                    1150
+                ],
+                [
+                    1978,
+                    1150
+                ],
+                [
+                    1978,
+                    1217
+                ],
+                [
+                    1252,
+                    1217
+                ]
+            ],
+            "rec_score": 0.47934073209762573
+        },
+        {
+            "content": "那覇新都心のように基地をなくし",
+            "det_score": 0.8567050043200389,
+            "direction": "horizontal",
+            "points": [
+                [
+                    97,
+                    1141
+                ],
+                [
+                    817,
+                    1141
+                ],
+                [
+                    817,
+                    1183
+                ],
+                [
+                    97,
+                    1183
+                ]
+            ],
+            "rec_score": 0.9929155111312866
+        },
+        {
+            "content": "選択的夫婦別姓制度実現",
+            "det_score": 0.8681694645043495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2604,
+                    1077
+                ],
+                [
+                    3152,
+                    1077
+                ],
+                [
+                    3152,
+                    1127
+                ],
+                [
+                    2604,
+                    1127
+                ]
+            ],
+            "rec_score": 0.9972435832023621
+        },
+        {
+            "content": "伝統文化の継承",
+            "det_score": 0.8196407304798545,
+            "direction": "vertical",
+            "points": [
+                [
+                    2454,
+                    1060
+                ],
+                [
+                    2523,
+                    1060
+                ],
+                [
+                    2523,
+                    1400
+                ],
+                [
+                    2454,
+                    1400
+                ]
+            ],
+            "rec_score": 0.9990396499633789
+        },
+        {
+            "content": "沖縄の歴史と",
+            "det_score": 0.8163648837468993,
+            "direction": "vertical",
+            "points": [
+                [
+                    2393,
+                    1057
+                ],
+                [
+                    2471,
+                    1057
+                ],
+                [
+                    2471,
+                    1361
+                ],
+                [
+                    2393,
+                    1361
+                ]
+            ],
+            "rec_score": 0.9995582699775696
+        },
+        {
+            "content": "自然を大切に",
+            "det_score": 0.8229519355694452,
+            "direction": "vertical",
+            "points": [
+                [
+                    2335,
+                    1055
+                ],
+                [
+                    2404,
+                    1054
+                ],
+                [
+                    2410,
+                    1357
+                ],
+                [
+                    2341,
+                    1358
+                ]
+            ],
+            "rec_score": 0.9998279809951782
+        },
+        {
+            "content": "減らない年金へ",
+            "det_score": 0.8278716949137801,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1861,
+                    1051
+                ],
+                [
+                    2188,
+                    1051
+                ],
+                [
+                    2188,
+                    1110
+                ],
+                [
+                    1861,
+                    1110
+                ]
+            ],
+            "rec_score": 0.998177170753479
+        },
+        {
+            "content": "充実",
+            "det_score": 0.8649857049986204,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1681,
+                    1036
+                ],
+                [
+                    1854,
+                    1044
+                ],
+                [
+                    1851,
+                    1128
+                ],
+                [
+                    1677,
+                    1120
+                ]
+            ],
+            "rec_score": 0.9994829297065735
+        },
+        {
+            "content": "対策 基地内立入調査",
+            "det_score": 0.8521763512460035,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1191,
+                    1038
+                ],
+                [
+                    1642,
+                    1031
+                ],
+                [
+                    1643,
+                    1110
+                ],
+                [
+                    1192,
+                    1116
+                ]
+            ],
+            "rec_score": 0.9825483560562134
+        },
+        {
+            "content": "普天間基地閉鎖·撤去",
+            "det_score": 0.8899699580473425,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    1032
+                ],
+                [
+                    765,
+                    1032
+                ],
+                [
+                    765,
+                    1099
+                ],
+                [
+                    94,
+                    1099
+                ]
+            ],
+            "rec_score": 0.8558817505836487
+        },
+        {
+            "content": "ジェンダー平等推進",
+            "det_score": 0.9095945391727953,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2607,
+                    1001
+                ],
+                [
+                    3186,
+                    1001
+                ],
+                [
+                    3186,
+                    1060
+                ],
+                [
+                    2607,
+                    1060
+                ]
+            ],
+            "rec_score": 0.9830197095870972
+        },
+        {
+            "content": "辺野古新基地は中止",
+            "det_score": 0.9021004403941747,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    936
+                ],
+                [
+                    840,
+                    942
+                ],
+                [
+                    839,
+                    1026
+                ],
+                [
+                    88,
+                    1020
+                ]
+            ],
+            "rec_score": 0.9628466963768005
+        },
+        {
+            "content": "男女賃金格差の是正",
+            "det_score": 0.8170308471574599,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2615,
+                    947
+                ],
+                [
+                    3019,
+                    947
+                ],
+                [
+                    3019,
+                    998
+                ],
+                [
+                    2615,
+                    998
+                ]
+            ],
+            "rec_score": 0.9953992962837219
+        },
+        {
+            "content": "医療·介護",
+            "det_score": 0.9106134589125141,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1692,
+                    919
+                ],
+                [
+                    2191,
+                    919
+                ],
+                [
+                    2191,
+                    1040
+                ],
+                [
+                    1692,
+                    1040
+                ]
+            ],
+            "rec_score": 0.9995778799057007
+        },
+        {
+            "content": "PFAS",
+            "det_score": 0.9047185029200416,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1188,
+                    908
+                ],
+                [
+                    1537,
+                    908
+                ],
+                [
+                    1537,
+                    1034
+                ],
+                [
+                    1188,
+                    1034
+                ]
+            ],
+            "rec_score": 0.9770629405975342
+        },
+        {
+            "content": "あかみね",
+            "det_score": 0.8458781810197555,
+            "direction": "vertical",
+            "points": [
+                [
+                    4008,
+                    846
+                ],
+                [
+                    4241,
+                    846
+                ],
+                [
+                    4241,
+                    1667
+                ],
+                [
+                    4008,
+                    1667
+                ]
+            ],
+            "rec_score": 0.9842036962509155
+        },
+        {
+            "content": "水汚染",
+            "det_score": 0.6656686641505453,
+            "direction": "vertical",
+            "points": [
+                [
+                    1562,
+                    900
+                ],
+                [
+                    1634,
+                    900
+                ],
+                [
+                    1634,
+                    1049
+                ],
+                [
+                    1562,
+                    1049
+                ]
+            ],
+            "rec_score": 0.9927268028259277
+        },
+        {
+            "content": "軟弱地盤、県民投票の民意を否定する",
+            "det_score": 0.8491672797260686,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    883
+                ],
+                [
+                    922,
+                    883
+                ],
+                [
+                    922,
+                    933
+                ],
+                [
+                    89,
+                    933
+                ]
+            ],
+            "rec_score": 0.9977699518203735
+        },
+        {
+            "content": "4兆円医療費削減中止",
+            "det_score": 0.7984641833360805,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1698,
+                    869
+                ],
+                [
+                    2136,
+                    869
+                ],
+                [
+                    2136,
+                    911
+                ],
+                [
+                    1698,
+                    911
+                ]
+            ],
+            "rec_score": 0.996035099029541
+        },
+        {
+            "content": "米軍·国の責任で",
+            "det_score": 0.8543587574781109,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1202,
+                    860
+                ],
+                [
+                    1560,
+                    860
+                ],
+                [
+                    1560,
+                    911
+                ],
+                [
+                    1202,
+                    911
+                ]
+            ],
+            "rec_score": 0.9882749915122986
+        },
+        {
+            "content": "時給 1500 円以上に",
+            "det_score": 0.8146508315855518,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1803,
+                    784
+                ],
+                [
+                    2180,
+                    784
+                ],
+                [
+                    2180,
+                    826
+                ],
+                [
+                    1803,
+                    826
+                ]
+            ],
+            "rec_score": 0.9994791746139526
+        },
+        {
+            "content": "清潔 誠実 不眠",
+            "det_score": 0.7590034120989417,
+            "direction": "horizontal",
+            "points": [
+                [
+                    249,
+                    751
+                ],
+                [
+                    801,
+                    751
+                ],
+                [
+                    801,
+                    838
+                ],
+                [
+                    249,
+                    838
+                ]
+            ],
+            "rec_score": 0.427635133266449
+        },
+        {
+            "content": "一律減税 インボイス廃止",
+            "det_score": 0.8350064159906064,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1111,
+                    745
+                ],
+                [
+                    1670,
+                    745
+                ],
+                [
+                    1670,
+                    804
+                ],
+                [
+                    1111,
+                    804
+                ]
+            ],
+            "rec_score": 0.9940516352653503
+        },
+        {
+            "content": "最低賃金は",
+            "det_score": 0.8611328766237878,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1800,
+                    739
+                ],
+                [
+                    2011,
+                    739
+                ],
+                [
+                    2011,
+                    781
+                ],
+                [
+                    1800,
+                    781
+                ]
+            ],
+            "rec_score": 0.9996833801269531
+        },
+        {
+            "content": "ゼロに",
+            "det_score": 0.8969797156751156,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2539,
+                    719
+                ],
+                [
+                    2754,
+                    726
+                ],
+                [
+                    2752,
+                    808
+                ],
+                [
+                    2536,
+                    800
+                ]
+            ],
+            "rec_score": 0.998393714427948
+        },
+        {
+            "content": "(5)",
+            "det_score": 0.6682248722489288,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4050,
+                    731
+                ],
+                [
+                    4086,
+                    731
+                ],
+                [
+                    4086,
+                    762
+                ],
+                [
+                    4050,
+                    762
+                ]
+            ],
+            "rec_score": 0.15514320135116577
+        },
+        {
+            "content": "ちに",
+            "det_score": 0.7279945575265271,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2425,
+                    657
+                ],
+                [
+                    2547,
+                    646
+                ],
+                [
+                    2553,
+                    725
+                ],
+                [
+                    2431,
+                    736
+                ]
+            ],
+            "rec_score": 0.4678651988506317
+        },
+        {
+            "content": "消費税 5%",
+            "det_score": 0.9022345787146399,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1114,
+                    624
+                ],
+                [
+                    1662,
+                    624
+                ],
+                [
+                    1662,
+                    736
+                ],
+                [
+                    1114,
+                    736
+                ]
+            ],
+            "rec_score": 0.9958365559577942
+        },
+        {
+            "content": "賃上げ",
+            "det_score": 0.9137211325198376,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1789,
+                    613
+                ],
+                [
+                    2138,
+                    613
+                ],
+                [
+                    2138,
+                    736
+                ],
+                [
+                    1789,
+                    736
+                ]
+            ],
+            "rec_score": 0.9806544780731201
+        },
+        {
+            "content": "給食費",
+            "det_score": 0.8999718109225969,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2520,
+                    592
+                ],
+                [
+                    2882,
+                    600
+                ],
+                [
+                    2879,
+                    743
+                ],
+                [
+                    2517,
+                    736
+                ]
+            ],
+            "rec_score": 0.9996599555015564
+        },
+        {
+            "content": "ただく",
+            "det_score": 0.7032477414729643,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2427,
+                    610
+                ],
+                [
+                    2568,
+                    610
+                ],
+                [
+                    2568,
+                    683
+                ],
+                [
+                    2427,
+                    683
+                ]
+            ],
+            "rec_score": 0.29815274477005005
+        },
+        {
+            "content": "(4)",
+            "det_score": 0.5884836381301284,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4080,
+                    585
+                ],
+                [
+                    4116,
+                    585
+                ],
+                [
+                    4116,
+                    618
+                ],
+                [
+                    4080,
+                    618
+                ]
+            ],
+            "rec_score": 0.18770459294319153
+        },
+        {
+            "content": "廃止をめざし",
+            "det_score": 0.8812832283100697,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1114,
+                    557
+                ],
+                [
+                    1487,
+                    557
+                ],
+                [
+                    1487,
+                    621
+                ],
+                [
+                    1114,
+                    621
+                ]
+            ],
+            "rec_score": 0.9997214078903198
+        },
+        {
+            "content": "学費はいますぐ半額",
+            "det_score": 0.8752147044706722,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2440,
+                    557
+                ],
+                [
+                    2848,
+                    557
+                ],
+                [
+                    2848,
+                    607
+                ],
+                [
+                    2440,
+                    607
+                ]
+            ],
+            "rec_score": 0.9996743202209473
+        },
+        {
+            "content": "中小企業への直接支援で",
+            "det_score": 0.9376870303661388,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1800,
+                    559
+                ],
+                [
+                    2285,
+                    559
+                ],
+                [
+                    2285,
+                    602
+                ],
+                [
+                    1800,
+                    602
+                ]
+            ],
+            "rec_score": 0.9983382225036621
+        },
+        {
+            "content": "ハイサイ グスーヨーチューウガナビラ",
+            "det_score": 0.8167894165026409,
+            "direction": "vertical",
+            "points": [
+                [
+                    3726,
+                    469
+                ],
+                [
+                    3776,
+                    469
+                ],
+                [
+                    3776,
+                    1203
+                ],
+                [
+                    3726,
+                    1203
+                ]
+            ],
+            "rec_score": 0.9930615425109863
+        },
+        {
+            "content": "こんどの総選挙は、自民党政治そのものを変え、",
+            "det_score": 0.8242100520439983,
+            "direction": "vertical",
+            "points": [
+                [
+                    3670,
+                    469
+                ],
+                [
+                    3720,
+                    469
+                ],
+                [
+                    3720,
+                    1330
+                ],
+                [
+                    3670,
+                    1330
+                ]
+            ],
+            "rec_score": 0.9574962854385376
+        },
+        {
+            "content": "暮らし第一の政治、基地のない平和で語りある",
+            "det_score": 0.8535954210547312,
+            "direction": "vertical",
+            "points": [
+                [
+                    3565,
+                    469
+                ],
+                [
+                    3615,
+                    469
+                ],
+                [
+                    3615,
+                    1341
+                ],
+                [
+                    3565,
+                    1341
+                ]
+            ],
+            "rec_score": 0.6475948095321655
+        },
+        {
+            "content": "1票を争う大接戦!支持を広げに広げて、1区で",
+            "det_score": 0.8051252512507,
+            "direction": "vertical",
+            "points": [
+                [
+                    3399,
+                    467
+                ],
+                [
+                    3451,
+                    467
+                ],
+                [
+                    3454,
+                    1344
+                ],
+                [
+                    3402,
+                    1344
+                ]
+            ],
+            "rec_score": 0.9773238897323608
+        },
+        {
+            "content": "力をあわせて、沖縄の未来を切り開きましょう。",
+            "det_score": 0.7762726811671214,
+            "direction": "vertical",
+            "points": [
+                [
+                    3235,
+                    464
+                ],
+                [
+                    3285,
+                    464
+                ],
+                [
+                    3291,
+                    1318
+                ],
+                [
+                    3241,
+                    1318
+                ]
+            ],
+            "rec_score": 0.9215333461761475
+        },
+        {
+            "content": "1区·オール沖縄の代表 あかみね政賢の主な公約",
+            "det_score": 0.8670232274407288,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1260,
+                    441
+                ],
+                [
+                    2728,
+                    441
+                ],
+                [
+                    2728,
+                    500
+                ],
+                [
+                    1260,
+                    500
+                ]
+            ],
+            "rec_score": 0.22680309414863586
+        },
+        {
+            "content": "あわせて、引き続き全力でがんばります。",
+            "det_score": 0.8255746709276931,
+            "direction": "vertical",
+            "points": [
+                [
+                    3457,
+                    433
+                ],
+                [
+                    3507,
+                    433
+                ],
+                [
+                    3507,
+                    1161
+                ],
+                [
+                    3457,
+                    1161
+                ]
+            ],
+            "rec_score": 0.9940481781959534
+        },
+        {
+            "content": "私·あかみねを必ず勝たせてください。",
+            "det_score": 0.7758335265879932,
+            "direction": "vertical",
+            "points": [
+                [
+                    3341,
+                    430
+                ],
+                [
+                    3399,
+                    430
+                ],
+                [
+                    3399,
+                    1119
+                ],
+                [
+                    3341,
+                    1119
+                ]
+            ],
+            "rec_score": 0.9791525602340698
+        },
+        {
+            "content": "オール沖縄の全員勝利を勝ち取らせてください。",
+            "det_score": 0.8123285263680643,
+            "direction": "vertical",
+            "points": [
+                [
+                    3294,
+                    433
+                ],
+                [
+                    3343,
+                    433
+                ],
+                [
+                    3343,
+                    1279
+                ],
+                [
+                    3294,
+                    1279
+                ]
+            ],
+            "rec_score": 0.9995481967926025
+        },
+        {
+            "content": "新しい政治を実現するチャンスです。",
+            "det_score": 0.806501487125821,
+            "direction": "vertical",
+            "points": [
+                [
+                    3620,
+                    430
+                ],
+                [
+                    3670,
+                    430
+                ],
+                [
+                    3670,
+                    1102
+                ],
+                [
+                    3620,
+                    1102
+                ]
+            ],
+            "rec_score": 0.9997484683990479
+        },
+        {
+            "content": "豊かな沖縄を築くために、玉城デニー知事と力を",
+            "det_score": 0.8242771433944578,
+            "direction": "vertical",
+            "points": [
+                [
+                    3507,
+                    427
+                ],
+                [
+                    3557,
+                    427
+                ],
+                [
+                    3557,
+                    1338
+                ],
+                [
+                    3507,
+                    1338
+                ]
+            ],
+            "rec_score": 0.9875273704528809
+        },
+        {
+            "content": "1区オール沖縄の代表",
+            "det_score": 0.8340871955472899,
+            "direction": "vertical",
+            "points": [
+                [
+                    321,
+                    351
+                ],
+                [
+                    371,
+                    351
+                ],
+                [
+                    371,
+                    722
+                ],
+                [
+                    321,
+                    722
+                ]
+            ],
+            "rec_score": 0.9996284246444702
+        },
+        {
+            "content": "あかみね政賢",
+            "det_score": 0.837226412800428,
+            "direction": "vertical",
+            "points": [
+                [
+                    249,
+                    346
+                ],
+                [
+                    319,
+                    346
+                ],
+                [
+                    319,
+                    725
+                ],
+                [
+                    249,
+                    725
+                ]
+            ],
+            "rec_score": 0.285377562046051
+        },
+        {
+            "content": "沖縄の未来ひらく",
+            "det_score": 0.7931757323351144,
+            "direction": "vertical",
+            "points": [
+                [
+                    438,
+                    293
+                ],
+                [
+                    513,
+                    288
+                ],
+                [
+                    548,
+                    741
+                ],
+                [
+                    473,
+                    747
+                ]
+            ],
+            "rec_score": 0.9799692034721375
+        },
+        {
+            "content": "2015年4月",
+            "det_score": 0.6553096690230262,
+            "direction": "horizontal",
+            "points": [
+                [
+                    432,
+                    233
+                ],
+                [
+                    704,
+                    205
+                ],
+                [
+                    751,
+                    666
+                ],
+                [
+                    479,
+                    695
+                ]
+            ],
+            "rec_score": 0.009024420753121376
+        },
+        {
+            "content": "県知事 玉城デニー",
+            "det_score": 0.804251408354448,
+            "direction": "vertical",
+            "points": [
+                [
+                    770,
+                    259
+                ],
+                [
+                    837,
+                    259
+                ],
+                [
+                    837,
+                    748
+                ],
+                [
+                    770,
+                    748
+                ]
+            ],
+            "rec_score": 0.9436606764793396
+        },
+        {
+            "content": "団結して自民党政治を変えよう!",
+            "det_score": 0.8949398234312864,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1133,
+                    180
+                ],
+                [
+                    3692,
+                    180
+                ],
+                [
+                    3692,
+                    360
+                ],
+                [
+                    1133,
+                    360
+                ]
+            ],
+            "rec_score": 0.9389405846595764
+        },
+        {
+            "content": "沖縄を二度と戦場にさせない! 命どっ宝·反戦平和の沖縄の心で",
+            "det_score": 0.8814770055977333,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1158,
+                    93
+                ],
+                [
+                    3335,
+                    93
+                ],
+                [
+                    3335,
+                    169
+                ],
+                [
+                    1158,
+                    169
+                ]
+            ],
+            "rec_score": 0.8378615379333496
+        },
+        {
+            "content": "プロフィール 1947年那覇市宇栄原生まれ。",
+            "det_score": 0.7938588321580391,
+            "direction": "vertical",
+            "points": [
+                [
+                    186,
+                    45
+                ],
+                [
+                    235,
+                    45
+                ],
+                [
+                    235,
+                    815
+                ],
+                [
+                    186,
+                    815
+                ]
+            ],
+            "rec_score": 0.8911051154136658
+        },
+        {
+            "content": "支持を広げに広げて押し上げてください",
+            "det_score": 0.7976261352827797,
+            "direction": "vertical",
+            "points": [
+                [
+                    900,
+                    39
+                ],
+                [
+                    958,
+                    39
+                ],
+                [
+                    958,
+                    838
+                ],
+                [
+                    900,
+                    838
+                ]
+            ],
+            "rec_score": 0.9988197684288025
+        },
+        {
+            "content": "あかみねさんを必ず勝たせてください",
+            "det_score": 0.8320464334870113,
+            "direction": "vertical",
+            "points": [
+                [
+                    834,
+                    34
+                ],
+                [
+                    903,
+                    34
+                ],
+                [
+                    897,
+                    838
+                ],
+                [
+                    828,
+                    837
+                ]
+            ],
+            "rec_score": 0.997583270072937
+        },
+        {
+            "content": "那覇高校19期·東京教育大学卒業。八重山で高",
+            "det_score": 0.7760611942471707,
+            "direction": "vertical",
+            "points": [
+                [
+                    141,
+                    42
+                ],
+                [
+                    191,
+                    42
+                ],
+                [
+                    191,
+                    838
+                ],
+                [
+                    141,
+                    838
+                ]
+            ],
+            "rec_score": 0.99104243516922
+        },
+        {
+            "content": "校教師。那覇市議3期。日本共産党衆議院議員9期。",
+            "det_score": 0.8050969837500656,
+            "direction": "vertical",
+            "points": [
+                [
+                    94,
+                    39
+                ],
+                [
+                    144,
+                    39
+                ],
+                [
+                    141,
+                    855
+                ],
+                [
+                    91,
+                    854
+                ]
+            ],
+            "rec_score": 0.9729434847831726
+        },
+        {
+            "content": "妻·多美子(元高校教師)。子ども3人。孫1人。",
+            "det_score": 0.7784582879489396,
+            "direction": "vertical",
+            "points": [
+                [
+                    47,
+                    42
+                ],
+                [
+                    97,
+                    42
+                ],
+                [
+                    97,
+                    843
+                ],
+                [
+                    47,
+                    843
+                ]
+            ],
+            "rec_score": 0.9489659070968628
+        },
+        {
+            "content": "横一線の大接戦!まわりに声をかけ",
+            "det_score": 0.8217082756837788,
+            "direction": "vertical",
+            "points": [
+                [
+                    961,
+                    34
+                ],
+                [
+                    1022,
+                    34
+                ],
+                [
+                    1019,
+                    824
+                ],
+                [
+                    958,
+                    823
+                ]
+            ],
+            "rec_score": 0.6900221109390259
+        }
+    ]
+}

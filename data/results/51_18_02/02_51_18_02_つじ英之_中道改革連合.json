@@ -1,0 +1,3048 @@
+{
+    "figures": [
+        {
+            "box": [
+                3430,
+                1105,
+                3793,
+                1706
+            ],
+            "direction": "vertical",
+            "order": 3,
+            "paragraphs": [
+                {
+                    "box": [
+                        3434,
+                        1139,
+                        3784,
+                        1683
+                    ],
+                    "contents": "地域を歩き、\n声を聴き、\nカタチにする",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3958,
+                528,
+                4243,
+                1075
+            ],
+            "direction": "horizontal",
+            "order": 9,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3998,
+                144,
+                4224,
+                511
+            ],
+            "direction": "horizontal",
+            "order": 10,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3410,
+                92,
+                3810,
+                1059
+            ],
+            "direction": "vertical",
+            "order": 11,
+            "paragraphs": [
+                {
+                    "box": [
+                        3413,
+                        99,
+                        3805,
+                        1053
+                    ],
+                    "contents": "議案に\nひたむきに,",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": "section_headings"
+                }
+            ]
+        },
+        {
+            "box": [
+                1745,
+                112,
+                1951,
+                316
+            ],
+            "direction": "horizontal",
+            "order": 19,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1778,
+                587,
+                1945,
+                742
+            ],
+            "direction": "horizontal",
+            "order": 23,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                779,
+                486,
+                1000,
+                651
+            ],
+            "direction": "horizontal",
+            "order": 26,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1799,
+                816,
+                1974,
+                1005
+            ],
+            "direction": "horizontal",
+            "order": 33,
+            "paragraphs": [
+                {
+                    "box": [
+                        1838,
+                        865,
+                        1943,
+                        945
+                    ],
+                    "contents": "NO\nWAR",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                85,
+                1178,
+                718,
+                1743
+            ],
+            "direction": "horizontal",
+            "order": 40,
+            "paragraphs": [
+                {
+                    "box": [
+                        326,
+                        1252,
+                        668,
+                        1413
+                    ],
+                    "contents": "中道路\nCentrist Reform Alliance",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        142,
+                        1500,
+                        587,
+                        1560
+                    ],
+                    "contents": "比例は 中道改革連合",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        150,
+                        1608,
+                        336,
+                        1657
+                    ],
+                    "contents": "個人名は",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        386,
+                        1609,
+                        564,
+                        1656
+                    ],
+                    "contents": "i つじ英之",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                849,
+                125,
+                1018,
+                332
+            ],
+            "direction": "horizontal",
+            "order": 44,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                740,
+                830,
+                1008,
+                1006
+            ],
+            "direction": "horizontal",
+            "order": 52,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                4276,
+                529,
+                4350,
+                1076
+            ],
+            "contents": "中道改革連合 公認",
+            "direction": "vertical",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                3890,
+                441,
+                4309,
+                1728
+            ],
+            "contents": "つじ英之",
+            "direction": "vertical",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                3962,
+                1689,
+                4239,
+                1751
+            ],
+            "contents": "ひでゆき",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                2329,
+                1261,
+                2966,
+                1361
+            ],
+            "contents": "ひでゆき\nつじ英之のプロフィール",
+            "direction": "horizontal",
+            "order": 4,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                792,
+                1194,
+                2243,
+                1286
+            ],
+            "contents": "つじ英之が1年3ヶ月、国会で実現してきたこと",
+            "direction": "horizontal",
+            "order": 5,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3229,
+                1412,
+                3383,
+                1482
+            ],
+            "contents": "つじ英之の\n詳細はこちら",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                2319,
+                1379,
+                3168,
+                1718
+            ],
+            "contents": "小浜市在住。55歳。北海道大学卒業。長野の過疎地の山村で\n30年間、山村留学·自然体験教育など、教育を通した地域再\n生を実践。その実践が高く評価され、立教大学や福井県立大\n学等で非常勤講師を務める。2022年からは青森大学社会学\n部教授に就任。2024年10月衆議院議員初当選。国会では\n教育、介護·福祉、地域課題を中心に質疑。物価高、災害対策\n過疎地問題にも取り組む。",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                3074,
+                121,
+                3342,
+                1191
+            ],
+            "contents": "国政に送り出して頂いてから1年3ヶ月、私は一人でも多く\nの声を聴き、その声を「希望の声」に変えるため、国会で質問\nを重ねてきました。少しずつではありますが、着実に政策と",
+            "direction": "vertical",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                3052,
+                125,
+                3095,
+                621
+            ],
+            "contents": "して形になってきています。",
+            "direction": "vertical",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                2717,
+                120,
+                3019,
+                1191
+            ],
+            "contents": "これからも、生まれ育った土地で、安心して暮らし続けられる\n社会をつくる。住む場所や生まれた環境に関係なく、教育や\n医療、仕事の選択肢を、誰もが持てる社会をつくる。\n厳しい現実の中でも、「希望」を語り続けることを、決して",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                2647,
+                126,
+                2782,
+                1191
+            ],
+            "contents": "厳しい現実の中でも、「希望」を語り続けることを、決して\n手放さない。",
+            "direction": "vertical",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                2427,
+                125,
+                2615,
+                1191
+            ],
+            "contents": "一人ではなく、みんなで考え、みんなで動く政治を、福井から。\nだから私は今日も、地域を歩き、ひたむきに声を聴き続けて\nいきます。",
+            "direction": "vertical",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                2340,
+                870,
+                2449,
+                1179
+            ],
+            "contents": "北菱i",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                2032,
+                99,
+                2219,
+                1103
+            ],
+            "contents": "みんなが希望を見出せる社会へ\n一つじ英之6つの公約",
+            "direction": "vertical",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1200,
+                117,
+                1721,
+                192
+            ],
+            "contents": "Solution\n物価高から暮らしを守る",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1152,
+                269,
+                1661,
+                309
+            ],
+            "contents": "● 給付付き税額控除で家計支援",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1126,
+                467,
+                1668,
+                541
+            ],
+            "contents": "Solution\n誰ひとり取り残さない",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1153,
+                561,
+                1836,
+                602
+            ],
+            "contents": "● 子ども·障がいのある人·ひとり親を支える",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1154,
+                621,
+                1414,
+                660
+            ],
+            "contents": "● 防災弱者対策",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                241,
+                467,
+                624,
+                542
+            ],
+            "contents": "地域と自然を守る\nSolution",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                196,
+                561,
+                742,
+                602
+            ],
+            "contents": "● 過疎地域再生、農業·漁業を支援",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                139,
+                411,
+                249,
+                562
+            ],
+            "contents": "3",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                194,
+                620,
+                579,
+                660
+            ],
+            "contents": "● 災害に強い地域づくり",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1290,
+                679,
+                1715,
+                734
+            ],
+            "contents": "支え合える社会へ。",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                301,
+                678,
+                787,
+                735
+            ],
+            "contents": "地方を切り捨てない。",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1124,
+                819,
+                1790,
+                896
+            ],
+            "contents": "Solution\n次世代に責任を果たす政治",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1154,
+                953,
+                1741,
+                993
+            ],
+            "contents": "● 省エネ·再生可能エネルギーの推進",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1152,
+                1001,
+                1871,
+                1041
+            ],
+            "contents": "● 原発立地地域の公正な雇用転換と産業支援",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                1157,
+                1049,
+                1850,
+                1106
+            ],
+            "contents": "将来にツケを残さない政治へ。",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                327,
+                1030,
+                763,
+                1085
+            ],
+            "contents": "政治を国民の手に。",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                1177,
+                1060,
+                1205
+            ],
+            "contents": "ひでゆき",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                1153,
+                211,
+                1516,
+                250
+            ],
+            "contents": "● 食料品の消費税ゼロ",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                1082,
+                49,
+                1211,
+                214
+            ],
+            "contents": "2",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                1143,
+                326,
+                1864,
+                383
+            ],
+            "contents": "働いても報われない社会を変える。",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                237,
+                118,
+                875,
+                193
+            ],
+            "contents": "Solution\n教育と人への投資を最優先に",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                148,
+                63,
+                229,
+                201
+            ],
+            "contents": "1",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                194,
+                210,
+                776,
+                251
+            ],
+            "contents": "● 教員定数改善、子育て·奨学金支援",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                194,
+                269,
+                721,
+                309
+            ],
+            "contents": "● 教育·研究への公的投資を強化",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                219,
+                326,
+                870,
+                384
+            ],
+            "contents": "教育を削らず、未来を育てる。",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                1154,
+                904,
+                1582,
+                943
+            ],
+            "contents": "● 武力に頼らない平和外交",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                1092,
+                778,
+                1209,
+                910
+            ],
+            "contents": "6",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                242,
+                820,
+                593,
+                894
+            ],
+            "contents": "Solution\n草の根民主主義",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                194,
+                972,
+                587,
+                1012
+            ],
+            "contents": "●「政治とカネ」に終止符",
+            "direction": "horizontal",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                197,
+                914,
+                519,
+                952
+            ],
+            "contents": "● 地域の声を国政へ",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                765,
+                1295,
+                2259,
+                1741
+            ],
+            "cells": [
+                {
+                    "box": [
+                        766,
+                        1297,
+                        1536,
+                        1383
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "▶「養護教諭の配置基準」改定を実現",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1537,
+                        1297,
+                        2256,
+                        1383
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "現場の声を、制度と予算に。",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        765,
+                        1383,
+                        1536,
+                        1513
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "▶「豪雪地域の通学路除雪対策費」を国予算に反映\n▶「教育·福祉·地域課題」を中心に、生活者",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1537,
+                        1383,
+                        2256,
+                        1513
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "▶「国立青少年教育施設の設備老朽化対策」に\n予算を計上",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        765,
+                        1514,
+                        1536,
+                        1566
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "目線の国会質問を継続",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1537,
+                        1514,
+                        2256,
+                        1566
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "▶「越前和紙」のユネスコ世界無形文化遺産登録",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        765,
+                        1568,
+                        1536,
+                        1737
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "▶「北陸新幹線延伸」について、「小浜·京都ルート」\nの早期着工に向けた政府の機運醸成策を追及",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1537,
+                        1567,
+                        2256,
+                        1736
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "への賛意を政府から引き出す\n小さな声でも、政治は動かせる。\n一人ではなく、みんなで動く政治を、福井から。",
+                    "row": 4,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 2,
+            "n_row": 4,
+            "order": 8
+        }
+    ],
+    "words": [
+        {
+            "content": "ひでゆき",
+            "det_score": 0.8006318565746232,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3962,
+                    1687
+                ],
+                [
+                    4240,
+                    1687
+                ],
+                [
+                    4240,
+                    1750
+                ],
+                [
+                    3962,
+                    1750
+                ]
+            ],
+            "rec_score": 0.9927182197570801
+        },
+        {
+            "content": "過疎地問題にも取り組む。",
+            "det_score": 0.8074217006462077,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2321,
+                    1682
+                ],
+                [
+                    2684,
+                    1682
+                ],
+                [
+                    2684,
+                    1716
+                ],
+                [
+                    2321,
+                    1716
+                ]
+            ],
+            "rec_score": 0.9879542589187622
+        },
+        {
+            "content": "一人ではなく、みんなで動く政治を、福井から。",
+            "det_score": 0.8050268072016808,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1547,
+                    1671
+                ],
+                [
+                    2247,
+                    1653
+                ],
+                [
+                    2248,
+                    1699
+                ],
+                [
+                    1548,
+                    1716
+                ]
+            ],
+            "rec_score": 0.9926964640617371
+        },
+        {
+            "content": "の早期着工に向けた政府の機運醸成策を追及",
+            "det_score": 0.8282952327090641,
+            "direction": "horizontal",
+            "points": [
+                [
+                    836,
+                    1633
+                ],
+                [
+                    1511,
+                    1633
+                ],
+                [
+                    1511,
+                    1668
+                ],
+                [
+                    836,
+                    1668
+                ]
+            ],
+            "rec_score": 0.9727966785430908
+        },
+        {
+            "content": "教育、介護·福祉、地域課題を中心に質疑。物価高、災害対策",
+            "det_score": 0.8375870309595028,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1631
+                ],
+                [
+                    3157,
+                    1631
+                ],
+                [
+                    3157,
+                    1665
+                ],
+                [
+                    2324,
+                    1665
+                ]
+            ],
+            "rec_score": 0.996886134147644
+        },
+        {
+            "content": "小さな声でも、政治は動かせる。",
+            "det_score": 0.8270896420081939,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1544,
+                    1622
+                ],
+                [
+                    2032,
+                    1613
+                ],
+                [
+                    2032,
+                    1659
+                ],
+                [
+                    1545,
+                    1668
+                ]
+            ],
+            "rec_score": 0.999207615852356
+        },
+        {
+            "content": "i つじ英之",
+            "det_score": 0.736715842136229,
+            "direction": "horizontal",
+            "points": [
+                [
+                    317,
+                    1605
+                ],
+                [
+                    564,
+                    1605
+                ],
+                [
+                    564,
+                    1659
+                ],
+                [
+                    317,
+                    1659
+                ]
+            ],
+            "rec_score": 0.27832797169685364
+        },
+        {
+            "content": "個人名は",
+            "det_score": 0.8514871690916804,
+            "direction": "horizontal",
+            "points": [
+                [
+                    147,
+                    1605
+                ],
+                [
+                    340,
+                    1605
+                ],
+                [
+                    340,
+                    1659
+                ],
+                [
+                    147,
+                    1659
+                ]
+            ],
+            "rec_score": 0.999701738357544
+        },
+        {
+            "content": "▶「北陸新幹線延伸」について、「小浜·京都ルート」",
+            "det_score": 0.8157499348084758,
+            "direction": "horizontal",
+            "points": [
+                [
+                    794,
+                    1588
+                ],
+                [
+                    1511,
+                    1588
+                ],
+                [
+                    1511,
+                    1622
+                ],
+                [
+                    794,
+                    1622
+                ]
+            ],
+            "rec_score": 0.8349351286888123
+        },
+        {
+            "content": "部教授に就任。2024年10月衆議院議員初当選。国会では",
+            "det_score": 0.8578944746940783,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2327,
+                    1585
+                ],
+                [
+                    3154,
+                    1585
+                ],
+                [
+                    3154,
+                    1611
+                ],
+                [
+                    2327,
+                    1611
+                ]
+            ],
+            "rec_score": 0.8716140985488892
+        },
+        {
+            "content": "への賛意を政府から引き出す",
+            "det_score": 0.8219796468743256,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1601,
+                    1568
+                ],
+                [
+                    2021,
+                    1568
+                ],
+                [
+                    2021,
+                    1602
+                ],
+                [
+                    1601,
+                    1602
+                ]
+            ],
+            "rec_score": 0.5861764550209045
+        },
+        {
+            "content": "学等で非常勤講師を務める。2022年からは青森大学社会学",
+            "det_score": 0.863752804324672,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1534
+                ],
+                [
+                    3163,
+                    1534
+                ],
+                [
+                    3163,
+                    1560
+                ],
+                [
+                    2324,
+                    1560
+                ]
+            ],
+            "rec_score": 0.9315999150276184
+        },
+        {
+            "content": "▶「越前和紙」のユネスコ世界無形文化遺産登録",
+            "det_score": 0.780167378951674,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1562,
+                    1520
+                ],
+                [
+                    2233,
+                    1520
+                ],
+                [
+                    2233,
+                    1554
+                ],
+                [
+                    1562,
+                    1554
+                ]
+            ],
+            "rec_score": 0.8314637541770935
+        },
+        {
+            "content": "目線の国会質問を継続",
+            "det_score": 0.8417347325129552,
+            "direction": "horizontal",
+            "points": [
+                [
+                    836,
+                    1517
+                ],
+                [
+                    1185,
+                    1517
+                ],
+                [
+                    1185,
+                    1560
+                ],
+                [
+                    836,
+                    1560
+                ]
+            ],
+            "rec_score": 0.9972919821739197
+        },
+        {
+            "content": "比例は 中道改革連合",
+            "det_score": 0.799315727591903,
+            "direction": "horizontal",
+            "points": [
+                [
+                    142,
+                    1500
+                ],
+                [
+                    587,
+                    1500
+                ],
+                [
+                    587,
+                    1560
+                ],
+                [
+                    142,
+                    1560
+                ]
+            ],
+            "rec_score": 0.7905166745185852
+        },
+        {
+            "content": "生を実践。その実践が高く評価され、立教大学や福井県立大",
+            "det_score": 0.8607868218852073,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2321,
+                    1480
+                ],
+                [
+                    3166,
+                    1480
+                ],
+                [
+                    3166,
+                    1514
+                ],
+                [
+                    2321,
+                    1514
+                ]
+            ],
+            "rec_score": 0.9951978921890259
+        },
+        {
+            "content": "▶「教育·福祉·地域課題」を中心に、生活者",
+            "det_score": 0.7797834640046504,
+            "direction": "horizontal",
+            "points": [
+                [
+                    791,
+                    1469
+                ],
+                [
+                    1437,
+                    1469
+                ],
+                [
+                    1437,
+                    1503
+                ],
+                [
+                    791,
+                    1503
+                ]
+            ],
+            "rec_score": 0.5767031311988831
+        },
+        {
+            "content": "予算を計上",
+            "det_score": 0.9015504467856225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1598,
+                    1449
+                ],
+                [
+                    1771,
+                    1449
+                ],
+                [
+                    1771,
+                    1492
+                ],
+                [
+                    1598,
+                    1492
+                ]
+            ],
+            "rec_score": 0.9998208284378052
+        },
+        {
+            "content": "詳細はこちら",
+            "det_score": 0.8487120839024362,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3220,
+                    1441
+                ],
+                [
+                    3384,
+                    1441
+                ],
+                [
+                    3384,
+                    1483
+                ],
+                [
+                    3220,
+                    1483
+                ]
+            ],
+            "rec_score": 0.9999454021453857
+        },
+        {
+            "content": "30年間、山村留学·自然体験教育など、教育を通した地域再",
+            "det_score": 0.7864018864750862,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1429
+                ],
+                [
+                    3166,
+                    1429
+                ],
+                [
+                    3166,
+                    1463
+                ],
+                [
+                    2324,
+                    1463
+                ]
+            ],
+            "rec_score": 0.9969449639320374
+        },
+        {
+            "content": "つじ英之の",
+            "det_score": 0.7912238886976829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3228,
+                    1407
+                ],
+                [
+                    3381,
+                    1407
+                ],
+                [
+                    3381,
+                    1446
+                ],
+                [
+                    3228,
+                    1446
+                ]
+            ],
+            "rec_score": 0.9977477192878723
+        },
+        {
+            "content": "▶「国立青少年教育施設の設備老朽化対策」に",
+            "det_score": 0.7893614810899662,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1562,
+                    1404
+                ],
+                [
+                    2233,
+                    1404
+                ],
+                [
+                    2233,
+                    1438
+                ],
+                [
+                    1562,
+                    1438
+                ]
+            ],
+            "rec_score": 0.7657266855239868
+        },
+        {
+            "content": "▶「豪雪地域の通学路除雪対策費」を国予算に反映",
+            "det_score": 0.8855809623278466,
+            "direction": "horizontal",
+            "points": [
+                [
+                    794,
+                    1404
+                ],
+                [
+                    1511,
+                    1404
+                ],
+                [
+                    1511,
+                    1438
+                ],
+                [
+                    794,
+                    1438
+                ]
+            ],
+            "rec_score": 0.6408318281173706
+        },
+        {
+            "content": "Centrist Reform Alliance",
+            "det_score": 0.6932069559706681,
+            "direction": "horizontal",
+            "points": [
+                [
+                    380,
+                    1392
+                ],
+                [
+                    604,
+                    1392
+                ],
+                [
+                    604,
+                    1418
+                ],
+                [
+                    380,
+                    1418
+                ]
+            ],
+            "rec_score": 0.9719143509864807
+        },
+        {
+            "content": "小浜市在住。55歳。北海道大学卒業。長野の過疎地の山村で",
+            "det_score": 0.7739247541073002,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1378
+                ],
+                [
+                    3166,
+                    1378
+                ],
+                [
+                    3166,
+                    1412
+                ],
+                [
+                    2324,
+                    1412
+                ]
+            ],
+            "rec_score": 0.977255642414093
+        },
+        {
+            "content": "▶「養護教諭の配置基準」改定を実現",
+            "det_score": 0.9182687922561499,
+            "direction": "horizontal",
+            "points": [
+                [
+                    791,
+                    1333
+                ],
+                [
+                    1358,
+                    1336
+                ],
+                [
+                    1357,
+                    1373
+                ],
+                [
+                    791,
+                    1370
+                ]
+            ],
+            "rec_score": 0.7695510983467102
+        },
+        {
+            "content": "現場の声を、制度と予算に。",
+            "det_score": 0.9314867728193041,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1567,
+                    1310
+                ],
+                [
+                    2208,
+                    1313
+                ],
+                [
+                    2208,
+                    1364
+                ],
+                [
+                    1567,
+                    1361
+                ]
+            ],
+            "rec_score": 0.9984886050224304
+        },
+        {
+            "content": "つじ英之のプロフィール",
+            "det_score": 0.8245186522239591,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2328,
+                    1284
+                ],
+                [
+                    2965,
+                    1296
+                ],
+                [
+                    2964,
+                    1367
+                ],
+                [
+                    2326,
+                    1355
+                ]
+            ],
+            "rec_score": 0.9976440072059631
+        },
+        {
+            "content": "中道路",
+            "det_score": 0.7495432311566554,
+            "direction": "horizontal",
+            "points": [
+                [
+                    283,
+                    1219
+                ],
+                [
+                    711,
+                    1219
+                ],
+                [
+                    711,
+                    1435
+                ],
+                [
+                    283,
+                    1435
+                ]
+            ],
+            "rec_score": 0.33130934834480286
+        },
+        {
+            "content": "ひでゆき",
+            "det_score": 0.8309727906187376,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2471,
+                    1256
+                ],
+                [
+                    2571,
+                    1256
+                ],
+                [
+                    2571,
+                    1293
+                ],
+                [
+                    2471,
+                    1293
+                ]
+            ],
+            "rec_score": 0.9991424083709717
+        },
+        {
+            "content": "つじ英之が1年3ヶ月、国会で実現してきたこと",
+            "det_score": 0.8650237497337226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    799,
+                    1202
+                ],
+                [
+                    2239,
+                    1202
+                ],
+                [
+                    2239,
+                    1279
+                ],
+                [
+                    799,
+                    1279
+                ]
+            ],
+            "rec_score": 0.9936152100563049
+        },
+        {
+            "content": "ひでゆき",
+            "det_score": 0.6252375126369601,
+            "direction": "horizontal",
+            "points": [
+                [
+                    966,
+                    1177
+                ],
+                [
+                    1060,
+                    1177
+                ],
+                [
+                    1060,
+                    1205
+                ],
+                [
+                    966,
+                    1205
+                ]
+            ],
+            "rec_score": 0.9984884262084961
+        },
+        {
+            "content": "地域を歩き、",
+            "det_score": 0.8629158316142317,
+            "direction": "vertical",
+            "points": [
+                [
+                    3679,
+                    1149
+                ],
+                [
+                    3775,
+                    1149
+                ],
+                [
+                    3775,
+                    1634
+                ],
+                [
+                    3679,
+                    1634
+                ]
+            ],
+            "rec_score": 0.9571117162704468
+        },
+        {
+            "content": "声を聴き、",
+            "det_score": 0.8578530010086538,
+            "direction": "vertical",
+            "points": [
+                [
+                    3546,
+                    1143
+                ],
+                [
+                    3662,
+                    1143
+                ],
+                [
+                    3662,
+                    1557
+                ],
+                [
+                    3546,
+                    1557
+                ]
+            ],
+            "rec_score": 0.996929407119751
+        },
+        {
+            "content": "カタチにする",
+            "det_score": 0.8684450683778201,
+            "direction": "vertical",
+            "points": [
+                [
+                    3441,
+                    1151
+                ],
+                [
+                    3529,
+                    1151
+                ],
+                [
+                    3529,
+                    1690
+                ],
+                [
+                    3441,
+                    1690
+                ]
+            ],
+            "rec_score": 0.999554455280304
+        },
+        {
+            "content": "将来にツケを残さない政治へ。",
+            "det_score": 0.8425559777547965,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1162,
+                    1052
+                ],
+                [
+                    1845,
+                    1052
+                ],
+                [
+                    1845,
+                    1095
+                ],
+                [
+                    1162,
+                    1095
+                ]
+            ],
+            "rec_score": 0.8388108611106873
+        },
+        {
+            "content": "政治を国民の手に。",
+            "det_score": 0.9056329239025761,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    1032
+                ],
+                [
+                    760,
+                    1032
+                ],
+                [
+                    760,
+                    1083
+                ],
+                [
+                    326,
+                    1083
+                ]
+            ],
+            "rec_score": 0.9988756775856018
+        },
+        {
+            "content": "● 原発立地地域の公正な雇用転換と産業支援",
+            "det_score": 0.8922184314877216,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1156,
+                    1004
+                ],
+                [
+                    1868,
+                    1004
+                ],
+                [
+                    1868,
+                    1038
+                ],
+                [
+                    1156,
+                    1038
+                ]
+            ],
+            "rec_score": 0.9914205074310303
+        },
+        {
+            "content": "●「政治とカネ」に終止符",
+            "det_score": 0.833757489698577,
+            "direction": "horizontal",
+            "points": [
+                [
+                    190,
+                    964
+                ],
+                [
+                    584,
+                    967
+                ],
+                [
+                    584,
+                    1013
+                ],
+                [
+                    190,
+                    1009
+                ]
+            ],
+            "rec_score": 0.972599446773529
+        },
+        {
+            "content": "● 省エネ·再生可能エネルギーの推進",
+            "det_score": 0.8889364950817104,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1151,
+                    950
+                ],
+                [
+                    1740,
+                    950
+                ],
+                [
+                    1740,
+                    993
+                ],
+                [
+                    1151,
+                    993
+                ]
+            ],
+            "rec_score": 0.9974914789199829
+        },
+        {
+            "content": "● 地域の声を国政へ",
+            "det_score": 0.871285355295675,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    910
+                ],
+                [
+                    524,
+                    910
+                ],
+                [
+                    524,
+                    953
+                ],
+                [
+                    193,
+                    953
+                ]
+            ],
+            "rec_score": 0.9931114315986633
+        },
+        {
+            "content": "● 武力に頼らない平和外交",
+            "det_score": 0.860480470595832,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1151,
+                    902
+                ],
+                [
+                    1581,
+                    902
+                ],
+                [
+                    1581,
+                    944
+                ],
+                [
+                    1151,
+                    944
+                ]
+            ],
+            "rec_score": 0.9979537129402161
+        },
+        {
+            "content": "WAR",
+            "det_score": 0.8100775103634736,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1828,
+                    896
+                ],
+                [
+                    1950,
+                    896
+                ],
+                [
+                    1950,
+                    950
+                ],
+                [
+                    1828,
+                    950
+                ]
+            ],
+            "rec_score": 0.9997725486755371
+        },
+        {
+            "content": "北菱i",
+            "det_score": 0.8523004649221586,
+            "direction": "vertical",
+            "points": [
+                [
+                    2327,
+                    859
+                ],
+                [
+                    2463,
+                    859
+                ],
+                [
+                    2463,
+                    1188
+                ],
+                [
+                    2327,
+                    1188
+                ]
+            ],
+            "rec_score": 0.047158632427453995
+        },
+        {
+            "content": "NO",
+            "det_score": 0.7976350707691268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1839,
+                    859
+                ],
+                [
+                    1930,
+                    859
+                ],
+                [
+                    1930,
+                    908
+                ],
+                [
+                    1839,
+                    908
+                ]
+            ],
+            "rec_score": 0.9917234778404236
+        },
+        {
+            "content": "次世代に責任を果たす政治",
+            "det_score": 0.8657361626166171,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1205,
+                    842
+                ],
+                [
+                    1783,
+                    842
+                ],
+                [
+                    1783,
+                    885
+                ],
+                [
+                    1205,
+                    885
+                ]
+            ],
+            "rec_score": 0.8677080273628235
+        },
+        {
+            "content": "草の根民主主義",
+            "det_score": 0.9318498537054768,
+            "direction": "horizontal",
+            "points": [
+                [
+                    244,
+                    839
+                ],
+                [
+                    592,
+                    839
+                ],
+                [
+                    592,
+                    890
+                ],
+                [
+                    244,
+                    890
+                ]
+            ],
+            "rec_score": 0.9844549298286438
+        },
+        {
+            "content": "Solution",
+            "det_score": 0.7379756988336642,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1205,
+                    817
+                ],
+                [
+                    1295,
+                    817
+                ],
+                [
+                    1295,
+                    845
+                ],
+                [
+                    1205,
+                    845
+                ]
+            ],
+            "rec_score": 0.9783036112785339
+        },
+        {
+            "content": "Solution",
+            "det_score": 0.7452326783863435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    247,
+                    817
+                ],
+                [
+                    334,
+                    817
+                ],
+                [
+                    334,
+                    845
+                ],
+                [
+                    247,
+                    845
+                ]
+            ],
+            "rec_score": 0.9931877851486206
+        },
+        {
+            "content": "6",
+            "det_score": 0.584253981886875,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1092,
+                    795
+                ],
+                [
+                    1189,
+                    778
+                ],
+                [
+                    1209,
+                    892
+                ],
+                [
+                    1113,
+                    910
+                ]
+            ],
+            "rec_score": 0.8995617628097534
+        },
+        {
+            "content": "地方を切り捨てない。",
+            "det_score": 0.8913948173890978,
+            "direction": "horizontal",
+            "points": [
+                [
+                    303,
+                    681
+                ],
+                [
+                    782,
+                    681
+                ],
+                [
+                    782,
+                    732
+                ],
+                [
+                    303,
+                    732
+                ]
+            ],
+            "rec_score": 0.9977520704269409
+        },
+        {
+            "content": "支え合える社会へ。",
+            "det_score": 0.8494038505683144,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1287,
+                    675
+                ],
+                [
+                    1720,
+                    675
+                ],
+                [
+                    1720,
+                    735
+                ],
+                [
+                    1287,
+                    735
+                ]
+            ],
+            "rec_score": 0.9981324076652527
+        },
+        {
+            "content": "● 防災弱者対策",
+            "det_score": 0.7842565091724643,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1151,
+                    618
+                ],
+                [
+                    1414,
+                    618
+                ],
+                [
+                    1414,
+                    661
+                ],
+                [
+                    1151,
+                    661
+                ]
+            ],
+            "rec_score": 0.9967458844184875
+        },
+        {
+            "content": "● 災害に強い地域づくり",
+            "det_score": 0.787025059008004,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    618
+                ],
+                [
+                    578,
+                    618
+                ],
+                [
+                    578,
+                    661
+                ],
+                [
+                    193,
+                    661
+                ]
+            ],
+            "rec_score": 0.9981008768081665
+        },
+        {
+            "content": "つじ英之",
+            "det_score": 0.8512436405659657,
+            "direction": "vertical",
+            "points": [
+                [
+                    3901,
+                    441
+                ],
+                [
+                    4309,
+                    445
+                ],
+                [
+                    4298,
+                    1728
+                ],
+                [
+                    3890,
+                    1725
+                ]
+            ],
+            "rec_score": 0.9255254864692688
+        },
+        {
+            "content": "● 子ども·障がいのある人·ひとり親を支える",
+            "det_score": 0.9216578149521201,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1151,
+                    559
+                ],
+                [
+                    1834,
+                    559
+                ],
+                [
+                    1834,
+                    601
+                ],
+                [
+                    1151,
+                    601
+                ]
+            ],
+            "rec_score": 0.9934249520301819
+        },
+        {
+            "content": "● 過疎地域再生、農業·漁業を支援",
+            "det_score": 0.8475740128234286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    190,
+                    559
+                ],
+                [
+                    740,
+                    559
+                ],
+                [
+                    740,
+                    601
+                ],
+                [
+                    190,
+                    601
+                ]
+            ],
+            "rec_score": 0.9964331984519958
+        },
+        {
+            "content": "中道改革連合 公認",
+            "det_score": 0.8329668919979415,
+            "direction": "vertical",
+            "points": [
+                [
+                    4277,
+                    527
+                ],
+                [
+                    4353,
+                    527
+                ],
+                [
+                    4353,
+                    1075
+                ],
+                [
+                    4277,
+                    1075
+                ]
+            ],
+            "rec_score": 0.9978468418121338
+        },
+        {
+            "content": "誰ひとり取り残さない",
+            "det_score": 0.8777645079658443,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1205,
+                    493
+                ],
+                [
+                    1664,
+                    493
+                ],
+                [
+                    1664,
+                    536
+                ],
+                [
+                    1205,
+                    536
+                ]
+            ],
+            "rec_score": 0.9744853973388672
+        },
+        {
+            "content": "地域と自然を守る",
+            "det_score": 0.9218252207092829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    241,
+                    485
+                ],
+                [
+                    624,
+                    488
+                ],
+                [
+                    623,
+                    542
+                ],
+                [
+                    241,
+                    539
+                ]
+            ],
+            "rec_score": 0.999683678150177
+        },
+        {
+            "content": "Solution",
+            "det_score": 0.7539733212630627,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1205,
+                    465
+                ],
+                [
+                    1292,
+                    465
+                ],
+                [
+                    1292,
+                    493
+                ],
+                [
+                    1205,
+                    493
+                ]
+            ],
+            "rec_score": 0.9813067317008972
+        },
+        {
+            "content": "Solution",
+            "det_score": 0.7345449677358071,
+            "direction": "horizontal",
+            "points": [
+                [
+                    249,
+                    465
+                ],
+                [
+                    334,
+                    465
+                ],
+                [
+                    334,
+                    493
+                ],
+                [
+                    249,
+                    493
+                ]
+            ],
+            "rec_score": 0.9045456051826477
+        },
+        {
+            "content": "3",
+            "det_score": 0.7880015060094017,
+            "direction": "horizontal",
+            "points": [
+                [
+                    139,
+                    411
+                ],
+                [
+                    249,
+                    411
+                ],
+                [
+                    249,
+                    562
+                ],
+                [
+                    139,
+                    562
+                ]
+            ],
+            "rec_score": 0.9306609034538269
+        },
+        {
+            "content": "働いても報われない社会を変える。",
+            "det_score": 0.8660924844443798,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1142,
+                    329
+                ],
+                [
+                    1862,
+                    329
+                ],
+                [
+                    1862,
+                    380
+                ],
+                [
+                    1142,
+                    380
+                ]
+            ],
+            "rec_score": 0.9993432760238647
+        },
+        {
+            "content": "教育を削らず、未来を育てる。",
+            "det_score": 0.8611942500740821,
+            "direction": "horizontal",
+            "points": [
+                [
+                    221,
+                    329
+                ],
+                [
+                    867,
+                    329
+                ],
+                [
+                    867,
+                    380
+                ],
+                [
+                    221,
+                    380
+                ]
+            ],
+            "rec_score": 0.9955958724021912
+        },
+        {
+            "content": "一つじ英之6つの公約",
+            "det_score": 0.8286192874085008,
+            "direction": "vertical",
+            "points": [
+                [
+                    2038,
+                    275
+                ],
+                [
+                    2106,
+                    275
+                ],
+                [
+                    2106,
+                    1012
+                ],
+                [
+                    2038,
+                    1012
+                ]
+            ],
+            "rec_score": 0.34832286834716797
+        },
+        {
+            "content": "● 給付付き税額控除で家計支援",
+            "det_score": 0.8158336726882878,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1151,
+                    267
+                ],
+                [
+                    1658,
+                    267
+                ],
+                [
+                    1658,
+                    309
+                ],
+                [
+                    1151,
+                    309
+                ]
+            ],
+            "rec_score": 0.999514102935791
+        },
+        {
+            "content": "● 教育·研究への公的投資を強化",
+            "det_score": 0.8570129728663213,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    267
+                ],
+                [
+                    720,
+                    267
+                ],
+                [
+                    720,
+                    309
+                ],
+                [
+                    193,
+                    309
+                ]
+            ],
+            "rec_score": 0.9973875284194946
+        },
+        {
+            "content": "● 教員定数改善、子育て·奨学金支援",
+            "det_score": 0.820969944806517,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    213
+                ],
+                [
+                    771,
+                    213
+                ],
+                [
+                    771,
+                    247
+                ],
+                [
+                    193,
+                    247
+                ]
+            ],
+            "rec_score": 0.9877369403839111
+        },
+        {
+            "content": "● 食料品の消費税ゼロ",
+            "det_score": 0.8383822365483241,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1142,
+                    201
+                ],
+                [
+                    1519,
+                    204
+                ],
+                [
+                    1519,
+                    255
+                ],
+                [
+                    1142,
+                    252
+                ]
+            ],
+            "rec_score": 0.9952224493026733
+        },
+        {
+            "content": "ひたむきに,",
+            "det_score": 0.7746634573843539,
+            "direction": "vertical",
+            "points": [
+                [
+                    3365,
+                    31
+                ],
+                [
+                    3722,
+                    50
+                ],
+                [
+                    3664,
+                    1125
+                ],
+                [
+                    3307,
+                    1106
+                ]
+            ],
+            "rec_score": 0.3809511959552765
+        },
+        {
+            "content": "物価高から暮らしを守る",
+            "det_score": 0.8559827854091995,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1202,
+                    139
+                ],
+                [
+                    1718,
+                    139
+                ],
+                [
+                    1718,
+                    190
+                ],
+                [
+                    1202,
+                    190
+                ]
+            ],
+            "rec_score": 0.9995121359825134
+        },
+        {
+            "content": "教育と人への投資を最優先に",
+            "det_score": 0.8458751533195177,
+            "direction": "horizontal",
+            "points": [
+                [
+                    247,
+                    142
+                ],
+                [
+                    873,
+                    142
+                ],
+                [
+                    873,
+                    184
+                ],
+                [
+                    247,
+                    184
+                ]
+            ],
+            "rec_score": 0.997283935546875
+        },
+        {
+            "content": "議案に",
+            "det_score": 0.6929285907999825,
+            "direction": "vertical",
+            "points": [
+                [
+                    3553,
+                    68
+                ],
+                [
+                    3825,
+                    64
+                ],
+                [
+                    3836,
+                    743
+                ],
+                [
+                    3564,
+                    747
+                ]
+            ],
+            "rec_score": 0.12043683230876923
+        },
+        {
+            "content": "の声を聴き、その声を「希望の声」に変えるため、国会で質問",
+            "det_score": 0.8333674277134345,
+            "direction": "vertical",
+            "points": [
+                [
+                    3214,
+                    128
+                ],
+                [
+                    3256,
+                    128
+                ],
+                [
+                    3256,
+                    1188
+                ],
+                [
+                    3214,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9967353940010071
+        },
+        {
+            "content": "国政に送り出して頂いてから1年3ヶ月、私は一人でも多く",
+            "det_score": 0.8287607664359758,
+            "direction": "vertical",
+            "points": [
+                [
+                    3296,
+                    125
+                ],
+                [
+                    3339,
+                    125
+                ],
+                [
+                    3339,
+                    1188
+                ],
+                [
+                    3296,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9986349940299988
+        },
+        {
+            "content": "を重ねてきました。少しずつではありますが、着実に政策と",
+            "det_score": 0.8267823907792108,
+            "direction": "vertical",
+            "points": [
+                [
+                    3135,
+                    125
+                ],
+                [
+                    3177,
+                    125
+                ],
+                [
+                    3177,
+                    1188
+                ],
+                [
+                    3135,
+                    1188
+                ]
+            ],
+            "rec_score": 0.984685480594635
+        },
+        {
+            "content": "して形になってきています。",
+            "det_score": 0.8654512522061116,
+            "direction": "vertical",
+            "points": [
+                [
+                    3052,
+                    125
+                ],
+                [
+                    3095,
+                    125
+                ],
+                [
+                    3095,
+                    621
+                ],
+                [
+                    3052,
+                    621
+                ]
+            ],
+            "rec_score": 0.9976314902305603
+        },
+        {
+            "content": "社会をつくる。住む場所や生まれた環境に関係なく、教育や",
+            "det_score": 0.8475019641883145,
+            "direction": "vertical",
+            "points": [
+                [
+                    2894,
+                    125
+                ],
+                [
+                    2936,
+                    125
+                ],
+                [
+                    2936,
+                    1188
+                ],
+                [
+                    2894,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9992194175720215
+        },
+        {
+            "content": "医療、仕事の選択肢を、誰もが持てる社会をつくる。",
+            "det_score": 0.8011232395999207,
+            "direction": "vertical",
+            "points": [
+                [
+                    2814,
+                    125
+                ],
+                [
+                    2857,
+                    125
+                ],
+                [
+                    2857,
+                    1024
+                ],
+                [
+                    2814,
+                    1024
+                ]
+            ],
+            "rec_score": 0.999203622341156
+        },
+        {
+            "content": "厳しい現実の中でも、「希望」を語り続けることを、決して",
+            "det_score": 0.7824125114310776,
+            "direction": "vertical",
+            "points": [
+                [
+                    2738,
+                    128
+                ],
+                [
+                    2772,
+                    128
+                ],
+                [
+                    2772,
+                    1183
+                ],
+                [
+                    2738,
+                    1183
+                ]
+            ],
+            "rec_score": 0.9985339641571045
+        },
+        {
+            "content": "一人ではなく、みんなで考え、みんなで動く政治を、福井から。",
+            "det_score": 0.826708152677205,
+            "direction": "vertical",
+            "points": [
+                [
+                    2573,
+                    125
+                ],
+                [
+                    2616,
+                    125
+                ],
+                [
+                    2616,
+                    1185
+                ],
+                [
+                    2573,
+                    1185
+                ]
+            ],
+            "rec_score": 0.9985949397087097
+        },
+        {
+            "content": "だから私は今日も、地域を歩き、ひたむきに声を聴き続けて",
+            "det_score": 0.8061691596298605,
+            "direction": "vertical",
+            "points": [
+                [
+                    2491,
+                    122
+                ],
+                [
+                    2537,
+                    122
+                ],
+                [
+                    2534,
+                    1188
+                ],
+                [
+                    2488,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9978406429290771
+        },
+        {
+            "content": "いきます。",
+            "det_score": 0.8296878456041731,
+            "direction": "vertical",
+            "points": [
+                [
+                    2403,
+                    120
+                ],
+                [
+                    2457,
+                    118
+                ],
+                [
+                    2464,
+                    311
+                ],
+                [
+                    2410,
+                    313
+                ]
+            ],
+            "rec_score": 0.9995313286781311
+        },
+        {
+            "content": "これからも、生まれ育った土地で、安心して暮らし続けられる",
+            "det_score": 0.8364603361676994,
+            "direction": "vertical",
+            "points": [
+                [
+                    2973,
+                    122
+                ],
+                [
+                    3016,
+                    122
+                ],
+                [
+                    3016,
+                    1188
+                ],
+                [
+                    2973,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9988321661949158
+        },
+        {
+            "content": "手放さない。",
+            "det_score": 0.8050357201618367,
+            "direction": "vertical",
+            "points": [
+                [
+                    2644,
+                    117
+                ],
+                [
+                    2698,
+                    116
+                ],
+                [
+                    2704,
+                    351
+                ],
+                [
+                    2650,
+                    352
+                ]
+            ],
+            "rec_score": 0.9997168779373169
+        },
+        {
+            "content": "みんなが希望を見出せる社会へ",
+            "det_score": 0.8401429576916468,
+            "direction": "vertical",
+            "points": [
+                [
+                    2140,
+                    99
+                ],
+                [
+                    2208,
+                    99
+                ],
+                [
+                    2208,
+                    1092
+                ],
+                [
+                    2140,
+                    1092
+                ]
+            ],
+            "rec_score": 0.9975640177726746
+        },
+        {
+            "content": "Solution",
+            "det_score": 0.8005514296593966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1207,
+                    113
+                ],
+                [
+                    1295,
+                    113
+                ],
+                [
+                    1295,
+                    142
+                ],
+                [
+                    1207,
+                    142
+                ]
+            ],
+            "rec_score": 0.9840559363365173
+        },
+        {
+            "content": "Solution",
+            "det_score": 0.7933990752643293,
+            "direction": "horizontal",
+            "points": [
+                [
+                    249,
+                    113
+                ],
+                [
+                    334,
+                    113
+                ],
+                [
+                    334,
+                    142
+                ],
+                [
+                    249,
+                    142
+                ]
+            ],
+            "rec_score": 0.7046926021575928
+        },
+        {
+            "content": "2",
+            "det_score": 0.6479127788704129,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1082,
+                    64
+                ],
+                [
+                    1192,
+                    49
+                ],
+                [
+                    1211,
+                    200
+                ],
+                [
+                    1101,
+                    214
+                ]
+            ],
+            "rec_score": 0.9217085242271423
+        },
+        {
+            "content": "1",
+            "det_score": 0.5225942541356288,
+            "direction": "horizontal",
+            "points": [
+                [
+                    148,
+                    70
+                ],
+                [
+                    216,
+                    63
+                ],
+                [
+                    229,
+                    194
+                ],
+                [
+                    161,
+                    201
+                ]
+            ],
+            "rec_score": 0.9798851013183594
+        }
+    ]
+}

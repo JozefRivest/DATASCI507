@@ -1,0 +1,3050 @@
+{
+    "figures": [
+        {
+            "box": [
+                55,
+                30,
+                298,
+                386
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                33,
+                1159,
+                799,
+                1361
+            ],
+            "direction": "horizontal",
+            "order": 11,
+            "paragraphs": [
+                {
+                    "box": [
+                        46,
+                        1335,
+                        194,
+                        1360
+                    ],
+                    "contents": "山口すすむ 公式HP",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        233,
+                        1336,
+                        404,
+                        1361
+                    ],
+                    "contents": "山口すすむ Int agram",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        421,
+                        1330,
+                        600,
+                        1365
+                    ],
+                    "contents": "山口すすむfacebook",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        650,
+                        1337,
+                        781,
+                        1359
+                    ],
+                    "contents": "山口すすむLINE",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1180,
+                497,
+                1486,
+                711
+            ],
+            "direction": "horizontal",
+            "order": 15,
+            "paragraphs": [
+                {
+                    "box": [
+                        1232,
+                        665,
+                        1313,
+                        712
+                    ],
+                    "contents": "HTI",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                837,
+                799,
+                1191,
+                981
+            ],
+            "direction": "horizontal",
+            "order": 17,
+            "paragraphs": [
+                {
+                    "box": [
+                        1108,
+                        902,
+                        1190,
+                        952
+                    ],
+                    "contents": "白",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1168,
+                991,
+                1476,
+                1314
+            ],
+            "direction": "horizontal",
+            "order": 21,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1838,
+                465,
+                2147,
+                789
+            ],
+            "direction": "horizontal",
+            "order": 25,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1534,
+                803,
+                1874,
+                1079
+            ],
+            "direction": "horizontal",
+            "order": 26,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1833,
+                1117,
+                2153,
+                1362
+            ],
+            "direction": "horizontal",
+            "order": 31,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2201,
+                738,
+                2463,
+                937
+            ],
+            "direction": "horizontal",
+            "order": 35,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2538,
+                531,
+                2811,
+                726
+            ],
+            "direction": "horizontal",
+            "order": 36,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2874,
+                154,
+                3326,
+                1312
+            ],
+            "direction": "vertical",
+            "order": 45,
+            "paragraphs": [
+                {
+                    "box": [
+                        3212,
+                        448,
+                        3299,
+                        1002
+                    ],
+                    "contents": "すすむさんと、",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3032,
+                        164,
+                        3213,
+                        976
+                    ],
+                    "contents": "強く豊かな国",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2893,
+                        313,
+                        3033,
+                        972
+                    ],
+                    "contents": "を創ります",
+                    "direction": "vertical",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3933,
+                46,
+                4450,
+                1357
+            ],
+            "direction": "vertical",
+            "order": 48,
+            "paragraphs": [
+                {
+                    "box": [
+                        3909,
+                        681,
+                        4193,
+                        1352
+                    ],
+                    "contents": "ややさ",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                317,
+                38,
+                2811,
+                322
+            ],
+            "contents": "チャレンジ!来疲れ。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                65,
+                381,
+                692,
+                459
+            ],
+            "contents": "山口すすむ プロフィール",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                99,
+                489,
+                737,
+                656
+            ],
+            "contents": "1983年(昭和58年)7月28日生まれ 42歳\n趣味\n野球·スキー(準指導国資格を保有)·ゴルフ\n好きな言葉\nNever give upl(決して諦めない!)\n好きな食べ物\nカレーライス·餃子·ハンバーグ\n家族\n妻·子ども2人(小学校4年·1年)",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                64,
+                670,
+                529,
+                701
+            ],
+            "contents": "● 昭和5B(1983)年7月 川島町生まれ",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                65,
+                704,
+                394,
+                732
+            ],
+            "contents": "· 川島町立中山小学校卒業",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                64,
+                734,
+                519,
+                765
+            ],
+            "contents": "· 西武学園文理中学校·高等学校卒業",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                63,
+                766,
+                369,
+                795
+            ],
+            "contents": "· 成城大学経済学部 卒業",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                65,
+                796,
+                503,
+                826
+            ],
+            "contents": "■ 一橋大学国際公共政策大学院 修了",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                62,
+                827,
+                781,
+                889
+            ],
+            "contents": "●国立シンガポール大学リークワンユー公共政策大学院 修了\n· 東京ガス株式会社",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                65,
+                900,
+                756,
+                1119
+            ],
+            "contents": "· 衆議院議員 昔駐事務所(内閣官房長官秘書官)\n· 衆議院議員 山口泰明事務所を経て\n令和3年7月 公募選考により\n自民党 埼玉県第10選挙区 支部長就任\n· 令和3年10月 第49回燃費挙で初当選\n·令和7年2月 自民党埼玉県第十選挙区支部支部長就任\n· 令和6年10月 第50回総選挙で次点",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                893,
+                351,
+                1461,
+                441
+            ],
+            "contents": "「人」をまもる政治",
+            "direction": "horizontal",
+            "order": 12,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                861,
+                481,
+                1388,
+                530
+            ],
+            "contents": "物価高を上回る所得の実現",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                873,
+                550,
+                1148,
+                698
+            ],
+            "contents": "● 年収の壁や定年制を\n見直し、柔軟な働き方\n改革を進め、一人ひと\nりが豊かに。",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                925,
+                742,
+                1486,
+                791
+            ],
+            "contents": "将来世代の明るい未来の実現",
+            "direction": "horizontal",
+            "order": 16,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                858,
+                1004,
+                1161,
+                1160
+            ],
+            "contents": "すべての世代が\n活き活き輝く\n社会の実現",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                872,
+                1181,
+                1143,
+                1328
+            ],
+            "contents": "● 人生100年時代に向\nけ、年金制度改革や\n地域医療·福祉の連携\nを推進。",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1210,
+                813,
+                1486,
+                958
+            ],
+            "contents": "· 子育て環境の整備と\n社会の意識改革を進\nめ、質上げや生活の質\n向上を推進。",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1570,
+                352,
+                2129,
+                442
+            ],
+            "contents": "」をまもる政治",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1537,
+                482,
+                1827,
+                583
+            ],
+            "contents": "「強い日本経済」\nの実現",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1547,
+                605,
+                1815,
+                752
+            ],
+            "contents": "● 中小企業の技術力を\n活かし、宇宙·先端園\n療分野など新産業へ\n転換を促進。",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1643,
+                804,
+                2150,
+                906
+            ],
+            "contents": "領土·領海·網空の防衛と\n憲法改正、平和の実現",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1879,
+                928,
+                2152,
+                1037
+            ],
+            "contents": "·自由や民主主義など\nの価値を守り、外交·\n防衛力を強化。",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1529,
+                1096,
+                2026,
+                1144
+            ],
+            "contents": "強靭で持続可能な国づくり",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1532,
+                1166,
+                1815,
+                1275
+            ],
+            "contents": "● 食料自給率向上とエ\nネルギーの安定供給\nを推進。",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2198,
+                350,
+                2805,
+                443
+            ],
+            "contents": "「地域」をまもる政治",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2204,
+                481,
+                2802,
+                530
+            ],
+            "contents": "防災·減災·国土強靭化の実現",
+            "direction": "horizontal",
+            "order": 33,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2217,
+                553,
+                2486,
+                698
+            ],
+            "contents": "· 首都直下地震や南海\nトラフ地震、豪雨に備\nえた街づくりを自治体\nと推進。",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                2460,
+                744,
+                2804,
+                792
+            ],
+            "contents": "地域経済の活性化",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2522,
+                813,
+                2801,
+                921
+            ],
+            "contents": "● 交通利便性を活かし、\n「産·学·宮·金」の連携\nで新ビジネスを創出。",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                2671,
+                937,
+                2699,
+                967
+            ],
+            "contents": "學",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2200,
+                962,
+                2789,
+                1071
+            ],
+            "contents": "持続可能な農林業と #\n資源循環型社会の実現",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2207,
+                1089,
+                2530,
+                1198
+            ],
+            "contents": "● 農林業の基盤強化、担い\n手育成、肥料·飼料·燃料\nの国産化を推進。",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2187,
+                1197,
+                2491,
+                1302
+            ],
+            "contents": "いざ勝負!",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                2333,
+                1252,
+                2824,
+                1373
+            ],
+            "contents": "覧悟を決めて挑戦",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                2879,
+                55,
+                3308,
+                149
+            ],
+            "contents": "自民党公認",
+            "direction": "horizontal",
+            "order": 44,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2896,
+                1306,
+                3297,
+                1352
+            ],
+            "contents": "自民党総裁 高市 早苗",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                3386,
+                90,
+                3796,
+                1313
+            ],
+            "contents": "選挙戦で苦杯を飲んだ。自分の想いを一人でも多く伝えるにはどう\nすれば良いか、自問自答しながら、とにかく毎朝駅頭に立ち、昼は街\n行く皆さんに声を掛け、選挙区津々浦々で対話集会を重ねた。時には\n参加者ひとり、一対一で質問に答え、自分の熱い想いを語ったことも\nある。そこでいただいた、様々な世代の貴重なご意見を、国政の場で\n「かたち」にすることが自分の使命と再認識した。「神は現場に宿る\n私の座右の銘であるこの言葉を改めて心に刻み、いざ、再起動!",
+            "direction": "vertical",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                3799,
+                248,
+                3886,
+                1163
+            ],
+            "contents": "いざ再起動~神は現場に宿る",
+            "direction": "vertical",
+            "order": 49,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "山口すすむ Int agram",
+            "det_score": 0.7010291911322962,
+            "direction": "horizontal",
+            "points": [
+                [
+                    227,
+                    1336
+                ],
+                [
+                    407,
+                    1336
+                ],
+                [
+                    407,
+                    1362
+                ],
+                [
+                    227,
+                    1362
+                ]
+            ],
+            "rec_score": 0.6416208148002625
+        },
+        {
+            "content": "山口すすむLINE",
+            "det_score": 0.70927696559325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    640,
+                    1330
+                ],
+                [
+                    783,
+                    1330
+                ],
+                [
+                    783,
+                    1365
+                ],
+                [
+                    640,
+                    1365
+                ]
+            ],
+            "rec_score": 0.9338094592094421
+        },
+        {
+            "content": "山口すすむfacebook",
+            "det_score": 0.7276338709311353,
+            "direction": "horizontal",
+            "points": [
+                [
+                    421,
+                    1330
+                ],
+                [
+                    600,
+                    1330
+                ],
+                [
+                    600,
+                    1365
+                ],
+                [
+                    421,
+                    1365
+                ]
+            ],
+            "rec_score": 0.5908833146095276
+        },
+        {
+            "content": "山口すすむ 公式HP",
+            "det_score": 0.7605860495062732,
+            "direction": "horizontal",
+            "points": [
+                [
+                    42,
+                    1333
+                ],
+                [
+                    194,
+                    1333
+                ],
+                [
+                    194,
+                    1359
+                ],
+                [
+                    42,
+                    1359
+                ]
+            ],
+            "rec_score": 0.9056512713432312
+        },
+        {
+            "content": "自民党総裁 高市 早苗",
+            "det_score": 0.8331852051627076,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2895,
+                    1301
+                ],
+                [
+                    3294,
+                    1301
+                ],
+                [
+                    3294,
+                    1353
+                ],
+                [
+                    2895,
+                    1353
+                ]
+            ],
+            "rec_score": 0.9939626455307007
+        },
+        {
+            "content": "を推進。",
+            "det_score": 0.7967109208757227,
+            "direction": "horizontal",
+            "points": [
+                [
+                    881,
+                    1292
+                ],
+                [
+                    979,
+                    1292
+                ],
+                [
+                    979,
+                    1330
+                ],
+                [
+                    881,
+                    1330
+                ]
+            ],
+            "rec_score": 0.9986382722854614
+        },
+        {
+            "content": "覧悟を決めて挑戦",
+            "det_score": 0.7613294750966244,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2329,
+                    1285
+                ],
+                [
+                    2807,
+                    1245
+                ],
+                [
+                    2814,
+                    1337
+                ],
+                [
+                    2336,
+                    1376
+                ]
+            ],
+            "rec_score": 0.19193169474601746
+        },
+        {
+            "content": "地域医療·福祉の連携",
+            "det_score": 0.9118429998006486,
+            "direction": "horizontal",
+            "points": [
+                [
+                    884,
+                    1260
+                ],
+                [
+                    1139,
+                    1260
+                ],
+                [
+                    1139,
+                    1286
+                ],
+                [
+                    884,
+                    1286
+                ]
+            ],
+            "rec_score": 0.8761481642723083
+        },
+        {
+            "content": "を推進。",
+            "det_score": 0.7791197899616126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1552,
+                    1239
+                ],
+                [
+                    1650,
+                    1239
+                ],
+                [
+                    1650,
+                    1277
+                ],
+                [
+                    1552,
+                    1277
+                ]
+            ],
+            "rec_score": 0.9970603585243225
+        },
+        {
+            "content": "け、年金制度改革や",
+            "det_score": 0.9098477614256105,
+            "direction": "horizontal",
+            "points": [
+                [
+                    884,
+                    1216
+                ],
+                [
+                    1145,
+                    1216
+                ],
+                [
+                    1145,
+                    1251
+                ],
+                [
+                    884,
+                    1251
+                ]
+            ],
+            "rec_score": 0.9803508520126343
+        },
+        {
+            "content": "いざ勝負!",
+            "det_score": 0.8401697503879567,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2172,
+                    1209
+                ],
+                [
+                    2492,
+                    1184
+                ],
+                [
+                    2499,
+                    1286
+                ],
+                [
+                    2179,
+                    1312
+                ]
+            ],
+            "rec_score": 0.5060098767280579
+        },
+        {
+            "content": "ネルギーの安定供給",
+            "det_score": 0.7814519531212384,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1549,
+                    1195
+                ],
+                [
+                    1815,
+                    1195
+                ],
+                [
+                    1815,
+                    1239
+                ],
+                [
+                    1549,
+                    1239
+                ]
+            ],
+            "rec_score": 0.999431848526001
+        },
+        {
+            "content": "● 人生100年時代に向",
+            "det_score": 0.7931611662616536,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    1178
+                ],
+                [
+                    1145,
+                    1178
+                ],
+                [
+                    1145,
+                    1213
+                ],
+                [
+                    861,
+                    1213
+                ]
+            ],
+            "rec_score": 0.8933103680610657
+        },
+        {
+            "content": "の国産化を推進。",
+            "det_score": 0.7635758928034776,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2222,
+                    1163
+                ],
+                [
+                    2427,
+                    1163
+                ],
+                [
+                    2427,
+                    1198
+                ],
+                [
+                    2222,
+                    1198
+                ]
+            ],
+            "rec_score": 0.9298666715621948
+        },
+        {
+            "content": "● 食料自給率向上とエ",
+            "det_score": 0.8452311548138645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1532,
+                    1163
+                ],
+                [
+                    1812,
+                    1163
+                ],
+                [
+                    1812,
+                    1198
+                ],
+                [
+                    1532,
+                    1198
+                ]
+            ],
+            "rec_score": 0.9435190558433533
+        },
+        {
+            "content": "手育成、肥料·飼料·燃料",
+            "det_score": 0.8250347796382613,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2222,
+                    1125
+                ],
+                [
+                    2528,
+                    1125
+                ],
+                [
+                    2528,
+                    1160
+                ],
+                [
+                    2222,
+                    1160
+                ]
+            ],
+            "rec_score": 0.918940007686615
+        },
+        {
+            "content": "社会の実現",
+            "det_score": 0.9032480831275571,
+            "direction": "horizontal",
+            "points": [
+                [
+                    854,
+                    1104
+                ],
+                [
+                    1084,
+                    1111
+                ],
+                [
+                    1082,
+                    1163
+                ],
+                [
+                    852,
+                    1156
+                ]
+            ],
+            "rec_score": 0.9986122846603394
+        },
+        {
+            "content": "強靭で持続可能な国づくり",
+            "det_score": 0.8968687446853693,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1529,
+                    1093
+                ],
+                [
+                    2020,
+                    1093
+                ],
+                [
+                    2020,
+                    1137
+                ],
+                [
+                    1529,
+                    1137
+                ]
+            ],
+            "rec_score": 0.3667633831501007
+        },
+        {
+            "content": "● 農林業の基盤強化、担い",
+            "det_score": 0.8201069467127583,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2202,
+                    1087
+                ],
+                [
+                    2528,
+                    1087
+                ],
+                [
+                    2528,
+                    1122
+                ],
+                [
+                    2202,
+                    1122
+                ]
+            ],
+            "rec_score": 0.6849854588508606
+        },
+        {
+            "content": "·令和7年2月 自民党埼玉県第十選挙区支部支部長就任",
+            "det_score": 0.8713695747352271,
+            "direction": "horizontal",
+            "points": [
+                [
+                    56,
+                    1084
+                ],
+                [
+                    755,
+                    1084
+                ],
+                [
+                    755,
+                    1119
+                ],
+                [
+                    56,
+                    1119
+                ]
+            ],
+            "rec_score": 0.5612279772758484
+        },
+        {
+            "content": "活き活き輝く",
+            "det_score": 0.8088443892342704,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    1054
+                ],
+                [
+                    1119,
+                    1054
+                ],
+                [
+                    1119,
+                    1107
+                ],
+                [
+                    859,
+                    1107
+                ]
+            ],
+            "rec_score": 0.990013599395752
+        },
+        {
+            "content": "· 令和6年10月 第50回総選挙で次点",
+            "det_score": 0.7871480923503229,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    1057
+                ],
+                [
+                    536,
+                    1057
+                ],
+                [
+                    536,
+                    1084
+                ],
+                [
+                    59,
+                    1084
+                ]
+            ],
+            "rec_score": 0.6068434119224548
+        },
+        {
+            "content": "資源循環型社会の実現",
+            "det_score": 0.7890003794855481,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2197,
+                    1013
+                ],
+                [
+                    2634,
+                    1013
+                ],
+                [
+                    2634,
+                    1066
+                ],
+                [
+                    2197,
+                    1066
+                ]
+            ],
+            "rec_score": 0.7936808466911316
+        },
+        {
+            "content": "· 令和3年10月 第49回燃費挙で初当選",
+            "det_score": 0.7740480199500301,
+            "direction": "horizontal",
+            "points": [
+                [
+                    65,
+                    1025
+                ],
+                [
+                    564,
+                    1025
+                ],
+                [
+                    564,
+                    1052
+                ],
+                [
+                    65,
+                    1052
+                ]
+            ],
+            "rec_score": 0.11005616188049316
+        },
+        {
+            "content": "すべての世代が",
+            "det_score": 0.8706535940134043,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    1002
+                ],
+                [
+                    1162,
+                    1002
+                ],
+                [
+                    1162,
+                    1046
+                ],
+                [
+                    859,
+                    1046
+                ]
+            ],
+            "rec_score": 0.9632613062858582
+        },
+        {
+            "content": "防衛力を強化。",
+            "det_score": 0.8480792999485113,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1894,
+                    1002
+                ],
+                [
+                    2068,
+                    1002
+                ],
+                [
+                    2068,
+                    1037
+                ],
+                [
+                    1894,
+                    1037
+                ]
+            ],
+            "rec_score": 0.9850884079933167
+        },
+        {
+            "content": "自民党 埼玉県第10選挙区 支部長就任",
+            "det_score": 0.7869656986821223,
+            "direction": "horizontal",
+            "points": [
+                [
+                    81,
+                    990
+                ],
+                [
+                    567,
+                    990
+                ],
+                [
+                    567,
+                    1025
+                ],
+                [
+                    81,
+                    1025
+                ]
+            ],
+            "rec_score": 0.987251341342926
+        },
+        {
+            "content": "持続可能な農林業と #",
+            "det_score": 0.817188691078814,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2202,
+                    964
+                ],
+                [
+                    2629,
+                    964
+                ],
+                [
+                    2629,
+                    1008
+                ],
+                [
+                    2202,
+                    1008
+                ]
+            ],
+            "rec_score": 0.6984200477600098
+        },
+        {
+            "content": "の価値を守り、外交·",
+            "det_score": 0.7718958125394932,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1894,
+                    964
+                ],
+                [
+                    2155,
+                    964
+                ],
+                [
+                    2155,
+                    999
+                ],
+                [
+                    1894,
+                    999
+                ]
+            ],
+            "rec_score": 0.9700112342834473
+        },
+        {
+            "content": "令和3年7月 公募選考により",
+            "det_score": 0.8022605942865826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    955
+                ],
+                [
+                    449,
+                    958
+                ],
+                [
+                    449,
+                    993
+                ],
+                [
+                    78,
+                    990
+                ]
+            ],
+            "rec_score": 0.9689257144927979
+        },
+        {
+            "content": "學",
+            "det_score": 0.5143624182903406,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2671,
+                    937
+                ],
+                [
+                    2699,
+                    937
+                ],
+                [
+                    2699,
+                    967
+                ],
+                [
+                    2671,
+                    967
+                ]
+            ],
+            "rec_score": 0.061949796974658966
+        },
+        {
+            "content": "· 衆議院議員 山口泰明事務所を経て",
+            "det_score": 0.7854847996829946,
+            "direction": "horizontal",
+            "points": [
+                [
+                    62,
+                    931
+                ],
+                [
+                    499,
+                    931
+                ],
+                [
+                    499,
+                    958
+                ],
+                [
+                    62,
+                    958
+                ]
+            ],
+            "rec_score": 0.5446614027023315
+        },
+        {
+            "content": "·自由や民主主義など",
+            "det_score": 0.7728666164394882,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1874,
+                    926
+                ],
+                [
+                    2152,
+                    926
+                ],
+                [
+                    2152,
+                    961
+                ],
+                [
+                    1874,
+                    961
+                ]
+            ],
+            "rec_score": 0.8977431654930115
+        },
+        {
+            "content": "向上を推進。",
+            "det_score": 0.8009503540358965,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1220,
+                    920
+                ],
+                [
+                    1378,
+                    920
+                ],
+                [
+                    1378,
+                    964
+                ],
+                [
+                    1220,
+                    964
+                ]
+            ],
+            "rec_score": 0.9918668866157532
+        },
+        {
+            "content": "白",
+            "det_score": 0.6045603912075361,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1108,
+                    902
+                ],
+                [
+                    1190,
+                    902
+                ],
+                [
+                    1190,
+                    952
+                ],
+                [
+                    1108,
+                    952
+                ]
+            ],
+            "rec_score": 0.009705666452646255
+        },
+        {
+            "content": "· 衆議院議員 昔駐事務所(内閣官房長官秘書官)",
+            "det_score": 0.8187101272929684,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    896
+                ],
+                [
+                    662,
+                    896
+                ],
+                [
+                    662,
+                    931
+                ],
+                [
+                    59,
+                    931
+                ]
+            ],
+            "rec_score": 0.07225155830383301
+        },
+        {
+            "content": "で新ビジネスを創出。",
+            "det_score": 0.8628375099471888,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2545,
+                    888
+                ],
+                [
+                    2792,
+                    888
+                ],
+                [
+                    2792,
+                    923
+                ],
+                [
+                    2545,
+                    923
+                ]
+            ],
+            "rec_score": 0.9642571806907654
+        },
+        {
+            "content": "め、質上げや生活の質",
+            "det_score": 0.798677699482856,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1223,
+                    885
+                ],
+                [
+                    1487,
+                    885
+                ],
+                [
+                    1487,
+                    920
+                ],
+                [
+                    1223,
+                    920
+                ]
+            ],
+            "rec_score": 0.4429733157157898
+        },
+        {
+            "content": "憲法改正、平和の実現",
+            "det_score": 0.7765365451210389,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1770,
+                    858
+                ],
+                [
+                    2149,
+                    858
+                ],
+                [
+                    2149,
+                    902
+                ],
+                [
+                    1770,
+                    902
+                ]
+            ],
+            "rec_score": 0.9822765588760376
+        },
+        {
+            "content": "· 東京ガス株式会社",
+            "det_score": 0.8277666967977244,
+            "direction": "horizontal",
+            "points": [
+                [
+                    62,
+                    861
+                ],
+                [
+                    303,
+                    861
+                ],
+                [
+                    303,
+                    888
+                ],
+                [
+                    62,
+                    888
+                ]
+            ],
+            "rec_score": 0.565303385257721
+        },
+        {
+            "content": "「産·学·宮·金」の連携",
+            "det_score": 0.8203689718903754,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2545,
+                    849
+                ],
+                [
+                    2803,
+                    849
+                ],
+                [
+                    2803,
+                    885
+                ],
+                [
+                    2545,
+                    885
+                ]
+            ],
+            "rec_score": 0.5422699451446533
+        },
+        {
+            "content": "社会の意識改革を進",
+            "det_score": 0.7706499693947283,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1226,
+                    847
+                ],
+                [
+                    1487,
+                    847
+                ],
+                [
+                    1487,
+                    882
+                ],
+                [
+                    1226,
+                    882
+                ]
+            ],
+            "rec_score": 0.997174859046936
+        },
+        {
+            "content": "●国立シンガポール大学リークワンユー公共政策大学院 修了",
+            "det_score": 0.7874789983034134,
+            "direction": "horizontal",
+            "points": [
+                [
+                    62,
+                    823
+                ],
+                [
+                    788,
+                    823
+                ],
+                [
+                    788,
+                    858
+                ],
+                [
+                    62,
+                    858
+                ]
+            ],
+            "rec_score": 0.40309035778045654
+        },
+        {
+            "content": "● 交通利便性を活かし、",
+            "det_score": 0.8506505374322857,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2522,
+                    808
+                ],
+                [
+                    2797,
+                    808
+                ],
+                [
+                    2797,
+                    844
+                ],
+                [
+                    2522,
+                    844
+                ]
+            ],
+            "rec_score": 0.7275629639625549
+        },
+        {
+            "content": "領土·領海·網空の防衛と",
+            "det_score": 0.8158676633324303,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1638,
+                    803
+                ],
+                [
+                    2143,
+                    803
+                ],
+                [
+                    2143,
+                    847
+                ],
+                [
+                    1638,
+                    847
+                ]
+            ],
+            "rec_score": 0.1989498883485794
+        },
+        {
+            "content": "· 子育て環境の整備と",
+            "det_score": 0.7652048220903814,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1206,
+                    808
+                ],
+                [
+                    1484,
+                    808
+                ],
+                [
+                    1484,
+                    844
+                ],
+                [
+                    1206,
+                    844
+                ]
+            ],
+            "rec_score": 0.7351599335670471
+        },
+        {
+            "content": "■ 一橋大学国際公共政策大学院 修了",
+            "det_score": 0.7418470087652413,
+            "direction": "horizontal",
+            "points": [
+                [
+                    62,
+                    797
+                ],
+                [
+                    502,
+                    797
+                ],
+                [
+                    502,
+                    823
+                ],
+                [
+                    62,
+                    823
+                ]
+            ],
+            "rec_score": 0.22407855093479156
+        },
+        {
+            "content": "· 成城大学経済学部 卒業",
+            "det_score": 0.7673026245541689,
+            "direction": "horizontal",
+            "points": [
+                [
+                    65,
+                    767
+                ],
+                [
+                    368,
+                    767
+                ],
+                [
+                    368,
+                    794
+                ],
+                [
+                    65,
+                    794
+                ]
+            ],
+            "rec_score": 0.31210532784461975
+        },
+        {
+            "content": "ややさ",
+            "det_score": 0.8247138140434501,
+            "direction": "vertical",
+            "points": [
+                [
+                    3921,
+                    681
+                ],
+                [
+                    4193,
+                    686
+                ],
+                [
+                    4182,
+                    1352
+                ],
+                [
+                    3909,
+                    1347
+                ]
+            ],
+            "rec_score": 0.03418213874101639
+        },
+        {
+            "content": "地域経済の活性化",
+            "det_score": 0.8328218641849495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2449,
+                    741
+                ],
+                [
+                    2803,
+                    741
+                ],
+                [
+                    2803,
+                    794
+                ],
+                [
+                    2449,
+                    794
+                ]
+            ],
+            "rec_score": 0.9994280338287354
+        },
+        {
+            "content": "将来世代の明るい未来の実現",
+            "det_score": 0.8341610555991877,
+            "direction": "horizontal",
+            "points": [
+                [
+                    929,
+                    744
+                ],
+                [
+                    1484,
+                    744
+                ],
+                [
+                    1484,
+                    788
+                ],
+                [
+                    929,
+                    788
+                ]
+            ],
+            "rec_score": 0.9983162879943848
+        },
+        {
+            "content": "· 西武学園文理中学校·高等学校卒業",
+            "det_score": 0.7911958267004826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    65,
+                    735
+                ],
+                [
+                    516,
+                    735
+                ],
+                [
+                    516,
+                    762
+                ],
+                [
+                    65,
+                    762
+                ]
+            ],
+            "rec_score": 0.6378575563430786
+        },
+        {
+            "content": "転換を促進。",
+            "det_score": 0.8586202955116397,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1554,
+                    715
+                ],
+                [
+                    1706,
+                    715
+                ],
+                [
+                    1706,
+                    756
+                ],
+                [
+                    1554,
+                    756
+                ]
+            ],
+            "rec_score": 0.9993901252746582
+        },
+        {
+            "content": "· 川島町立中山小学校卒業",
+            "det_score": 0.7292023040689863,
+            "direction": "horizontal",
+            "points": [
+                [
+                    62,
+                    703
+                ],
+                [
+                    390,
+                    703
+                ],
+                [
+                    390,
+                    729
+                ],
+                [
+                    62,
+                    729
+                ]
+            ],
+            "rec_score": 0.6528318524360657
+        },
+        {
+            "content": "療分野など新産業へ",
+            "det_score": 0.8428650369735363,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1554,
+                    680
+                ],
+                [
+                    1812,
+                    680
+                ],
+                [
+                    1812,
+                    715
+                ],
+                [
+                    1554,
+                    715
+                ]
+            ],
+            "rec_score": 0.7974218130111694
+        },
+        {
+            "content": "HTI",
+            "det_score": 0.506126673359956,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1232,
+                    665
+                ],
+                [
+                    1313,
+                    665
+                ],
+                [
+                    1313,
+                    712
+                ],
+                [
+                    1232,
+                    712
+                ]
+            ],
+            "rec_score": 0.004732227418571711
+        },
+        {
+            "content": "● 昭和5B(1983)年7月 川島町生まれ",
+            "det_score": 0.7955381610584491,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    668
+                ],
+                [
+                    530,
+                    668
+                ],
+                [
+                    530,
+                    703
+                ],
+                [
+                    59,
+                    703
+                ]
+            ],
+            "rec_score": 0.5968546867370605
+        },
+        {
+            "content": "と推進。",
+            "det_score": 0.8358161753627675,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2222,
+                    662
+                ],
+                [
+                    2323,
+                    662
+                ],
+                [
+                    2323,
+                    700
+                ],
+                [
+                    2222,
+                    700
+                ]
+            ],
+            "rec_score": 0.9994056820869446
+        },
+        {
+            "content": "りが豊かに。",
+            "det_score": 0.8331131022503447,
+            "direction": "horizontal",
+            "points": [
+                [
+                    884,
+                    662
+                ],
+                [
+                    1035,
+                    662
+                ],
+                [
+                    1035,
+                    703
+                ],
+                [
+                    884,
+                    703
+                ]
+            ],
+            "rec_score": 0.9261910319328308
+        },
+        {
+            "content": "活かし、宇宙·先端園",
+            "det_score": 0.8189150128904207,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1549,
+                    641
+                ],
+                [
+                    1807,
+                    641
+                ],
+                [
+                    1807,
+                    677
+                ],
+                [
+                    1549,
+                    677
+                ]
+            ],
+            "rec_score": 0.56358802318573
+        },
+        {
+            "content": "えた街づくりを自治体",
+            "det_score": 0.9119424685246527,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2222,
+                    621
+                ],
+                [
+                    2486,
+                    624
+                ],
+                [
+                    2486,
+                    662
+                ],
+                [
+                    2222,
+                    659
+                ]
+            ],
+            "rec_score": 0.998816728591919
+        },
+        {
+            "content": "改革を進め、一人ひと",
+            "det_score": 0.8346440765062968,
+            "direction": "horizontal",
+            "points": [
+                [
+                    884,
+                    624
+                ],
+                [
+                    1142,
+                    624
+                ],
+                [
+                    1142,
+                    659
+                ],
+                [
+                    884,
+                    659
+                ]
+            ],
+            "rec_score": 0.9939790368080139
+        },
+        {
+            "content": "妻·子ども2人(小学校4年·1年)",
+            "det_score": 0.7756523942517921,
+            "direction": "horizontal",
+            "points": [
+                [
+                    283,
+                    627
+                ],
+                [
+                    620,
+                    627
+                ],
+                [
+                    620,
+                    653
+                ],
+                [
+                    283,
+                    653
+                ]
+            ],
+            "rec_score": 0.49141886830329895
+        },
+        {
+            "content": "家族",
+            "det_score": 0.7941082919898785,
+            "direction": "horizontal",
+            "points": [
+                [
+                    95,
+                    621
+                ],
+                [
+                    188,
+                    621
+                ],
+                [
+                    188,
+                    659
+                ],
+                [
+                    95,
+                    659
+                ]
+            ],
+            "rec_score": 0.989292562007904
+        },
+        {
+            "content": "● 中小企業の技術力を",
+            "det_score": 0.8596786820415232,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1529,
+                    597
+                ],
+                [
+                    1813,
+                    601
+                ],
+                [
+                    1812,
+                    639
+                ],
+                [
+                    1529,
+                    635
+                ]
+            ],
+            "rec_score": 0.9407663941383362
+        },
+        {
+            "content": "好きな食べ物",
+            "det_score": 0.7712330563536173,
+            "direction": "horizontal",
+            "points": [
+                [
+                    92,
+                    592
+                ],
+                [
+                    289,
+                    589
+                ],
+                [
+                    289,
+                    624
+                ],
+                [
+                    93,
+                    627
+                ]
+            ],
+            "rec_score": 0.32927805185317993
+        },
+        {
+            "content": "トラフ地震、豪雨に備",
+            "det_score": 0.9236566832852224,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2228,
+                    592
+                ],
+                [
+                    2483,
+                    592
+                ],
+                [
+                    2483,
+                    618
+                ],
+                [
+                    2228,
+                    618
+                ]
+            ],
+            "rec_score": 0.41812804341316223
+        },
+        {
+            "content": "カレーライス·餃子·ハンバーグ",
+            "det_score": 0.7984807331866198,
+            "direction": "horizontal",
+            "points": [
+                [
+                    269,
+                    589
+                ],
+                [
+                    656,
+                    586
+                ],
+                [
+                    657,
+                    624
+                ],
+                [
+                    269,
+                    627
+                ]
+            ],
+            "rec_score": 0.8703938722610474
+        },
+        {
+            "content": "見直し、柔軟な働き方",
+            "det_score": 0.7971710952601038,
+            "direction": "horizontal",
+            "points": [
+                [
+                    887,
+                    586
+                ],
+                [
+                    1145,
+                    586
+                ],
+                [
+                    1145,
+                    621
+                ],
+                [
+                    887,
+                    621
+                ]
+            ],
+            "rec_score": 0.9992601275444031
+        },
+        {
+            "content": "Never give upl(決して諦めない!)",
+            "det_score": 0.7718189062140374,
+            "direction": "horizontal",
+            "points": [
+                [
+                    275,
+                    565
+                ],
+                [
+                    668,
+                    565
+                ],
+                [
+                    668,
+                    592
+                ],
+                [
+                    275,
+                    592
+                ]
+            ],
+            "rec_score": 0.5612543821334839
+        },
+        {
+            "content": "好きな言葉",
+            "det_score": 0.7399147804164644,
+            "direction": "horizontal",
+            "points": [
+                [
+                    98,
+                    559
+                ],
+                [
+                    247,
+                    559
+                ],
+                [
+                    247,
+                    595
+                ],
+                [
+                    98,
+                    595
+                ]
+            ],
+            "rec_score": 0.9993657469749451
+        },
+        {
+            "content": "· 首都直下地震や南海",
+            "det_score": 0.8909271792231912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2205,
+                    548
+                ],
+                [
+                    2486,
+                    548
+                ],
+                [
+                    2486,
+                    583
+                ],
+                [
+                    2205,
+                    583
+                ]
+            ],
+            "rec_score": 0.5461015701293945
+        },
+        {
+            "content": "● 年収の壁や定年制を",
+            "det_score": 0.8894706535082992,
+            "direction": "horizontal",
+            "points": [
+                [
+                    864,
+                    548
+                ],
+                [
+                    1145,
+                    548
+                ],
+                [
+                    1145,
+                    583
+                ],
+                [
+                    864,
+                    583
+                ]
+            ],
+            "rec_score": 0.9035859107971191
+        },
+        {
+            "content": "の実現",
+            "det_score": 0.8368599241402369,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1526,
+                    533
+                ],
+                [
+                    1669,
+                    533
+                ],
+                [
+                    1669,
+                    589
+                ],
+                [
+                    1526,
+                    589
+                ]
+            ],
+            "rec_score": 0.9960156083106995
+        },
+        {
+            "content": "野球·スキー(準指導国資格を保有)·ゴルフ",
+            "det_score": 0.8196339940835717,
+            "direction": "horizontal",
+            "points": [
+                [
+                    281,
+                    533
+                ],
+                [
+                    732,
+                    533
+                ],
+                [
+                    732,
+                    559
+                ],
+                [
+                    281,
+                    559
+                ]
+            ],
+            "rec_score": 0.28550150990486145
+        },
+        {
+            "content": "趣味",
+            "det_score": 0.8235429525375366,
+            "direction": "horizontal",
+            "points": [
+                [
+                    93,
+                    521
+                ],
+                [
+                    191,
+                    521
+                ],
+                [
+                    191,
+                    568
+                ],
+                [
+                    93,
+                    568
+                ]
+            ],
+            "rec_score": 0.9974269270896912
+        },
+        {
+            "content": "防災·減災·国土強靭化の実現",
+            "det_score": 0.7733767920771971,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2205,
+                    483
+                ],
+                [
+                    2797,
+                    483
+                ],
+                [
+                    2797,
+                    527
+                ],
+                [
+                    2205,
+                    527
+                ]
+            ],
+            "rec_score": 0.6847976446151733
+        },
+        {
+            "content": "1983年(昭和58年)7月28日生まれ 42歳",
+            "det_score": 0.8059000023429804,
+            "direction": "horizontal",
+            "points": [
+                [
+                    101,
+                    486
+                ],
+                [
+                    690,
+                    486
+                ],
+                [
+                    690,
+                    521
+                ],
+                [
+                    101,
+                    521
+                ]
+            ],
+            "rec_score": 0.9631551504135132
+        },
+        {
+            "content": "「強い日本経済」",
+            "det_score": 0.8620144947332082,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1535,
+                    477
+                ],
+                [
+                    1829,
+                    477
+                ],
+                [
+                    1829,
+                    530
+                ],
+                [
+                    1535,
+                    530
+                ]
+            ],
+            "rec_score": 0.9492101073265076
+        },
+        {
+            "content": "物価高を上回る所得の実現",
+            "det_score": 0.9066153437328233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    477
+                ],
+                [
+                    1378,
+                    480
+                ],
+                [
+                    1377,
+                    527
+                ],
+                [
+                    861,
+                    524
+                ]
+            ],
+            "rec_score": 0.7263662219047546
+        },
+        {
+            "content": "すすむさんと、",
+            "det_score": 0.853313670133133,
+            "direction": "vertical",
+            "points": [
+                [
+                    3212,
+                    448
+                ],
+                [
+                    3299,
+                    448
+                ],
+                [
+                    3299,
+                    1002
+                ],
+                [
+                    3212,
+                    1002
+                ]
+            ],
+            "rec_score": 0.9288126230239868
+        },
+        {
+            "content": "山口すすむ プロフィール",
+            "det_score": 0.8037152627788978,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    387
+                ],
+                [
+                    693,
+                    387
+                ],
+                [
+                    693,
+                    457
+                ],
+                [
+                    70,
+                    457
+                ]
+            ],
+            "rec_score": 0.8377465605735779
+        },
+        {
+            "content": "」をまもる政治",
+            "det_score": 0.808513282262105,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1678,
+                    366
+                ],
+                [
+                    2127,
+                    366
+                ],
+                [
+                    2127,
+                    436
+                ],
+                [
+                    1678,
+                    436
+                ]
+            ],
+            "rec_score": 0.9131217002868652
+        },
+        {
+            "content": "「地域」をまもる政治",
+            "det_score": 0.8515446041451398,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2197,
+                    352
+                ],
+                [
+                    2806,
+                    352
+                ],
+                [
+                    2806,
+                    439
+                ],
+                [
+                    2197,
+                    439
+                ]
+            ],
+            "rec_score": 0.9932248592376709
+        },
+        {
+            "content": "「人」をまもる政治",
+            "det_score": 0.8337858685998472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    887,
+                    345
+                ],
+                [
+                    1462,
+                    352
+                ],
+                [
+                    1461,
+                    440
+                ],
+                [
+                    886,
+                    433
+                ]
+            ],
+            "rec_score": 0.9966481924057007
+        },
+        {
+            "content": "を創ります",
+            "det_score": 0.847068893832676,
+            "direction": "vertical",
+            "points": [
+                [
+                    2893,
+                    313
+                ],
+                [
+                    3033,
+                    313
+                ],
+                [
+                    3033,
+                    972
+                ],
+                [
+                    2893,
+                    972
+                ]
+            ],
+            "rec_score": 0.9927136301994324
+        },
+        {
+            "content": "いざ再起動~神は現場に宿る",
+            "det_score": 0.84545902342046,
+            "direction": "vertical",
+            "points": [
+                [
+                    3799,
+                    246
+                ],
+                [
+                    3875,
+                    246
+                ],
+                [
+                    3875,
+                    1154
+                ],
+                [
+                    3799,
+                    1154
+                ]
+            ],
+            "rec_score": 0.9065712094306946
+        },
+        {
+            "content": "強く豊かな国",
+            "det_score": 0.8272085551169424,
+            "direction": "vertical",
+            "points": [
+                [
+                    3032,
+                    165
+                ],
+                [
+                    3206,
+                    164
+                ],
+                [
+                    3213,
+                    974
+                ],
+                [
+                    3039,
+                    976
+                ]
+            ],
+            "rec_score": 0.9623870849609375
+        },
+        {
+            "content": "選挙戦で苦杯を飲んだ。自分の想いを一人でも多く伝えるにはどう",
+            "det_score": 0.7966662852849319,
+            "direction": "vertical",
+            "points": [
+                [
+                    3731,
+                    132
+                ],
+                [
+                    3774,
+                    132
+                ],
+                [
+                    3774,
+                    1306
+                ],
+                [
+                    3731,
+                    1306
+                ]
+            ],
+            "rec_score": 0.7848532795906067
+        },
+        {
+            "content": "「かたち」にすることが自分の使命と再認識した。「神は現場に宿る",
+            "det_score": 0.8018401809733078,
+            "direction": "vertical",
+            "points": [
+                [
+                    3448,
+                    94
+                ],
+                [
+                    3499,
+                    94
+                ],
+                [
+                    3499,
+                    1303
+                ],
+                [
+                    3448,
+                    1303
+                ]
+            ],
+            "rec_score": 0.5153297185897827
+        },
+        {
+            "content": "チャレンジ!来疲れ。",
+            "det_score": 0.8719820953975258,
+            "direction": "horizontal",
+            "points": [
+                [
+                    276,
+                    0
+                ],
+                [
+                    2865,
+                    0
+                ],
+                [
+                    2863,
+                    378
+                ],
+                [
+                    274,
+                    366
+                ]
+            ],
+            "rec_score": 0.07594048231840134
+        },
+        {
+            "content": "すれば良いか、自問自答しながら、とにかく毎朝駅頭に立ち、昼は街",
+            "det_score": 0.8191113892630066,
+            "direction": "vertical",
+            "points": [
+                [
+                    3673,
+                    91
+                ],
+                [
+                    3723,
+                    91
+                ],
+                [
+                    3723,
+                    1312
+                ],
+                [
+                    3673,
+                    1312
+                ]
+            ],
+            "rec_score": 0.9251905083656311
+        },
+        {
+            "content": "行く皆さんに声を掛け、選挙区津々浦々で対話集会を重ねた。時には",
+            "det_score": 0.798119844360157,
+            "direction": "vertical",
+            "points": [
+                [
+                    3611,
+                    88
+                ],
+                [
+                    3670,
+                    88
+                ],
+                [
+                    3670,
+                    1315
+                ],
+                [
+                    3611,
+                    1315
+                ]
+            ],
+            "rec_score": 0.99006587266922
+        },
+        {
+            "content": "参加者ひとり、一対一で質問に答え、自分の熱い想いを語ったことも",
+            "det_score": 0.8043476014315862,
+            "direction": "vertical",
+            "points": [
+                [
+                    3558,
+                    91
+                ],
+                [
+                    3608,
+                    91
+                ],
+                [
+                    3608,
+                    1309
+                ],
+                [
+                    3558,
+                    1309
+                ]
+            ],
+            "rec_score": 0.9960905313491821
+        },
+        {
+            "content": "ある。そこでいただいた、様々な世代の貴重なご意見を、国政の場で",
+            "det_score": 0.8047788867495267,
+            "direction": "vertical",
+            "points": [
+                [
+                    3504,
+                    91
+                ],
+                [
+                    3555,
+                    91
+                ],
+                [
+                    3555,
+                    1309
+                ],
+                [
+                    3504,
+                    1309
+                ]
+            ],
+            "rec_score": 0.9935613870620728
+        },
+        {
+            "content": "私の座右の銘であるこの言葉を改めて心に刻み、いざ、再起動!",
+            "det_score": 0.7721377284837712,
+            "direction": "vertical",
+            "points": [
+                [
+                    3395,
+                    94
+                ],
+                [
+                    3437,
+                    94
+                ],
+                [
+                    3437,
+                    1230
+                ],
+                [
+                    3395,
+                    1230
+                ]
+            ],
+            "rec_score": 0.9605278372764587
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8922720151492906,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2876,
+                    53
+                ],
+                [
+                    3316,
+                    53
+                ],
+                [
+                    3316,
+                    152
+                ],
+                [
+                    2876,
+                    152
+                ]
+            ],
+            "rec_score": 0.999701738357544
+        }
+    ]
+}

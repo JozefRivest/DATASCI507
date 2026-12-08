@@ -1,0 +1,3260 @@
+{
+    "figures": [
+        {
+            "box": [
+                970,
+                44,
+                1183,
+                355
+            ],
+            "direction": "horizontal",
+            "order": 52,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                968,
+                714,
+                1207,
+                1449
+            ],
+            "direction": "vertical",
+            "order": 54,
+            "paragraphs": [
+                {
+                    "box": [
+                        968,
+                        709,
+                        1204,
+                        1443
+                    ],
+                    "contents": "けいじ\n古屋圭司\nふるや",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": "section_headings"
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                33,
+                29,
+                943,
+                153
+            ],
+            "contents": "「実現する政治。」",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                50,
+                190,
+                477,
+                227
+            ],
+            "contents": "東濃地域の「実現する政治。」",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                39,
+                247,
+                356,
+                281
+            ],
+            "contents": "◇東濃自動運転特区◇",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                40,
+                294,
+                487,
+                347
+            ],
+            "contents": "全国初の広域による自動運転事業を実現。東濃\n全域でレベル4自動運転運行を行います。",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                37,
+                362,
+                282,
+                397
+            ],
+            "contents": "◇リニア新幹線◇",
+            "direction": "horizontal",
+            "order": 4,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                38,
+                409,
+                484,
+                489
+            ],
+            "contents": "東濃広域を繋ぐアクセス整備の推進、本社機\n能·研究開発機関の誘致など、リニア開業を\n見据え、東濃を一つの経済圏に。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                36,
+                508,
+                226,
+                543
+            ],
+            "contents": "◇地方経済◇",
+            "direction": "horizontal",
+            "order": 6,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                34,
+                557,
+                485,
+                636
+            ],
+            "contents": "社会機能分散型国づくりを推進、中小企業支援策\nを強化し、東濃地域を力強く豊かに。国土強靭\n化を推進し、安定と成長の東濃地域を創る。",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                36,
+                653,
+                254,
+                688
+            ],
+            "contents": "◇大学院誘致◇",
+            "direction": "horizontal",
+            "order": 8,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                35,
+                701,
+                475,
+                781
+            ],
+            "contents": "東海国立大学機構(名古屋大学·岐阜大学)\n大学院·研究開発機関誘致の協議会を設立。\n東濃に、産学官連携の先端技術研究を推進,",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                37,
+                797,
+                288,
+                831
+            ],
+            "contents": "◇核融合実用化◇",
+            "direction": "horizontal",
+            "order": 10,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                35,
+                843,
+                484,
+                896
+            ],
+            "contents": "政府が目指す2030年代の核融合発電実用\n化。核融合科学研究所に実現拠点を形成。",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                37,
+                918,
+                255,
+                952
+            ],
+            "contents": "◇防災庁設置◇",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                39,
+                966,
+                477,
+                1019
+            ],
+            "contents": "災害に強い東濃をめざし、県と一体となって\n誘致を進めます。",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                37,
+                1040,
+                407,
+                1074
+            ],
+            "contents": "◇東濃中部医療センター◇",
+            "direction": "horizontal",
+            "order": 14,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                38,
+                1086,
+                480,
+                1139
+            ],
+            "contents": "国の車点区域に指定し、新病院が2月に開業.\n将来にわたり安定した東濃の医療体制を構築。",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                34,
+                1155,
+                309,
+                1190
+            ],
+            "contents": "◇データセンター◇",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                36,
+                1199,
+                486,
+                1251
+            ],
+            "contents": "東濃地域の利点(サイバー攻撃に強い花固岩\n日本の真中、リニア)を活かし集積地に。",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                37,
+                1270,
+                366,
+                1305
+            ],
+            "contents": "◇陶磁器·タイル·木材◇",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                38,
+                1318,
+                475,
+                1397
+            ],
+            "contents": "東濃資源の高付加価値化、積極活用を推進。\n美濃焼はASEANをはじめ海外へ積極展開.\nリニア駅に、地元木材、タイルを徹底活用。",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                549,
+                189,
+                913,
+                227
+            ],
+            "contents": "国政の「実現する政治。」",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                524,
+                241,
+                940,
+                336
+            ],
+            "contents": "強い経済を実行「責任ある積極財政」で生活を守る。\n総合経済対策 2.2%強制度額の金利?生以補正予測を目けます。\n食料品の消費税率 2年間ゼロを実現します。",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                553,
+                359,
+                691,
+                409
+            ],
+            "contents": "ガソリン税\n暫定税率廃止",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                549,
+                420,
+                690,
+                495
+            ],
+            "contents": "約1.2万円\nの減税\n(1世帯/年)",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                552,
+                530,
+                678,
+                580
+            ],
+            "contents": "中小·小規模\n事業者支援",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                540,
+                587,
+                706,
+                691
+            ],
+            "contents": "賃上げ単価引上げ等\n政府全体で\n1兆円規模\nの支援",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                554,
+                724,
+                684,
+                772
+            ],
+            "contents": "重点支援地方\n交付金の拡充",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                535,
+                781,
+                701,
+                849
+            ],
+            "contents": "消費下支え、食料品\n物価高騰対策支援\n4人家族の場合、",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                535,
+                854,
+                707,
+                883
+            ],
+            "contents": "総額約3.2万円",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                525,
+                900,
+                729,
+                926
+            ],
+            "contents": "令和8年度に向けて",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                752,
+                359,
+                919,
+                491
+            ],
+            "contents": "電気·ガス代支援\n約7,300円\nの補助\n(1世帯/1~3月の\n3か月間)",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                749,
+                531,
+                906,
+                556
+            ],
+            "contents": "子育て応援手当",
+            "direction": "horizontal",
+            "order": 31,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                753,
+                565,
+                920,
+                688
+            ],
+            "contents": "物価高の影響を\n強く受ける\n子育て世帯のため\nこども1人当たり\n2万円支給",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                750,
+                719,
+                920,
+                770
+            ],
+            "contents": "所得税減税\n「年収の壁見直し」",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                747,
+                779,
+                927,
+                882
+            ],
+            "contents": "年収の壁を\n178万円以上に拡大\n納税者1人あたり\n約3~6万円減税",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                533,
+                933,
+                816,
+                955
+            ],
+            "contents": "·122兆円規模の予算案を決定",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                533,
+                958,
+                761,
+                980
+            ],
+            "contents": "·公立小学校の給食無償化",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                532,
+                985,
+                703,
+                1004
+            ],
+            "contents": "· 高校授業料無償化",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                532,
+                1009,
+                859,
+                1031
+            ],
+            "contents": "·日本再起の戦略17分野を先行投資",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                523,
+                1038,
+                934,
+                1095
+            ],
+            "contents": "Al·半導体、バイオ、デジタル·サイバーセキュリティ、コン\nテンツ、資源エネルギー、安全保障、GX、防災·国土強靱化\n先端医療、フュージョンエネルギー、情報通信など",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                524,
+                1109,
+                878,
+                1176
+            ],
+            "contents": "国の予算を根本から改め、本予算で\n必要なものを措置。複数年度の財政出動で\n真の成長戦略に繋げる仕組みをつくる。",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                524,
+                1190,
+                624,
+                1216
+            ],
+            "contents": "憲法改正",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                525,
+                1221,
+                939,
+                1280
+            ],
+            "contents": "日本が世界から信頼される国であり続けるため、大きく変化\nした国内外の環境に対応するため、憲法改正が不可欠です。\n主権者である国民の皆様による国民投票を目指します。",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                523,
+                1291,
+                861,
+                1316
+            ],
+            "contents": "外交~政治主導による力強い日本外交~",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                523,
+                1320,
+                934,
+                1398
+            ],
+            "contents": "世界の安全保障環境が大きく変わる今、外交力·防衛力強化\nで国民の安全と国家の繁栄を支え、世界の分断を防ぎ民主\n主義を守ります。議員外交を推進し、再び世界の真ん中で\n咲きほこる力強い外交を構築します。",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                36,
+                1433,
+                666,
+                1459
+            ],
+            "contents": "詳しい政策は、古屋圭司 HP、SNSをご覧ください。",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                134,
+                1466,
+                286,
+                1483
+            ],
+            "contents": "古屋圭司のホームページ",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                298,
+                1484,
+                445,
+                1503
+            ],
+            "contents": "古屋圭司のYouTube",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                738,
+                1439,
+                939,
+                1525
+            ],
+            "contents": "比例代表は\n自民党へ",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                135,
+                1488,
+                241,
+                1506
+            ],
+            "contents": "危盛 古屋圭司",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                523,
+                1483,
+                670,
+                1502
+            ],
+            "contents": "古屋圭司のfacebook",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                133,
+                1506,
+                731,
+                1523
+            ],
+            "contents": "sites.google.com/view/furuyakeji https://www.tube.com/c/古層圭司チャンネル http://facebook.com/furuyakeilili",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                985,
+                374,
+                1171,
+                682
+            ],
+            "contents": "岐阜五区\n自民党公認\n党選挙対策委員長\n元国務大臣",
+            "direction": "vertical",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                1020,
+                1475,
+                1124,
+                1517
+            ],
+            "contents": "73歳",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "sites.google.com/view/furuyakeji https://www.tube.com/c/古層圭司チャンネル http://facebook.com/furuyakeilili",
+            "det_score": 0.8233022491576905,
+            "direction": "horizontal",
+            "points": [
+                [
+                    131,
+                    1507
+                ],
+                [
+                    730,
+                    1506
+                ],
+                [
+                    730,
+                    1521
+                ],
+                [
+                    131,
+                    1522
+                ]
+            ],
+            "rec_score": 0.015179823152720928
+        },
+        {
+            "content": "危盛 古屋圭司",
+            "det_score": 0.7266654310710478,
+            "direction": "horizontal",
+            "points": [
+                [
+                    135,
+                    1486
+                ],
+                [
+                    241,
+                    1486
+                ],
+                [
+                    241,
+                    1504
+                ],
+                [
+                    135,
+                    1504
+                ]
+            ],
+            "rec_score": 0.24579386413097382
+        },
+        {
+            "content": "古屋圭司のfacebook",
+            "det_score": 0.8675234308141974,
+            "direction": "horizontal",
+            "points": [
+                [
+                    524,
+                    1484
+                ],
+                [
+                    670,
+                    1484
+                ],
+                [
+                    670,
+                    1502
+                ],
+                [
+                    524,
+                    1502
+                ]
+            ],
+            "rec_score": 0.997519850730896
+        },
+        {
+            "content": "古屋圭司のYouTube",
+            "det_score": 0.874211607675247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    297,
+                    1484
+                ],
+                [
+                    444,
+                    1484
+                ],
+                [
+                    444,
+                    1502
+                ],
+                [
+                    297,
+                    1502
+                ]
+            ],
+            "rec_score": 0.9960835576057434
+        },
+        {
+            "content": "自民党へ",
+            "det_score": 0.8911135155636414,
+            "direction": "horizontal",
+            "points": [
+                [
+                    740,
+                    1471
+                ],
+                [
+                    943,
+                    1471
+                ],
+                [
+                    943,
+                    1524
+                ],
+                [
+                    740,
+                    1524
+                ]
+            ],
+            "rec_score": 0.8206730484962463
+        },
+        {
+            "content": "73歳",
+            "det_score": 0.8999277778427963,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1016,
+                    1472
+                ],
+                [
+                    1128,
+                    1472
+                ],
+                [
+                    1128,
+                    1521
+                ],
+                [
+                    1016,
+                    1521
+                ]
+            ],
+            "rec_score": 0.9998812675476074
+        },
+        {
+            "content": "古屋圭司のホームページ",
+            "det_score": 0.8994954659111714,
+            "direction": "horizontal",
+            "points": [
+                [
+                    133,
+                    1468
+                ],
+                [
+                    286,
+                    1467
+                ],
+                [
+                    286,
+                    1483
+                ],
+                [
+                    133,
+                    1484
+                ]
+            ],
+            "rec_score": 0.975216269493103
+        },
+        {
+            "content": "比例代表は",
+            "det_score": 0.9113341996756692,
+            "direction": "horizontal",
+            "points": [
+                [
+                    739,
+                    1440
+                ],
+                [
+                    836,
+                    1440
+                ],
+                [
+                    836,
+                    1462
+                ],
+                [
+                    739,
+                    1462
+                ]
+            ],
+            "rec_score": 0.9997824430465698
+        },
+        {
+            "content": "詳しい政策は、古屋圭司 HP、SNSをご覧ください。",
+            "det_score": 0.8721090232739682,
+            "direction": "horizontal",
+            "points": [
+                [
+                    134,
+                    1436
+                ],
+                [
+                    664,
+                    1436
+                ],
+                [
+                    664,
+                    1457
+                ],
+                [
+                    134,
+                    1457
+                ]
+            ],
+            "rec_score": 0.9388017058372498
+        },
+        {
+            "content": "咲きほこる力強い外交を構築します。",
+            "det_score": 0.8443517430174736,
+            "direction": "horizontal",
+            "points": [
+                [
+                    525,
+                    1380
+                ],
+                [
+                    786,
+                    1380
+                ],
+                [
+                    786,
+                    1395
+                ],
+                [
+                    525,
+                    1395
+                ]
+            ],
+            "rec_score": 0.9105386137962341
+        },
+        {
+            "content": "リニア駅に、地元木材、タイルを徹底活用。",
+            "det_score": 0.8751753694777361,
+            "direction": "horizontal",
+            "points": [
+                [
+                    42,
+                    1375
+                ],
+                [
+                    455,
+                    1375
+                ],
+                [
+                    455,
+                    1393
+                ],
+                [
+                    42,
+                    1393
+                ]
+            ],
+            "rec_score": 0.9943997859954834
+        },
+        {
+            "content": "主義を守ります。議員外交を推進し、再び世界の真ん中で",
+            "det_score": 0.9178543586720082,
+            "direction": "horizontal",
+            "points": [
+                [
+                    526,
+                    1361
+                ],
+                [
+                    933,
+                    1361
+                ],
+                [
+                    933,
+                    1376
+                ],
+                [
+                    526,
+                    1376
+                ]
+            ],
+            "rec_score": 0.9946196675300598
+        },
+        {
+            "content": "美濃焼はASEANをはじめ海外へ積極展開.",
+            "det_score": 0.8351380777116528,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    1347
+                ],
+                [
+                    474,
+                    1347
+                ],
+                [
+                    474,
+                    1368
+                ],
+                [
+                    39,
+                    1368
+                ]
+            ],
+            "rec_score": 0.7385715246200562
+        },
+        {
+            "content": "で国民の安全と国家の繁栄を支え、世界の分断を防ぎ民主",
+            "det_score": 0.8869008629431233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    527,
+                    1342
+                ],
+                [
+                    934,
+                    1342
+                ],
+                [
+                    934,
+                    1357
+                ],
+                [
+                    527,
+                    1357
+                ]
+            ],
+            "rec_score": 0.99717116355896
+        },
+        {
+            "content": "世界の安全保障環境が大きく変わる今、外交力·防衛力強化",
+            "det_score": 0.8322870435432066,
+            "direction": "horizontal",
+            "points": [
+                [
+                    524,
+                    1322
+                ],
+                [
+                    933,
+                    1322
+                ],
+                [
+                    933,
+                    1340
+                ],
+                [
+                    524,
+                    1340
+                ]
+            ],
+            "rec_score": 0.9631984829902649
+        },
+        {
+            "content": "東濃資源の高付加価値化、積極活用を推進。",
+            "det_score": 0.8492152708121447,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    1320
+                ],
+                [
+                    471,
+                    1320
+                ],
+                [
+                    471,
+                    1341
+                ],
+                [
+                    39,
+                    1341
+                ]
+            ],
+            "rec_score": 0.9809792637825012
+        },
+        {
+            "content": "外交~政治主導による力強い日本外交~",
+            "det_score": 0.8483009229738886,
+            "direction": "horizontal",
+            "points": [
+                [
+                    526,
+                    1292
+                ],
+                [
+                    862,
+                    1292
+                ],
+                [
+                    862,
+                    1314
+                ],
+                [
+                    526,
+                    1314
+                ]
+            ],
+            "rec_score": 0.9982879757881165
+        },
+        {
+            "content": "◇陶磁器·タイル·木材◇",
+            "det_score": 0.8235268121047373,
+            "direction": "horizontal",
+            "points": [
+                [
+                    37,
+                    1270
+                ],
+                [
+                    367,
+                    1270
+                ],
+                [
+                    367,
+                    1304
+                ],
+                [
+                    37,
+                    1304
+                ]
+            ],
+            "rec_score": 0.8440062403678894
+        },
+        {
+            "content": "主権者である国民の皆様による国民投票を目指します。",
+            "det_score": 0.8057403225156652,
+            "direction": "horizontal",
+            "points": [
+                [
+                    526,
+                    1261
+                ],
+                [
+                    917,
+                    1261
+                ],
+                [
+                    917,
+                    1276
+                ],
+                [
+                    526,
+                    1276
+                ]
+            ],
+            "rec_score": 0.9983444213867188
+        },
+        {
+            "content": "した国内外の環境に対応するため、憲法改正が不可欠です。",
+            "det_score": 0.8591037270977057,
+            "direction": "horizontal",
+            "points": [
+                [
+                    529,
+                    1243
+                ],
+                [
+                    932,
+                    1243
+                ],
+                [
+                    932,
+                    1258
+                ],
+                [
+                    529,
+                    1258
+                ]
+            ],
+            "rec_score": 0.9865453839302063
+        },
+        {
+            "content": "日本の真中、リニア)を活かし集積地に。",
+            "det_score": 0.8649602529779502,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    1226
+                ],
+                [
+                    430,
+                    1227
+                ],
+                [
+                    430,
+                    1249
+                ],
+                [
+                    38,
+                    1248
+                ]
+            ],
+            "rec_score": 0.9960262775421143
+        },
+        {
+            "content": "日本が世界から信頼される国であり続けるため、大きく変化",
+            "det_score": 0.8847166036714583,
+            "direction": "horizontal",
+            "points": [
+                [
+                    528,
+                    1223
+                ],
+                [
+                    938,
+                    1223
+                ],
+                [
+                    938,
+                    1238
+                ],
+                [
+                    528,
+                    1238
+                ]
+            ],
+            "rec_score": 0.9991133213043213
+        },
+        {
+            "content": "東濃地域の利点(サイバー攻撃に強い花固岩",
+            "det_score": 0.8736572622896784,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    1201
+                ],
+                [
+                    484,
+                    1201
+                ],
+                [
+                    484,
+                    1222
+                ],
+                [
+                    38,
+                    1222
+                ]
+            ],
+            "rec_score": 0.35052600502967834
+        },
+        {
+            "content": "憲法改正",
+            "det_score": 0.902427870538544,
+            "direction": "horizontal",
+            "points": [
+                [
+                    522,
+                    1188
+                ],
+                [
+                    625,
+                    1188
+                ],
+                [
+                    625,
+                    1216
+                ],
+                [
+                    522,
+                    1216
+                ]
+            ],
+            "rec_score": 0.9995664358139038
+        },
+        {
+            "content": "けいじ",
+            "det_score": 0.6504594697877765,
+            "direction": "vertical",
+            "points": [
+                [
+                    1155,
+                    1172
+                ],
+                [
+                    1209,
+                    1172
+                ],
+                [
+                    1209,
+                    1344
+                ],
+                [
+                    1155,
+                    1344
+                ]
+            ],
+            "rec_score": 0.9907235503196716
+        },
+        {
+            "content": "◇データセンター◇",
+            "det_score": 0.8190285289754292,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    1157
+                ],
+                [
+                    306,
+                    1157
+                ],
+                [
+                    306,
+                    1185
+                ],
+                [
+                    38,
+                    1185
+                ]
+            ],
+            "rec_score": 0.9288272857666016
+        },
+        {
+            "content": "真の成長戦略に繋げる仕組みをつくる。",
+            "det_score": 0.8779975333023224,
+            "direction": "horizontal",
+            "points": [
+                [
+                    525,
+                    1154
+                ],
+                [
+                    847,
+                    1155
+                ],
+                [
+                    847,
+                    1174
+                ],
+                [
+                    525,
+                    1173
+                ]
+            ],
+            "rec_score": 0.956174910068512
+        },
+        {
+            "content": "必要なものを措置。複数年度の財政出動で",
+            "det_score": 0.812855617685927,
+            "direction": "horizontal",
+            "points": [
+                [
+                    526,
+                    1133
+                ],
+                [
+                    877,
+                    1133
+                ],
+                [
+                    877,
+                    1151
+                ],
+                [
+                    526,
+                    1151
+                ]
+            ],
+            "rec_score": 0.9868137836456299
+        },
+        {
+            "content": "将来にわたり安定した東濃の医療体制を構築。",
+            "det_score": 0.8744281168963332,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    1115
+                ],
+                [
+                    477,
+                    1115
+                ],
+                [
+                    477,
+                    1136
+                ],
+                [
+                    39,
+                    1136
+                ]
+            ],
+            "rec_score": 0.47391942143440247
+        },
+        {
+            "content": "国の予算を根本から改め、本予算で",
+            "det_score": 0.855365158018759,
+            "direction": "horizontal",
+            "points": [
+                [
+                    527,
+                    1110
+                ],
+                [
+                    827,
+                    1110
+                ],
+                [
+                    827,
+                    1128
+                ],
+                [
+                    527,
+                    1128
+                ]
+            ],
+            "rec_score": 0.9994097352027893
+        },
+        {
+            "content": "国の車点区域に指定し、新病院が2月に開業.",
+            "det_score": 0.8578348733049488,
+            "direction": "horizontal",
+            "points": [
+                [
+                    42,
+                    1090
+                ],
+                [
+                    476,
+                    1090
+                ],
+                [
+                    476,
+                    1108
+                ],
+                [
+                    42,
+                    1108
+                ]
+            ],
+            "rec_score": 0.26795050501823425
+        },
+        {
+            "content": "先端医療、フュージョンエネルギー、情報通信など",
+            "det_score": 0.9113195117333257,
+            "direction": "horizontal",
+            "points": [
+                [
+                    525,
+                    1077
+                ],
+                [
+                    895,
+                    1078
+                ],
+                [
+                    895,
+                    1094
+                ],
+                [
+                    525,
+                    1093
+                ]
+            ],
+            "rec_score": 0.998207688331604
+        },
+        {
+            "content": "テンツ、資源エネルギー、安全保障、GX、防災·国土強靱化",
+            "det_score": 0.8396053016391294,
+            "direction": "horizontal",
+            "points": [
+                [
+                    527,
+                    1059
+                ],
+                [
+                    932,
+                    1059
+                ],
+                [
+                    932,
+                    1074
+                ],
+                [
+                    527,
+                    1074
+                ]
+            ],
+            "rec_score": 0.513099730014801
+        },
+        {
+            "content": "◇東濃中部医療センター◇",
+            "det_score": 0.7742953395999876,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    1042
+                ],
+                [
+                    406,
+                    1042
+                ],
+                [
+                    406,
+                    1073
+                ],
+                [
+                    39,
+                    1073
+                ]
+            ],
+            "rec_score": 0.9372307658195496
+        },
+        {
+            "content": "Al·半導体、バイオ、デジタル·サイバーセキュリティ、コン",
+            "det_score": 0.8470057477823346,
+            "direction": "horizontal",
+            "points": [
+                [
+                    527,
+                    1039
+                ],
+                [
+                    932,
+                    1039
+                ],
+                [
+                    932,
+                    1054
+                ],
+                [
+                    527,
+                    1054
+                ]
+            ],
+            "rec_score": 0.778588056564331
+        },
+        {
+            "content": "·日本再起の戦略17分野を先行投資",
+            "det_score": 0.8762881374207867,
+            "direction": "horizontal",
+            "points": [
+                [
+                    534,
+                    1012
+                ],
+                [
+                    855,
+                    1012
+                ],
+                [
+                    855,
+                    1027
+                ],
+                [
+                    534,
+                    1027
+                ]
+            ],
+            "rec_score": 0.9584359526634216
+        },
+        {
+            "content": "誘致を進めます。",
+            "det_score": 0.8636533523960751,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    994
+                ],
+                [
+                    205,
+                    994
+                ],
+                [
+                    205,
+                    1018
+                ],
+                [
+                    38,
+                    1018
+                ]
+            ],
+            "rec_score": 0.9998520612716675
+        },
+        {
+            "content": "· 高校授業料無償化",
+            "det_score": 0.8114469014351664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    533,
+                    984
+                ],
+                [
+                    702,
+                    984
+                ],
+                [
+                    702,
+                    1005
+                ],
+                [
+                    533,
+                    1005
+                ]
+            ],
+            "rec_score": 0.9991462230682373
+        },
+        {
+            "content": "災害に強い東濃をめざし、県と一体となって",
+            "det_score": 0.8724763599603887,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    968
+                ],
+                [
+                    474,
+                    968
+                ],
+                [
+                    474,
+                    989
+                ],
+                [
+                    41,
+                    989
+                ]
+            ],
+            "rec_score": 0.9870441555976868
+        },
+        {
+            "content": "·公立小学校の給食無償化",
+            "det_score": 0.8695047191235415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    533,
+                    959
+                ],
+                [
+                    761,
+                    959
+                ],
+                [
+                    761,
+                    980
+                ],
+                [
+                    533,
+                    980
+                ]
+            ],
+            "rec_score": 0.9996323585510254
+        },
+        {
+            "content": "·122兆円規模の予算案を決定",
+            "det_score": 0.8362367315398108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    533,
+                    933
+                ],
+                [
+                    815,
+                    933
+                ],
+                [
+                    815,
+                    954
+                ],
+                [
+                    533,
+                    954
+                ]
+            ],
+            "rec_score": 0.9956234693527222
+        },
+        {
+            "content": "◇防災庁設置◇",
+            "det_score": 0.8109646735518825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    40,
+                    919
+                ],
+                [
+                    256,
+                    919
+                ],
+                [
+                    256,
+                    951
+                ],
+                [
+                    40,
+                    951
+                ]
+            ],
+            "rec_score": 0.9017922878265381
+        },
+        {
+            "content": "令和8年度に向けて",
+            "det_score": 0.9136860141643076,
+            "direction": "horizontal",
+            "points": [
+                [
+                    527,
+                    900
+                ],
+                [
+                    730,
+                    900
+                ],
+                [
+                    730,
+                    924
+                ],
+                [
+                    527,
+                    924
+                ]
+            ],
+            "rec_score": 0.999835729598999
+        },
+        {
+            "content": "化。核融合科学研究所に実現拠点を形成。",
+            "det_score": 0.8795768929912458,
+            "direction": "horizontal",
+            "points": [
+                [
+                    37,
+                    873
+                ],
+                [
+                    453,
+                    873
+                ],
+                [
+                    453,
+                    894
+                ],
+                [
+                    37,
+                    894
+                ]
+            ],
+            "rec_score": 0.9637812972068787
+        },
+        {
+            "content": "総額約3.2万円",
+            "det_score": 0.8995540503902848,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    855
+                ],
+                [
+                    707,
+                    855
+                ],
+                [
+                    707,
+                    883
+                ],
+                [
+                    535,
+                    883
+                ]
+            ],
+            "rec_score": 0.997374415397644
+        },
+        {
+            "content": "約3~6万円減税",
+            "det_score": 0.8716594932206025,
+            "direction": "horizontal",
+            "points": [
+                [
+                    744,
+                    850
+                ],
+                [
+                    923,
+                    853
+                ],
+                [
+                    922,
+                    884
+                ],
+                [
+                    744,
+                    881
+                ]
+            ],
+            "rec_score": 0.9863131046295166
+        },
+        {
+            "content": "政府が目指す2030年代の核融合発電実用",
+            "det_score": 0.8597871698245348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    37,
+                    845
+                ],
+                [
+                    482,
+                    845
+                ],
+                [
+                    482,
+                    866
+                ],
+                [
+                    37,
+                    866
+                ]
+            ],
+            "rec_score": 0.9940787553787231
+        },
+        {
+            "content": "4人家族の場合、",
+            "det_score": 0.9115974254437856,
+            "direction": "horizontal",
+            "points": [
+                [
+                    549,
+                    826
+                ],
+                [
+                    688,
+                    826
+                ],
+                [
+                    688,
+                    850
+                ],
+                [
+                    549,
+                    850
+                ]
+            ],
+            "rec_score": 0.997524619102478
+        },
+        {
+            "content": "納税者1人あたり",
+            "det_score": 0.8473984310420126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    760,
+                    826
+                ],
+                [
+                    915,
+                    826
+                ],
+                [
+                    915,
+                    847
+                ],
+                [
+                    760,
+                    847
+                ]
+            ],
+            "rec_score": 0.9971986413002014
+        },
+        {
+            "content": "ふるや",
+            "det_score": 0.7899858744248099,
+            "direction": "vertical",
+            "points": [
+                [
+                    1161,
+                    804
+                ],
+                [
+                    1205,
+                    804
+                ],
+                [
+                    1205,
+                    972
+                ],
+                [
+                    1161,
+                    972
+                ]
+            ],
+            "rec_score": 0.9282556772232056
+        },
+        {
+            "content": "物価高騰対策支援",
+            "det_score": 0.9182548618680516,
+            "direction": "horizontal",
+            "points": [
+                [
+                    539,
+                    803
+                ],
+                [
+                    701,
+                    803
+                ],
+                [
+                    701,
+                    825
+                ],
+                [
+                    539,
+                    825
+                ]
+            ],
+            "rec_score": 0.9996792674064636
+        },
+        {
+            "content": "178万円以上に拡大",
+            "det_score": 0.837588973219882,
+            "direction": "horizontal",
+            "points": [
+                [
+                    750,
+                    802
+                ],
+                [
+                    927,
+                    802
+                ],
+                [
+                    927,
+                    824
+                ],
+                [
+                    750,
+                    824
+                ]
+            ],
+            "rec_score": 0.9999284744262695
+        },
+        {
+            "content": "◇核融合実用化◇",
+            "det_score": 0.8375024694554354,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    798
+                ],
+                [
+                    286,
+                    798
+                ],
+                [
+                    286,
+                    829
+                ],
+                [
+                    38,
+                    829
+                ]
+            ],
+            "rec_score": 0.9461408257484436
+        },
+        {
+            "content": "消費下支え、食料品",
+            "det_score": 0.8772759774525961,
+            "direction": "horizontal",
+            "points": [
+                [
+                    536,
+                    780
+                ],
+                [
+                    696,
+                    780
+                ],
+                [
+                    696,
+                    801
+                ],
+                [
+                    536,
+                    801
+                ]
+            ],
+            "rec_score": 0.9993135333061218
+        },
+        {
+            "content": "年収の壁を",
+            "det_score": 0.8494524790536637,
+            "direction": "horizontal",
+            "points": [
+                [
+                    783,
+                    778
+                ],
+                [
+                    881,
+                    778
+                ],
+                [
+                    881,
+                    800
+                ],
+                [
+                    783,
+                    800
+                ]
+            ],
+            "rec_score": 0.9982204437255859
+        },
+        {
+            "content": "東濃に、産学官連携の先端技術研究を推進,",
+            "det_score": 0.8892426040786608,
+            "direction": "horizontal",
+            "points": [
+                [
+                    37,
+                    758
+                ],
+                [
+                    472,
+                    758
+                ],
+                [
+                    472,
+                    776
+                ],
+                [
+                    37,
+                    776
+                ]
+            ],
+            "rec_score": 0.4209533631801605
+        },
+        {
+            "content": "交付金の拡充",
+            "det_score": 0.8630715650013481,
+            "direction": "horizontal",
+            "points": [
+                [
+                    554,
+                    749
+                ],
+                [
+                    683,
+                    749
+                ],
+                [
+                    683,
+                    771
+                ],
+                [
+                    554,
+                    771
+                ]
+            ],
+            "rec_score": 0.9996673464775085
+        },
+        {
+            "content": "「年収の壁見直し」",
+            "det_score": 0.8681780930325301,
+            "direction": "horizontal",
+            "points": [
+                [
+                    748,
+                    743
+                ],
+                [
+                    921,
+                    745
+                ],
+                [
+                    921,
+                    772
+                ],
+                [
+                    748,
+                    770
+                ]
+            ],
+            "rec_score": 0.9564656019210815
+        },
+        {
+            "content": "古屋圭司",
+            "det_score": 0.6394061923375117,
+            "direction": "vertical",
+            "points": [
+                [
+                    920,
+                    649
+                ],
+                [
+                    1223,
+                    648
+                ],
+                [
+                    1226,
+                    1502
+                ],
+                [
+                    924,
+                    1504
+                ]
+            ],
+            "rec_score": 0.895673930644989
+        },
+        {
+            "content": "大学院·研究開発機関誘致の協議会を設立。",
+            "det_score": 0.8524837715187175,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    730
+                ],
+                [
+                    474,
+                    730
+                ],
+                [
+                    474,
+                    751
+                ],
+                [
+                    36,
+                    751
+                ]
+            ],
+            "rec_score": 0.5254406332969666
+        },
+        {
+            "content": "重点支援地方",
+            "det_score": 0.8926076768166631,
+            "direction": "horizontal",
+            "points": [
+                [
+                    552,
+                    720
+                ],
+                [
+                    685,
+                    722
+                ],
+                [
+                    685,
+                    750
+                ],
+                [
+                    552,
+                    748
+                ]
+            ],
+            "rec_score": 0.9998749494552612
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.867240828401164,
+            "direction": "horizontal",
+            "points": [
+                [
+                    774,
+                    718
+                ],
+                [
+                    888,
+                    718
+                ],
+                [
+                    888,
+                    746
+                ],
+                [
+                    774,
+                    746
+                ]
+            ],
+            "rec_score": 0.9946185946464539
+        },
+        {
+            "content": "東海国立大学機構(名古屋大学·岐阜大学)",
+            "det_score": 0.8803546999059796,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    703
+                ],
+                [
+                    473,
+                    703
+                ],
+                [
+                    473,
+                    724
+                ],
+                [
+                    36,
+                    724
+                ]
+            ],
+            "rec_score": 0.9961465001106262
+        },
+        {
+            "content": "の支援",
+            "det_score": 0.8553742953821233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    580,
+                    667
+                ],
+                [
+                    651,
+                    667
+                ],
+                [
+                    651,
+                    694
+                ],
+                [
+                    580,
+                    694
+                ]
+            ],
+            "rec_score": 0.9999580383300781
+        },
+        {
+            "content": "2万円支給",
+            "det_score": 0.8805996316756094,
+            "direction": "horizontal",
+            "points": [
+                [
+                    764,
+                    656
+                ],
+                [
+                    894,
+                    658
+                ],
+                [
+                    893,
+                    691
+                ],
+                [
+                    764,
+                    688
+                ]
+            ],
+            "rec_score": 0.9999748468399048
+        },
+        {
+            "content": "◇大学院誘致◇",
+            "det_score": 0.8286005872943549,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    655
+                ],
+                [
+                    256,
+                    655
+                ],
+                [
+                    256,
+                    687
+                ],
+                [
+                    38,
+                    687
+                ]
+            ],
+            "rec_score": 0.9468213319778442
+        },
+        {
+            "content": "1兆円規模",
+            "det_score": 0.908249365265298,
+            "direction": "horizontal",
+            "points": [
+                [
+                    553,
+                    632
+                ],
+                [
+                    691,
+                    632
+                ],
+                [
+                    691,
+                    666
+                ],
+                [
+                    553,
+                    666
+                ]
+            ],
+            "rec_score": 0.9998965263366699
+        },
+        {
+            "content": "こども1人当たり",
+            "det_score": 0.8757905292920526,
+            "direction": "horizontal",
+            "points": [
+                [
+                    760,
+                    633
+                ],
+                [
+                    920,
+                    633
+                ],
+                [
+                    920,
+                    654
+                ],
+                [
+                    760,
+                    654
+                ]
+            ],
+            "rec_score": 0.9995433688163757
+        },
+        {
+            "content": "化を推進し、安定と成長の東濃地域を創る。",
+            "det_score": 0.872982130187636,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    614
+                ],
+                [
+                    442,
+                    614
+                ],
+                [
+                    442,
+                    632
+                ],
+                [
+                    36,
+                    632
+                ]
+            ],
+            "rec_score": 0.9428592324256897
+        },
+        {
+            "content": "子育て世帯のため",
+            "det_score": 0.8404067078300854,
+            "direction": "horizontal",
+            "points": [
+                [
+                    752,
+                    610
+                ],
+                [
+                    915,
+                    610
+                ],
+                [
+                    915,
+                    631
+                ],
+                [
+                    752,
+                    631
+                ]
+            ],
+            "rec_score": 0.9999768733978271
+        },
+        {
+            "content": "政府全体で",
+            "det_score": 0.916399424401658,
+            "direction": "horizontal",
+            "points": [
+                [
+                    567,
+                    606
+                ],
+                [
+                    685,
+                    608
+                ],
+                [
+                    685,
+                    633
+                ],
+                [
+                    567,
+                    631
+                ]
+            ],
+            "rec_score": 0.9999027252197266
+        },
+        {
+            "content": "強く受ける",
+            "det_score": 0.8503937863914691,
+            "direction": "horizontal",
+            "points": [
+                [
+                    782,
+                    587
+                ],
+                [
+                    886,
+                    587
+                ],
+                [
+                    886,
+                    609
+                ],
+                [
+                    782,
+                    609
+                ]
+            ],
+            "rec_score": 0.9998999834060669
+        },
+        {
+            "content": "賃上げ単価引上げ等",
+            "det_score": 0.8525763679521554,
+            "direction": "horizontal",
+            "points": [
+                [
+                    539,
+                    586
+                ],
+                [
+                    706,
+                    586
+                ],
+                [
+                    706,
+                    607
+                ],
+                [
+                    539,
+                    607
+                ]
+            ],
+            "rec_score": 0.9959848523139954
+        },
+        {
+            "content": "を強化し、東濃地域を力強く豊かに。国土強靭",
+            "det_score": 0.8654479610100415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    586
+                ],
+                [
+                    482,
+                    586
+                ],
+                [
+                    482,
+                    607
+                ],
+                [
+                    36,
+                    607
+                ]
+            ],
+            "rec_score": 0.46642330288887024
+        },
+        {
+            "content": "物価高の影響を",
+            "det_score": 0.8572538798535058,
+            "direction": "horizontal",
+            "points": [
+                [
+                    758,
+                    565
+                ],
+                [
+                    902,
+                    565
+                ],
+                [
+                    902,
+                    586
+                ],
+                [
+                    758,
+                    586
+                ]
+            ],
+            "rec_score": 0.9998011589050293
+        },
+        {
+            "content": "社会機能分散型国づくりを推進、中小企業支援策",
+            "det_score": 0.8811176569730628,
+            "direction": "horizontal",
+            "points": [
+                [
+                    35,
+                    559
+                ],
+                [
+                    483,
+                    559
+                ],
+                [
+                    483,
+                    580
+                ],
+                [
+                    35,
+                    580
+                ]
+            ],
+            "rec_score": 0.9667395353317261
+        },
+        {
+            "content": "事業者支援",
+            "det_score": 0.8859249484308518,
+            "direction": "horizontal",
+            "points": [
+                [
+                    557,
+                    555
+                ],
+                [
+                    674,
+                    555
+                ],
+                [
+                    674,
+                    581
+                ],
+                [
+                    557,
+                    581
+                ]
+            ],
+            "rec_score": 0.9999315738677979
+        },
+        {
+            "content": "子育て応援手当",
+            "det_score": 0.85106887225604,
+            "direction": "horizontal",
+            "points": [
+                [
+                    750,
+                    531
+                ],
+                [
+                    907,
+                    531
+                ],
+                [
+                    907,
+                    555
+                ],
+                [
+                    750,
+                    555
+                ]
+            ],
+            "rec_score": 0.9999343156814575
+        },
+        {
+            "content": "中小·小規模",
+            "det_score": 0.8778758372710758,
+            "direction": "horizontal",
+            "points": [
+                [
+                    552,
+                    529
+                ],
+                [
+                    679,
+                    529
+                ],
+                [
+                    679,
+                    554
+                ],
+                [
+                    552,
+                    554
+                ]
+            ],
+            "rec_score": 0.9995596408843994
+        },
+        {
+            "content": "◇地方経済◇",
+            "det_score": 0.819974135711167,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    508
+                ],
+                [
+                    228,
+                    508
+                ],
+                [
+                    228,
+                    542
+                ],
+                [
+                    36,
+                    542
+                ]
+            ],
+            "rec_score": 0.9976187348365784
+        },
+        {
+            "content": "(1世帯/年)",
+            "det_score": 0.8532242371580718,
+            "direction": "horizontal",
+            "points": [
+                [
+                    578,
+                    476
+                ],
+                [
+                    673,
+                    476
+                ],
+                [
+                    673,
+                    495
+                ],
+                [
+                    578,
+                    495
+                ]
+            ],
+            "rec_score": 0.9950238466262817
+        },
+        {
+            "content": "3か月間)",
+            "det_score": 0.8525247570909761,
+            "direction": "horizontal",
+            "points": [
+                [
+                    800,
+                    470
+                ],
+                [
+                    882,
+                    470
+                ],
+                [
+                    882,
+                    492
+                ],
+                [
+                    800,
+                    492
+                ]
+            ],
+            "rec_score": 0.9908003807067871
+        },
+        {
+            "content": "見据え、東濃を一つの経済圏に。",
+            "det_score": 0.8690774966045424,
+            "direction": "horizontal",
+            "points": [
+                [
+                    40,
+                    464
+                ],
+                [
+                    359,
+                    464
+                ],
+                [
+                    359,
+                    488
+                ],
+                [
+                    40,
+                    488
+                ]
+            ],
+            "rec_score": 0.9900995492935181
+        },
+        {
+            "content": "の減税",
+            "det_score": 0.843187014835397,
+            "direction": "horizontal",
+            "points": [
+                [
+                    589,
+                    451
+                ],
+                [
+                    656,
+                    451
+                ],
+                [
+                    656,
+                    476
+                ],
+                [
+                    589,
+                    476
+                ]
+            ],
+            "rec_score": 0.9996947646141052
+        },
+        {
+            "content": "(1世帯/1~3月の",
+            "det_score": 0.8760898654158328,
+            "direction": "horizontal",
+            "points": [
+                [
+                    757,
+                    450
+                ],
+                [
+                    918,
+                    450
+                ],
+                [
+                    918,
+                    471
+                ],
+                [
+                    757,
+                    471
+                ]
+            ],
+            "rec_score": 0.9986127018928528
+        },
+        {
+            "content": "能·研究開発機関の誘致など、リニア開業を",
+            "det_score": 0.8642467007575839,
+            "direction": "horizontal",
+            "points": [
+                [
+                    40,
+                    439
+                ],
+                [
+                    482,
+                    439
+                ],
+                [
+                    482,
+                    460
+                ],
+                [
+                    40,
+                    460
+                ]
+            ],
+            "rec_score": 0.9990469217300415
+        },
+        {
+            "content": "の補助",
+            "det_score": 0.8481428463648719,
+            "direction": "horizontal",
+            "points": [
+                [
+                    802,
+                    426
+                ],
+                [
+                    870,
+                    426
+                ],
+                [
+                    870,
+                    452
+                ],
+                [
+                    802,
+                    452
+                ]
+            ],
+            "rec_score": 0.9999575614929199
+        },
+        {
+            "content": "約1.2万円",
+            "det_score": 0.8791360814569673,
+            "direction": "horizontal",
+            "points": [
+                [
+                    549,
+                    418
+                ],
+                [
+                    690,
+                    418
+                ],
+                [
+                    690,
+                    450
+                ],
+                [
+                    549,
+                    450
+                ]
+            ],
+            "rec_score": 0.9999406337738037
+        },
+        {
+            "content": "東濃広域を繋ぐアクセス整備の推進、本社機",
+            "det_score": 0.8522164215564488,
+            "direction": "horizontal",
+            "points": [
+                [
+                    40,
+                    411
+                ],
+                [
+                    483,
+                    411
+                ],
+                [
+                    483,
+                    432
+                ],
+                [
+                    40,
+                    432
+                ]
+            ],
+            "rec_score": 0.963300347328186
+        },
+        {
+            "content": "約7,300円",
+            "det_score": 0.9033243997210005,
+            "direction": "horizontal",
+            "points": [
+                [
+                    762,
+                    392
+                ],
+                [
+                    904,
+                    392
+                ],
+                [
+                    904,
+                    423
+                ],
+                [
+                    762,
+                    423
+                ]
+            ],
+            "rec_score": 0.99955815076828
+        },
+        {
+            "content": "暫定税率廃止",
+            "det_score": 0.928202013220402,
+            "direction": "horizontal",
+            "points": [
+                [
+                    554,
+                    384
+                ],
+                [
+                    690,
+                    384
+                ],
+                [
+                    690,
+                    409
+                ],
+                [
+                    554,
+                    409
+                ]
+            ],
+            "rec_score": 0.9988950490951538
+        },
+        {
+            "content": "岐阜五区",
+            "det_score": 0.8282427015714348,
+            "direction": "vertical",
+            "points": [
+                [
+                    1126,
+                    373
+                ],
+                [
+                    1173,
+                    373
+                ],
+                [
+                    1173,
+                    536
+                ],
+                [
+                    1126,
+                    536
+                ]
+            ],
+            "rec_score": 0.9917860627174377
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8169275911308783,
+            "direction": "vertical",
+            "points": [
+                [
+                    1078,
+                    372
+                ],
+                [
+                    1129,
+                    372
+                ],
+                [
+                    1129,
+                    579
+                ],
+                [
+                    1078,
+                    579
+                ]
+            ],
+            "rec_score": 0.9995818138122559
+        },
+        {
+            "content": "党選挙対策委員長",
+            "det_score": 0.8285148280580141,
+            "direction": "vertical",
+            "points": [
+                [
+                    1024,
+                    367
+                ],
+                [
+                    1087,
+                    368
+                ],
+                [
+                    1081,
+                    690
+                ],
+                [
+                    1018,
+                    689
+                ]
+            ],
+            "rec_score": 0.9989311695098877
+        },
+        {
+            "content": "元国務大臣",
+            "det_score": 0.8389739305889116,
+            "direction": "vertical",
+            "points": [
+                [
+                    986,
+                    372
+                ],
+                [
+                    1033,
+                    373
+                ],
+                [
+                    1030,
+                    571
+                ],
+                [
+                    982,
+                    570
+                ]
+            ],
+            "rec_score": 0.9994051456451416
+        },
+        {
+            "content": "◇リニア新幹線◇",
+            "det_score": 0.8067124416554594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    364
+                ],
+                [
+                    285,
+                    364
+                ],
+                [
+                    285,
+                    394
+                ],
+                [
+                    39,
+                    394
+                ]
+            ],
+            "rec_score": 0.9892184138298035
+        },
+        {
+            "content": "電気·ガス代支援",
+            "det_score": 0.8795310816851564,
+            "direction": "horizontal",
+            "points": [
+                [
+                    750,
+                    360
+                ],
+                [
+                    920,
+                    360
+                ],
+                [
+                    920,
+                    384
+                ],
+                [
+                    750,
+                    384
+                ]
+            ],
+            "rec_score": 0.9998446702957153
+        },
+        {
+            "content": "ガソリン税",
+            "det_score": 0.9017320066957559,
+            "direction": "horizontal",
+            "points": [
+                [
+                    572,
+                    358
+                ],
+                [
+                    676,
+                    358
+                ],
+                [
+                    676,
+                    383
+                ],
+                [
+                    572,
+                    383
+                ]
+            ],
+            "rec_score": 0.9944837093353271
+        },
+        {
+            "content": "全域でレベル4自動運転運行を行います。",
+            "det_score": 0.8749148239629457,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    324
+                ],
+                [
+                    449,
+                    324
+                ],
+                [
+                    449,
+                    345
+                ],
+                [
+                    41,
+                    345
+                ]
+            ],
+            "rec_score": 0.9980770349502563
+        },
+        {
+            "content": "総合経済対策 2.2%強制度額の金利?生以補正予測を目けます。",
+            "det_score": 0.7929963208522744,
+            "direction": "horizontal",
+            "points": [
+                [
+                    512,
+                    281
+                ],
+                [
+                    953,
+                    281
+                ],
+                [
+                    953,
+                    353
+                ],
+                [
+                    512,
+                    353
+                ]
+            ],
+            "rec_score": 0.00021022958389949054
+        },
+        {
+            "content": "全国初の広域による自動運転事業を実現。東濃",
+            "det_score": 0.8388544608535177,
+            "direction": "horizontal",
+            "points": [
+                [
+                    42,
+                    296
+                ],
+                [
+                    484,
+                    296
+                ],
+                [
+                    484,
+                    318
+                ],
+                [
+                    42,
+                    318
+                ]
+            ],
+            "rec_score": 0.9832625389099121
+        },
+        {
+            "content": "食料品の消費税率 2年間ゼロを実現します。",
+            "det_score": 0.8088145870473118,
+            "direction": "horizontal",
+            "points": [
+                [
+                    526,
+                    268
+                ],
+                [
+                    938,
+                    268
+                ],
+                [
+                    938,
+                    286
+                ],
+                [
+                    526,
+                    286
+                ]
+            ],
+            "rec_score": 0.9724845290184021
+        },
+        {
+            "content": "◇東濃自動運転特区◇",
+            "det_score": 0.7999308223979998,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    249
+                ],
+                [
+                    355,
+                    249
+                ],
+                [
+                    355,
+                    279
+                ],
+                [
+                    41,
+                    279
+                ]
+            ],
+            "rec_score": 0.9140993356704712
+        },
+        {
+            "content": "強い経済を実行「責任ある積極財政」で生活を守る。",
+            "det_score": 0.8890502928660261,
+            "direction": "horizontal",
+            "points": [
+                [
+                    526,
+                    242
+                ],
+                [
+                    937,
+                    242
+                ],
+                [
+                    937,
+                    263
+                ],
+                [
+                    526,
+                    263
+                ]
+            ],
+            "rec_score": 0.9603793025016785
+        },
+        {
+            "content": "国政の「実現する政治。」",
+            "det_score": 0.8766624905482059,
+            "direction": "horizontal",
+            "points": [
+                [
+                    548,
+                    193
+                ],
+                [
+                    909,
+                    193
+                ],
+                [
+                    909,
+                    223
+                ],
+                [
+                    548,
+                    223
+                ]
+            ],
+            "rec_score": 0.7350279092788696
+        },
+        {
+            "content": "東濃地域の「実現する政治。」",
+            "det_score": 0.8904203018669126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    53,
+                    192
+                ],
+                [
+                    478,
+                    192
+                ],
+                [
+                    478,
+                    225
+                ],
+                [
+                    53,
+                    225
+                ]
+            ],
+            "rec_score": 0.9448769092559814
+        },
+        {
+            "content": "「実現する政治。」",
+            "det_score": 0.8970505182962636,
+            "direction": "horizontal",
+            "points": [
+                [
+                    17,
+                    14
+                ],
+                [
+                    961,
+                    14
+                ],
+                [
+                    961,
+                    165
+                ],
+                [
+                    17,
+                    165
+                ]
+            ],
+            "rec_score": 0.9970971941947937
+        }
+    ]
+}

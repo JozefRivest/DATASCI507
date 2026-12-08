@@ -1,0 +1,4099 @@
+{
+    "figures": [
+        {
+            "box": [
+                1659,
+                86,
+                2187,
+                822
+            ],
+            "direction": "horizontal",
+            "order": 41,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2456,
+                3015,
+                2628,
+                3188
+            ],
+            "direction": "horizontal",
+            "order": 83,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                53,
+                62,
+                1593,
+                624
+            ],
+            "contents": "つっくりゃ\n次世代に誇れる国づくり。\n強い日本を。\nふるさと",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                74,
+                675,
+                1205,
+                871
+            ],
+            "contents": "ふるさとが原点です。\n国が後押しして進めてきた、地域の整備·事業の実績。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                91,
+                923,
+                629,
+                974
+            ],
+            "contents": "■まちづくり·市街地整備",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                83,
+                981,
+                996,
+                1102
+            ],
+            "contents": "只今実行中】中心市街地再生整備▶小松中央地区 /鶴来地区\n土地区画整理事業▶野々市市西部中央地区 /野々市市中林\n地区 /白山市松任北安田南部地区 /白山市横江地区",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                84,
+                1117,
+                588,
+                1167
+            ],
+            "contents": "■公園·観光·自然環境",
+            "direction": "horizontal",
+            "order": 4,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                85,
+                1176,
+                723,
+                1216
+            ],
+            "contents": "【只今実行中】白山ろくテーマパーク整備(白",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                83,
+                1218,
+                619,
+                1254
+            ],
+            "contents": "山市)/木場潟公園 東園地整備(小松市)",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                83,
+                1253,
+                513,
+                1292
+            ],
+            "contents": "白山国立公園 登山道·施設整備",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                84,
+                1311,
+                553,
+                1363
+            ],
+            "contents": "■農業·農村基盤整備",
+            "direction": "horizontal",
+            "order": 8,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                90,
+                1375,
+                704,
+                1407
+            ],
+            "contents": "【只今実行中】農地整備▶ 上吉野地区(白",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                985,
+                1129,
+                1108,
+                1175
+            ],
+            "contents": "能美市",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                898,
+                1228,
+                1019,
+                1270
+            ],
+            "contents": "小松市",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                790,
+                1321,
+                911,
+                1363
+            ],
+            "contents": "加賀市",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1129,
+                1009,
+                1321,
+                1114
+            ],
+            "contents": "川北町\n・野々市市",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1129,
+                1242,
+                1248,
+                1285
+            ],
+            "contents": "白山市",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1072,
+                1335,
+                1277,
+                1403
+            ],
+            "contents": "石川2区",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                82,
+                1391,
+                1127,
+                1750
+            ],
+            "contents": "山市)/野田地区(小松市) /津上川流域地区\n(小松市) /西佐良地区(白山市) /菅谷地区\n(加賀市)/農業水利施設整備▶北星地区(白山市)/中島用水地区\n(白山市·川北町)/宗座地区(小松市)/大慶寺田水地区 /中村田水址\n区 /加賀中部地区/農業水利施設の長寿命化▶ 手取川右岸地区(白山\n市·野々市市)/手取川左岸地区(能美市·小松市)/南加賀地区(小松市)/\n用排水路整備 ▶ 郷用水地区(白山市·野々市市)/松任南部地区(白山市)/\nため池整備·石綿管更新 ▶ 田尻地区(加賀市)",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                84,
+                1771,
+                494,
+                1822
+            ],
+            "contents": "■河川·治水·防災",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                85,
+                1828,
+                1147,
+                1947
+            ],
+            "contents": "【只今実行中】手取川(西川·熊田川)/梯川水系緊急治水プロジェクト\n(梯川·鍋谷川·津上川)/広域河川改修▶屋川/柴山温 /動橋川/\n前川 / 安原川 / 高橋川",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                139,
+                2045,
+                188,
+                2306
+            ],
+            "contents": "●外国人対策",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                302,
+                2046,
+                354,
+                2483
+            ],
+            "contents": "●アート市場の活性化",
+            "direction": "vertical",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                412,
+                2045,
+                461,
+                2349
+            ],
+            "contents": "●食文化の育成",
+            "direction": "vertical",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                462,
+                2042,
+                515,
+                2834
+            ],
+            "contents": "●伝統工芸産業や伝統芸能等の継承と活用",
+            "direction": "vertical",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                554,
+                2043,
+                676,
+                2832
+            ],
+            "contents": "●子育て制度の充実、教育制度の抜本改革\n●人生100年時代の「ごちゃ混ぜ」",
+            "direction": "vertical",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                518,
+                2083,
+                569,
+                2390
+            ],
+            "contents": "共生社会の実現",
+            "direction": "vertical",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                740,
+                2077,
+                827,
+                2786
+            ],
+            "contents": "日本を未来につなぐ。",
+            "direction": "vertical",
+            "order": 25,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                755,
+                3019,
+                800,
+                3387
+            ],
+            "contents": "これまでの主な役職",
+            "direction": "vertical",
+            "order": 26,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                930,
+                2086,
+                979,
+                2437
+            ],
+            "contents": "スマート化の実装",
+            "direction": "vertical",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1038,
+                2048,
+                1088,
+                2479
+            ],
+            "contents": "●宇宙関連産業の育成",
+            "direction": "vertical",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1196,
+                2047,
+                1253,
+                2785
+            ],
+            "contents": "●自由で開かれたインド太平洋の構築",
+            "direction": "vertical",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1147,
+                2061,
+                1199,
+                2616
+            ],
+            "contents": "親日国との議員外交の強化",
+            "direction": "vertical",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                188,
+                2044,
+                300,
+                2523
+            ],
+            "contents": "●地域スポーツの活性化\n●スポーツの産業化",
+            "direction": "vertical",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                356,
+                2044,
+                405,
+                2524
+            ],
+            "contents": "●ワーケーションの促進",
+            "direction": "vertical",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                116,
+                2952,
+                386,
+                3001
+            ],
+            "contents": "PROFILE",
+            "direction": "horizontal",
+            "order": 33,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                79,
+                3036,
+                689,
+                3169
+            ],
+            "contents": "国土交通副大臣\n佐々木 紀\nささき はじめ",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                79,
+                3195,
+                690,
+                3282
+            ],
+            "contents": "1974年生まれ、能美市出身小松市在住\n〈血液型〉 AB型",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                81,
+                3285,
+                689,
+                3367
+            ],
+            "contents": "〈学 歴〉小松高校、東北大学法学部 卒\n〈家 族〉妻·長男",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                81,
+                3370,
+                665,
+                3411
+            ],
+            "contents": "〈趣 味〉 サウナ·バレーボール·茶道",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                80,
+                3411,
+                679,
+                3451
+            ],
+            "contents": "〈好きな言葉〉紀元一新(造語)·––直線",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                1094,
+                2044,
+                1140,
+                2828
+            ],
+            "contents": "●特に台湾とのあらゆるレベルでの交流促進",
+            "direction": "vertical",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                983,
+                2049,
+                1035,
+                2699
+            ],
+            "contents": "●あらゆる分野でのグリーン化と",
+            "direction": "vertical",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                1377,
+                986,
+                1799,
+                1037
+            ],
+            "contents": "■交通·道路の整備",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                1371,
+                1043,
+                2161,
+                1167
+            ],
+            "contents": "【完成事業】国道8号小松バイパス4車線化済\n(大長野C~八幡C) 国道8号 11        11\n山町~加茂町)",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                1370,
+                1177,
+                2161,
+                1579
+            ],
+            "contents": "【只今実行中】国道8号小松バイパス4車線化(栗津IC\n~箱宮IC)/国道8号松任拡幅(白山市乾町~宮丸\n町) / 熊坂牛ノ谷トンネル整備(加賀市熊坂町~\n福井県あわら市牛ノ谷)/小松白川連絡道路\n(国道360号)(小松市~白山市)/国道360号\n中ノ峠道路(小松市中ノ峠町~白山市三坂町)/\n加賀海浜産業道路整備 ▶ 白山市徳光町~小川町·\n白山市松本町~川北町橘·小松市城南町~村松町·手\n取川架橋区間 /南加賀道路整備▶大聖寺道路(一般\n県道串加賀線)",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                1312,
+                1597,
+                1805,
+                1647
+            ],
+            "contents": "■鉄道·空港·広域拠点",
+            "direction": "horizontal",
+            "order": 45,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1260,
+                1654,
+                2160,
+                1819
+            ],
+            "contents": "【完成事業】北陸新幹線 小松駅·加賀温泉駅開業\n小松空港 駐車場と構内道路の安全対策 /西松任駅\nの開業 /白山総合車両所活用による観光·産業拠\n点整備(トレインパーク)",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                1260,
+                1828,
+                2159,
+                1906
+            ],
+            "contents": "【只今実行中】小松空港空港機能強化·施設整備/加賀笠間\n駅周辺整備",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                1255,
+                2051,
+                1306,
+                2727
+            ],
+            "contents": "●自衛隊の処遇の改善、装備の充実",
+            "direction": "vertical",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                1309,
+                2043,
+                1360,
+                2479
+            ],
+            "contents": "●危機管理体制の強化",
+            "direction": "vertical",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                1526,
+                2079,
+                1613,
+                2786
+            ],
+            "contents": "日本と世界をつなく。",
+            "direction": "vertical",
+            "order": 50,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1727,
+                2048,
+                1777,
+                2700
+            ],
+            "contents": "●小松白川連絡道路の早期事業化",
+            "direction": "vertical",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                1781,
+                2045,
+                1833,
+                2656
+            ],
+            "contents": "●小松空港の活性化と周辺開発",
+            "direction": "vertical",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                1839,
+                2044,
+                1996,
+                2832
+            ],
+            "contents": "●企業や本社機能、省庁の地方移転の促進\n●U&ーターン、移住や2地域住居の促進\n●整備新幹線の早期全線整備",
+            "direction": "vertical",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                1363,
+                2086,
+                1412,
+                2393
+            ],
+            "contents": "エネルギー政策",
+            "direction": "vertical",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                825,
+                2951,
+                1377,
+                2996
+            ],
+            "contents": "·第49代自由民主党 青年局長",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        },
+        {
+            "box": [
+                1619,
+                3034,
+                1662,
+                3363
+            ],
+            "contents": "主な所属議員連盟",
+            "direction": "vertical",
+            "order": 56,
+            "role": null
+        },
+        {
+            "box": [
+                1418,
+                2041,
+                1466,
+                2742
+            ],
+            "contents": "●カーボンニュートラルを見据えた",
+            "direction": "vertical",
+            "order": 57,
+            "role": null
+        },
+        {
+            "box": [
+                824,
+                3004,
+                1564,
+                3041
+            ],
+            "contents": "·国土交通大臣政務官(第4次安倍第2次改造内閣)",
+            "direction": "horizontal",
+            "order": 58,
+            "role": null
+        },
+        {
+            "box": [
+                822,
+                3054,
+                1195,
+                3093
+            ],
+            "contents": "· 党国土交通部会 部会長",
+            "direction": "horizontal",
+            "order": 59,
+            "role": null
+        },
+        {
+            "box": [
+                823,
+                3097,
+                1319,
+                3134
+            ],
+            "contents": "·党スポーツ立国調査会 事務局長",
+            "direction": "horizontal",
+            "order": 60,
+            "role": null
+        },
+        {
+            "box": [
+                823,
+                3143,
+                1487,
+                3179
+            ],
+            "contents": "·党原子力規制に関する特別委員会 事務局長",
+            "direction": "horizontal",
+            "order": 61,
+            "role": null
+        },
+        {
+            "box": [
+                824,
+                3187,
+                1280,
+                3223
+            ],
+            "contents": "· 党GX実行本部 事務局長代理",
+            "direction": "horizontal",
+            "order": 62,
+            "role": null
+        },
+        {
+            "box": [
+                824,
+                3232,
+                1296,
+                3267
+            ],
+            "contents": "·経済成長戦略本部 事務局次長",
+            "direction": "horizontal",
+            "order": 63,
+            "role": null
+        },
+        {
+            "box": [
+                823,
+                3276,
+                1356,
+                3314
+            ],
+            "contents": "·党デジタル社会推進本部 常任幹事",
+            "direction": "horizontal",
+            "order": 64,
+            "role": null
+        },
+        {
+            "box": [
+                824,
+                3320,
+                1399,
+                3359
+            ],
+            "contents": "·党サイバーセキュリティ対策本部 幹事",
+            "direction": "horizontal",
+            "order": 65,
+            "role": null
+        },
+        {
+            "box": [
+                825,
+                3366,
+                1196,
+                3403
+            ],
+            "contents": "· 党観光立国調査会 幹事",
+            "direction": "horizontal",
+            "order": 66,
+            "role": null
+        },
+        {
+            "box": [
+                826,
+                3409,
+                1570,
+                3448
+            ],
+            "contents": "·与党整備新幹線建設推進プロジェクトチームメンバー",
+            "direction": "horizontal",
+            "order": 67,
+            "role": null
+        },
+        {
+            "box": [
+                2222,
+                105,
+                2648,
+                1753
+            ],
+            "contents": "自由民主党公認\n佐々木はじめ",
+            "direction": "vertical",
+            "order": 68,
+            "role": null
+        },
+        {
+            "box": [
+                2254,
+                1798,
+                2508,
+                1906
+            ],
+            "contents": "51歳",
+            "direction": "horizontal",
+            "order": 69,
+            "role": null
+        },
+        {
+            "box": [
+                2008,
+                2041,
+                2262,
+                2830
+            ],
+            "contents": "●能登半島地震からの早期復旧、復興\n●国土強靭化による防災、減災対策の強化\n●インバウンドを中心とした観光の推進\n●地方のキラリと光る中小企業支援\n●農業のスマート化と担い手確保",
+            "direction": "vertical",
+            "order": 70,
+            "role": null
+        },
+        {
+            "box": [
+                1689,
+                2950,
+                2213,
+                2990
+            ],
+            "contents": "·日本の尊厳と国益を護る会 幹事長",
+            "direction": "horizontal",
+            "order": 71,
+            "role": null
+        },
+        {
+            "box": [
+                1688,
+                2997,
+                2178,
+                3035
+            ],
+            "contents": "·ヘルスケア議員懇話会 事務局長",
+            "direction": "horizontal",
+            "order": 72,
+            "role": null
+        },
+        {
+            "box": [
+                1688,
+                3046,
+                2093,
+                3081
+            ],
+            "contents": "·シェルター(堅固な避難施設)",
+            "direction": "horizontal",
+            "order": 73,
+            "role": null
+        },
+        {
+            "box": [
+                1699,
+                3088,
+                2282,
+                3127
+            ],
+            "contents": "および地下利用促進議員連盟 事務局長",
+            "direction": "horizontal",
+            "order": 74,
+            "role": null
+        },
+        {
+            "box": [
+                2326,
+                2074,
+                2408,
+                2801
+            ],
+            "contents": "ふるさとと玉をつなく。",
+            "direction": "vertical",
+            "order": 75,
+            "role": null
+        },
+        {
+            "box": [
+                1692,
+                3135,
+                2351,
+                3214
+            ],
+            "contents": "·自由民主党伝統的工芸品産業振興議員連盟\n事務局長",
+            "direction": "horizontal",
+            "order": 76,
+            "role": null
+        },
+        {
+            "box": [
+                1691,
+                3224,
+                2345,
+                3263
+            ],
+            "contents": "·スポーツ·健康産業推進議員連盟 事務局長",
+            "direction": "horizontal",
+            "order": 77,
+            "role": null
+        },
+        {
+            "box": [
+                1691,
+                3270,
+                2415,
+                3311
+            ],
+            "contents": "·白中民主党バレーボール振興議員連盟 事務局長",
+            "direction": "horizontal",
+            "order": 78,
+            "role": null
+        },
+        {
+            "box": [
+                1692,
+                3319,
+                2327,
+                3357
+            ],
+            "contents": "·自由民主党歌舞伎振興議員連盟 事務局長",
+            "direction": "horizontal",
+            "order": 79,
+            "role": null
+        },
+        {
+            "box": [
+                1693,
+                3364,
+                2371,
+                3404
+            ],
+            "contents": "·日本·サウジアラビア友好議員連盟 事務局長",
+            "direction": "horizontal",
+            "order": 80,
+            "role": null
+        },
+        {
+            "box": [
+                1690,
+                3412,
+                2255,
+                3450
+            ],
+            "contents": "·日華議員懇談会 事務局長代行 など",
+            "direction": "horizontal",
+            "order": 81,
+            "role": null
+        },
+        {
+            "box": [
+                2528,
+                2065,
+                2601,
+                2797
+            ],
+            "contents": "佐々木はじめ政策課題",
+            "direction": "vertical",
+            "order": 82,
+            "role": null
+        },
+        {
+            "box": [
+                2464,
+                3217,
+                2630,
+                3257
+            ],
+            "contents": "YouTube",
+            "direction": "horizontal",
+            "order": 84,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "〈好きな言葉〉紀元一新(造語)·––直線",
+            "det_score": 0.8682637957866951,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    3415
+                ],
+                [
+                    676,
+                    3415
+                ],
+                [
+                    676,
+                    3447
+                ],
+                [
+                    85,
+                    3447
+                ]
+            ],
+            "rec_score": 0.6922104358673096
+        },
+        {
+            "content": "·日華議員懇談会 事務局長代行 など",
+            "det_score": 0.9175759921566341,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1684,
+                    3410
+                ],
+                [
+                    2253,
+                    3408
+                ],
+                [
+                    2253,
+                    3447
+                ],
+                [
+                    1684,
+                    3450
+                ]
+            ],
+            "rec_score": 0.9952317476272583
+        },
+        {
+            "content": "·与党整備新幹線建設推進プロジェクトチームメンバー",
+            "det_score": 0.8380798965450786,
+            "direction": "horizontal",
+            "points": [
+                [
+                    827,
+                    3412
+                ],
+                [
+                    1568,
+                    3412
+                ],
+                [
+                    1568,
+                    3445
+                ],
+                [
+                    827,
+                    3445
+                ]
+            ],
+            "rec_score": 0.9970248937606812
+        },
+        {
+            "content": "〈趣 味〉 サウナ·バレーボール·茶道",
+            "det_score": 0.8572200320035884,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    3373
+                ],
+                [
+                    663,
+                    3373
+                ],
+                [
+                    663,
+                    3406
+                ],
+                [
+                    85,
+                    3406
+                ]
+            ],
+            "rec_score": 0.9730968475341797
+        },
+        {
+            "content": "·日本·サウジアラビア友好議員連盟 事務局長",
+            "det_score": 0.8049408049477037,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    3367
+                ],
+                [
+                    2371,
+                    3367
+                ],
+                [
+                    2371,
+                    3399
+                ],
+                [
+                    1687,
+                    3399
+                ]
+            ],
+            "rec_score": 0.9990735650062561
+        },
+        {
+            "content": "· 党観光立国調査会 幹事",
+            "det_score": 0.8499467380658751,
+            "direction": "horizontal",
+            "points": [
+                [
+                    825,
+                    3365
+                ],
+                [
+                    1192,
+                    3362
+                ],
+                [
+                    1192,
+                    3401
+                ],
+                [
+                    825,
+                    3404
+                ]
+            ],
+            "rec_score": 0.9886244535446167
+        },
+        {
+            "content": "〈家 族〉妻·長男",
+            "det_score": 0.8506027803390841,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    3332
+                ],
+                [
+                    363,
+                    3332
+                ],
+                [
+                    363,
+                    3364
+                ],
+                [
+                    83,
+                    3364
+                ]
+            ],
+            "rec_score": 0.9799383282661438
+        },
+        {
+            "content": "·党サイバーセキュリティ対策本部 幹事",
+            "det_score": 0.7680363749071516,
+            "direction": "horizontal",
+            "points": [
+                [
+                    829,
+                    3323
+                ],
+                [
+                    1396,
+                    3323
+                ],
+                [
+                    1396,
+                    3356
+                ],
+                [
+                    829,
+                    3356
+                ]
+            ],
+            "rec_score": 0.9905692934989929
+        },
+        {
+            "content": "·自由民主党歌舞伎振興議員連盟 事務局長",
+            "det_score": 0.880952842095319,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    3321
+                ],
+                [
+                    2325,
+                    3321
+                ],
+                [
+                    2325,
+                    3354
+                ],
+                [
+                    1687,
+                    3354
+                ]
+            ],
+            "rec_score": 0.9939912557601929
+        },
+        {
+            "content": "〈学 歴〉小松高校、東北大学法学部 卒",
+            "det_score": 0.899786469380268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    3290
+                ],
+                [
+                    687,
+                    3290
+                ],
+                [
+                    687,
+                    3323
+                ],
+                [
+                    83,
+                    3323
+                ]
+            ],
+            "rec_score": 0.9572175741195679
+        },
+        {
+            "content": "·党デジタル社会推進本部 常任幹事",
+            "det_score": 0.9190358721802598,
+            "direction": "horizontal",
+            "points": [
+                [
+                    827,
+                    3277
+                ],
+                [
+                    1354,
+                    3277
+                ],
+                [
+                    1354,
+                    3310
+                ],
+                [
+                    827,
+                    3310
+                ]
+            ],
+            "rec_score": 0.9701603055000305
+        },
+        {
+            "content": "·白中民主党バレーボール振興議員連盟 事務局長",
+            "det_score": 0.8086277243733201,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    3271
+                ],
+                [
+                    2415,
+                    3271
+                ],
+                [
+                    2415,
+                    3303
+                ],
+                [
+                    1687,
+                    3303
+                ]
+            ],
+            "rec_score": 0.5798733830451965
+        },
+        {
+            "content": "〈血液型〉 AB型",
+            "det_score": 0.8002572560512562,
+            "direction": "horizontal",
+            "points": [
+                [
+                    81,
+                    3244
+                ],
+                [
+                    322,
+                    3244
+                ],
+                [
+                    322,
+                    3284
+                ],
+                [
+                    81,
+                    3284
+                ]
+            ],
+            "rec_score": 0.9820125102996826
+        },
+        {
+            "content": "·経済成長戦略本部 事務局次長",
+            "det_score": 0.8096309787175588,
+            "direction": "horizontal",
+            "points": [
+                [
+                    827,
+                    3234
+                ],
+                [
+                    1293,
+                    3234
+                ],
+                [
+                    1293,
+                    3266
+                ],
+                [
+                    827,
+                    3266
+                ]
+            ],
+            "rec_score": 0.9938995242118835
+        },
+        {
+            "content": "·スポーツ·健康産業推進議員連盟 事務局長",
+            "det_score": 0.9043011302044647,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1689,
+                    3229
+                ],
+                [
+                    2338,
+                    3229
+                ],
+                [
+                    2338,
+                    3255
+                ],
+                [
+                    1689,
+                    3255
+                ]
+            ],
+            "rec_score": 0.9936289191246033
+        },
+        {
+            "content": "YouTube",
+            "det_score": 0.8772791047478289,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2511,
+                    3214
+                ],
+                [
+                    2629,
+                    3214
+                ],
+                [
+                    2629,
+                    3255
+                ],
+                [
+                    2511,
+                    3255
+                ]
+            ],
+            "rec_score": 0.7580479979515076
+        },
+        {
+            "content": "1974年生まれ、能美市出身小松市在住",
+            "det_score": 0.9136448706288912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    3199
+                ],
+                [
+                    687,
+                    3199
+                ],
+                [
+                    687,
+                    3231
+                ],
+                [
+                    83,
+                    3231
+                ]
+            ],
+            "rec_score": 0.9979996681213379
+        },
+        {
+            "content": "· 党GX実行本部 事務局長代理",
+            "det_score": 0.9285501377433538,
+            "direction": "horizontal",
+            "points": [
+                [
+                    829,
+                    3190
+                ],
+                [
+                    1278,
+                    3190
+                ],
+                [
+                    1278,
+                    3223
+                ],
+                [
+                    829,
+                    3223
+                ]
+            ],
+            "rec_score": 0.9725932478904724
+        },
+        {
+            "content": "事務局長",
+            "det_score": 0.9040338412400275,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1698,
+                    3175
+                ],
+                [
+                    1842,
+                    3175
+                ],
+                [
+                    1842,
+                    3216
+                ],
+                [
+                    1698,
+                    3216
+                ]
+            ],
+            "rec_score": 0.999866247177124
+        },
+        {
+            "content": "·党原子力規制に関する特別委員会 事務局長",
+            "det_score": 0.7946354410655443,
+            "direction": "horizontal",
+            "points": [
+                [
+                    825,
+                    3144
+                ],
+                [
+                    1485,
+                    3144
+                ],
+                [
+                    1485,
+                    3177
+                ],
+                [
+                    825,
+                    3177
+                ]
+            ],
+            "rec_score": 0.9946737289428711
+        },
+        {
+            "content": "·自由民主党伝統的工芸品産業振興議員連盟",
+            "det_score": 0.890797916034724,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1689,
+                    3138
+                ],
+                [
+                    2347,
+                    3138
+                ],
+                [
+                    2347,
+                    3170
+                ],
+                [
+                    1689,
+                    3170
+                ]
+            ],
+            "rec_score": 0.9421958923339844
+        },
+        {
+            "content": "ささき はじめ",
+            "det_score": 0.8081440145618878,
+            "direction": "horizontal",
+            "points": [
+                [
+                    466,
+                    3114
+                ],
+                [
+                    687,
+                    3114
+                ],
+                [
+                    687,
+                    3155
+                ],
+                [
+                    466,
+                    3155
+                ]
+            ],
+            "rec_score": 0.9995558261871338
+        },
+        {
+            "content": "佐々木 紀",
+            "det_score": 0.8847722711611767,
+            "direction": "horizontal",
+            "points": [
+                [
+                    77,
+                    3090
+                ],
+                [
+                    444,
+                    3090
+                ],
+                [
+                    444,
+                    3170
+                ],
+                [
+                    77,
+                    3170
+                ]
+            ],
+            "rec_score": 0.9991631507873535
+        },
+        {
+            "content": "·党スポーツ立国調査会 事務局長",
+            "det_score": 0.9097484604714658,
+            "direction": "horizontal",
+            "points": [
+                [
+                    825,
+                    3100
+                ],
+                [
+                    1319,
+                    3100
+                ],
+                [
+                    1319,
+                    3133
+                ],
+                [
+                    825,
+                    3133
+                ]
+            ],
+            "rec_score": 0.9916555285453796
+        },
+        {
+            "content": "および地下利用促進議員連盟 事務局長",
+            "det_score": 0.7885728352003857,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1704,
+                    3090
+                ],
+                [
+                    2279,
+                    3090
+                ],
+                [
+                    2279,
+                    3122
+                ],
+                [
+                    1704,
+                    3122
+                ]
+            ],
+            "rec_score": 0.9983125925064087
+        },
+        {
+            "content": "· 党国土交通部会 部会長",
+            "det_score": 0.8439722308569777,
+            "direction": "horizontal",
+            "points": [
+                [
+                    825,
+                    3059
+                ],
+                [
+                    1192,
+                    3059
+                ],
+                [
+                    1192,
+                    3092
+                ],
+                [
+                    825,
+                    3092
+                ]
+            ],
+            "rec_score": 0.9883493185043335
+        },
+        {
+            "content": "·シェルター(堅固な避難施設)",
+            "det_score": 0.9315396657088828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1684,
+                    3048
+                ],
+                [
+                    2091,
+                    3048
+                ],
+                [
+                    2091,
+                    3081
+                ],
+                [
+                    1684,
+                    3081
+                ]
+            ],
+            "rec_score": 0.9910399317741394
+        },
+        {
+            "content": "主な所属議員連盟",
+            "det_score": 0.8180518405009733,
+            "direction": "vertical",
+            "points": [
+                [
+                    1619,
+                    3035
+                ],
+                [
+                    1665,
+                    3035
+                ],
+                [
+                    1665,
+                    3367
+                ],
+                [
+                    1619,
+                    3367
+                ]
+            ],
+            "rec_score": 0.9988576769828796
+        },
+        {
+            "content": "国土交通副大臣",
+            "det_score": 0.9160459565114131,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    3035
+                ],
+                [
+                    396,
+                    3035
+                ],
+                [
+                    396,
+                    3081
+                ],
+                [
+                    90,
+                    3081
+                ]
+            ],
+            "rec_score": 0.9884762763977051
+        },
+        {
+            "content": "これまでの主な役職",
+            "det_score": 0.7811383948991856,
+            "direction": "vertical",
+            "points": [
+                [
+                    757,
+                    3011
+                ],
+                [
+                    796,
+                    3011
+                ],
+                [
+                    796,
+                    3384
+                ],
+                [
+                    757,
+                    3384
+                ]
+            ],
+            "rec_score": 0.999333381652832
+        },
+        {
+            "content": "·国土交通大臣政務官(第4次安倍第2次改造内閣)",
+            "det_score": 0.809034518241111,
+            "direction": "horizontal",
+            "points": [
+                [
+                    827,
+                    3002
+                ],
+                [
+                    1564,
+                    3002
+                ],
+                [
+                    1564,
+                    3042
+                ],
+                [
+                    827,
+                    3042
+                ]
+            ],
+            "rec_score": 0.9800633192062378
+        },
+        {
+            "content": "·ヘルスケア議員懇話会 事務局長",
+            "det_score": 0.7965649279514758,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1689,
+                    3000
+                ],
+                [
+                    2177,
+                    3000
+                ],
+                [
+                    2177,
+                    3033
+                ],
+                [
+                    1689,
+                    3033
+                ]
+            ],
+            "rec_score": 0.9969281554222107
+        },
+        {
+            "content": "·第49代自由民主党 青年局長",
+            "det_score": 0.8521759508887389,
+            "direction": "horizontal",
+            "points": [
+                [
+                    829,
+                    2954
+                ],
+                [
+                    1374,
+                    2954
+                ],
+                [
+                    1374,
+                    2994
+                ],
+                [
+                    829,
+                    2994
+                ]
+            ],
+            "rec_score": 0.9467365145683289
+        },
+        {
+            "content": "PROFILE",
+            "det_score": 0.8615305165663295,
+            "direction": "horizontal",
+            "points": [
+                [
+                    116,
+                    2952
+                ],
+                [
+                    387,
+                    2952
+                ],
+                [
+                    387,
+                    3000
+                ],
+                [
+                    116,
+                    3000
+                ]
+            ],
+            "rec_score": 0.9917700886726379
+        },
+        {
+            "content": "·日本の尊厳と国益を護る会 幹事長",
+            "det_score": 0.9131972562883877,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1689,
+                    2954
+                ],
+                [
+                    2209,
+                    2954
+                ],
+                [
+                    2209,
+                    2987
+                ],
+                [
+                    1689,
+                    2987
+                ]
+            ],
+            "rec_score": 0.9221414923667908
+        },
+        {
+            "content": "日本と世界をつなく。",
+            "det_score": 0.8510802656560627,
+            "direction": "vertical",
+            "points": [
+                [
+                    1533,
+                    2077
+                ],
+                [
+                    1606,
+                    2077
+                ],
+                [
+                    1606,
+                    2791
+                ],
+                [
+                    1533,
+                    2791
+                ]
+            ],
+            "rec_score": 0.8812527656555176
+        },
+        {
+            "content": "エネルギー政策",
+            "det_score": 0.7979537970993831,
+            "direction": "vertical",
+            "points": [
+                [
+                    1361,
+                    2084
+                ],
+                [
+                    1415,
+                    2084
+                ],
+                [
+                    1415,
+                    2396
+                ],
+                [
+                    1361,
+                    2396
+                ]
+            ],
+            "rec_score": 0.9997631907463074
+        },
+        {
+            "content": "スマート化の実装",
+            "det_score": 0.8398297264570612,
+            "direction": "vertical",
+            "points": [
+                [
+                    932,
+                    2086
+                ],
+                [
+                    978,
+                    2086
+                ],
+                [
+                    978,
+                    2437
+                ],
+                [
+                    932,
+                    2437
+                ]
+            ],
+            "rec_score": 0.9988651275634766
+        },
+        {
+            "content": "日本を未来につなぐ。",
+            "det_score": 0.8628617138733989,
+            "direction": "vertical",
+            "points": [
+                [
+                    741,
+                    2073
+                ],
+                [
+                    822,
+                    2073
+                ],
+                [
+                    827,
+                    2788
+                ],
+                [
+                    746,
+                    2789
+                ]
+            ],
+            "rec_score": 0.9924947619438171
+        },
+        {
+            "content": "共生社会の実現",
+            "det_score": 0.8092948290870419,
+            "direction": "vertical",
+            "points": [
+                [
+                    514,
+                    2077
+                ],
+                [
+                    575,
+                    2077
+                ],
+                [
+                    575,
+                    2396
+                ],
+                [
+                    514,
+                    2396
+                ]
+            ],
+            "rec_score": 0.9997826814651489
+        },
+        {
+            "content": "親日国との議員外交の強化",
+            "det_score": 0.7988034628923966,
+            "direction": "vertical",
+            "points": [
+                [
+                    1146,
+                    2075
+                ],
+                [
+                    1192,
+                    2075
+                ],
+                [
+                    1192,
+                    2607
+                ],
+                [
+                    1146,
+                    2607
+                ]
+            ],
+            "rec_score": 0.9964805841445923
+        },
+        {
+            "content": "佐々木はじめ政策課題",
+            "det_score": 0.8688845188353882,
+            "direction": "vertical",
+            "points": [
+                [
+                    2531,
+                    2066
+                ],
+                [
+                    2597,
+                    2066
+                ],
+                [
+                    2597,
+                    2793
+                ],
+                [
+                    2531,
+                    2793
+                ]
+            ],
+            "rec_score": 0.9997985363006592
+        },
+        {
+            "content": "ふるさとと玉をつなく。",
+            "det_score": 0.8552023117503308,
+            "direction": "vertical",
+            "points": [
+                [
+                    2332,
+                    2064
+                ],
+                [
+                    2397,
+                    2064
+                ],
+                [
+                    2404,
+                    2801
+                ],
+                [
+                    2339,
+                    2802
+                ]
+            ],
+            "rec_score": 0.39782389998435974
+        },
+        {
+            "content": "●農業のスマート化と担い手確保",
+            "det_score": 0.805233357183506,
+            "direction": "vertical",
+            "points": [
+                [
+                    1999,
+                    2047
+                ],
+                [
+                    2045,
+                    2047
+                ],
+                [
+                    2045,
+                    2699
+                ],
+                [
+                    1999,
+                    2699
+                ]
+            ],
+            "rec_score": 0.997531533241272
+        },
+        {
+            "content": "●U&ーターン、移住や2地域住居の促進",
+            "det_score": 0.8047724812961117,
+            "direction": "vertical",
+            "points": [
+                [
+                    1892,
+                    2047
+                ],
+                [
+                    1938,
+                    2047
+                ],
+                [
+                    1938,
+                    2830
+                ],
+                [
+                    1892,
+                    2830
+                ]
+            ],
+            "rec_score": 0.8946531414985657
+        },
+        {
+            "content": "●小松空港の活性化と周辺開発",
+            "det_score": 0.7742056514059271,
+            "direction": "vertical",
+            "points": [
+                [
+                    1781,
+                    2044
+                ],
+                [
+                    1833,
+                    2044
+                ],
+                [
+                    1833,
+                    2655
+                ],
+                [
+                    1781,
+                    2655
+                ]
+            ],
+            "rec_score": 0.9994499087333679
+        },
+        {
+            "content": "●小松白川連絡道路の早期事業化",
+            "det_score": 0.8114779364658048,
+            "direction": "vertical",
+            "points": [
+                [
+                    1732,
+                    2049
+                ],
+                [
+                    1772,
+                    2049
+                ],
+                [
+                    1772,
+                    2692
+                ],
+                [
+                    1732,
+                    2692
+                ]
+            ],
+            "rec_score": 0.9773843884468079
+        },
+        {
+            "content": "●自由で開かれたインド太平洋の構築",
+            "det_score": 0.7988839910593453,
+            "direction": "vertical",
+            "points": [
+                [
+                    1201,
+                    2047
+                ],
+                [
+                    1247,
+                    2047
+                ],
+                [
+                    1247,
+                    2786
+                ],
+                [
+                    1201,
+                    2786
+                ]
+            ],
+            "rec_score": 0.9981600642204285
+        },
+        {
+            "content": "●子育て制度の充実、教育制度の抜本改革",
+            "det_score": 0.813065584073804,
+            "direction": "vertical",
+            "points": [
+                [
+                    628,
+                    2047
+                ],
+                [
+                    674,
+                    2047
+                ],
+                [
+                    674,
+                    2830
+                ],
+                [
+                    628,
+                    2830
+                ]
+            ],
+            "rec_score": 0.9745382070541382
+        },
+        {
+            "content": "●人生100年時代の「ごちゃ混ぜ」",
+            "det_score": 0.812066502523738,
+            "direction": "vertical",
+            "points": [
+                [
+                    573,
+                    2044
+                ],
+                [
+                    621,
+                    2045
+                ],
+                [
+                    619,
+                    2736
+                ],
+                [
+                    571,
+                    2736
+                ]
+            ],
+            "rec_score": 0.9966620206832886
+        },
+        {
+            "content": "●能登半島地震からの早期復旧、復興",
+            "det_score": 0.8127020453438062,
+            "direction": "vertical",
+            "points": [
+                [
+                    2216,
+                    2044
+                ],
+                [
+                    2262,
+                    2044
+                ],
+                [
+                    2262,
+                    2769
+                ],
+                [
+                    2216,
+                    2769
+                ]
+            ],
+            "rec_score": 0.987291157245636
+        },
+        {
+            "content": "●国土強靭化による防災、減災対策の強化",
+            "det_score": 0.8141479523662718,
+            "direction": "vertical",
+            "points": [
+                [
+                    2159,
+                    2042
+                ],
+                [
+                    2212,
+                    2042
+                ],
+                [
+                    2212,
+                    2832
+                ],
+                [
+                    2159,
+                    2832
+                ]
+            ],
+            "rec_score": 0.9780349731445312
+        },
+        {
+            "content": "●インバウンドを中心とした観光の推進",
+            "det_score": 0.8121882084715971,
+            "direction": "vertical",
+            "points": [
+                [
+                    2109,
+                    2042
+                ],
+                [
+                    2155,
+                    2042
+                ],
+                [
+                    2152,
+                    2828
+                ],
+                [
+                    2107,
+                    2828
+                ]
+            ],
+            "rec_score": 0.9988541007041931
+        },
+        {
+            "content": "●地方のキラリと光る中小企業支援",
+            "det_score": 0.8044370556786908,
+            "direction": "vertical",
+            "points": [
+                [
+                    2054,
+                    2044
+                ],
+                [
+                    2100,
+                    2044
+                ],
+                [
+                    2100,
+                    2743
+                ],
+                [
+                    2054,
+                    2743
+                ]
+            ],
+            "rec_score": 0.996816098690033
+        },
+        {
+            "content": "●企業や本社機能、省庁の地方移転の促進",
+            "det_score": 0.8033285642447131,
+            "direction": "vertical",
+            "points": [
+                [
+                    1940,
+                    2040
+                ],
+                [
+                    1993,
+                    2040
+                ],
+                [
+                    1995,
+                    2832
+                ],
+                [
+                    1943,
+                    2832
+                ]
+            ],
+            "rec_score": 0.9986633062362671
+        },
+        {
+            "content": "●整備新幹線の早期全線整備",
+            "det_score": 0.8216492522879025,
+            "direction": "vertical",
+            "points": [
+                [
+                    1838,
+                    2044
+                ],
+                [
+                    1883,
+                    2044
+                ],
+                [
+                    1883,
+                    2607
+                ],
+                [
+                    1838,
+                    2607
+                ]
+            ],
+            "rec_score": 0.9959509968757629
+        },
+        {
+            "content": "●カーボンニュートラルを見据えた",
+            "det_score": 0.8070963071623796,
+            "direction": "vertical",
+            "points": [
+                [
+                    1420,
+                    2044
+                ],
+                [
+                    1466,
+                    2044
+                ],
+                [
+                    1466,
+                    2738
+                ],
+                [
+                    1420,
+                    2738
+                ]
+            ],
+            "rec_score": 0.9989815950393677
+        },
+        {
+            "content": "●危機管理体制の強化",
+            "det_score": 0.7866887846443603,
+            "direction": "vertical",
+            "points": [
+                [
+                    1308,
+                    2042
+                ],
+                [
+                    1361,
+                    2042
+                ],
+                [
+                    1361,
+                    2481
+                ],
+                [
+                    1308,
+                    2481
+                ]
+            ],
+            "rec_score": 0.9995875358581543
+        },
+        {
+            "content": "●自衛隊の処遇の改善、装備の充実",
+            "det_score": 0.8152502052453751,
+            "direction": "vertical",
+            "points": [
+                [
+                    1253,
+                    2042
+                ],
+                [
+                    1306,
+                    2042
+                ],
+                [
+                    1306,
+                    2727
+                ],
+                [
+                    1253,
+                    2727
+                ]
+            ],
+            "rec_score": 0.998757541179657
+        },
+        {
+            "content": "●特に台湾とのあらゆるレベルでの交流促進",
+            "det_score": 0.8123374068240109,
+            "direction": "vertical",
+            "points": [
+                [
+                    1094,
+                    2044
+                ],
+                [
+                    1140,
+                    2044
+                ],
+                [
+                    1140,
+                    2828
+                ],
+                [
+                    1094,
+                    2828
+                ]
+            ],
+            "rec_score": 0.9981294274330139
+        },
+        {
+            "content": "●宇宙関連産業の育成",
+            "det_score": 0.8007503509856342,
+            "direction": "vertical",
+            "points": [
+                [
+                    1037,
+                    2042
+                ],
+                [
+                    1085,
+                    2042
+                ],
+                [
+                    1087,
+                    2478
+                ],
+                [
+                    1039,
+                    2479
+                ]
+            ],
+            "rec_score": 0.9982582330703735
+        },
+        {
+            "content": "●あらゆる分野でのグリーン化と",
+            "det_score": 0.8215555408916467,
+            "direction": "vertical",
+            "points": [
+                [
+                    987,
+                    2044
+                ],
+                [
+                    1032,
+                    2044
+                ],
+                [
+                    1032,
+                    2695
+                ],
+                [
+                    987,
+                    2695
+                ]
+            ],
+            "rec_score": 0.9991663098335266
+        },
+        {
+            "content": "●伝統工芸産業や伝統芸能等の継承と活用",
+            "det_score": 0.8091955916834013,
+            "direction": "vertical",
+            "points": [
+                [
+                    464,
+                    2042
+                ],
+                [
+                    516,
+                    2042
+                ],
+                [
+                    516,
+                    2830
+                ],
+                [
+                    464,
+                    2830
+                ]
+            ],
+            "rec_score": 0.9991763830184937
+        },
+        {
+            "content": "●ワーケーションの促進",
+            "det_score": 0.7897325411263147,
+            "direction": "vertical",
+            "points": [
+                [
+                    352,
+                    2042
+                ],
+                [
+                    405,
+                    2042
+                ],
+                [
+                    405,
+                    2522
+                ],
+                [
+                    352,
+                    2522
+                ]
+            ],
+            "rec_score": 0.9997729063034058
+        },
+        {
+            "content": "●地域スポーツの活性化",
+            "det_score": 0.7833340868887106,
+            "direction": "vertical",
+            "points": [
+                [
+                    249,
+                    2044
+                ],
+                [
+                    295,
+                    2044
+                ],
+                [
+                    295,
+                    2522
+                ],
+                [
+                    249,
+                    2522
+                ]
+            ],
+            "rec_score": 0.9987822771072388
+        },
+        {
+            "content": "●スポーツの産業化",
+            "det_score": 0.7823798984338105,
+            "direction": "vertical",
+            "points": [
+                [
+                    188,
+                    2040
+                ],
+                [
+                    247,
+                    2040
+                ],
+                [
+                    247,
+                    2439
+                ],
+                [
+                    188,
+                    2439
+                ]
+            ],
+            "rec_score": 0.9994892477989197
+        },
+        {
+            "content": "●外国人対策",
+            "det_score": 0.8045766118806222,
+            "direction": "vertical",
+            "points": [
+                [
+                    138,
+                    2044
+                ],
+                [
+                    186,
+                    2044
+                ],
+                [
+                    186,
+                    2304
+                ],
+                [
+                    138,
+                    2304
+                ]
+            ],
+            "rec_score": 0.9991977214813232
+        },
+        {
+            "content": "●食文化の育成",
+            "det_score": 0.7976177779110996,
+            "direction": "vertical",
+            "points": [
+                [
+                    409,
+                    2040
+                ],
+                [
+                    462,
+                    2040
+                ],
+                [
+                    462,
+                    2350
+                ],
+                [
+                    409,
+                    2350
+                ]
+            ],
+            "rec_score": 0.9996729493141174
+        },
+        {
+            "content": "●アート市場の活性化",
+            "det_score": 0.7970803699579584,
+            "direction": "vertical",
+            "points": [
+                [
+                    300,
+                    2040
+                ],
+                [
+                    352,
+                    2040
+                ],
+                [
+                    352,
+                    2483
+                ],
+                [
+                    300,
+                    2483
+                ]
+            ],
+            "rec_score": 0.9986900091171265
+        },
+        {
+            "content": "前川 / 安原川 / 高橋川",
+            "det_score": 0.8324407408403797,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1911
+                ],
+                [
+                    451,
+                    1911
+                ],
+                [
+                    451,
+                    1944
+                ],
+                [
+                    83,
+                    1944
+                ]
+            ],
+            "rec_score": 0.9905308485031128
+        },
+        {
+            "content": "(梯川·鍋谷川·津上川)/広域河川改修▶屋川/柴山温 /動橋川/",
+            "det_score": 0.7982446616914284,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    1872
+                ],
+                [
+                    1146,
+                    1872
+                ],
+                [
+                    1146,
+                    1905
+                ],
+                [
+                    90,
+                    1905
+                ]
+            ],
+            "rec_score": 0.2969866096973419
+        },
+        {
+            "content": "駅周辺整備",
+            "det_score": 0.8499657635727237,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1256,
+                    1868
+                ],
+                [
+                    1428,
+                    1868
+                ],
+                [
+                    1428,
+                    1907
+                ],
+                [
+                    1256,
+                    1907
+                ]
+            ],
+            "rec_score": 0.9998997449874878
+        },
+        {
+            "content": "【只今実行中】手取川(西川·熊田川)/梯川水系緊急治水プロジェクト",
+            "det_score": 0.8618033074385699,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    1833
+                ],
+                [
+                    1144,
+                    1833
+                ],
+                [
+                    1144,
+                    1866
+                ],
+                [
+                    90,
+                    1866
+                ]
+            ],
+            "rec_score": 0.9747148752212524
+        },
+        {
+            "content": "【只今実行中】小松空港空港機能強化·施設整備/加賀笠間",
+            "det_score": 0.846218383389615,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1267,
+                    1831
+                ],
+                [
+                    2155,
+                    1831
+                ],
+                [
+                    2155,
+                    1863
+                ],
+                [
+                    1267,
+                    1863
+                ]
+            ],
+            "rec_score": 0.9598401188850403
+        },
+        {
+            "content": "51歳",
+            "det_score": 0.8990796275488161,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2244,
+                    1787
+                ],
+                [
+                    2518,
+                    1787
+                ],
+                [
+                    2518,
+                    1916
+                ],
+                [
+                    2244,
+                    1916
+                ]
+            ],
+            "rec_score": 0.9571645855903625
+        },
+        {
+            "content": "点整備(トレインパーク)",
+            "det_score": 0.858033204996908,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1260,
+                    1776
+                ],
+                [
+                    1623,
+                    1776
+                ],
+                [
+                    1623,
+                    1815
+                ],
+                [
+                    1260,
+                    1815
+                ]
+            ],
+            "rec_score": 0.9966225028038025
+        },
+        {
+            "content": "■河川·治水·防災",
+            "det_score": 0.9177295442222085,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1770
+                ],
+                [
+                    494,
+                    1770
+                ],
+                [
+                    494,
+                    1822
+                ],
+                [
+                    83,
+                    1822
+                ]
+            ],
+            "rec_score": 0.9945755004882812
+        },
+        {
+            "content": "の開業 /白山総合車両所活用による観光·産業拠",
+            "det_score": 0.7905975280024325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1262,
+                    1739
+                ],
+                [
+                    2155,
+                    1739
+                ],
+                [
+                    2155,
+                    1772
+                ],
+                [
+                    1262,
+                    1772
+                ]
+            ],
+            "rec_score": 0.9012205600738525
+        },
+        {
+            "content": "ため池整備·石綿管更新 ▶ 田尻地区(加賀市)",
+            "det_score": 0.8605121810596886,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1717
+                ],
+                [
+                    698,
+                    1717
+                ],
+                [
+                    698,
+                    1750
+                ],
+                [
+                    85,
+                    1750
+                ]
+            ],
+            "rec_score": 0.9878014326095581
+        },
+        {
+            "content": "小松空港 駐車場と構内道路の安全対策 /西松任駅",
+            "det_score": 0.8743426120708011,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1258,
+                    1695
+                ],
+                [
+                    2157,
+                    1695
+                ],
+                [
+                    2157,
+                    1735
+                ],
+                [
+                    1258,
+                    1735
+                ]
+            ],
+            "rec_score": 0.8764011263847351
+        },
+        {
+            "content": "用排水路整備 ▶ 郷用水地区(白山市·野々市市)/松任南部地区(白山市)/",
+            "det_score": 0.8540639546963403,
+            "direction": "horizontal",
+            "points": [
+                [
+                    88,
+                    1678
+                ],
+                [
+                    1124,
+                    1678
+                ],
+                [
+                    1124,
+                    1704
+                ],
+                [
+                    88,
+                    1704
+                ]
+            ],
+            "rec_score": 0.17454198002815247
+        },
+        {
+            "content": "【完成事業】北陸新幹線 小松駅·加賀温泉駅開業",
+            "det_score": 0.8593463843098788,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1269,
+                    1658
+                ],
+                [
+                    2113,
+                    1658
+                ],
+                [
+                    2113,
+                    1691
+                ],
+                [
+                    1269,
+                    1691
+                ]
+            ],
+            "rec_score": 0.8934917449951172
+        },
+        {
+            "content": "市·野々市市)/手取川左岸地区(能美市·小松市)/南加賀地区(小松市)/",
+            "det_score": 0.8378397779112371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1625
+                ],
+                [
+                    1124,
+                    1625
+                ],
+                [
+                    1124,
+                    1658
+                ],
+                [
+                    85,
+                    1658
+                ]
+            ],
+            "rec_score": 0.9844902753829956
+        },
+        {
+            "content": "■鉄道·空港·広域拠点",
+            "det_score": 0.8620143281770494,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1302,
+                    1601
+                ],
+                [
+                    1800,
+                    1601
+                ],
+                [
+                    1800,
+                    1641
+                ],
+                [
+                    1302,
+                    1641
+                ]
+            ],
+            "rec_score": 0.955941915512085
+        },
+        {
+            "content": "区 /加賀中部地区/農業水利施設の長寿命化▶ 手取川右岸地区(白山",
+            "det_score": 0.856632354113089,
+            "direction": "horizontal",
+            "points": [
+                [
+                    88,
+                    1586
+                ],
+                [
+                    1102,
+                    1586
+                ],
+                [
+                    1102,
+                    1612
+                ],
+                [
+                    88,
+                    1612
+                ]
+            ],
+            "rec_score": 0.23150190711021423
+        },
+        {
+            "content": "県道串加賀線)",
+            "det_score": 0.9317267247421774,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1358,
+                    1538
+                ],
+                [
+                    1566,
+                    1538
+                ],
+                [
+                    1566,
+                    1577
+                ],
+                [
+                    1358,
+                    1577
+                ]
+            ],
+            "rec_score": 0.9954285025596619
+        },
+        {
+            "content": "(白山市·川北町)/宗座地区(小松市)/大慶寺田水地区 /中村田水址",
+            "det_score": 0.8572364881120879,
+            "direction": "horizontal",
+            "points": [
+                [
+                    92,
+                    1543
+                ],
+                [
+                    1070,
+                    1543
+                ],
+                [
+                    1070,
+                    1569
+                ],
+                [
+                    92,
+                    1569
+                ]
+            ],
+            "rec_score": 0.15580052137374878
+        },
+        {
+            "content": "取川架橋区間 /南加賀道路整備▶大聖寺道路(一般",
+            "det_score": 0.8650005324854367,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1382,
+                    1508
+                ],
+                [
+                    2152,
+                    1508
+                ],
+                [
+                    2152,
+                    1534
+                ],
+                [
+                    1382,
+                    1534
+                ]
+            ],
+            "rec_score": 0.6857408285140991
+        },
+        {
+            "content": "(加賀市)/農業水利施設整備▶北星地区(白山市)/中島用水地区",
+            "det_score": 0.879073815778162,
+            "direction": "horizontal",
+            "points": [
+                [
+                    92,
+                    1503
+                ],
+                [
+                    1022,
+                    1503
+                ],
+                [
+                    1022,
+                    1529
+                ],
+                [
+                    92,
+                    1529
+                ]
+            ],
+            "rec_score": 0.6574633717536926
+        },
+        {
+            "content": "白山市松本町~川北町橘·小松市城南町~村松町·手",
+            "det_score": 0.8429153036162664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1402,
+                    1464
+                ],
+                [
+                    2155,
+                    1464
+                ],
+                [
+                    2155,
+                    1497
+                ],
+                [
+                    1402,
+                    1497
+                ]
+            ],
+            "rec_score": 0.9089099168777466
+        },
+        {
+            "content": "(小松市) /西佐良地区(白山市) /菅谷地区",
+            "det_score": 0.855685763958398,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    1455
+                ],
+                [
+                    731,
+                    1455
+                ],
+                [
+                    731,
+                    1488
+                ],
+                [
+                    90,
+                    1488
+                ]
+            ],
+            "rec_score": 0.8219707012176514
+        },
+        {
+            "content": "加賀海浜産業道路整備 ▶ 白山市徳光町~小川町·",
+            "det_score": 0.8450000624789694,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1422,
+                    1420
+                ],
+                [
+                    2150,
+                    1420
+                ],
+                [
+                    2150,
+                    1453
+                ],
+                [
+                    1422,
+                    1453
+                ]
+            ],
+            "rec_score": 0.533206582069397
+        },
+        {
+            "content": "山市)/野田地区(小松市) /津上川流域地区",
+            "det_score": 0.8757938496366313,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1416
+                ],
+                [
+                    715,
+                    1416
+                ],
+                [
+                    715,
+                    1449
+                ],
+                [
+                    85,
+                    1449
+                ]
+            ],
+            "rec_score": 0.5151004791259766
+        },
+        {
+            "content": "中ノ峠道路(小松市中ノ峠町~白山市三坂町)/",
+            "det_score": 0.8574993548537083,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1452,
+                    1383
+                ],
+                [
+                    2152,
+                    1383
+                ],
+                [
+                    2152,
+                    1416
+                ],
+                [
+                    1452,
+                    1416
+                ]
+            ],
+            "rec_score": 0.4547923803329468
+        },
+        {
+            "content": "【只今実行中】農地整備▶ 上吉野地区(白",
+            "det_score": 0.8328353793906939,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    1375
+                ],
+                [
+                    704,
+                    1375
+                ],
+                [
+                    704,
+                    1407
+                ],
+                [
+                    90,
+                    1407
+                ]
+            ],
+            "rec_score": 0.9696972370147705
+        },
+        {
+            "content": "(国道360号)(小松市~白山市)/国道360号",
+            "det_score": 0.8347101741399316,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1470,
+                    1342
+                ],
+                [
+                    2155,
+                    1342
+                ],
+                [
+                    2155,
+                    1375
+                ],
+                [
+                    1470,
+                    1375
+                ]
+            ],
+            "rec_score": 0.9913203120231628
+        },
+        {
+            "content": "石川2区",
+            "det_score": 0.8858007237069893,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1068,
+                    1329
+                ],
+                [
+                    1284,
+                    1329
+                ],
+                [
+                    1284,
+                    1405
+                ],
+                [
+                    1068,
+                    1405
+                ]
+            ],
+            "rec_score": 0.9936063885688782
+        },
+        {
+            "content": "加賀市",
+            "det_score": 0.8637244795442472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    788,
+                    1316
+                ],
+                [
+                    914,
+                    1316
+                ],
+                [
+                    914,
+                    1366
+                ],
+                [
+                    788,
+                    1366
+                ]
+            ],
+            "rec_score": 0.9999915361404419
+        },
+        {
+            "content": "■農業·農村基盤整備",
+            "det_score": 0.8716181905936259,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1313
+                ],
+                [
+                    551,
+                    1313
+                ],
+                [
+                    551,
+                    1359
+                ],
+                [
+                    85,
+                    1359
+                ]
+            ],
+            "rec_score": 0.972806453704834
+        },
+        {
+            "content": "福井県あわら市牛ノ谷)/小松白川連絡道路",
+            "det_score": 0.8886298496518042,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1463,
+                    1305
+                ],
+                [
+                    2155,
+                    1305
+                ],
+                [
+                    2155,
+                    1331
+                ],
+                [
+                    1463,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9516169428825378
+        },
+        {
+            "content": "町) / 熊坂牛ノ谷トンネル整備(加賀市熊坂町~",
+            "det_score": 0.8399171408021275,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1442,
+                    1261
+                ],
+                [
+                    2155,
+                    1261
+                ],
+                [
+                    2155,
+                    1294
+                ],
+                [
+                    1442,
+                    1294
+                ]
+            ],
+            "rec_score": 0.9815475344657898
+        },
+        {
+            "content": "白山国立公園 登山道·施設整備",
+            "det_score": 0.8276707298461009,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1257
+                ],
+                [
+                    510,
+                    1257
+                ],
+                [
+                    510,
+                    1289
+                ],
+                [
+                    85,
+                    1289
+                ]
+            ],
+            "rec_score": 0.9830236434936523
+        },
+        {
+            "content": "白山市",
+            "det_score": 0.8870272063026109,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1124,
+                    1237
+                ],
+                [
+                    1251,
+                    1237
+                ],
+                [
+                    1251,
+                    1287
+                ],
+                [
+                    1124,
+                    1287
+                ]
+            ],
+            "rec_score": 0.999961256980896
+        },
+        {
+            "content": "小松市",
+            "det_score": 0.8992786560897473,
+            "direction": "horizontal",
+            "points": [
+                [
+                    892,
+                    1224
+                ],
+                [
+                    1022,
+                    1224
+                ],
+                [
+                    1022,
+                    1272
+                ],
+                [
+                    892,
+                    1272
+                ]
+            ],
+            "rec_score": 0.9999814033508301
+        },
+        {
+            "content": "~箱宮IC)/国道8号松任拡幅(白山市乾町~宮丸",
+            "det_score": 0.8361416131771234,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1402,
+                    1217
+                ],
+                [
+                    2152,
+                    1217
+                ],
+                [
+                    2152,
+                    1250
+                ],
+                [
+                    1402,
+                    1250
+                ]
+            ],
+            "rec_score": 0.28354620933532715
+        },
+        {
+            "content": "山市)/木場潟公園 東園地整備(小松市)",
+            "det_score": 0.776245763878057,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1217
+                ],
+                [
+                    617,
+                    1217
+                ],
+                [
+                    617,
+                    1250
+                ],
+                [
+                    85,
+                    1250
+                ]
+            ],
+            "rec_score": 0.7484096884727478
+        },
+        {
+            "content": "【只今実行中】国道8号小松バイパス4車線化(栗津IC",
+            "det_score": 0.8669324293169189,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1389,
+                    1180
+                ],
+                [
+                    2159,
+                    1180
+                ],
+                [
+                    2159,
+                    1213
+                ],
+                [
+                    1389,
+                    1213
+                ]
+            ],
+            "rec_score": 0.5612486004829407
+        },
+        {
+            "content": "【只今実行中】白山ろくテーマパーク整備(白",
+            "det_score": 0.8574836131368917,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    1178
+                ],
+                [
+                    722,
+                    1178
+                ],
+                [
+                    722,
+                    1211
+                ],
+                [
+                    90,
+                    1211
+                ]
+            ],
+            "rec_score": 0.9967464208602905
+        },
+        {
+            "content": "能美市",
+            "det_score": 0.8957192047082416,
+            "direction": "horizontal",
+            "points": [
+                [
+                    980,
+                    1128
+                ],
+                [
+                    1111,
+                    1128
+                ],
+                [
+                    1111,
+                    1176
+                ],
+                [
+                    980,
+                    1176
+                ]
+            ],
+            "rec_score": 0.9999016523361206
+        },
+        {
+            "content": "山町~加茂町)",
+            "det_score": 0.8665893238626028,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1369,
+                    1128
+                ],
+                [
+                    1573,
+                    1128
+                ],
+                [
+                    1573,
+                    1167
+                ],
+                [
+                    1369,
+                    1167
+                ]
+            ],
+            "rec_score": 0.9790568351745605
+        },
+        {
+            "content": "■公園·観光·自然環境",
+            "det_score": 0.8708388571364757,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1119
+                ],
+                [
+                    588,
+                    1119
+                ],
+                [
+                    588,
+                    1165
+                ],
+                [
+                    85,
+                    1165
+                ]
+            ],
+            "rec_score": 0.9721430540084839
+        },
+        {
+            "content": "(大長野C~八幡C) 国道8号 11        11",
+            "det_score": 0.8950160308842086,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1391,
+                    1091
+                ],
+                [
+                    2152,
+                    1091
+                ],
+                [
+                    2152,
+                    1117
+                ],
+                [
+                    1391,
+                    1117
+                ]
+            ],
+            "rec_score": 3.705848575918935e-05
+        },
+        {
+            "content": "・野々市市",
+            "det_score": 0.8256176595700072,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1116,
+                    1067
+                ],
+                [
+                    1323,
+                    1067
+                ],
+                [
+                    1323,
+                    1115
+                ],
+                [
+                    1116,
+                    1115
+                ]
+            ],
+            "rec_score": 0.38204601407051086
+        },
+        {
+            "content": "地区 /白山市松任北安田南部地区 /白山市横江地区",
+            "det_score": 0.8169793773890883,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1067
+                ],
+                [
+                    860,
+                    1067
+                ],
+                [
+                    860,
+                    1100
+                ],
+                [
+                    85,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9476589560508728
+        },
+        {
+            "content": "【完成事業】国道8号小松バイパス4車線化済",
+            "det_score": 0.843643425300289,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1391,
+                    1047
+                ],
+                [
+                    2155,
+                    1047
+                ],
+                [
+                    2155,
+                    1080
+                ],
+                [
+                    1391,
+                    1080
+                ]
+            ],
+            "rec_score": 0.9726854562759399
+        },
+        {
+            "content": "土地区画整理事業▶野々市市西部中央地区 /野々市市中林",
+            "det_score": 0.833199066060022,
+            "direction": "horizontal",
+            "points": [
+                [
+                    85,
+                    1025
+                ],
+                [
+                    993,
+                    1025
+                ],
+                [
+                    993,
+                    1058
+                ],
+                [
+                    85,
+                    1058
+                ]
+            ],
+            "rec_score": 0.8659289479255676
+        },
+        {
+            "content": "川北町",
+            "det_score": 0.8768529403251368,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1155,
+                    1004
+                ],
+                [
+                    1291,
+                    1004
+                ],
+                [
+                    1291,
+                    1058
+                ],
+                [
+                    1155,
+                    1058
+                ]
+            ],
+            "rec_score": 0.9992415308952332
+        },
+        {
+            "content": "■交通·道路の整備",
+            "det_score": 0.84921929735062,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1380,
+                    988
+                ],
+                [
+                    1798,
+                    988
+                ],
+                [
+                    1798,
+                    1034
+                ],
+                [
+                    1380,
+                    1034
+                ]
+            ],
+            "rec_score": 0.9993370771408081
+        },
+        {
+            "content": "只今実行中】中心市街地再生整備▶小松中央地区 /鶴来地区",
+            "det_score": 0.877619761413706,
+            "direction": "horizontal",
+            "points": [
+                [
+                    92,
+                    988
+                ],
+                [
+                    982,
+                    988
+                ],
+                [
+                    982,
+                    1015
+                ],
+                [
+                    92,
+                    1015
+                ]
+            ],
+            "rec_score": 0.5971331596374512
+        },
+        {
+            "content": "自由民主党公認",
+            "det_score": 0.8554202113459195,
+            "direction": "vertical",
+            "points": [
+                [
+                    2535,
+                    943
+                ],
+                [
+                    2642,
+                    943
+                ],
+                [
+                    2642,
+                    1719
+                ],
+                [
+                    2535,
+                    1719
+                ]
+            ],
+            "rec_score": 0.9903082847595215
+        },
+        {
+            "content": "■まちづくり·市街地整備",
+            "det_score": 0.8806927655372152,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    927
+                ],
+                [
+                    623,
+                    927
+                ],
+                [
+                    623,
+                    967
+                ],
+                [
+                    90,
+                    967
+                ]
+            ],
+            "rec_score": 0.5886281728744507
+        },
+        {
+            "content": "国が後押しして進めてきた、地域の整備·事業の実績。",
+            "det_score": 0.8703988516247477,
+            "direction": "horizontal",
+            "points": [
+                [
+                    90,
+                    818
+                ],
+                [
+                    1201,
+                    818
+                ],
+                [
+                    1201,
+                    864
+                ],
+                [
+                    90,
+                    864
+                ]
+            ],
+            "rec_score": 0.6102519631385803
+        },
+        {
+            "content": "ふるさとが原点です。",
+            "det_score": 0.8949839006894353,
+            "direction": "horizontal",
+            "points": [
+                [
+                    81,
+                    681
+                ],
+                [
+                    1107,
+                    681
+                ],
+                [
+                    1107,
+                    794
+                ],
+                [
+                    81,
+                    794
+                ]
+            ],
+            "rec_score": 0.9963530898094177
+        },
+        {
+            "content": "強い日本を。",
+            "det_score": 0.897883209050633,
+            "direction": "horizontal",
+            "points": [
+                [
+                    544,
+                    396
+                ],
+                [
+                    1598,
+                    385
+                ],
+                [
+                    1600,
+                    615
+                ],
+                [
+                    546,
+                    625
+                ]
+            ],
+            "rec_score": 0.9977233409881592
+        },
+        {
+            "content": "ふるさと",
+            "det_score": 0.8555184352095775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    989,
+                    299
+                ],
+                [
+                    1304,
+                    299
+                ],
+                [
+                    1304,
+                    388
+                ],
+                [
+                    989,
+                    388
+                ]
+            ],
+            "rec_score": 0.9993155002593994
+        },
+        {
+            "content": "次世代に誇れる国づくり。",
+            "det_score": 0.8791058902677737,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1085,
+                    161
+                ],
+                [
+                    1614,
+                    161
+                ],
+                [
+                    1614,
+                    227
+                ],
+                [
+                    1085,
+                    227
+                ]
+            ],
+            "rec_score": 0.9962239265441895
+        },
+        {
+            "content": "佐々木はじめ",
+            "det_score": 0.8457460197313058,
+            "direction": "vertical",
+            "points": [
+                [
+                    2186,
+                    51
+                ],
+                [
+                    2565,
+                    47
+                ],
+                [
+                    2583,
+                    1787
+                ],
+                [
+                    2204,
+                    1790
+                ]
+            ],
+            "rec_score": 0.9955200552940369
+        },
+        {
+            "content": "つっくりゃ",
+            "det_score": 0.701161500071701,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    1215,
+                    0
+                ],
+                [
+                    1207,
+                    548
+                ],
+                [
+                    0,
+                    532
+                ]
+            ],
+            "rec_score": 0.0034716117661446333
+        }
+    ]
+}

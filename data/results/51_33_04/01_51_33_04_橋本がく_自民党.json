@@ -1,0 +1,3265 @@
+{
+    "figures": [
+        {
+            "box": [
+                121,
+                125,
+                460,
+                1399
+            ],
+            "direction": "vertical",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        121,
+                        131,
+                        458,
+                        1394
+                    ],
+                    "contents": "日本再建",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3158,
+                116,
+                3787,
+                929
+            ],
+            "direction": "horizontal",
+            "order": 30,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3881,
+                1430,
+                4181,
+                1814
+            ],
+            "direction": "horizontal",
+            "order": 40,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                196,
+                1508,
+                399,
+                1545
+            ],
+            "contents": "11月友だち追加",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                540,
+                253,
+                619,
+                404
+            ],
+            "contents": "挑戦",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                541,
+                812,
+                619,
+                961
+            ],
+            "contents": "挑戦",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                552,
+                992,
+                609,
+                1068
+            ],
+            "contents": "2",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                540,
+                1400,
+                619,
+                1549
+            ],
+            "contents": "挑戦",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                554,
+                1587,
+                606,
+                1652
+            ],
+            "contents": "3",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                719,
+                173,
+                1932,
+                253
+            ],
+            "contents": "地方に活力を一賃上げと投資で地域経済を強く",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                754,
+                295,
+                1919,
+                416
+            ],
+            "contents": "·経済成長の果実を地域全体へ行き渡らせる政治へ\n·GX投資による産業基盤の強化と雇用創出",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                752,
+                428,
+                1876,
+                483
+            ],
+            "contents": "·物流·防災インフラ整備による経済活動の下支え",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                756,
+                495,
+                1809,
+                550
+            ],
+            "contents": "·農業·中小企業支援で持続的な賃上げを実現",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                753,
+                562,
+                1677,
+                616
+            ],
+            "contents": "·倉敷·早島を地方創生のトップモデルに",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                719,
+                728,
+                1949,
+                810
+            ],
+            "contents": "健康と安心をつなぐー攻めの予防医療を充実",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                750,
+                854,
+                1718,
+                909
+            ],
+            "contents": "·社会保障を守る鍵は「病気を減らす」政策",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                753,
+                922,
+                1886,
+                976
+            ],
+            "contents": "·予防医療を医療保険に組み込み、健康寿命を延ばす",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                752,
+                989,
+                1602,
+                1041
+            ],
+            "contents": "·DX·AI活用で医療の質と効率を向上",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                750,
+                1055,
+                1758,
+                1109
+            ],
+            "contents": "·必要な医療を誰もが受けられる体制を堅持",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                751,
+                1121,
+                1870,
+                1176
+            ],
+            "contents": "·現役世代の負担軽減と制度の持続可能性を両立",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                720,
+                1291,
+                1836,
+                1371
+            ],
+            "contents": "未来をつくる–こどもまんなか社会の実現",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                753,
+                1415,
+                1670,
+                1468
+            ],
+            "contents": "·こどもを社会全体で支える仕組みづくり",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                756,
+                1482,
+                1393,
+                1535
+            ],
+            "contents": "·子育て支援のさらなる充実",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                755,
+                1547,
+                1683,
+                1603
+            ],
+            "contents": "·若い世代の負担を軽減し、希望を後押し",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                754,
+                1614,
+                1538,
+                1668
+            ],
+            "contents": "·こどもが大切にされる社会の実現",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                754,
+                1680,
+                1782,
+                1735
+            ],
+            "contents": "·子を持ちたいという想いが自然に叶う日本へ",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                752,
+                1747,
+                1949,
+                1802
+            ],
+            "contents": "·こどもたちのために、我が国の平和を守る外交と安全保障",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                2172,
+                119,
+                2486,
+                930
+            ],
+            "contents": "地域の声に真摯に耳を傾け、現場\nで感じた課題を国政へとつなぎ、平\n和で安心できる社会を次の世代へ引\nき継ぐため、三つの挑戦に全力で取\nり組みます。",
+            "direction": "vertical",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                2083,
+                656,
+                2182,
+                933
+            ],
+            "contents": "橋本糸",
+            "direction": "vertical",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                2488,
+                118,
+                2853,
+                929
+            ],
+            "contents": "橋本がくは、普通に働けば安定し\nた生活ができ、こどもが安心して成\n長し、病気やケガのときには身近な\n医療を受けられる––\nそんな「あたり前」が守られる日本\nを目指します。",
+            "direction": "vertical",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                2156,
+                1104,
+                2606,
+                1141
+            ],
+            "contents": "生年月日\n昭和49年2月5日",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                2883,
+                121,
+                3081,
+                922
+            ],
+            "contents": "「あたり前に\n安心して暮らせる日本」\nを取り戻す",
+            "direction": "vertical",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                2718,
+                1000,
+                3165,
+                1047
+            ],
+            "contents": "橋本がくプロフィール",
+            "direction": "horizontal",
+            "order": 31,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2157,
+                1151,
+                2920,
+                1189
+            ],
+            "contents": "座右の銘\n「義を見てせざるは 勇無きなり」「自我作古",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2156,
+                1199,
+                2711,
+                1234
+            ],
+            "contents": "趣味\n釣り、剣道、野球、山歩き",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2867,
+                1278,
+                3014,
+                1321
+            ],
+            "contents": "略 歴",
+            "direction": "horizontal",
+            "order": 34,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3188,
+                1080,
+                3532,
+                1119
+            ],
+            "contents": "自民党における役職",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                3063,
+                1151,
+                3661,
+                1235
+            ],
+            "contents": "自由民主党岡山県支部連合会 常任顧問\n自由民主党岡山県第四選挙区支部 支部長",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                3843,
+                107,
+                4299,
+                215
+            ],
+            "contents": "自民党公認",
+            "direction": "horizontal",
+            "order": 38,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3837,
+                174,
+                4303,
+                1805
+            ],
+            "contents": "橋本がく\nは\nと\nも",
+            "direction": "horizontal",
+            "order": 39,
+            "role": "section_headings"
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                2110,
+                1369,
+                3763,
+                1797
+            ],
+            "cells": [
+                {
+                    "box": [
+                        2110,
+                        1369,
+                        2329,
+                        1415
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成4年3月",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1369,
+                        2924,
+                        1416
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "関西学園岡山高等学校 卒業",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1369,
+                        3150,
+                        1416
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "令和3年11月",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1369,
+                        3763,
+                        1416
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "衆議院 厚生労働委員会 委員長 就任",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1416,
+                        2328,
+                        1458
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成10年3月",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1416,
+                        2924,
+                        1458
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "慶応義塾大学大学院政策·メディア研究科 修了",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1416,
+                        3150,
+                        1458
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "令和 4年10月",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1416,
+                        3763,
+                        1458
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "衆議院 地域創生に関する特別委員会 委員長 就任",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1458,
+                        2328,
+                        1499
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成10年4月",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1458,
+                        2924,
+                        1499
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "株式会社三菱総合研究所 入社",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1458,
+                        3150,
+                        1499
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "令和5年1月",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1458,
+                        3763,
+                        1499
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "衆議院 地域活性化·こども政策·デジタル社会形成",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1500,
+                        2328,
+                        1541
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成17年9月",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1500,
+                        2924,
+                        1541
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "衆議院議員 初当選(以降当選五回)",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1500,
+                        3150,
+                        1541
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1500,
+                        3763,
+                        1541
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "に関する特別委員会 委員長 就任",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1541,
+                        2328,
+                        1583
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成26年9月",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1541,
+                        2924,
+                        1583
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "厚生労働大臣政務官 就任",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1541,
+                        3150,
+                        1583
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "令和5年10月",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1541,
+                        3762,
+                        1583
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "衆議院 厚生労働委員会 与党筆頭理事 就任",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1583,
+                        2328,
+                        1625
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成27年10月",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1583,
+                        2924,
+                        1625
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "自由民主党 外交部会長 就任",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1583,
+                        3150,
+                        1625
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1583,
+                        3763,
+                        1625
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "衆議院 地域活性化·こども政策·デジタル社会形成",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1625,
+                        2328,
+                        1667
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成28年8月",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1625,
+                        2924,
+                        1667
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "厚生労働副大臣 就任",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1625,
+                        3150,
+                        1667
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1625,
+                        3762,
+                        1667
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "に関する特別委員会 委員 就任",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1667,
+                        2328,
+                        1709
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成29年8月",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1667,
+                        2924,
+                        1709
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "自由民主党 政務調査会 厚生労働部会長 就任",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1667,
+                        3150,
+                        1709
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "令和6年1月",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1667,
+                        3762,
+                        1709
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "衆議院 予算委員会 理事 就任",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1709,
+                        2328,
+                        1751
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "平成30年10月",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1709,
+                        2924,
+                        1751
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "自由民主党 組織運動本部 団体総局次長 就任",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1709,
+                        3150,
+                        1751
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "令和7年1月",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1709,
+                        3762,
+                        1751
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "川崎医療福祉大学 医療福祉マネジメント学部",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2110,
+                        1751,
+                        2328,
+                        1796
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "令和元年9月",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2330,
+                        1751,
+                        2924,
+                        1796
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "厚生労働副大臣 就任",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2924,
+                        1751,
+                        3150,
+                        1796
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3151,
+                        1751,
+                        3762,
+                        1796
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "医療データサイエンス学科 特任教授 就任",
+                    "row": 10,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 4,
+            "n_row": 10,
+            "order": 37
+        }
+    ],
+    "words": [
+        {
+            "content": "医療データサイエンス学科 特任教授 就任",
+            "det_score": 0.8117968430263656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3168,
+                    1755
+                ],
+                [
+                    3649,
+                    1755
+                ],
+                [
+                    3649,
+                    1789
+                ],
+                [
+                    3168,
+                    1789
+                ]
+            ],
+            "rec_score": 0.9991596341133118
+        },
+        {
+            "content": "·こどもたちのために、我が国の平和を守る外交と安全保障",
+            "det_score": 0.8369262667306219,
+            "direction": "horizontal",
+            "points": [
+                [
+                    757,
+                    1752
+                ],
+                [
+                    1942,
+                    1752
+                ],
+                [
+                    1942,
+                    1794
+                ],
+                [
+                    757,
+                    1794
+                ]
+            ],
+            "rec_score": 0.9185287356376648
+        },
+        {
+            "content": "厚生労働副大臣 就任",
+            "det_score": 0.7650430455155994,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2343,
+                    1752
+                ],
+                [
+                    2603,
+                    1752
+                ],
+                [
+                    2603,
+                    1786
+                ],
+                [
+                    2343,
+                    1786
+                ]
+            ],
+            "rec_score": 0.9992189407348633
+        },
+        {
+            "content": "令和元年9月",
+            "det_score": 0.9040333136974142,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    1752
+                ],
+                [
+                    2310,
+                    1749
+                ],
+                [
+                    2311,
+                    1786
+                ],
+                [
+                    2122,
+                    1789
+                ]
+            ],
+            "rec_score": 0.9973301887512207
+        },
+        {
+            "content": "川崎医療福祉大学 医療福祉マネジメント学部",
+            "det_score": 0.8142666087845825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3163,
+                    1710
+                ],
+                [
+                    3684,
+                    1710
+                ],
+                [
+                    3684,
+                    1744
+                ],
+                [
+                    3163,
+                    1744
+                ]
+            ],
+            "rec_score": 0.999782919883728
+        },
+        {
+            "content": "令和7年1月",
+            "det_score": 0.7884938081884696,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2947,
+                    1713
+                ],
+                [
+                    3135,
+                    1713
+                ],
+                [
+                    3135,
+                    1747
+                ],
+                [
+                    2947,
+                    1747
+                ]
+            ],
+            "rec_score": 0.9956743121147156
+        },
+        {
+            "content": "自由民主党 組織運動本部 団体総局次長 就任",
+            "det_score": 0.9039961936565253,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2349,
+                    1710
+                ],
+                [
+                    2887,
+                    1710
+                ],
+                [
+                    2887,
+                    1744
+                ],
+                [
+                    2349,
+                    1744
+                ]
+            ],
+            "rec_score": 0.9984263777732849
+        },
+        {
+            "content": "平成30年10月",
+            "det_score": 0.9530179580537286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2125,
+                    1710
+                ],
+                [
+                    2311,
+                    1710
+                ],
+                [
+                    2311,
+                    1744
+                ],
+                [
+                    2125,
+                    1744
+                ]
+            ],
+            "rec_score": 0.9998694658279419
+        },
+        {
+            "content": "·子を持ちたいという想いが自然に叶う日本へ",
+            "det_score": 0.8597199113075531,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    1682
+                ],
+                [
+                    1778,
+                    1682
+                ],
+                [
+                    1778,
+                    1733
+                ],
+                [
+                    754,
+                    1733
+                ]
+            ],
+            "rec_score": 0.9954889416694641
+        },
+        {
+            "content": "衆議院 予算委員会 理事 就任",
+            "det_score": 0.7650838258913977,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3168,
+                    1671
+                ],
+                [
+                    3521,
+                    1671
+                ],
+                [
+                    3521,
+                    1705
+                ],
+                [
+                    3168,
+                    1705
+                ]
+            ],
+            "rec_score": 0.9997272491455078
+        },
+        {
+            "content": "令和6年1月",
+            "det_score": 0.7945771613249591,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2947,
+                    1671
+                ],
+                [
+                    3135,
+                    1671
+                ],
+                [
+                    3135,
+                    1705
+                ],
+                [
+                    2947,
+                    1705
+                ]
+            ],
+            "rec_score": 0.9948493838310242
+        },
+        {
+            "content": "自由民主党 政務調査会 厚生労働部会長 就任",
+            "det_score": 0.8861487153687594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2346,
+                    1668
+                ],
+                [
+                    2887,
+                    1668
+                ],
+                [
+                    2887,
+                    1702
+                ],
+                [
+                    2346,
+                    1702
+                ]
+            ],
+            "rec_score": 0.9983369708061218
+        },
+        {
+            "content": "平成29年8月",
+            "det_score": 0.8611233077862633,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2125,
+                    1668
+                ],
+                [
+                    2311,
+                    1668
+                ],
+                [
+                    2311,
+                    1702
+                ],
+                [
+                    2125,
+                    1702
+                ]
+            ],
+            "rec_score": 0.9978519082069397
+        },
+        {
+            "content": "に関する特別委員会 委員 就任",
+            "det_score": 0.754323527026568,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3168,
+                    1629
+                ],
+                [
+                    3526,
+                    1629
+                ],
+                [
+                    3526,
+                    1663
+                ],
+                [
+                    3168,
+                    1663
+                ]
+            ],
+            "rec_score": 0.9998362064361572
+        },
+        {
+            "content": "厚生労働副大臣 就任",
+            "det_score": 0.7420231420502101,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2346,
+                    1626
+                ],
+                [
+                    2603,
+                    1626
+                ],
+                [
+                    2603,
+                    1660
+                ],
+                [
+                    2346,
+                    1660
+                ]
+            ],
+            "rec_score": 0.9997115731239319
+        },
+        {
+            "content": "平成28年8月",
+            "det_score": 0.86391726777859,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    1624
+                ],
+                [
+                    2313,
+                    1624
+                ],
+                [
+                    2313,
+                    1666
+                ],
+                [
+                    2122,
+                    1666
+                ]
+            ],
+            "rec_score": 0.9994691610336304
+        },
+        {
+            "content": "·こどもが大切にされる社会の実現",
+            "det_score": 0.8505251543740541,
+            "direction": "horizontal",
+            "points": [
+                [
+                    757,
+                    1621
+                ],
+                [
+                    1532,
+                    1621
+                ],
+                [
+                    1532,
+                    1663
+                ],
+                [
+                    757,
+                    1663
+                ]
+            ],
+            "rec_score": 0.9907341599464417
+        },
+        {
+            "content": "3",
+            "det_score": 0.6306278862316033,
+            "direction": "horizontal",
+            "points": [
+                [
+                    554,
+                    1587
+                ],
+                [
+                    606,
+                    1587
+                ],
+                [
+                    606,
+                    1652
+                ],
+                [
+                    554,
+                    1652
+                ]
+            ],
+            "rec_score": 0.9359776973724365
+        },
+        {
+            "content": "衆議院 地域活性化·こども政策·デジタル社会形成",
+            "det_score": 0.7982722406974632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3171,
+                    1587
+                ],
+                [
+                    3750,
+                    1587
+                ],
+                [
+                    3750,
+                    1621
+                ],
+                [
+                    3171,
+                    1621
+                ]
+            ],
+            "rec_score": 0.9972632527351379
+        },
+        {
+            "content": "自由民主党 外交部会長 就任",
+            "det_score": 0.8114423731484087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2346,
+                    1585
+                ],
+                [
+                    2688,
+                    1585
+                ],
+                [
+                    2688,
+                    1618
+                ],
+                [
+                    2346,
+                    1618
+                ]
+            ],
+            "rec_score": 0.9969937801361084
+        },
+        {
+            "content": "平成27年10月",
+            "det_score": 0.9392533857061202,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    1582
+                ],
+                [
+                    2313,
+                    1582
+                ],
+                [
+                    2313,
+                    1624
+                ],
+                [
+                    2122,
+                    1624
+                ]
+            ],
+            "rec_score": 0.9999423027038574
+        },
+        {
+            "content": "·若い世代の負担を軽減し、希望を後押し",
+            "det_score": 0.8597658315870236,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    1548
+                ],
+                [
+                    1677,
+                    1548
+                ],
+                [
+                    1677,
+                    1599
+                ],
+                [
+                    754,
+                    1599
+                ]
+            ],
+            "rec_score": 0.9954487085342407
+        },
+        {
+            "content": "衆議院 厚生労働委員会 与党筆頭理事 就任",
+            "det_score": 0.8369914509891393,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3168,
+                    1545
+                ],
+                [
+                    3682,
+                    1545
+                ],
+                [
+                    3682,
+                    1579
+                ],
+                [
+                    3168,
+                    1579
+                ]
+            ],
+            "rec_score": 0.9904616475105286
+        },
+        {
+            "content": "令和5年10月",
+            "det_score": 0.8370881607528213,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2947,
+                    1545
+                ],
+                [
+                    3135,
+                    1545
+                ],
+                [
+                    3135,
+                    1579
+                ],
+                [
+                    2947,
+                    1579
+                ]
+            ],
+            "rec_score": 0.9993884563446045
+        },
+        {
+            "content": "厚生労働大臣政務官 就任",
+            "det_score": 0.7966432756236694,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2346,
+                    1543
+                ],
+                [
+                    2658,
+                    1543
+                ],
+                [
+                    2658,
+                    1576
+                ],
+                [
+                    2346,
+                    1576
+                ]
+            ],
+            "rec_score": 0.9989063739776611
+        },
+        {
+            "content": "平成26年9月",
+            "det_score": 0.8562253242689558,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2123,
+                    1537
+                ],
+                [
+                    2311,
+                    1540
+                ],
+                [
+                    2310,
+                    1582
+                ],
+                [
+                    2122,
+                    1579
+                ]
+            ],
+            "rec_score": 0.9992796182632446
+        },
+        {
+            "content": "11月友だち追加",
+            "det_score": 0.8547063795080213,
+            "direction": "horizontal",
+            "points": [
+                [
+                    186,
+                    1504
+                ],
+                [
+                    401,
+                    1504
+                ],
+                [
+                    401,
+                    1545
+                ],
+                [
+                    186,
+                    1545
+                ]
+            ],
+            "rec_score": 0.33375778794288635
+        },
+        {
+            "content": "に関する特別委員会 委員長 就任",
+            "det_score": 0.8474166176307981,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3168,
+                    1504
+                ],
+                [
+                    3553,
+                    1504
+                ],
+                [
+                    3553,
+                    1537
+                ],
+                [
+                    3168,
+                    1537
+                ]
+            ],
+            "rec_score": 0.9999006986618042
+        },
+        {
+            "content": "衆議院議員 初当選(以降当選五回)",
+            "det_score": 0.8202831910433623,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2346,
+                    1501
+                ],
+                [
+                    2767,
+                    1501
+                ],
+                [
+                    2767,
+                    1534
+                ],
+                [
+                    2346,
+                    1534
+                ]
+            ],
+            "rec_score": 0.9975794553756714
+        },
+        {
+            "content": "平成17年9月",
+            "det_score": 0.8023744286777817,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    1498
+                ],
+                [
+                    2313,
+                    1498
+                ],
+                [
+                    2313,
+                    1540
+                ],
+                [
+                    2122,
+                    1540
+                ]
+            ],
+            "rec_score": 0.9995261430740356
+        },
+        {
+            "content": "·子育て支援のさらなる充実",
+            "det_score": 0.8922886263295593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    1484
+                ],
+                [
+                    1385,
+                    1484
+                ],
+                [
+                    1385,
+                    1526
+                ],
+                [
+                    754,
+                    1526
+                ]
+            ],
+            "rec_score": 0.8981337547302246
+        },
+        {
+            "content": "衆議院 地域活性化·こども政策·デジタル社会形成",
+            "det_score": 0.7799679228237698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3168,
+                    1462
+                ],
+                [
+                    3750,
+                    1462
+                ],
+                [
+                    3750,
+                    1495
+                ],
+                [
+                    3168,
+                    1495
+                ]
+            ],
+            "rec_score": 0.9977988004684448
+        },
+        {
+            "content": "令和5年1月",
+            "det_score": 0.9372933635298087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2950,
+                    1462
+                ],
+                [
+                    3133,
+                    1462
+                ],
+                [
+                    3133,
+                    1495
+                ],
+                [
+                    2950,
+                    1495
+                ]
+            ],
+            "rec_score": 0.9740743637084961
+        },
+        {
+            "content": "株式会社三菱総合研究所 入社",
+            "det_score": 0.8713545734081305,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2349,
+                    1464
+                ],
+                [
+                    2707,
+                    1464
+                ],
+                [
+                    2707,
+                    1490
+                ],
+                [
+                    2349,
+                    1490
+                ]
+            ],
+            "rec_score": 0.9957846999168396
+        },
+        {
+            "content": "平成10年4月",
+            "det_score": 0.8185714365212949,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    1456
+                ],
+                [
+                    2313,
+                    1456
+                ],
+                [
+                    2313,
+                    1498
+                ],
+                [
+                    2122,
+                    1498
+                ]
+            ],
+            "rec_score": 0.9979235529899597
+        },
+        {
+            "content": "衆議院 地域創生に関する特別委員会 委員長 就任",
+            "det_score": 0.8114773160044527,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3171,
+                    1425
+                ],
+                [
+                    3747,
+                    1425
+                ],
+                [
+                    3747,
+                    1450
+                ],
+                [
+                    3171,
+                    1450
+                ]
+            ],
+            "rec_score": 0.9604455828666687
+        },
+        {
+            "content": "令和 4年10月",
+            "det_score": 0.8819160823071941,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2947,
+                    1420
+                ],
+                [
+                    3133,
+                    1420
+                ],
+                [
+                    3133,
+                    1453
+                ],
+                [
+                    2947,
+                    1453
+                ]
+            ],
+            "rec_score": 0.9970940351486206
+        },
+        {
+            "content": "·こどもを社会全体で支える仕組みづくり",
+            "det_score": 0.8203145275008382,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    1414
+                ],
+                [
+                    1666,
+                    1414
+                ],
+                [
+                    1666,
+                    1464
+                ],
+                [
+                    754,
+                    1464
+                ]
+            ],
+            "rec_score": 0.9749611616134644
+        },
+        {
+            "content": "慶応義塾大学大学院政策·メディア研究科 修了",
+            "det_score": 0.8255378794850498,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2349,
+                    1417
+                ],
+                [
+                    2903,
+                    1417
+                ],
+                [
+                    2903,
+                    1450
+                ],
+                [
+                    2349,
+                    1450
+                ]
+            ],
+            "rec_score": 0.9962302446365356
+        },
+        {
+            "content": "平成10年3月",
+            "det_score": 0.7882954742317866,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2119,
+                    1414
+                ],
+                [
+                    2313,
+                    1414
+                ],
+                [
+                    2313,
+                    1456
+                ],
+                [
+                    2119,
+                    1456
+                ]
+            ],
+            "rec_score": 0.9967432022094727
+        },
+        {
+            "content": "挑戦",
+            "det_score": 0.8270712288545303,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    1392
+                ],
+                [
+                    631,
+                    1392
+                ],
+                [
+                    631,
+                    1568
+                ],
+                [
+                    535,
+                    1568
+                ]
+            ],
+            "rec_score": 0.9790835976600647
+        },
+        {
+            "content": "衆議院 厚生労働委員会 委員長 就任",
+            "det_score": 0.8062326644989739,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3171,
+                    1383
+                ],
+                [
+                    3597,
+                    1383
+                ],
+                [
+                    3597,
+                    1408
+                ],
+                [
+                    3171,
+                    1408
+                ]
+            ],
+            "rec_score": 0.8638862371444702
+        },
+        {
+            "content": "令和3年11月",
+            "det_score": 0.8898438484978306,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2947,
+                    1378
+                ],
+                [
+                    3135,
+                    1378
+                ],
+                [
+                    3135,
+                    1411
+                ],
+                [
+                    2947,
+                    1411
+                ]
+            ],
+            "rec_score": 0.9996343851089478
+        },
+        {
+            "content": "関西学園岡山高等学校 卒業",
+            "det_score": 0.8756760906709972,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2349,
+                    1381
+                ],
+                [
+                    2698,
+                    1381
+                ],
+                [
+                    2698,
+                    1406
+                ],
+                [
+                    2349,
+                    1406
+                ]
+            ],
+            "rec_score": 0.9998230934143066
+        },
+        {
+            "content": "平成4年3月",
+            "det_score": 0.8386897132886166,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    1372
+                ],
+                [
+                    2313,
+                    1372
+                ],
+                [
+                    2313,
+                    1414
+                ],
+                [
+                    2122,
+                    1414
+                ]
+            ],
+            "rec_score": 0.9989249110221863
+        },
+        {
+            "content": "未来をつくる–こどもまんなか社会の実現",
+            "det_score": 0.8449829061292221,
+            "direction": "horizontal",
+            "points": [
+                [
+                    724,
+                    1288
+                ],
+                [
+                    1836,
+                    1294
+                ],
+                [
+                    1835,
+                    1370
+                ],
+                [
+                    724,
+                    1364
+                ]
+            ],
+            "rec_score": 0.7387726306915283
+        },
+        {
+            "content": "略 歴",
+            "det_score": 0.8935223461556513,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2868,
+                    1277
+                ],
+                [
+                    3013,
+                    1277
+                ],
+                [
+                    3013,
+                    1322
+                ],
+                [
+                    2868,
+                    1322
+                ]
+            ],
+            "rec_score": 0.9942678809165955
+        },
+        {
+            "content": "自由民主党岡山県第四選挙区支部 支部長",
+            "det_score": 0.7273620089986191,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3067,
+                    1199
+                ],
+                [
+                    3654,
+                    1199
+                ],
+                [
+                    3654,
+                    1232
+                ],
+                [
+                    3067,
+                    1232
+                ]
+            ],
+            "rec_score": 0.9986931681632996
+        },
+        {
+            "content": "釣り、剣道、野球、山歩き",
+            "det_score": 0.9012171858093068,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2338,
+                    1199
+                ],
+                [
+                    2707,
+                    1199
+                ],
+                [
+                    2707,
+                    1232
+                ],
+                [
+                    2338,
+                    1232
+                ]
+            ],
+            "rec_score": 0.9680565595626831
+        },
+        {
+            "content": "趣味",
+            "det_score": 0.8594498901929654,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2149,
+                    1191
+                ],
+                [
+                    2229,
+                    1191
+                ],
+                [
+                    2229,
+                    1238
+                ],
+                [
+                    2149,
+                    1238
+                ]
+            ],
+            "rec_score": 0.999925971031189
+        },
+        {
+            "content": "自由民主党岡山県支部連合会 常任顧問",
+            "det_score": 0.8420622851383889,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3067,
+                    1151
+                ],
+                [
+                    3624,
+                    1151
+                ],
+                [
+                    3624,
+                    1185
+                ],
+                [
+                    3067,
+                    1185
+                ]
+            ],
+            "rec_score": 0.9974895715713501
+        },
+        {
+            "content": "「義を見てせざるは 勇無きなり」「自我作古",
+            "det_score": 0.7776919709678419,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2341,
+                    1151
+                ],
+                [
+                    2917,
+                    1151
+                ],
+                [
+                    2917,
+                    1185
+                ],
+                [
+                    2341,
+                    1185
+                ]
+            ],
+            "rec_score": 0.6756880283355713
+        },
+        {
+            "content": "座右の銘",
+            "det_score": 0.8506795798496503,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2155,
+                    1151
+                ],
+                [
+                    2289,
+                    1151
+                ],
+                [
+                    2289,
+                    1188
+                ],
+                [
+                    2155,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9968046545982361
+        },
+        {
+            "content": "·現役世代の負担軽減と制度の持続可能性を両立",
+            "det_score": 0.8396804263856955,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    1126
+                ],
+                [
+                    1863,
+                    1126
+                ],
+                [
+                    1863,
+                    1168
+                ],
+                [
+                    754,
+                    1168
+                ]
+            ],
+            "rec_score": 0.9375127553939819
+        },
+        {
+            "content": "昭和49年2月5日",
+            "det_score": 0.8495349410662981,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2335,
+                    1101
+                ],
+                [
+                    2603,
+                    1101
+                ],
+                [
+                    2603,
+                    1143
+                ],
+                [
+                    2335,
+                    1143
+                ]
+            ],
+            "rec_score": 0.999904990196228
+        },
+        {
+            "content": "生年月日",
+            "det_score": 0.8775555177227311,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2152,
+                    1098
+                ],
+                [
+                    2281,
+                    1098
+                ],
+                [
+                    2281,
+                    1143
+                ],
+                [
+                    2152,
+                    1143
+                ]
+            ],
+            "rec_score": 0.9997028112411499
+        },
+        {
+            "content": "自民党における役職",
+            "det_score": 0.8979955527370106,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3187,
+                    1082
+                ],
+                [
+                    3526,
+                    1082
+                ],
+                [
+                    3526,
+                    1115
+                ],
+                [
+                    3187,
+                    1115
+                ]
+            ],
+            "rec_score": 0.9994522929191589
+        },
+        {
+            "content": "·必要な医療を誰もが受けられる体制を堅持",
+            "det_score": 0.8525189375362279,
+            "direction": "horizontal",
+            "points": [
+                [
+                    751,
+                    1056
+                ],
+                [
+                    1753,
+                    1056
+                ],
+                [
+                    1753,
+                    1107
+                ],
+                [
+                    751,
+                    1107
+                ]
+            ],
+            "rec_score": 0.9914315938949585
+        },
+        {
+            "content": "橋本がくプロフィール",
+            "det_score": 0.8787451840466024,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2718,
+                    998
+                ],
+                [
+                    3163,
+                    998
+                ],
+                [
+                    3163,
+                    1048
+                ],
+                [
+                    2718,
+                    1048
+                ]
+            ],
+            "rec_score": 0.9994118809700012
+        },
+        {
+            "content": "2",
+            "det_score": 0.5242159774875254,
+            "direction": "horizontal",
+            "points": [
+                [
+                    552,
+                    992
+                ],
+                [
+                    609,
+                    992
+                ],
+                [
+                    609,
+                    1068
+                ],
+                [
+                    552,
+                    1068
+                ]
+            ],
+            "rec_score": 0.7539442777633667
+        },
+        {
+            "content": "·DX·AI活用で医療の質と効率を向上",
+            "det_score": 0.8679601189283683,
+            "direction": "horizontal",
+            "points": [
+                [
+                    748,
+                    989
+                ],
+                [
+                    1601,
+                    989
+                ],
+                [
+                    1601,
+                    1040
+                ],
+                [
+                    748,
+                    1040
+                ]
+            ],
+            "rec_score": 0.6165683269500732
+        },
+        {
+            "content": "·予防医療を医療保険に組み込み、健康寿命を延ばす",
+            "det_score": 0.891200369483133,
+            "direction": "horizontal",
+            "points": [
+                [
+                    746,
+                    922
+                ],
+                [
+                    1884,
+                    919
+                ],
+                [
+                    1885,
+                    970
+                ],
+                [
+                    746,
+                    973
+                ]
+            ],
+            "rec_score": 0.9876564145088196
+        },
+        {
+            "content": "と",
+            "det_score": 0.5602306387116832,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4255,
+                    866
+                ],
+                [
+                    4294,
+                    866
+                ],
+                [
+                    4294,
+                    917
+                ],
+                [
+                    4255,
+                    917
+                ]
+            ],
+            "rec_score": 0.9629039168357849
+        },
+        {
+            "content": "·社会保障を守る鍵は「病気を減らす」政策",
+            "det_score": 0.8567751760403076,
+            "direction": "horizontal",
+            "points": [
+                [
+                    751,
+                    855
+                ],
+                [
+                    1710,
+                    855
+                ],
+                [
+                    1710,
+                    905
+                ],
+                [
+                    751,
+                    905
+                ]
+            ],
+            "rec_score": 0.9874624609947205
+        },
+        {
+            "content": "挑戦",
+            "det_score": 0.8073730841666408,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    802
+                ],
+                [
+                    625,
+                    802
+                ],
+                [
+                    625,
+                    978
+                ],
+                [
+                    535,
+                    978
+                ]
+            ],
+            "rec_score": 0.9729137420654297
+        },
+        {
+            "content": "健康と安心をつなぐー攻めの予防医療を充実",
+            "det_score": 0.8166912807886276,
+            "direction": "horizontal",
+            "points": [
+                [
+                    719,
+                    729
+                ],
+                [
+                    1953,
+                    735
+                ],
+                [
+                    1953,
+                    811
+                ],
+                [
+                    718,
+                    805
+                ]
+            ],
+            "rec_score": 0.8158798217773438
+        },
+        {
+            "content": "も",
+            "det_score": 0.5475290770095492,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4255,
+                    743
+                ],
+                [
+                    4294,
+                    743
+                ],
+                [
+                    4294,
+                    794
+                ],
+                [
+                    4255,
+                    794
+                ]
+            ],
+            "rec_score": 0.987105131149292
+        },
+        {
+            "content": "橋本糸",
+            "det_score": 0.8423662649344672,
+            "direction": "vertical",
+            "points": [
+                [
+                    2078,
+                    646
+                ],
+                [
+                    2193,
+                    646
+                ],
+                [
+                    2193,
+                    945
+                ],
+                [
+                    2078,
+                    945
+                ]
+            ],
+            "rec_score": 0.22456443309783936
+        },
+        {
+            "content": "を取り戻す",
+            "det_score": 0.7941142266062466,
+            "direction": "vertical",
+            "points": [
+                [
+                    2884,
+                    629
+                ],
+                [
+                    2952,
+                    629
+                ],
+                [
+                    2952,
+                    925
+                ],
+                [
+                    2884,
+                    925
+                ]
+            ],
+            "rec_score": 0.9999737739562988
+        },
+        {
+            "content": "·倉敷·早島を地方創生のトップモデルに",
+            "det_score": 0.8405223163919947,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    562
+                ],
+                [
+                    1672,
+                    562
+                ],
+                [
+                    1672,
+                    612
+                ],
+                [
+                    754,
+                    612
+                ]
+            ],
+            "rec_score": 0.9971660375595093
+        },
+        {
+            "content": "·農業·中小企業支援で持続的な賃上げを実現",
+            "det_score": 0.8557943163925139,
+            "direction": "horizontal",
+            "points": [
+                [
+                    757,
+                    497
+                ],
+                [
+                    1800,
+                    497
+                ],
+                [
+                    1800,
+                    548
+                ],
+                [
+                    757,
+                    548
+                ]
+            ],
+            "rec_score": 0.9559746980667114
+        },
+        {
+            "content": "·物流·防災インフラ整備による経済活動の下支え",
+            "det_score": 0.8547295500830413,
+            "direction": "horizontal",
+            "points": [
+                [
+                    757,
+                    430
+                ],
+                [
+                    1874,
+                    430
+                ],
+                [
+                    1874,
+                    481
+                ],
+                [
+                    757,
+                    481
+                ]
+            ],
+            "rec_score": 0.997307538986206
+        },
+        {
+            "content": "は",
+            "det_score": 0.6602058593303927,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4250,
+                    366
+                ],
+                [
+                    4299,
+                    366
+                ],
+                [
+                    4299,
+                    425
+                ],
+                [
+                    4250,
+                    425
+                ]
+            ],
+            "rec_score": 0.9758444428443909
+        },
+        {
+            "content": "·GX投資による産業基盤の強化と雇用創出",
+            "det_score": 0.8695158849240314,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    361
+                ],
+                [
+                    1718,
+                    361
+                ],
+                [
+                    1718,
+                    411
+                ],
+                [
+                    754,
+                    411
+                ]
+            ],
+            "rec_score": 0.9901055097579956
+        },
+        {
+            "content": "橋本がく",
+            "det_score": 0.8315695677582773,
+            "direction": "vertical",
+            "points": [
+                [
+                    3777,
+                    145
+                ],
+                [
+                    4345,
+                    145
+                ],
+                [
+                    4345,
+                    1878
+                ],
+                [
+                    3777,
+                    1878
+                ]
+            ],
+            "rec_score": 0.9955060482025146
+        },
+        {
+            "content": "·経済成長の果実を地域全体へ行き渡らせる政治へ",
+            "det_score": 0.9075275073246656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    754,
+                    296
+                ],
+                [
+                    1920,
+                    296
+                ],
+                [
+                    1920,
+                    347
+                ],
+                [
+                    754,
+                    347
+                ]
+            ],
+            "rec_score": 0.9272406101226807
+        },
+        {
+            "content": "安心して暮らせる日本」",
+            "det_score": 0.8091978459498019,
+            "direction": "vertical",
+            "points": [
+                [
+                    2947,
+                    263
+                ],
+                [
+                    3015,
+                    263
+                ],
+                [
+                    3012,
+                    914
+                ],
+                [
+                    2944,
+                    914
+                ]
+            ],
+            "rec_score": 0.9996486306190491
+        },
+        {
+            "content": "挑戦",
+            "det_score": 0.835335984826088,
+            "direction": "horizontal",
+            "points": [
+                [
+                    530,
+                    240
+                ],
+                [
+                    631,
+                    240
+                ],
+                [
+                    631,
+                    419
+                ],
+                [
+                    530,
+                    419
+                ]
+            ],
+            "rec_score": 0.5765064358711243
+        },
+        {
+            "content": "地方に活力を一賃上げと投資で地域経済を強く",
+            "det_score": 0.833964460617428,
+            "direction": "horizontal",
+            "points": [
+                [
+                    721,
+                    170
+                ],
+                [
+                    1934,
+                    176
+                ],
+                [
+                    1933,
+                    254
+                ],
+                [
+                    721,
+                    249
+                ]
+            ],
+            "rec_score": 0.49836114048957825
+        },
+        {
+            "content": "日本再建",
+            "det_score": 0.8519231351141717,
+            "direction": "vertical",
+            "points": [
+                [
+                    107,
+                    72
+                ],
+                [
+                    493,
+                    75
+                ],
+                [
+                    482,
+                    1432
+                ],
+                [
+                    97,
+                    1429
+                ]
+            ],
+            "rec_score": 0.9999566078186035
+        },
+        {
+            "content": "橋本がくは、普通に働けば安定し",
+            "det_score": 0.811187229235147,
+            "direction": "vertical",
+            "points": [
+                [
+                    2791,
+                    168
+                ],
+                [
+                    2840,
+                    168
+                ],
+                [
+                    2840,
+                    919
+                ],
+                [
+                    2791,
+                    919
+                ]
+            ],
+            "rec_score": 0.9956219792366028
+        },
+        {
+            "content": "そんな「あたり前」が守られる日本",
+            "det_score": 0.8232107448721929,
+            "direction": "vertical",
+            "points": [
+                [
+                    2546,
+                    165
+                ],
+                [
+                    2595,
+                    165
+                ],
+                [
+                    2595,
+                    919
+                ],
+                [
+                    2546,
+                    919
+                ]
+            ],
+            "rec_score": 0.9997318983078003
+        },
+        {
+            "content": "地域の声に真摯に耳を傾け、現場",
+            "det_score": 0.7989507656953119,
+            "direction": "vertical",
+            "points": [
+                [
+                    2414,
+                    159
+                ],
+                [
+                    2475,
+                    159
+                ],
+                [
+                    2472,
+                    928
+                ],
+                [
+                    2412,
+                    928
+                ]
+            ],
+            "rec_score": 0.9969978332519531
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.9006737339188362,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3837,
+                    101
+                ],
+                [
+                    4299,
+                    101
+                ],
+                [
+                    4299,
+                    221
+                ],
+                [
+                    3837,
+                    221
+                ]
+            ],
+            "rec_score": 0.9983901381492615
+        },
+        {
+            "content": "た生活ができ、こどもが安心して成",
+            "det_score": 0.7990908116102219,
+            "direction": "vertical",
+            "points": [
+                [
+                    2729,
+                    117
+                ],
+                [
+                    2786,
+                    117
+                ],
+                [
+                    2786,
+                    925
+                ],
+                [
+                    2729,
+                    925
+                ]
+            ],
+            "rec_score": 0.9981204867362976
+        },
+        {
+            "content": "で感じた課題を国政へとつなぎ、平",
+            "det_score": 0.8070344650301345,
+            "direction": "vertical",
+            "points": [
+                [
+                    2346,
+                    112
+                ],
+                [
+                    2412,
+                    112
+                ],
+                [
+                    2417,
+                    928
+                ],
+                [
+                    2352,
+                    928
+                ]
+            ],
+            "rec_score": 0.9965547323226929
+        },
+        {
+            "content": "和で安心できる社会を次の世代へ引",
+            "det_score": 0.7908001830042751,
+            "direction": "vertical",
+            "points": [
+                [
+                    2286,
+                    115
+                ],
+                [
+                    2352,
+                    115
+                ],
+                [
+                    2352,
+                    928
+                ],
+                [
+                    2286,
+                    928
+                ]
+            ],
+            "rec_score": 0.9958675503730774
+        },
+        {
+            "content": "「あたり前に",
+            "det_score": 0.8093830908868125,
+            "direction": "vertical",
+            "points": [
+                [
+                    3010,
+                    112
+                ],
+                [
+                    3078,
+                    112
+                ],
+                [
+                    3078,
+                    444
+                ],
+                [
+                    3010,
+                    444
+                ]
+            ],
+            "rec_score": 0.9996591210365295
+        },
+        {
+            "content": "長し、病気やケガのときには身近な",
+            "det_score": 0.8109022000279635,
+            "direction": "vertical",
+            "points": [
+                [
+                    2666,
+                    115
+                ],
+                [
+                    2723,
+                    115
+                ],
+                [
+                    2723,
+                    925
+                ],
+                [
+                    2666,
+                    925
+                ]
+            ],
+            "rec_score": 0.9987446069717407
+        },
+        {
+            "content": "医療を受けられる––",
+            "det_score": 0.7540307749105271,
+            "direction": "vertical",
+            "points": [
+                [
+                    2603,
+                    115
+                ],
+                [
+                    2660,
+                    115
+                ],
+                [
+                    2660,
+                    618
+                ],
+                [
+                    2603,
+                    618
+                ]
+            ],
+            "rec_score": 0.4295279383659363
+        },
+        {
+            "content": "を目指します。",
+            "det_score": 0.7952311750013101,
+            "direction": "vertical",
+            "points": [
+                [
+                    2471,
+                    113
+                ],
+                [
+                    2531,
+                    111
+                ],
+                [
+                    2541,
+                    440
+                ],
+                [
+                    2481,
+                    442
+                ]
+            ],
+            "rec_score": 0.9999517202377319
+        },
+        {
+            "content": "き継ぐため、三つの挑戦に全力で取",
+            "det_score": 0.8198617375038344,
+            "direction": "vertical",
+            "points": [
+                [
+                    2231,
+                    117
+                ],
+                [
+                    2281,
+                    117
+                ],
+                [
+                    2281,
+                    925
+                ],
+                [
+                    2231,
+                    925
+                ]
+            ],
+            "rec_score": 0.9932896494865417
+        },
+        {
+            "content": "り組みます。",
+            "det_score": 0.8214130863832061,
+            "direction": "vertical",
+            "points": [
+                [
+                    2160,
+                    113
+                ],
+                [
+                    2220,
+                    111
+                ],
+                [
+                    2226,
+                    388
+                ],
+                [
+                    2166,
+                    389
+                ]
+            ],
+            "rec_score": 0.9999629259109497
+        }
+    ]
+}

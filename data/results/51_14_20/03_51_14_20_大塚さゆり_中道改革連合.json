@@ -1,0 +1,2411 @@
+{
+    "figures": [
+        {
+            "box": [
+                1155,
+                982,
+                1414,
+                1249
+            ],
+            "direction": "horizontal",
+            "order": 12,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1559,
+                109,
+                1827,
+                307
+            ],
+            "direction": "horizontal",
+            "order": 15,
+            "paragraphs": [
+                {
+                    "box": [
+                        1592,
+                        164,
+                        1763,
+                        251
+                    ],
+                    "contents": "経済",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3043,
+                92,
+                3276,
+                324
+            ],
+            "direction": "horizontal",
+            "order": 17,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1556,
+                787,
+                1823,
+                985
+            ],
+            "direction": "horizontal",
+            "order": 20,
+            "paragraphs": [
+                {
+                    "box": [
+                        1587,
+                        845,
+                        1778,
+                        933
+                    ],
+                    "contents": "子育て",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1843,
+                512,
+                2157,
+                766
+            ],
+            "direction": "horizontal",
+            "order": 22,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1892,
+                967,
+                2115,
+                1249
+            ],
+            "direction": "horizontal",
+            "order": 25,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2931,
+                754,
+                3204,
+                994
+            ],
+            "direction": "horizontal",
+            "order": 28,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3956,
+                107,
+                4366,
+                703
+            ],
+            "direction": "horizontal",
+            "order": 44,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                112,
+                112,
+                782,
+                252
+            ],
+            "contents": "中道改革連合\nCentrist Reform Alliance",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                106,
+                295,
+                1070,
+                504
+            ],
+            "contents": "#福祉のチわラ。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                113,
+                873,
+                397,
+                922
+            ],
+            "contents": "プロフィール",
+            "direction": "horizontal",
+            "order": 3,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                110,
+                956,
+                1061,
+                1319
+            ],
+            "contents": "1980年1月生まれ。\n徳島県出身。小学生の娘2人の母。\n社会福祉士·精神保健福祉士·介護支援専門員\n関西学院大学文学部卒業。同大学院社会学研究科社\n会福祉学専攻·博士前期課程修了(社会学修士)、同\n大学専門職大学院経営戦略研究科修了(経営管理学\n修士·MBA)。",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                113,
+                1328,
+                1062,
+                1427
+            ],
+            "contents": "相模原で特別養護老人ホームの施設長として10年\n以上の間地域福祉に向き合う。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                119,
+                1453,
+                729,
+                1500
+            ],
+            "contents": "○ 社会福祉法人 蓬莱会 常務理事",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                121,
+                1506,
+                1054,
+                1553
+            ],
+            "contents": "○一般社団法人 相模原市高齢者福祉施設協議会 元副会長",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                121,
+                1559,
+                1041,
+                1606
+            ],
+            "contents": "○ 相模原市在宅医療·介護連携推進会議 元副会長",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                118,
+                1614,
+                641,
+                1658
+            ],
+            "contents": "○ 東林間サマーわぁ!ニバル",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                164,
+                1665,
+                1055,
+                1713
+            ],
+            "contents": "車いす阿波踊りチーム相模原「ねたきりになら連」連長",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1200,
+                118,
+                1488,
+                889
+            ],
+            "contents": "大塚さゆりの\n53°政策",
+            "direction": "vertical",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1279,
+                1374,
+                1537,
+                1427
+            ],
+            "contents": "委員会活動",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1201,
+                1471,
+                1594,
+                1636
+            ],
+            "contents": "厚生労働委員会を中\n心に、福祉·医療·労働\n分野で質疑5回登壇",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1887,
+                117,
+                3016,
+                298
+            ],
+            "contents": "物価高に負けない賃上げと\n低中所得者に対する減税と給付を",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                1590,
+                386,
+                3142,
+                478
+            ],
+            "contents": "外交\n命と暮らしを守る対話と抑止の外交を",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1585,
+                618,
+                1758,
+                706
+            ],
+            "contents": "教育",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1617,
+                1043,
+                1751,
+                1183
+            ],
+            "contents": "社会\n保障",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2159,
+                560,
+                3265,
+                737
+            ],
+            "contents": "教育費の無償化と、教員の負担を\n減らし子どもたちに豊かな学びを",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1888,
+                794,
+                2859,
+                969
+            ],
+            "contents": "子育てと仕事の両立が負担と\nならない働き方改革を",
+            "direction": "horizontal",
+            "order": 24,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1765,
+                1374,
+                1973,
+                1426
+            ],
+            "contents": "法案提出",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1666,
+                1471,
+                2070,
+                1635
+            ],
+            "contents": "「訪問介護緊急支援法\n案」「介護従事者処遇\n改善法案」を提出",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                2159,
+                1031,
+                3302,
+                1208
+            ],
+            "contents": "地域の医療·福祉を支え、高齢者に\nなっても安心の保険制度の構築を",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                2026,
+                1259,
+                2608,
+                1323
+            ],
+            "contents": "1年間の国会での実績",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2228,
+                1375,
+                2434,
+                1426
+            ],
+            "contents": "年金改革",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2131,
+                1470,
+                2538,
+                1636
+            ],
+            "contents": "基礎年金の目減りを\n止め、現役世代·若者\nの年金が増える修正",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2133,
+                1647,
+                2298,
+                1692
+            ],
+            "contents": "案を実現",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2683,
+                1242,
+                2745,
+                1279
+            ],
+            "contents": "山",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                2673,
+                1375,
+                2901,
+                1427
+            ],
+            "contents": "医療·介護",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2571,
+                1469,
+                2978,
+                1637
+            ],
+            "contents": "人手不足、物価高、処\n遇改善や地域医療介\n護連携の課題を国会",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                2572,
+                1638,
+                2709,
+                1702
+            ],
+            "contents": "で提起",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                3312,
+                115,
+                3576,
+                1210
+            ],
+            "contents": "おかけのお く\n立っ上のあなだけだ",
+            "direction": "vertical",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                3140,
+                1374,
+                3347,
+                1428
+            ],
+            "contents": "労働政策",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                3039,
+                1472,
+                3445,
+                1635
+            ],
+            "contents": "カスタマーハラスメン\nト対策強化、女性活躍\n推進を政府に要請",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                3599,
+                142,
+                3877,
+                1368
+            ],
+            "contents": "福祉の現場で20年、\n国会随一の専門家",
+            "direction": "vertical",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                3575,
+                1459,
+                3637,
+                1715
+            ],
+            "contents": "公式サイト",
+            "direction": "vertical",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                3647,
+                1423,
+                3884,
+                1460
+            ],
+            "contents": "sayurio.com",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                3961,
+                749,
+                4355,
+                1722
+            ],
+            "contents": "おおつか\n大塚さゆり",
+            "direction": "vertical",
+            "order": 45,
+            "role": null
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                109,
+                538,
+                1068,
+                822
+            ],
+            "cells": [
+                {
+                    "box": [
+                        110,
+                        543,
+                        523,
+                        627
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "前衆議院議員",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        524,
+                        543,
+                        1066,
+                        627
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "元老人ホーム施設長",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        110,
+                        626,
+                        523,
+                        724
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2児の母",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        524,
+                        626,
+                        1066,
+                        724
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "精神保健福祉士",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        110,
+                        723,
+                        523,
+                        815
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "社会福祉士",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        524,
+                        723,
+                        1066,
+                        815
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "介護支援専門員",
+                    "row": 3,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 2,
+            "n_row": 3,
+            "order": 2
+        }
+    ],
+    "words": [
+        {
+            "content": "車いす阿波踊りチーム相模原「ねたきりになら連」連長",
+            "det_score": 0.8275272227441653,
+            "direction": "horizontal",
+            "points": [
+                [
+                    168,
+                    1667
+                ],
+                [
+                    1050,
+                    1667
+                ],
+                [
+                    1050,
+                    1709
+                ],
+                [
+                    168,
+                    1709
+                ]
+            ],
+            "rec_score": 0.9914147853851318
+        },
+        {
+            "content": "案を実現",
+            "det_score": 0.8941553901774543,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2133,
+                    1647
+                ],
+                [
+                    2298,
+                    1647
+                ],
+                [
+                    2298,
+                    1692
+                ],
+                [
+                    2133,
+                    1692
+                ]
+            ],
+            "rec_score": 0.9995102882385254
+        },
+        {
+            "content": "で提起",
+            "det_score": 0.9260912517706553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2575,
+                    1638
+                ],
+                [
+                    2709,
+                    1645
+                ],
+                [
+                    2706,
+                    1702
+                ],
+                [
+                    2572,
+                    1694
+                ]
+            ],
+            "rec_score": 0.9977563619613647
+        },
+        {
+            "content": "○ 東林間サマーわぁ!ニバル",
+            "det_score": 0.8369255994974358,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1613
+                ],
+                [
+                    637,
+                    1613
+                ],
+                [
+                    637,
+                    1656
+                ],
+                [
+                    118,
+                    1656
+                ]
+            ],
+            "rec_score": 0.926242470741272
+        },
+        {
+            "content": "推進を政府に要請",
+            "det_score": 0.8479482182071882,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3042,
+                    1585
+                ],
+                [
+                    3376,
+                    1585
+                ],
+                [
+                    3376,
+                    1636
+                ],
+                [
+                    3042,
+                    1636
+                ]
+            ],
+            "rec_score": 0.9995789527893066
+        },
+        {
+            "content": "護連携の課題を国会",
+            "det_score": 0.94654708642226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2576,
+                    1588
+                ],
+                [
+                    2975,
+                    1588
+                ],
+                [
+                    2975,
+                    1630
+                ],
+                [
+                    2576,
+                    1630
+                ]
+            ],
+            "rec_score": 0.9973982572555542
+        },
+        {
+            "content": "の年金が増える修正",
+            "det_score": 0.9321785367445448,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2136,
+                    1588
+                ],
+                [
+                    2528,
+                    1588
+                ],
+                [
+                    2528,
+                    1630
+                ],
+                [
+                    2136,
+                    1630
+                ]
+            ],
+            "rec_score": 0.9992675185203552
+        },
+        {
+            "content": "改善法案」を提出",
+            "det_score": 0.8198574504455535,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1661,
+                    1583
+                ],
+                [
+                    1976,
+                    1583
+                ],
+                [
+                    1976,
+                    1633
+                ],
+                [
+                    1661,
+                    1633
+                ]
+            ],
+            "rec_score": 0.9863138198852539
+        },
+        {
+            "content": "分野で質疑5回登壇",
+            "det_score": 0.8495273846012729,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1201,
+                    1585
+                ],
+                [
+                    1566,
+                    1585
+                ],
+                [
+                    1566,
+                    1636
+                ],
+                [
+                    1201,
+                    1636
+                ]
+            ],
+            "rec_score": 0.9994093775749207
+        },
+        {
+            "content": "○ 相模原市在宅医療·介護連携推進会議 元副会長",
+            "det_score": 0.8494372454399886,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1560
+                ],
+                [
+                    1038,
+                    1560
+                ],
+                [
+                    1038,
+                    1602
+                ],
+                [
+                    115,
+                    1602
+                ]
+            ],
+            "rec_score": 0.9677088856697083
+        },
+        {
+            "content": "ト対策強化、女性活躍",
+            "det_score": 0.8664139830525696,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3045,
+                    1526
+                ],
+                [
+                    3443,
+                    1526
+                ],
+                [
+                    3443,
+                    1577
+                ],
+                [
+                    3045,
+                    1577
+                ]
+            ],
+            "rec_score": 0.998213529586792
+        },
+        {
+            "content": "遇改善や地域医療介",
+            "det_score": 0.920821459071681,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2576,
+                    1526
+                ],
+                [
+                    2975,
+                    1526
+                ],
+                [
+                    2975,
+                    1577
+                ],
+                [
+                    2576,
+                    1577
+                ]
+            ],
+            "rec_score": 0.996129035949707
+        },
+        {
+            "content": "止め、現役世代·若者",
+            "det_score": 0.8757185140577011,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2133,
+                    1526
+                ],
+                [
+                    2531,
+                    1526
+                ],
+                [
+                    2531,
+                    1577
+                ],
+                [
+                    2133,
+                    1577
+                ]
+            ],
+            "rec_score": 0.9996950626373291
+        },
+        {
+            "content": "案」「介護従事者処遇",
+            "det_score": 0.8662547397091606,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1667,
+                    1526
+                ],
+                [
+                    2068,
+                    1526
+                ],
+                [
+                    2068,
+                    1577
+                ],
+                [
+                    1667,
+                    1577
+                ]
+            ],
+            "rec_score": 0.9964379668235779
+        },
+        {
+            "content": "心に、福祉·医療·労働",
+            "det_score": 0.9463889389036317,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1201,
+                    1526
+                ],
+                [
+                    1602,
+                    1526
+                ],
+                [
+                    1602,
+                    1577
+                ],
+                [
+                    1201,
+                    1577
+                ]
+            ],
+            "rec_score": 0.9996801614761353
+        },
+        {
+            "content": "○一般社団法人 相模原市高齢者福祉施設協議会 元副会長",
+            "det_score": 0.8683623148836265,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1504
+                ],
+                [
+                    1052,
+                    1501
+                ],
+                [
+                    1052,
+                    1552
+                ],
+                [
+                    115,
+                    1555
+                ]
+            ],
+            "rec_score": 0.9871628284454346
+        },
+        {
+            "content": "カスタマーハラスメン",
+            "det_score": 0.9285903672828819,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3048,
+                    1476
+                ],
+                [
+                    3438,
+                    1476
+                ],
+                [
+                    3438,
+                    1509
+                ],
+                [
+                    3048,
+                    1509
+                ]
+            ],
+            "rec_score": 0.9994348287582397
+        },
+        {
+            "content": "人手不足、物価高、処",
+            "det_score": 0.8975588224000401,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2576,
+                    1467
+                ],
+                [
+                    2977,
+                    1467
+                ],
+                [
+                    2977,
+                    1518
+                ],
+                [
+                    2576,
+                    1518
+                ]
+            ],
+            "rec_score": 0.9984741806983948
+        },
+        {
+            "content": "基礎年金の目減りを",
+            "det_score": 0.9167183249495751,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2136,
+                    1470
+                ],
+                [
+                    2528,
+                    1470
+                ],
+                [
+                    2528,
+                    1512
+                ],
+                [
+                    2136,
+                    1512
+                ]
+            ],
+            "rec_score": 0.995448648929596
+        },
+        {
+            "content": "「訪問介護緊急支援法",
+            "det_score": 0.8983901085841922,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1670,
+                    1467
+                ],
+                [
+                    2068,
+                    1467
+                ],
+                [
+                    2068,
+                    1518
+                ],
+                [
+                    1670,
+                    1518
+                ]
+            ],
+            "rec_score": 0.9995973110198975
+        },
+        {
+            "content": "厚生労働委員会を中",
+            "det_score": 0.8769490944677826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1201,
+                    1467
+                ],
+                [
+                    1602,
+                    1467
+                ],
+                [
+                    1602,
+                    1518
+                ],
+                [
+                    1201,
+                    1518
+                ]
+            ],
+            "rec_score": 0.9999915361404419
+        },
+        {
+            "content": "公式サイト",
+            "det_score": 0.8160169984840591,
+            "direction": "vertical",
+            "points": [
+                [
+                    3575,
+                    1459
+                ],
+                [
+                    3637,
+                    1459
+                ],
+                [
+                    3637,
+                    1715
+                ],
+                [
+                    3575,
+                    1715
+                ]
+            ],
+            "rec_score": 0.9998867511749268
+        },
+        {
+            "content": "○ 社会福祉法人 蓬莱会 常務理事",
+            "det_score": 0.8962268701560411,
+            "direction": "horizontal",
+            "points": [
+                [
+                    110,
+                    1447
+                ],
+                [
+                    727,
+                    1453
+                ],
+                [
+                    727,
+                    1504
+                ],
+                [
+                    109,
+                    1498
+                ]
+            ],
+            "rec_score": 0.9930423498153687
+        },
+        {
+            "content": "sayurio.com",
+            "det_score": 0.8695259834171603,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3645,
+                    1422
+                ],
+                [
+                    3881,
+                    1422
+                ],
+                [
+                    3881,
+                    1456
+                ],
+                [
+                    3645,
+                    1456
+                ]
+            ],
+            "rec_score": 0.9915025234222412
+        },
+        {
+            "content": "以上の間地域福祉に向き合う。",
+            "det_score": 0.856382878653371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1383
+                ],
+                [
+                    654,
+                    1383
+                ],
+                [
+                    654,
+                    1425
+                ],
+                [
+                    115,
+                    1425
+                ]
+            ],
+            "rec_score": 0.9963027238845825
+        },
+        {
+            "content": "医療·介護",
+            "det_score": 0.8944850302540236,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2672,
+                    1375
+                ],
+                [
+                    2902,
+                    1375
+                ],
+                [
+                    2902,
+                    1428
+                ],
+                [
+                    2672,
+                    1428
+                ]
+            ],
+            "rec_score": 0.9993273615837097
+        },
+        {
+            "content": "労働政策",
+            "det_score": 0.8367677543239526,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3135,
+                    1369
+                ],
+                [
+                    3351,
+                    1369
+                ],
+                [
+                    3351,
+                    1431
+                ],
+                [
+                    3135,
+                    1431
+                ]
+            ],
+            "rec_score": 0.9999566078186035
+        },
+        {
+            "content": "年金改革",
+            "det_score": 0.856053791206443,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2223,
+                    1369
+                ],
+                [
+                    2436,
+                    1369
+                ],
+                [
+                    2436,
+                    1431
+                ],
+                [
+                    2223,
+                    1431
+                ]
+            ],
+            "rec_score": 0.9994709491729736
+        },
+        {
+            "content": "法案提出",
+            "det_score": 0.8566049217042468,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1760,
+                    1369
+                ],
+                [
+                    1973,
+                    1369
+                ],
+                [
+                    1973,
+                    1431
+                ],
+                [
+                    1760,
+                    1431
+                ]
+            ],
+            "rec_score": 0.9997318387031555
+        },
+        {
+            "content": "委員会活動",
+            "det_score": 0.9074803935566013,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1278,
+                    1363
+                ],
+                [
+                    1544,
+                    1369
+                ],
+                [
+                    1542,
+                    1431
+                ],
+                [
+                    1276,
+                    1425
+                ]
+            ],
+            "rec_score": 0.9999755620956421
+        },
+        {
+            "content": "相模原で特別養護老人ホームの施設長として10年",
+            "det_score": 0.868625057773488,
+            "direction": "horizontal",
+            "points": [
+                [
+                    112,
+                    1330
+                ],
+                [
+                    1055,
+                    1330
+                ],
+                [
+                    1055,
+                    1372
+                ],
+                [
+                    112,
+                    1372
+                ]
+            ],
+            "rec_score": 0.9997491836547852
+        },
+        {
+            "content": "修士·MBA)。",
+            "det_score": 0.8893764745067005,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    1273
+                ],
+                [
+                    356,
+                    1273
+                ],
+                [
+                    356,
+                    1324
+                ],
+                [
+                    109,
+                    1324
+                ]
+            ],
+            "rec_score": 0.9939502477645874
+        },
+        {
+            "content": "1年間の国会での実績",
+            "det_score": 0.9069827430486328,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2029,
+                    1262
+                ],
+                [
+                    2604,
+                    1262
+                ],
+                [
+                    2604,
+                    1321
+                ],
+                [
+                    2029,
+                    1321
+                ]
+            ],
+            "rec_score": 0.9991669058799744
+        },
+        {
+            "content": "山",
+            "det_score": 0.5332561712967206,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2683,
+                    1242
+                ],
+                [
+                    2745,
+                    1242
+                ],
+                [
+                    2745,
+                    1279
+                ],
+                [
+                    2683,
+                    1279
+                ]
+            ],
+            "rec_score": 0.19416862726211548
+        },
+        {
+            "content": "大学専門職大学院経営戦略研究科修了(経営管理学",
+            "det_score": 0.8444045769006645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1223
+                ],
+                [
+                    1055,
+                    1223
+                ],
+                [
+                    1055,
+                    1265
+                ],
+                [
+                    115,
+                    1265
+                ]
+            ],
+            "rec_score": 0.9997694492340088
+        },
+        {
+            "content": "会福祉学専攻·博士前期課程修了(社会学修士)、同",
+            "det_score": 0.8799432297761624,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1175
+                ],
+                [
+                    1052,
+                    1175
+                ],
+                [
+                    1052,
+                    1209
+                ],
+                [
+                    118,
+                    1209
+                ]
+            ],
+            "rec_score": 0.934341549873352
+        },
+        {
+            "content": "なっても安心の保険制度の構築を",
+            "det_score": 0.8812781009799654,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2169,
+                    1130
+                ],
+                [
+                    3280,
+                    1127
+                ],
+                [
+                    3281,
+                    1197
+                ],
+                [
+                    2169,
+                    1200
+                ]
+            ],
+            "rec_score": 0.9941017031669617
+        },
+        {
+            "content": "関西学院大学文学部卒業。同大学院社会学研究科社",
+            "det_score": 0.8529687020778657,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1116
+                ],
+                [
+                    1055,
+                    1116
+                ],
+                [
+                    1055,
+                    1158
+                ],
+                [
+                    115,
+                    1158
+                ]
+            ],
+            "rec_score": 0.9754594564437866
+        },
+        {
+            "content": "保障",
+            "det_score": 0.8324303098611141,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1600,
+                    1095
+                ],
+                [
+                    1758,
+                    1086
+                ],
+                [
+                    1764,
+                    1190
+                ],
+                [
+                    1607,
+                    1199
+                ]
+            ],
+            "rec_score": 0.9902938008308411
+        },
+        {
+            "content": "社会福祉士·精神保健福祉士·介護支援専門員",
+            "det_score": 0.8931891978257797,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1068
+                ],
+                [
+                    957,
+                    1068
+                ],
+                [
+                    957,
+                    1102
+                ],
+                [
+                    118,
+                    1102
+                ]
+            ],
+            "rec_score": 0.9609840512275696
+        },
+        {
+            "content": "地域の医療·福祉を支え、高齢者に",
+            "det_score": 0.8834642597436168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2164,
+                    1034
+                ],
+                [
+                    3300,
+                    1034
+                ],
+                [
+                    3300,
+                    1110
+                ],
+                [
+                    2164,
+                    1110
+                ]
+            ],
+            "rec_score": 0.9997910261154175
+        },
+        {
+            "content": "社会",
+            "det_score": 0.817103976423436,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1602,
+                    1029
+                ],
+                [
+                    1757,
+                    1029
+                ],
+                [
+                    1757,
+                    1124
+                ],
+                [
+                    1602,
+                    1124
+                ]
+            ],
+            "rec_score": 0.9999529123306274
+        },
+        {
+            "content": "徳島県出身。小学生の娘2人の母。",
+            "det_score": 0.9103504077817679,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1009
+                ],
+                [
+                    718,
+                    1009
+                ],
+                [
+                    718,
+                    1051
+                ],
+                [
+                    115,
+                    1051
+                ]
+            ],
+            "rec_score": 0.9231286644935608
+        },
+        {
+            "content": "1980年1月生まれ。",
+            "det_score": 0.9088128328323364,
+            "direction": "horizontal",
+            "points": [
+                [
+                    121,
+                    953
+                ],
+                [
+                    502,
+                    956
+                ],
+                [
+                    502,
+                    1001
+                ],
+                [
+                    121,
+                    998
+                ]
+            ],
+            "rec_score": 0.986918032169342
+        },
+        {
+            "content": "ならない働き方改革を",
+            "det_score": 0.8833867314290496,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1894,
+                    894
+                ],
+                [
+                    2624,
+                    894
+                ],
+                [
+                    2624,
+                    961
+                ],
+                [
+                    1894,
+                    961
+                ]
+            ],
+            "rec_score": 0.9998258352279663
+        },
+        {
+            "content": "おおつか",
+            "det_score": 0.833330308775539,
+            "direction": "vertical",
+            "points": [
+                [
+                    4272,
+                    854
+                ],
+                [
+                    4370,
+                    856
+                ],
+                [
+                    4363,
+                    1179
+                ],
+                [
+                    4265,
+                    1176
+                ]
+            ],
+            "rec_score": 0.9962121844291687
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8717630940017763,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    871
+                ],
+                [
+                    393,
+                    871
+                ],
+                [
+                    393,
+                    922
+                ],
+                [
+                    115,
+                    922
+                ]
+            ],
+            "rec_score": 0.9999459981918335
+        },
+        {
+            "content": "子育て",
+            "det_score": 0.8723032072884962,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1577,
+                    838
+                ],
+                [
+                    1776,
+                    838
+                ],
+                [
+                    1776,
+                    942
+                ],
+                [
+                    1577,
+                    942
+                ]
+            ],
+            "rec_score": 0.9999279975891113
+        },
+        {
+            "content": "大塚さゆり",
+            "det_score": 0.8526197533389422,
+            "direction": "vertical",
+            "points": [
+                [
+                    3922,
+                    718
+                ],
+                [
+                    4307,
+                    697
+                ],
+                [
+                    4362,
+                    1745
+                ],
+                [
+                    3977,
+                    1765
+                ]
+            ],
+            "rec_score": 0.9244309067726135
+        },
+        {
+            "content": "子育てと仕事の両立が負担と",
+            "det_score": 0.8731826895309058,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1891,
+                    795
+                ],
+                [
+                    2854,
+                    795
+                ],
+                [
+                    2854,
+                    871
+                ],
+                [
+                    1891,
+                    871
+                ]
+            ],
+            "rec_score": 0.9921273589134216
+        },
+        {
+            "content": "介護支援専門員",
+            "det_score": 0.9143760453638344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    584,
+                    742
+                ],
+                [
+                    1016,
+                    742
+                ],
+                [
+                    1016,
+                    801
+                ],
+                [
+                    584,
+                    801
+                ]
+            ],
+            "rec_score": 0.9995864629745483
+        },
+        {
+            "content": "社会福祉士",
+            "det_score": 0.8875270105301295,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    736
+                ],
+                [
+                    455,
+                    736
+                ],
+                [
+                    455,
+                    798
+                ],
+                [
+                    146,
+                    798
+                ]
+            ],
+            "rec_score": 0.9999014139175415
+        },
+        {
+            "content": "減らし子どもたちに豊かな学びを",
+            "det_score": 0.8759116183960302,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2172,
+                    661
+                ],
+                [
+                    3261,
+                    661
+                ],
+                [
+                    3261,
+                    728
+                ],
+                [
+                    2172,
+                    728
+                ]
+            ],
+            "rec_score": 0.9972172379493713
+        },
+        {
+            "content": "精神保健福祉士",
+            "det_score": 0.9141793173052666,
+            "direction": "horizontal",
+            "points": [
+                [
+                    581,
+                    647
+                ],
+                [
+                    1016,
+                    647
+                ],
+                [
+                    1016,
+                    706
+                ],
+                [
+                    581,
+                    706
+                ]
+            ],
+            "rec_score": 0.9998632669448853
+        },
+        {
+            "content": "2児の母",
+            "det_score": 0.8619576980449227,
+            "direction": "horizontal",
+            "points": [
+                [
+                    182,
+                    641
+                ],
+                [
+                    432,
+                    641
+                ],
+                [
+                    432,
+                    711
+                ],
+                [
+                    182,
+                    711
+                ]
+            ],
+            "rec_score": 0.9995074272155762
+        },
+        {
+            "content": "教育",
+            "det_score": 0.8863993908274811,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1577,
+                    604
+                ],
+                [
+                    1771,
+                    604
+                ],
+                [
+                    1771,
+                    717
+                ],
+                [
+                    1577,
+                    717
+                ]
+            ],
+            "rec_score": 0.9997169375419617
+        },
+        {
+            "content": "教育費の無償化と、教員の負担を",
+            "det_score": 0.8724814012902389,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2169,
+                    568
+                ],
+                [
+                    3258,
+                    568
+                ],
+                [
+                    3258,
+                    635
+                ],
+                [
+                    2169,
+                    635
+                ]
+            ],
+            "rec_score": 0.9682062864303589
+        },
+        {
+            "content": "元老人ホーム施設長",
+            "det_score": 0.8782297160159956,
+            "direction": "horizontal",
+            "points": [
+                [
+                    544,
+                    551
+                ],
+                [
+                    1052,
+                    551
+                ],
+                [
+                    1052,
+                    610
+                ],
+                [
+                    544,
+                    610
+                ]
+            ],
+            "rec_score": 0.9993388056755066
+        },
+        {
+            "content": "前衆議院議員",
+            "det_score": 0.9140430205759623,
+            "direction": "horizontal",
+            "points": [
+                [
+                    126,
+                    548
+                ],
+                [
+                    505,
+                    548
+                ],
+                [
+                    505,
+                    613
+                ],
+                [
+                    126,
+                    613
+                ]
+            ],
+            "rec_score": 0.9999122619628906
+        },
+        {
+            "content": "おかけのお く",
+            "det_score": 0.8306752984791861,
+            "direction": "vertical",
+            "points": [
+                [
+                    3305,
+                    408
+                ],
+                [
+                    3460,
+                    407
+                ],
+                [
+                    3466,
+                    1208
+                ],
+                [
+                    3312,
+                    1209
+                ]
+            ],
+            "rec_score": 0.01656399667263031
+        },
+        {
+            "content": "命と暮らしを守る対話と抑止の外交を",
+            "det_score": 0.9037781004975924,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1889,
+                    396
+                ],
+                [
+                    3132,
+                    396
+                ],
+                [
+                    3132,
+                    464
+                ],
+                [
+                    1889,
+                    464
+                ]
+            ],
+            "rec_score": 0.9359281659126282
+        },
+        {
+            "content": "外交",
+            "det_score": 0.8715447885032269,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1577,
+                    374
+                ],
+                [
+                    1771,
+                    374
+                ],
+                [
+                    1771,
+                    486
+                ],
+                [
+                    1577,
+                    486
+                ]
+            ],
+            "rec_score": 0.9974748492240906
+        },
+        {
+            "content": "#福祉のチわラ。",
+            "det_score": 0.8578479156257158,
+            "direction": "horizontal",
+            "points": [
+                [
+                    107,
+                    334
+                ],
+                [
+                    1062,
+                    296
+                ],
+                [
+                    1069,
+                    459
+                ],
+                [
+                    114,
+                    497
+                ]
+            ],
+            "rec_score": 0.5857288241386414
+        },
+        {
+            "content": "国会随一の専門家",
+            "det_score": 0.8405182162457865,
+            "direction": "vertical",
+            "points": [
+                [
+                    3609,
+                    287
+                ],
+                [
+                    3738,
+                    287
+                ],
+                [
+                    3738,
+                    1366
+                ],
+                [
+                    3609,
+                    1366
+                ]
+            ],
+            "rec_score": 0.9587445259094238
+        },
+        {
+            "content": "低中所得者に対する減税と給付を",
+            "det_score": 0.8975131641259414,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1886,
+                    216
+                ],
+                [
+                    3011,
+                    214
+                ],
+                [
+                    3011,
+                    289
+                ],
+                [
+                    1886,
+                    292
+                ]
+            ],
+            "rec_score": 0.998306155204773
+        },
+        {
+            "content": "Centrist Reform Alliance",
+            "det_score": 0.8486741181897816,
+            "direction": "horizontal",
+            "points": [
+                [
+                    306,
+                    228
+                ],
+                [
+                    589,
+                    228
+                ],
+                [
+                    589,
+                    253
+                ],
+                [
+                    306,
+                    253
+                ]
+            ],
+            "rec_score": 0.9995061755180359
+        },
+        {
+            "content": "経済",
+            "det_score": 0.8914523656645866,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1580,
+                    155
+                ],
+                [
+                    1771,
+                    155
+                ],
+                [
+                    1771,
+                    259
+                ],
+                [
+                    1580,
+                    259
+                ]
+            ],
+            "rec_score": 0.9987395405769348
+        },
+        {
+            "content": "福祉の現場で20年、",
+            "det_score": 0.8259466209466351,
+            "direction": "vertical",
+            "points": [
+                [
+                    3726,
+                    133
+                ],
+                [
+                    3864,
+                    132
+                ],
+                [
+                    3879,
+                    1303
+                ],
+                [
+                    3741,
+                    1305
+                ]
+            ],
+            "rec_score": 0.8647521138191223
+        },
+        {
+            "content": "53°政策",
+            "det_score": 0.8509259719110142,
+            "direction": "vertical",
+            "points": [
+                [
+                    1177,
+                    106
+                ],
+                [
+                    1388,
+                    103
+                ],
+                [
+                    1401,
+                    903
+                ],
+                [
+                    1191,
+                    906
+                ]
+            ],
+            "rec_score": 0.18810053169727325
+        },
+        {
+            "content": "立っ上のあなだけだ",
+            "det_score": 0.7986607947221459,
+            "direction": "vertical",
+            "points": [
+                [
+                    3432,
+                    112
+                ],
+                [
+                    3570,
+                    112
+                ],
+                [
+                    3570,
+                    1051
+                ],
+                [
+                    3432,
+                    1051
+                ]
+            ],
+            "rec_score": 0.00020409280841704458
+        },
+        {
+            "content": "大塚さゆりの",
+            "det_score": 0.8707089835497098,
+            "direction": "vertical",
+            "points": [
+                [
+                    1392,
+                    121
+                ],
+                [
+                    1487,
+                    121
+                ],
+                [
+                    1487,
+                    635
+                ],
+                [
+                    1392,
+                    635
+                ]
+            ],
+            "rec_score": 0.9996078014373779
+        },
+        {
+            "content": "物価高に負けない賃上げと",
+            "det_score": 0.8722276053844561,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1889,
+                    124
+                ],
+                [
+                    2772,
+                    121
+                ],
+                [
+                    2773,
+                    191
+                ],
+                [
+                    1889,
+                    194
+                ]
+            ],
+            "rec_score": 0.9703660607337952
+        },
+        {
+            "content": "中道改革連合",
+            "det_score": 0.8901430679828797,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    118
+                ],
+                [
+                    775,
+                    118
+                ],
+                [
+                    775,
+                    205
+                ],
+                [
+                    115,
+                    205
+                ]
+            ],
+            "rec_score": 0.9619137644767761
+        }
+    ]
+}

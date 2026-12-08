@@ -1,0 +1,3628 @@
+{
+    "figures": [
+        {
+            "box": [
+                12,
+                63,
+                261,
+                302
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                5,
+                703,
+                166,
+                918
+            ],
+            "direction": "horizontal",
+            "order": 6,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                654,
+                978,
+                842,
+                1108
+            ],
+            "direction": "horizontal",
+            "order": 22,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1200,
+                1196,
+                1392,
+                1327
+            ],
+            "direction": "horizontal",
+            "order": 32,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                653,
+                1400,
+                818,
+                1580
+            ],
+            "direction": "horizontal",
+            "order": 39,
+            "paragraphs": [
+                {
+                    "box": [
+                        664,
+                        1458,
+                        816,
+                        1500
+                    ],
+                    "contents": "支援総額",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        699,
+                        1500,
+                        780,
+                        1546
+                    ],
+                    "contents": "の例",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3284,
+                1318,
+                3704,
+                1613
+            ],
+            "direction": "horizontal",
+            "order": 62,
+            "paragraphs": [
+                {
+                    "box": [
+                        3369,
+                        1342,
+                        3618,
+                        1404
+                    ],
+                    "contents": "チェック,",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3297,
+                        1443,
+                        3498,
+                        1547
+                    ],
+                    "contents": "SNSを\n毎日更新!",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3794,
+                41,
+                4204,
+                636
+            ],
+            "direction": "horizontal",
+            "order": 63,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3780,
+                715,
+                4167,
+                1618
+            ],
+            "direction": "vertical",
+            "order": 64,
+            "paragraphs": [
+                {
+                    "box": [
+                        3780,
+                        712,
+                        4160,
+                        1616
+                    ],
+                    "contents": "自民党公認\n古川なおき",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                332,
+                86,
+                1658,
+                289
+            ],
+            "contents": "古川さんを応援します!\n高市早苗総理 菅義偉元総理 !!\n小泉進次郎防防衛大臣",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                3,
+                305,
+                1687,
+                407
+            ],
+            "contents": "古川なおき 国会議員と期目の活動\n自民党2026年",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                16,
+                437,
+                1041,
+                480
+            ],
+            "contents": "内閣府大臣政務官 兼 復興大臣政務官 高市内閣\n2025年10月~現在",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                23,
+                492,
+                1023,
+                562
+            ],
+            "contents": "担務\n防災担当、防災庁設置、こども家庭庁、復興庁、東日本大震災からの復興、\n孤独·孤立対策、障がい者施策、地方創生、国土強靭化、領土問題など",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                35,
+                604,
+                934,
+                680
+            ],
+            "contents": "第二次石破内閣 2024年11月~25年10月\n総務大臣政務官\n担務 地方自治、地方財政、地方税制、消防行政",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                1078,
+                316,
+                1683,
+                581
+            ],
+            "contents": "自民党2026年\n衆議院選挙公約\n食品消費税なしへ(2年間)",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                1098,
+                620,
+                1665,
+                676
+            ],
+            "contents": "社会保険料負担の見直し",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                773,
+                714,
+                1597,
+                769
+            ],
+            "contents": "高市内閣の一員として『強い経済』を実施中",
+            "direction": "horizontal",
+            "order": 9,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                625,
+                759,
+                862,
+                926
+            ],
+            "contents": "減額",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1133,
+                770,
+                1349,
+                917
+            ],
+            "contents": "補助",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1348,
+                816,
+                1675,
+                871
+            ],
+            "contents": "電気·ガス料金",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1237,
+                902,
+                1676,
+                970
+            ],
+            "contents": "(1世帯)\n7,300円\n2026年1~3月\n約",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                835,
+                780,
+                1145,
+                893
+            ],
+            "contents": "ガソリン税\n暫定税率廃止",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                773,
+                901,
+                1157,
+                965
+            ],
+            "contents": "1.2万円\n(1世帯/年) 約’",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                188,
+                736,
+                609,
+                902
+            ],
+            "contents": "古川なおき\nプロフィール",
+            "direction": "horizontal",
+            "order": 16,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                0,
+                928,
+                645,
+                1053
+            ],
+            "contents": "●1968年8月31日「野菜の日」生まれ\n●希望ケ丘高校、明治大学政治経済学部卒\n業、同大学公共政策大学院修了",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                634,
+                960,
+                868,
+                1119
+            ],
+            "contents": "樋動",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                860,
+                995,
+                1587,
+                1049
+            ],
+            "contents": "(生活者支援)重点支援地方交付金",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1261,
+                1063,
+                1642,
+                1096
+            ],
+            "contents": "●食料品の物価高騰特別加算",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                3,
+                1065,
+                649,
+                1176
+            ],
+            "contents": "●横浜銀行、議員秘書を経て1995年旭区よ\nり横浜市会議員26歳最年少当選(7期·26\n年間)",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                858,
+                1063,
+                1177,
+                1096
+            ],
+            "contents": "●消費下支え生活者支援",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                855,
+                1101,
+                1662,
+                1169
+            ],
+            "contents": "約1万円程度(2人世帯)\n3,000円程度(1人)",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                620,
+                1122,
+                1226,
+                1346
+            ],
+            "contents": "給付|子育て応援手当,",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                3,
+                1188,
+                646,
+                1263
+            ],
+            "contents": "●2021年 衆議院議員初当選、2024年に\n2期目の当選",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1,
+                1275,
+                639,
+                1313
+            ],
+            "contents": "●2024年 総務大臣政務官(第2次石破内閣)",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                3,
+                1323,
+                644,
+                1398
+            ],
+            "contents": "●2025年 内閣府大臣政務官兼復興大臣政\n務官(高市内閣)",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                4,
+                1411,
+                622,
+                1565
+            ],
+            "contents": "●希望ケ丘高校同窓会「桜蔭会|顧問\n●保十ケ谷·旭区スポーツ協会/保十ケ谷\n旭区食品衛生協会/旭区サッカー協会/\n旭区卓球協会/旭区剣道連盟",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                0,
+                1576,
+                574,
+                1615
+            ],
+            "contents": "●2018年横浜マラソン完走(5時間8分)",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1181,
+                1173,
+                1413,
+                1336
+            ],
+            "contents": "減税",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1397,
+                1201,
+                1685,
+                1334
+            ],
+            "contents": "所得税減税\n約3~6万円",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1235,
+                1378,
+                1690,
+                1474
+            ],
+            "contents": "約9万円 +約3~6万円\n物価高対策\n所得税減税",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1228,
+                1507,
+                1691,
+                1605
+            ],
+            "contents": "物価高対策\n所得税減税\n約3.5万円「約3~6万円",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                837,
+                1200,
+                1189,
+                1332
+            ],
+            "contents": "2万円\nこども1人",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                839,
+                1381,
+                1193,
+                1471
+            ],
+            "contents": "4人家族\n(父·母·高校生以下の子ども2人)",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                935,
+                1510,
+                1104,
+                1599
+            ],
+            "contents": "2人家族\n(夫·妻)",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                1815,
+                61,
+                3648,
+                285
+            ],
+            "contents": "日本の未来をつくる",
+            "direction": "horizontal",
+            "order": 40,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1769,
+                295,
+                2636,
+                412
+            ],
+            "contents": "ai\n○減税·責任ある積極財政",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                1748,
+                298,
+                1937,
+                1629
+            ],
+            "contents": "古川なおきの「約束」",
+            "direction": "vertical",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                1934,
+                417,
+                2865,
+                498
+            ],
+            "contents": "減税で家計の負担を軽くし、「責任ある積極財政」による大胆\nかつ戦略的な投資で物価高を上回る実質賃金の向上を実現",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                1932,
+                514,
+                2848,
+                552
+            ],
+            "contents": "■AI·半導体、造船、量子などの戦略17分野で日本の底力を引",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                1956,
+                554,
+                2842,
+                595
+            ],
+            "contents": "き上げ、国益に資する国の競争力強化と持続的な経済成長を",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                1951,
+                595,
+                2032,
+                642
+            ],
+            "contents": "推進",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                1940,
+                655,
+                2868,
+                779
+            ],
+            "contents": "価格転嫁対策や生産性向上·省力化支援などで、中小企業·小\n規模事業者の設備投資や人材確保、賃上げを支援し「稼ぐ力」\nを強化",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                1937,
+                848,
+                2585,
+                907
+            ],
+            "contents": "8防災対策·国土強靭化",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                1933,
+                932,
+                2856,
+                1014
+            ],
+            "contents": "■担当政務官として「防災庁」設置を進め、災害に強い横浜、「防災\n災立国」日本をつくる。東北や能登の復興·再生に全力を注ぐ",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                1932,
+                1037,
+                2853,
+                1160
+            ],
+            "contents": "■避難所の学校体育館の空調設置などを加速。プライバシー\nと衛生に配慮した「スフィア基準(国際的な人道支援基準)」\nを満たす避難所を拡充",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                1932,
+                1184,
+                2849,
+                1265
+            ],
+            "contents": "■インフラの老朽化対策を含む防災·減災、国土強靭化を進\nめ、保土ケ谷区·旭区をはじめ災害に強い国土づくりを推進",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                2918,
+                293,
+                3660,
+                388
+            ],
+            "contents": "一不安を希望へー",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                2907,
+                416,
+                3684,
+                497
+            ],
+            "contents": "の国民の生命と財産、国土を守る",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                2894,
+                507,
+                3701,
+                588
+            ],
+            "contents": "■日本を守る責任と未来を拓く覚悟で、我が国の皇室\n伝統·文化を守り抜く",
+            "direction": "horizontal",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                2895,
+                597,
+                3710,
+                763
+            ],
+            "contents": "■日米同盟を基軸に防衛力を強化。自由·民主主義など\nの基本的価値を共有する国·地域との連携を推進\n■立党の精神に立ち、自衛隊の明記や緊急事態条項な\nど、憲法を改正",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        },
+        {
+            "box": [
+                2889,
+                837,
+                3710,
+                901
+            ],
+            "contents": "90子育て支援·教育·高齢者施策",
+            "direction": "horizontal",
+            "order": 56,
+            "role": null
+        },
+        {
+            "box": [
+                2898,
+                926,
+                3707,
+                1152
+            ],
+            "contents": "■高校授業料無償化や小中学校の給食費支援を拡充。\n教材費や修学旅行費など「隠れた教育費」負担軽減\n■こども家庭庁の担当政務官として、「こども誰でも通\n園制度|本格実施や、ベビーシッター利用支援で「ワン\nオペ解消 を推進",
+            "direction": "horizontal",
+            "order": 57,
+            "role": null
+        },
+        {
+            "box": [
+                2888,
+                1178,
+                3699,
+                1259
+            ],
+            "contents": "■孤独·孤立対策や高齢社会対策の担当政務官として\n高齢者·若者の見守りや地域コミュニティ再生を支援",
+            "direction": "horizontal",
+            "order": 58,
+            "role": null
+        },
+        {
+            "box": [
+                2045,
+                1349,
+                3202,
+                1404
+            ],
+            "contents": "5鶴ヶ峰駅連続立体交差とGREEN×EXPO 2027",
+            "direction": "horizontal",
+            "order": 59,
+            "role": null
+        },
+        {
+            "box": [
+                1932,
+                1431,
+                3138,
+                1512
+            ],
+            "contents": "■鶴ケ峰駅事業(総費用約1057億円)のうち国費支援の約444億円を確保。\n聞かずの踏切解消、渋滞緩和、防災力向上、地域の一体化のため早期完成を目指す",
+            "direction": "horizontal",
+            "order": 60,
+            "role": null
+        },
+        {
+            "box": [
+                1937,
+                1535,
+                3250,
+                1618
+            ],
+            "contents": "自民党2027横浜国際園芸博覧会(花博)推進特命委員会の前事務局長、地元国会議員と\nして交通インフラ整備や観光振興などを進め、横浜を世界に向けて大胆に発信",
+            "direction": "horizontal",
+            "order": 61,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "して交通インフラ整備や観光振興などを進め、横浜を世界に向けて大胆に発信",
+            "det_score": 0.9264903250597755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1962,
+                    1582
+                ],
+                [
+                    3097,
+                    1582
+                ],
+                [
+                    3097,
+                    1615
+                ],
+                [
+                    1962,
+                    1615
+                ]
+            ],
+            "rec_score": 0.999201774597168
+        },
+        {
+            "content": "●2018年横浜マラソン完走(5時間8分)",
+            "det_score": 0.9267293132814559,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    1577
+                ],
+                [
+                    572,
+                    1574
+                ],
+                [
+                    572,
+                    1610
+                ],
+                [
+                    0,
+                    1613
+                ]
+            ],
+            "rec_score": 0.9016746282577515
+        },
+        {
+            "content": "(夫·妻)",
+            "det_score": 0.8656956951760646,
+            "direction": "horizontal",
+            "points": [
+                [
+                    973,
+                    1560
+                ],
+                [
+                    1067,
+                    1560
+                ],
+                [
+                    1067,
+                    1604
+                ],
+                [
+                    973,
+                    1604
+                ]
+            ],
+            "rec_score": 0.8793559074401855
+        },
+        {
+            "content": "約3.5万円「約3~6万円",
+            "det_score": 0.829506236021869,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1211,
+                    1546
+                ],
+                [
+                    1688,
+                    1549
+                ],
+                [
+                    1688,
+                    1602
+                ],
+                [
+                    1211,
+                    1599
+                ]
+            ],
+            "rec_score": 0.26441892981529236
+        },
+        {
+            "content": "自民党2027横浜国際園芸博覧会(花博)推進特命委員会の前事務局長、地元国会議員と",
+            "det_score": 0.8579840670394873,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1945,
+                    1538
+                ],
+                [
+                    3246,
+                    1538
+                ],
+                [
+                    3246,
+                    1571
+                ],
+                [
+                    1945,
+                    1571
+                ]
+            ],
+            "rec_score": 0.9874257445335388
+        },
+        {
+            "content": "旭区卓球協会/旭区剣道連盟",
+            "det_score": 0.8145797444185662,
+            "direction": "horizontal",
+            "points": [
+                [
+                    22,
+                    1530
+                ],
+                [
+                    455,
+                    1530
+                ],
+                [
+                    455,
+                    1563
+                ],
+                [
+                    22,
+                    1563
+                ]
+            ],
+            "rec_score": 0.9855219721794128
+        },
+        {
+            "content": "2人家族",
+            "det_score": 0.8522566036139456,
+            "direction": "horizontal",
+            "points": [
+                [
+                    929,
+                    1502
+                ],
+                [
+                    1111,
+                    1502
+                ],
+                [
+                    1111,
+                    1574
+                ],
+                [
+                    929,
+                    1574
+                ]
+            ],
+            "rec_score": 0.9997515678405762
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.8162361131040592,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1477,
+                    1505
+                ],
+                [
+                    1650,
+                    1505
+                ],
+                [
+                    1650,
+                    1546
+                ],
+                [
+                    1477,
+                    1546
+                ]
+            ],
+            "rec_score": 0.9990970492362976
+        },
+        {
+            "content": "物価高対策",
+            "det_score": 0.9028562535807646,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1231,
+                    1496
+                ],
+                [
+                    1412,
+                    1503
+                ],
+                [
+                    1411,
+                    1547
+                ],
+                [
+                    1229,
+                    1540
+                ]
+            ],
+            "rec_score": 0.9935745596885681
+        },
+        {
+            "content": "の例",
+            "det_score": 0.8858889574675183,
+            "direction": "horizontal",
+            "points": [
+                [
+                    699,
+                    1500
+                ],
+                [
+                    780,
+                    1500
+                ],
+                [
+                    780,
+                    1546
+                ],
+                [
+                    699,
+                    1546
+                ]
+            ],
+            "rec_score": 0.9994704723358154
+        },
+        {
+            "content": "毎日更新!",
+            "det_score": 0.9485639371060479,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3297,
+                    1494
+                ],
+                [
+                    3501,
+                    1494
+                ],
+                [
+                    3501,
+                    1546
+                ],
+                [
+                    3297,
+                    1546
+                ]
+            ],
+            "rec_score": 0.988155722618103
+        },
+        {
+            "content": "旭区食品衛生協会/旭区サッカー協会/",
+            "det_score": 0.8756235651754487,
+            "direction": "horizontal",
+            "points": [
+                [
+                    22,
+                    1491
+                ],
+                [
+                    626,
+                    1491
+                ],
+                [
+                    626,
+                    1524
+                ],
+                [
+                    22,
+                    1524
+                ]
+            ],
+            "rec_score": 0.9775785803794861
+        },
+        {
+            "content": "聞かずの踏切解消、渋滞緩和、防災力向上、地域の一体化のため早期完成を目指す",
+            "det_score": 0.8380913553333442,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1956,
+                    1472
+                ],
+                [
+                    3129,
+                    1472
+                ],
+                [
+                    3129,
+                    1505
+                ],
+                [
+                    1956,
+                    1505
+                ]
+            ],
+            "rec_score": 0.6293691396713257
+        },
+        {
+            "content": "支援総額",
+            "det_score": 0.8995945333902324,
+            "direction": "horizontal",
+            "points": [
+                [
+                    664,
+                    1458
+                ],
+                [
+                    816,
+                    1458
+                ],
+                [
+                    816,
+                    1500
+                ],
+                [
+                    664,
+                    1500
+                ]
+            ],
+            "rec_score": 0.9996693730354309
+        },
+        {
+            "content": "●保十ケ谷·旭区スポーツ協会/保十ケ谷",
+            "det_score": 0.9362186961781354,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    1458
+                ],
+                [
+                    620,
+                    1458
+                ],
+                [
+                    620,
+                    1483
+                ],
+                [
+                    0,
+                    1483
+                ]
+            ],
+            "rec_score": 0.6066304445266724
+        },
+        {
+            "content": "SNSを",
+            "det_score": 0.8231835368093751,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3295,
+                    1436
+                ],
+                [
+                    3463,
+                    1436
+                ],
+                [
+                    3463,
+                    1497
+                ],
+                [
+                    3295,
+                    1497
+                ]
+            ],
+            "rec_score": 0.9992737770080566
+        },
+        {
+            "content": "(父·母·高校生以下の子ども2人)",
+            "det_score": 0.7513879654954557,
+            "direction": "horizontal",
+            "points": [
+                [
+                    837,
+                    1436
+                ],
+                [
+                    1200,
+                    1436
+                ],
+                [
+                    1200,
+                    1469
+                ],
+                [
+                    837,
+                    1469
+                ]
+            ],
+            "rec_score": 0.996454119682312
+        },
+        {
+            "content": "■鶴ケ峰駅事業(総費用約1057億円)のうち国費支援の約444億円を確保。",
+            "det_score": 0.9046941939765162,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1932,
+                    1428
+                ],
+                [
+                    3013,
+                    1428
+                ],
+                [
+                    3013,
+                    1469
+                ],
+                [
+                    1932,
+                    1469
+                ]
+            ],
+            "rec_score": 0.7371194362640381
+        },
+        {
+            "content": "約9万円 +約3~6万円",
+            "det_score": 0.8022429263169076,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1230,
+                    1411
+                ],
+                [
+                    1699,
+                    1411
+                ],
+                [
+                    1699,
+                    1478
+                ],
+                [
+                    1230,
+                    1478
+                ]
+            ],
+            "rec_score": 0.7867017984390259
+        },
+        {
+            "content": "●希望ケ丘高校同窓会「桜蔭会|顧問",
+            "det_score": 0.8039543130139553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    1411
+                ],
+                [
+                    517,
+                    1411
+                ],
+                [
+                    517,
+                    1444
+                ],
+                [
+                    0,
+                    1444
+                ]
+            ],
+            "rec_score": 0.7789833545684814
+        },
+        {
+            "content": "4人家族",
+            "det_score": 0.8497787181338574,
+            "direction": "horizontal",
+            "points": [
+                [
+                    929,
+                    1373
+                ],
+                [
+                    1111,
+                    1373
+                ],
+                [
+                    1111,
+                    1442
+                ],
+                [
+                    929,
+                    1442
+                ]
+            ],
+            "rec_score": 0.9994497299194336
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.8082772515714169,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1479,
+                    1376
+                ],
+                [
+                    1650,
+                    1376
+                ],
+                [
+                    1650,
+                    1417
+                ],
+                [
+                    1479,
+                    1417
+                ]
+            ],
+            "rec_score": 0.998672366142273
+        },
+        {
+            "content": "物価高対策",
+            "det_score": 0.8120171361137182,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1233,
+                    1376
+                ],
+                [
+                    1403,
+                    1376
+                ],
+                [
+                    1403,
+                    1417
+                ],
+                [
+                    1233,
+                    1417
+                ]
+            ],
+            "rec_score": 0.9998217821121216
+        },
+        {
+            "content": "務官(高市内閣)",
+            "det_score": 0.8550630423818945,
+            "direction": "horizontal",
+            "points": [
+                [
+                    19,
+                    1359
+                ],
+                [
+                    255,
+                    1359
+                ],
+                [
+                    255,
+                    1400
+                ],
+                [
+                    19,
+                    1400
+                ]
+            ],
+            "rec_score": 0.982578456401825
+        },
+        {
+            "content": "5鶴ヶ峰駅連続立体交差とGREEN×EXPO 2027",
+            "det_score": 0.8870159609115559,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2048,
+                    1351
+                ],
+                [
+                    3200,
+                    1348
+                ],
+                [
+                    3200,
+                    1400
+                ],
+                [
+                    2048,
+                    1403
+                ]
+            ],
+            "rec_score": 0.3316389322280884
+        },
+        {
+            "content": "チェック,",
+            "det_score": 0.8767690941201689,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3384,
+                    1337
+                ],
+                [
+                    3614,
+                    1337
+                ],
+                [
+                    3614,
+                    1406
+                ],
+                [
+                    3384,
+                    1406
+                ]
+            ],
+            "rec_score": 0.5320531129837036
+        },
+        {
+            "content": "●2025年 内閣府大臣政務官兼復興大臣政",
+            "det_score": 0.9090680701107317,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    1326
+                ],
+                [
+                    645,
+                    1326
+                ],
+                [
+                    645,
+                    1359
+                ],
+                [
+                    0,
+                    1359
+                ]
+            ],
+            "rec_score": 0.9778782725334167
+        },
+        {
+            "content": "こども1人",
+            "det_score": 0.7860757313983542,
+            "direction": "horizontal",
+            "points": [
+                [
+                    875,
+                    1276
+                ],
+                [
+                    994,
+                    1276
+                ],
+                [
+                    994,
+                    1320
+                ],
+                [
+                    875,
+                    1320
+                ]
+            ],
+            "rec_score": 0.9999289512634277
+        },
+        {
+            "content": "約3~6万円",
+            "det_score": 0.8744039144626884,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1390,
+                    1263
+                ],
+                [
+                    1688,
+                    1263
+                ],
+                [
+                    1688,
+                    1340
+                ],
+                [
+                    1390,
+                    1340
+                ]
+            ],
+            "rec_score": 0.9980752468109131
+        },
+        {
+            "content": "●2024年 総務大臣政務官(第2次石破内閣)",
+            "det_score": 0.783071119977176,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    1276
+                ],
+                [
+                    639,
+                    1276
+                ],
+                [
+                    639,
+                    1309
+                ],
+                [
+                    0,
+                    1309
+                ]
+            ],
+            "rec_score": 0.8312528133392334
+        },
+        {
+            "content": "2万円",
+            "det_score": 0.8638936646251498,
+            "direction": "horizontal",
+            "points": [
+                [
+                    994,
+                    1253
+                ],
+                [
+                    1155,
+                    1261
+                ],
+                [
+                    1151,
+                    1344
+                ],
+                [
+                    990,
+                    1336
+                ]
+            ],
+            "rec_score": 0.9998905658721924
+        },
+        {
+            "content": "め、保土ケ谷区·旭区をはじめ災害に強い国土づくりを推進",
+            "det_score": 0.8406768082456442,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1956,
+                    1229
+                ],
+                [
+                    2820,
+                    1229
+                ],
+                [
+                    2820,
+                    1263
+                ],
+                [
+                    1956,
+                    1263
+                ]
+            ],
+            "rec_score": 0.9070154428482056
+        },
+        {
+            "content": "2期目の当選",
+            "det_score": 0.8445026868046859,
+            "direction": "horizontal",
+            "points": [
+                [
+                    16,
+                    1224
+                ],
+                [
+                    225,
+                    1224
+                ],
+                [
+                    225,
+                    1265
+                ],
+                [
+                    16,
+                    1265
+                ]
+            ],
+            "rec_score": 0.9999126195907593
+        },
+        {
+            "content": "高齢者·若者の見守りや地域コミュニティ再生を支援",
+            "det_score": 0.8406904428356117,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2921,
+                    1221
+                ],
+                [
+                    3693,
+                    1221
+                ],
+                [
+                    3693,
+                    1254
+                ],
+                [
+                    2921,
+                    1254
+                ]
+            ],
+            "rec_score": 0.9964922070503235
+        },
+        {
+            "content": "減税",
+            "det_score": 0.7988409739459904,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1181,
+                    1209
+                ],
+                [
+                    1392,
+                    1173
+                ],
+                [
+                    1413,
+                    1300
+                ],
+                [
+                    1201,
+                    1336
+                ]
+            ],
+            "rec_score": 0.8850008249282837
+        },
+        {
+            "content": "給付|子育て応援手当,",
+            "det_score": 0.7814326676723015,
+            "direction": "horizontal",
+            "points": [
+                [
+                    620,
+                    1191
+                ],
+                [
+                    1208,
+                    1122
+                ],
+                [
+                    1226,
+                    1276
+                ],
+                [
+                    638,
+                    1346
+                ]
+            ],
+            "rec_score": 0.10978516191244125
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.8828929248884434,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1398,
+                    1196
+                ],
+                [
+                    1658,
+                    1196
+                ],
+                [
+                    1658,
+                    1257
+                ],
+                [
+                    1398,
+                    1257
+                ]
+            ],
+            "rec_score": 0.9919915199279785
+        },
+        {
+            "content": "●2021年 衆議院議員初当選、2024年に",
+            "det_score": 0.933347803230764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3,
+                    1191
+                ],
+                [
+                    645,
+                    1191
+                ],
+                [
+                    645,
+                    1224
+                ],
+                [
+                    3,
+                    1224
+                ]
+            ],
+            "rec_score": 0.9975062608718872
+        },
+        {
+            "content": "■インフラの老朽化対策を含む防災·減災、国土強靭化を進",
+            "det_score": 0.757206504565299,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1929,
+                    1185
+                ],
+                [
+                    2831,
+                    1185
+                ],
+                [
+                    2831,
+                    1218
+                ],
+                [
+                    1929,
+                    1218
+                ]
+            ],
+            "rec_score": 0.8090336322784424
+        },
+        {
+            "content": "■孤独·孤立対策や高齢社会対策の担当政務官として",
+            "det_score": 0.9122664826399904,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2888,
+                    1180
+                ],
+                [
+                    3690,
+                    1180
+                ],
+                [
+                    3690,
+                    1213
+                ],
+                [
+                    2888,
+                    1213
+                ]
+            ],
+            "rec_score": 0.9941145181655884
+        },
+        {
+            "content": "年間)",
+            "det_score": 0.8826911303846315,
+            "direction": "horizontal",
+            "points": [
+                [
+                    16,
+                    1136
+                ],
+                [
+                    108,
+                    1136
+                ],
+                [
+                    108,
+                    1180
+                ],
+                [
+                    16,
+                    1180
+                ]
+            ],
+            "rec_score": 0.9994570016860962
+        },
+        {
+            "content": "を満たす避難所を拡充",
+            "det_score": 0.8496118300119757,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1959,
+                    1125
+                ],
+                [
+                    2289,
+                    1125
+                ],
+                [
+                    2289,
+                    1158
+                ],
+                [
+                    1959,
+                    1158
+                ]
+            ],
+            "rec_score": 0.9998055696487427
+        },
+        {
+            "content": "オペ解消 を推進",
+            "det_score": 0.9076997901002567,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2918,
+                    1116
+                ],
+                [
+                    3167,
+                    1116
+                ],
+                [
+                    3167,
+                    1149
+                ],
+                [
+                    2918,
+                    1149
+                ]
+            ],
+            "rec_score": 0.7815072536468506
+        },
+        {
+            "content": "3,000円程度(1人)",
+            "det_score": 0.8221953649465975,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1273,
+                    1095
+                ],
+                [
+                    1674,
+                    1088
+                ],
+                [
+                    1675,
+                    1174
+                ],
+                [
+                    1274,
+                    1180
+                ]
+            ],
+            "rec_score": 0.9838603734970093
+        },
+        {
+            "content": "約1万円程度(2人世帯)",
+            "det_score": 0.7731477448124756,
+            "direction": "horizontal",
+            "points": [
+                [
+                    843,
+                    1100
+                ],
+                [
+                    1241,
+                    1100
+                ],
+                [
+                    1241,
+                    1169
+                ],
+                [
+                    843,
+                    1169
+                ]
+            ],
+            "rec_score": 0.9895296692848206
+        },
+        {
+            "content": "り横浜市会議員26歳最年少当選(7期·26",
+            "det_score": 0.8848229452919523,
+            "direction": "horizontal",
+            "points": [
+                [
+                    22,
+                    1103
+                ],
+                [
+                    645,
+                    1103
+                ],
+                [
+                    645,
+                    1136
+                ],
+                [
+                    22,
+                    1136
+                ]
+            ],
+            "rec_score": 0.9844685196876526
+        },
+        {
+            "content": "と衛生に配慮した「スフィア基準(国際的な人道支援基準)」",
+            "det_score": 0.8839007127495426,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1962,
+                    1081
+                ],
+                [
+                    2829,
+                    1081
+                ],
+                [
+                    2829,
+                    1114
+                ],
+                [
+                    1962,
+                    1114
+                ]
+            ],
+            "rec_score": 0.9298695921897888
+        },
+        {
+            "content": "園制度|本格実施や、ベビーシッター利用支援で「ワン",
+            "det_score": 0.9308368989699324,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2923,
+                    1072
+                ],
+                [
+                    3704,
+                    1072
+                ],
+                [
+                    3704,
+                    1105
+                ],
+                [
+                    2923,
+                    1105
+                ]
+            ],
+            "rec_score": 0.9425525665283203
+        },
+        {
+            "content": "●横浜銀行、議員秘書を経て1995年旭区よ",
+            "det_score": 0.8835721961679305,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    1067
+                ],
+                [
+                    645,
+                    1067
+                ],
+                [
+                    645,
+                    1100
+                ],
+                [
+                    0,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9958869814872742
+        },
+        {
+            "content": "●食料品の物価高騰特別加算",
+            "det_score": 0.7918833406960092,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1265,
+                    1059
+                ],
+                [
+                    1645,
+                    1059
+                ],
+                [
+                    1645,
+                    1100
+                ],
+                [
+                    1265,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9984257817268372
+        },
+        {
+            "content": "●消費下支え生活者支援",
+            "det_score": 0.761704665919145,
+            "direction": "horizontal",
+            "points": [
+                [
+                    853,
+                    1059
+                ],
+                [
+                    1176,
+                    1059
+                ],
+                [
+                    1176,
+                    1100
+                ],
+                [
+                    853,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9984084963798523
+        },
+        {
+            "content": "■避難所の学校体育館の空調設置などを加速。プライバシー",
+            "det_score": 0.8795163571200473,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1926,
+                    1036
+                ],
+                [
+                    2829,
+                    1034
+                ],
+                [
+                    2829,
+                    1070
+                ],
+                [
+                    1926,
+                    1072
+                ]
+            ],
+            "rec_score": 0.9896347522735596
+        },
+        {
+            "content": "■こども家庭庁の担当政務官として、「こども誰でも通",
+            "det_score": 0.881881739595547,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2891,
+                    1031
+                ],
+                [
+                    3704,
+                    1031
+                ],
+                [
+                    3704,
+                    1064
+                ],
+                [
+                    2891,
+                    1064
+                ]
+            ],
+            "rec_score": 0.994813084602356
+        },
+        {
+            "content": "業、同大学公共政策大学院修了",
+            "det_score": 0.8150307782778117,
+            "direction": "horizontal",
+            "points": [
+                [
+                    22,
+                    1017
+                ],
+                [
+                    471,
+                    1017
+                ],
+                [
+                    471,
+                    1050
+                ],
+                [
+                    22,
+                    1050
+                ]
+            ],
+            "rec_score": 0.9654325842857361
+        },
+        {
+            "content": "(生活者支援)重点支援地方交付金",
+            "det_score": 0.8549092383169121,
+            "direction": "horizontal",
+            "points": [
+                [
+                    854,
+                    989
+                ],
+                [
+                    1588,
+                    995
+                ],
+                [
+                    1587,
+                    1053
+                ],
+                [
+                    853,
+                    1047
+                ]
+            ],
+            "rec_score": 0.9889559745788574
+        },
+        {
+            "content": "樋動",
+            "det_score": 0.7692503918626226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    634,
+                    989
+                ],
+                [
+                    851,
+                    960
+                ],
+                [
+                    868,
+                    1089
+                ],
+                [
+                    651,
+                    1119
+                ]
+            ],
+            "rec_score": 0.192338228225708
+        },
+        {
+            "content": "●希望ケ丘高校、明治大学政治経済学部卒",
+            "det_score": 0.814782402532123,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    979
+                ],
+                [
+                    645,
+                    979
+                ],
+                [
+                    645,
+                    1012
+                ],
+                [
+                    0,
+                    1012
+                ]
+            ],
+            "rec_score": 0.9132095575332642
+        },
+        {
+            "content": "災立国」日本をつくる。東北や能登の復興·再生に全力を注ぐ",
+            "det_score": 0.9214427860684534,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1953,
+                    973
+                ],
+                [
+                    2829,
+                    973
+                ],
+                [
+                    2829,
+                    1014
+                ],
+                [
+                    1953,
+                    1014
+                ]
+            ],
+            "rec_score": 0.985179603099823
+        },
+        {
+            "content": "教材費や修学旅行費など「隠れた教育費」負担軽減",
+            "det_score": 0.9056712451881619,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2918,
+                    970
+                ],
+                [
+                    3682,
+                    970
+                ],
+                [
+                    3682,
+                    1003
+                ],
+                [
+                    2918,
+                    1003
+                ]
+            ],
+            "rec_score": 0.9968644976615906
+        },
+        {
+            "content": "■担当政務官として「防災庁」設置を進め、災害に強い横浜、「防災",
+            "det_score": 0.7897303951510831,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1929,
+                    934
+                ],
+                [
+                    2831,
+                    934
+                ],
+                [
+                    2831,
+                    968
+                ],
+                [
+                    1929,
+                    968
+                ]
+            ],
+            "rec_score": 0.5250659584999084
+        },
+        {
+            "content": "2026年1~3月",
+            "det_score": 0.8451464243389509,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1230,
+                    929
+                ],
+                [
+                    1409,
+                    929
+                ],
+                [
+                    1409,
+                    970
+                ],
+                [
+                    1230,
+                    970
+                ]
+            ],
+            "rec_score": 0.995408833026886
+        },
+        {
+            "content": "●1968年8月31日「野菜の日」生まれ",
+            "det_score": 0.8439765858887271,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    926
+                ],
+                [
+                    531,
+                    923
+                ],
+                [
+                    531,
+                    965
+                ],
+                [
+                    0,
+                    968
+                ]
+            ],
+            "rec_score": 0.9864145517349243
+        },
+        {
+            "content": "■高校授業料無償化や小中学校の給食費支援を拡充。",
+            "det_score": 0.7788834480928596,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2894,
+                    926
+                ],
+                [
+                    3696,
+                    926
+                ],
+                [
+                    3696,
+                    959
+                ],
+                [
+                    2894,
+                    959
+                ]
+            ],
+            "rec_score": 0.9970871210098267
+        },
+        {
+            "content": "(1世帯/年) 約’",
+            "det_score": 0.7522521266186168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    769,
+                    910
+                ],
+                [
+                    956,
+                    910
+                ],
+                [
+                    956,
+                    954
+                ],
+                [
+                    769,
+                    954
+                ]
+            ],
+            "rec_score": 0.3383529782295227
+        },
+        {
+            "content": "7,300円",
+            "det_score": 0.8650800166697037,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1431,
+                    893
+                ],
+                [
+                    1680,
+                    893
+                ],
+                [
+                    1680,
+                    979
+                ],
+                [
+                    1431,
+                    979
+                ]
+            ],
+            "rec_score": 0.9994783401489258
+        },
+        {
+            "content": "約",
+            "det_score": 0.5597097963094712,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1406,
+                    907
+                ],
+                [
+                    1463,
+                    907
+                ],
+                [
+                    1463,
+                    957
+                ],
+                [
+                    1406,
+                    957
+                ]
+            ],
+            "rec_score": 0.5606175661087036
+        },
+        {
+            "content": "1.2万円",
+            "det_score": 0.8419208402671511,
+            "direction": "horizontal",
+            "points": [
+                [
+                    937,
+                    896
+                ],
+                [
+                    1157,
+                    896
+                ],
+                [
+                    1157,
+                    973
+                ],
+                [
+                    937,
+                    973
+                ]
+            ],
+            "rec_score": 0.9990641474723816
+        },
+        {
+            "content": "(1世帯)",
+            "det_score": 0.8524365775512927,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1273,
+                    899
+                ],
+                [
+                    1368,
+                    899
+                ],
+                [
+                    1368,
+                    934
+                ],
+                [
+                    1273,
+                    934
+                ]
+            ],
+            "rec_score": 0.9998308420181274
+        },
+        {
+            "content": "8防災対策·国土強靭化",
+            "det_score": 0.8801653153849303,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2048,
+                    852
+                ],
+                [
+                    2579,
+                    852
+                ],
+                [
+                    2579,
+                    901
+                ],
+                [
+                    2048,
+                    901
+                ]
+            ],
+            "rec_score": 0.36783120036125183
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8524280989641987,
+            "direction": "vertical",
+            "points": [
+                [
+                    4013,
+                    819
+                ],
+                [
+                    4145,
+                    819
+                ],
+                [
+                    4145,
+                    1505
+                ],
+                [
+                    4013,
+                    1505
+                ]
+            ],
+            "rec_score": 0.8879117965698242
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8789852221127388,
+            "direction": "horizontal",
+            "points": [
+                [
+                    233,
+                    841
+                ],
+                [
+                    561,
+                    841
+                ],
+                [
+                    561,
+                    901
+                ],
+                [
+                    233,
+                    901
+                ]
+            ],
+            "rec_score": 0.9999139308929443
+        },
+        {
+            "content": "90子育て支援·教育·高齢者施策",
+            "det_score": 0.8467695300561794,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2896,
+                    827
+                ],
+                [
+                    3715,
+                    827
+                ],
+                [
+                    3715,
+                    910
+                ],
+                [
+                    2896,
+                    910
+                ]
+            ],
+            "rec_score": 0.29903316497802734
+        },
+        {
+            "content": "暫定税率廃止",
+            "det_score": 0.8582756808003309,
+            "direction": "horizontal",
+            "points": [
+                [
+                    834,
+                    830
+                ],
+                [
+                    1151,
+                    830
+                ],
+                [
+                    1151,
+                    899
+                ],
+                [
+                    834,
+                    899
+                ]
+            ],
+            "rec_score": 0.9292315244674683
+        },
+        {
+            "content": "電気·ガス料金",
+            "det_score": 0.8376737094298444,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1344,
+                    813
+                ],
+                [
+                    1674,
+                    813
+                ],
+                [
+                    1674,
+                    874
+                ],
+                [
+                    1344,
+                    874
+                ]
+            ],
+            "rec_score": 0.9983993172645569
+        },
+        {
+            "content": "補助",
+            "det_score": 0.758876996076445,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1133,
+                    796
+                ],
+                [
+                    1334,
+                    770
+                ],
+                [
+                    1349,
+                    891
+                ],
+                [
+                    1148,
+                    917
+                ]
+            ],
+            "rec_score": 0.932944655418396
+        },
+        {
+            "content": "減額",
+            "det_score": 0.8096099019216166,
+            "direction": "horizontal",
+            "points": [
+                [
+                    625,
+                    785
+                ],
+                [
+                    846,
+                    759
+                ],
+                [
+                    862,
+                    899
+                ],
+                [
+                    642,
+                    926
+                ]
+            ],
+            "rec_score": 0.6191273331642151
+        },
+        {
+            "content": "ガソリン税",
+            "det_score": 0.8633334202962248,
+            "direction": "horizontal",
+            "points": [
+                [
+                    837,
+                    777
+                ],
+                [
+                    1089,
+                    777
+                ],
+                [
+                    1089,
+                    838
+                ],
+                [
+                    837,
+                    838
+                ]
+            ],
+            "rec_score": 0.9953916668891907
+        },
+        {
+            "content": "古川なおき",
+            "det_score": 0.8363173431135379,
+            "direction": "vertical",
+            "points": [
+                [
+                    3777,
+                    706
+                ],
+                [
+                    3985,
+                    706
+                ],
+                [
+                    3985,
+                    1615
+                ],
+                [
+                    3777,
+                    1615
+                ]
+            ],
+            "rec_score": 0.4651038944721222
+        },
+        {
+            "content": "古川なおき",
+            "det_score": 0.8911368615402947,
+            "direction": "horizontal",
+            "points": [
+                [
+                    184,
+                    736
+                ],
+                [
+                    612,
+                    736
+                ],
+                [
+                    612,
+                    830
+                ],
+                [
+                    184,
+                    830
+                ]
+            ],
+            "rec_score": 0.9919236898422241
+        },
+        {
+            "content": "を強化",
+            "det_score": 0.8270692564054734,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1951,
+                    733
+                ],
+                [
+                    2067,
+                    733
+                ],
+                [
+                    2067,
+                    786
+                ],
+                [
+                    1951,
+                    786
+                ]
+            ],
+            "rec_score": 0.9999496936798096
+        },
+        {
+            "content": "ど、憲法を改正",
+            "det_score": 0.910557338881166,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2932,
+                    728
+                ],
+                [
+                    3154,
+                    728
+                ],
+                [
+                    3154,
+                    769
+                ],
+                [
+                    2932,
+                    769
+                ]
+            ],
+            "rec_score": 0.9998886585235596
+        },
+        {
+            "content": "高市内閣の一員として『強い経済』を実施中",
+            "det_score": 0.8448996311581204,
+            "direction": "horizontal",
+            "points": [
+                [
+                    775,
+                    717
+                ],
+                [
+                    1596,
+                    717
+                ],
+                [
+                    1596,
+                    766
+                ],
+                [
+                    775,
+                    766
+                ]
+            ],
+            "rec_score": 0.6665983200073242
+        },
+        {
+            "content": "規模事業者の設備投資や人材確保、賃上げを支援し「稼ぐ力」",
+            "det_score": 0.9177115968210093,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1956,
+                    695
+                ],
+                [
+                    2842,
+                    695
+                ],
+                [
+                    2842,
+                    736
+                ],
+                [
+                    1956,
+                    736
+                ]
+            ],
+            "rec_score": 0.9739369750022888
+        },
+        {
+            "content": "■立党の精神に立ち、自衛隊の明記や緊急事態条項な",
+            "det_score": 0.7909064210335115,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2902,
+                    686
+                ],
+                [
+                    3704,
+                    686
+                ],
+                [
+                    3704,
+                    719
+                ],
+                [
+                    2902,
+                    719
+                ]
+            ],
+            "rec_score": 0.9547836780548096
+        },
+        {
+            "content": "価格転嫁対策や生産性向上·省力化支援などで、中小企業·小",
+            "det_score": 0.7802348812348651,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1945,
+                    656
+                ],
+                [
+                    2839,
+                    656
+                ],
+                [
+                    2839,
+                    689
+                ],
+                [
+                    1945,
+                    689
+                ]
+            ],
+            "rec_score": 0.9833921790122986
+        },
+        {
+            "content": "担務 地方自治、地方財政、地方税制、消防行政",
+            "det_score": 0.8807192270429761,
+            "direction": "horizontal",
+            "points": [
+                [
+                    341,
+                    645
+                ],
+                [
+                    929,
+                    645
+                ],
+                [
+                    929,
+                    678
+                ],
+                [
+                    341,
+                    678
+                ]
+            ],
+            "rec_score": 0.3214958608150482
+        },
+        {
+            "content": "の基本的価値を共有する国·地域との連携を推進",
+            "det_score": 0.9134402411286774,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2940,
+                    645
+                ],
+                [
+                    3639,
+                    645
+                ],
+                [
+                    3639,
+                    670
+                ],
+                [
+                    2940,
+                    670
+                ]
+            ],
+            "rec_score": 0.9904434084892273
+        },
+        {
+            "content": "社会保険料負担の見直し",
+            "det_score": 0.8899599063958301,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1103,
+                    623
+                ],
+                [
+                    1666,
+                    623
+                ],
+                [
+                    1666,
+                    673
+                ],
+                [
+                    1103,
+                    673
+                ]
+            ],
+            "rec_score": 0.9979003071784973
+        },
+        {
+            "content": "総務大臣政務官",
+            "det_score": 0.8631445793785099,
+            "direction": "horizontal",
+            "points": [
+                [
+                    33,
+                    617
+                ],
+                [
+                    298,
+                    617
+                ],
+                [
+                    298,
+                    659
+                ],
+                [
+                    33,
+                    659
+                ]
+            ],
+            "rec_score": 0.9993089437484741
+        },
+        {
+            "content": "第二次石破内閣 2024年11月~25年10月",
+            "det_score": 0.7372075704025461,
+            "direction": "horizontal",
+            "points": [
+                [
+                    336,
+                    604
+                ],
+                [
+                    881,
+                    604
+                ],
+                [
+                    881,
+                    637
+                ],
+                [
+                    336,
+                    637
+                ]
+            ],
+            "rec_score": 0.9036658406257629
+        },
+        {
+            "content": "■日米同盟を基軸に防衛力を強化。自由·民主主義など",
+            "det_score": 0.7610904301814627,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2904,
+                    598
+                ],
+                [
+                    3706,
+                    598
+                ],
+                [
+                    3706,
+                    631
+                ],
+                [
+                    2904,
+                    631
+                ]
+            ],
+            "rec_score": 0.9888027310371399
+        },
+        {
+            "content": "推進",
+            "det_score": 0.8258186926444372,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1951,
+                    595
+                ],
+                [
+                    2032,
+                    595
+                ],
+                [
+                    2032,
+                    642
+                ],
+                [
+                    1951,
+                    642
+                ]
+            ],
+            "rec_score": 0.9999533891677856
+        },
+        {
+            "content": "き上げ、国益に資する国の競争力強化と持続的な経済成長を",
+            "det_score": 0.8777711922462101,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1956,
+                    554
+                ],
+                [
+                    2842,
+                    554
+                ],
+                [
+                    2842,
+                    595
+                ],
+                [
+                    1956,
+                    595
+                ]
+            ],
+            "rec_score": 0.9984142780303955
+        },
+        {
+            "content": "伝統·文化を守り抜く",
+            "det_score": 0.8426930437562987,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2932,
+                    549
+                ],
+                [
+                    3246,
+                    549
+                ],
+                [
+                    3246,
+                    590
+                ],
+                [
+                    2932,
+                    590
+                ]
+            ],
+            "rec_score": 0.9998534917831421
+        },
+        {
+            "content": "食品消費税なしへ(2年間)",
+            "det_score": 0.8649186970049496,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1084,
+                    521
+                ],
+                [
+                    1683,
+                    521
+                ],
+                [
+                    1683,
+                    579
+                ],
+                [
+                    1084,
+                    579
+                ]
+            ],
+            "rec_score": 0.9972296953201294
+        },
+        {
+            "content": "孤独·孤立対策、障がい者施策、地方創生、国土強靭化、領土問題など",
+            "det_score": 0.8234502312359315,
+            "direction": "horizontal",
+            "points": [
+                [
+                    106,
+                    527
+                ],
+                [
+                    975,
+                    527
+                ],
+                [
+                    975,
+                    560
+                ],
+                [
+                    106,
+                    560
+                ]
+            ],
+            "rec_score": 0.9433549642562866
+        },
+        {
+            "content": "■AI·半導体、造船、量子などの戦略17分野で日本の底力を引",
+            "det_score": 0.7572273755172461,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1929,
+                    515
+                ],
+                [
+                    2837,
+                    515
+                ],
+                [
+                    2837,
+                    549
+                ],
+                [
+                    1929,
+                    549
+                ]
+            ],
+            "rec_score": 0.8309358954429626
+        },
+        {
+            "content": "■日本を守る責任と未来を拓く覚悟で、我が国の皇室",
+            "det_score": 0.8954645727109327,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2904,
+                    510
+                ],
+                [
+                    3698,
+                    510
+                ],
+                [
+                    3698,
+                    543
+                ],
+                [
+                    2904,
+                    543
+                ]
+            ],
+            "rec_score": 0.9478550553321838
+        },
+        {
+            "content": "担務",
+            "det_score": 0.7766824586165918,
+            "direction": "horizontal",
+            "points": [
+                [
+                    16,
+                    499
+                ],
+                [
+                    100,
+                    499
+                ],
+                [
+                    100,
+                    543
+                ],
+                [
+                    16,
+                    543
+                ]
+            ],
+            "rec_score": 0.7314745187759399
+        },
+        {
+            "content": "防災担当、防災庁設置、こども家庭庁、復興庁、東日本大震災からの復興、",
+            "det_score": 0.8681226023227022,
+            "direction": "horizontal",
+            "points": [
+                [
+                    103,
+                    493
+                ],
+                [
+                    1019,
+                    493
+                ],
+                [
+                    1019,
+                    527
+                ],
+                [
+                    103,
+                    527
+                ]
+            ],
+            "rec_score": 0.9409120678901672
+        },
+        {
+            "content": "かつ戦略的な投資で物価高を上回る実質賃金の向上を実現",
+            "det_score": 0.8976910325978477,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1959,
+                    463
+                ],
+                [
+                    2815,
+                    463
+                ],
+                [
+                    2815,
+                    496
+                ],
+                [
+                    1959,
+                    496
+                ]
+            ],
+            "rec_score": 0.9942467212677002
+        },
+        {
+            "content": "2025年10月~現在",
+            "det_score": 0.8354339525780894,
+            "direction": "horizontal",
+            "points": [
+                [
+                    756,
+                    438
+                ],
+                [
+                    1043,
+                    438
+                ],
+                [
+                    1043,
+                    480
+                ],
+                [
+                    756,
+                    480
+                ]
+            ],
+            "rec_score": 0.99652099609375
+        },
+        {
+            "content": "内閣府大臣政務官 兼 復興大臣政務官 高市内閣",
+            "det_score": 0.81069555379407,
+            "direction": "horizontal",
+            "points": [
+                [
+                    19,
+                    438
+                ],
+                [
+                    778,
+                    438
+                ],
+                [
+                    778,
+                    480
+                ],
+                [
+                    19,
+                    480
+                ]
+            ],
+            "rec_score": 0.3724786639213562
+        },
+        {
+            "content": "の国民の生命と財産、国土を守る",
+            "det_score": 0.8484042707317103,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3021,
+                    427
+                ],
+                [
+                    3679,
+                    427
+                ],
+                [
+                    3679,
+                    477
+                ],
+                [
+                    3021,
+                    477
+                ]
+            ],
+            "rec_score": 0.8695502281188965
+        },
+        {
+            "content": "衆議院選挙公約",
+            "det_score": 0.8864292121227713,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1081,
+                    411
+                ],
+                [
+                    1685,
+                    411
+                ],
+                [
+                    1685,
+                    496
+                ],
+                [
+                    1081,
+                    496
+                ]
+            ],
+            "rec_score": 0.9646371603012085
+        },
+        {
+            "content": "減税で家計の負担を軽くし、「責任ある積極財政」による大胆",
+            "det_score": 0.8550134437377839,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1945,
+                    419
+                ],
+                [
+                    2842,
+                    419
+                ],
+                [
+                    2842,
+                    452
+                ],
+                [
+                    1945,
+                    452
+                ]
+            ],
+            "rec_score": 0.9372392296791077
+        },
+        {
+            "content": "古川なおきの「約束」",
+            "det_score": 0.8515919211206648,
+            "direction": "vertical",
+            "points": [
+                [
+                    1748,
+                    298
+                ],
+                [
+                    1937,
+                    298
+                ],
+                [
+                    1937,
+                    1629
+                ],
+                [
+                    1748,
+                    1629
+                ]
+            ],
+            "rec_score": 0.9475193619728088
+        },
+        {
+            "content": "○減税·責任ある積極財政",
+            "det_score": 0.8345146624978339,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2037,
+                    331
+                ],
+                [
+                    2634,
+                    331
+                ],
+                [
+                    2634,
+                    397
+                ],
+                [
+                    2037,
+                    397
+                ]
+            ],
+            "rec_score": 0.32214224338531494
+        },
+        {
+            "content": "自民党2026年",
+            "det_score": 0.877610851009416,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1279,
+                    325
+                ],
+                [
+                    1688,
+                    325
+                ],
+                [
+                    1688,
+                    394
+                ],
+                [
+                    1279,
+                    394
+                ]
+            ],
+            "rec_score": 0.9989626407623291
+        },
+        {
+            "content": "古川なおき 国会議員と期目の活動",
+            "det_score": 0.8107379885002954,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    314
+                ],
+                [
+                    1021,
+                    314
+                ],
+                [
+                    1021,
+                    405
+                ],
+                [
+                    0,
+                    405
+                ]
+            ],
+            "rec_score": 0.31577253341674805
+        },
+        {
+            "content": "ai",
+            "det_score": 0.6894489013753916,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1891,
+                    302
+                ],
+                [
+                    2044,
+                    282
+                ],
+                [
+                    2062,
+                    420
+                ],
+                [
+                    1909,
+                    440
+                ]
+            ],
+            "rec_score": 0.07228567451238632
+        },
+        {
+            "content": "一不安を希望へー",
+            "det_score": 0.8607569736402817,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2883,
+                    292
+                ],
+                [
+                    3658,
+                    292
+                ],
+                [
+                    3658,
+                    383
+                ],
+                [
+                    2883,
+                    383
+                ]
+            ],
+            "rec_score": 0.33820533752441406
+        },
+        {
+            "content": "高市早苗総理 菅義偉元総理 !!",
+            "det_score": 0.792148441888063,
+            "direction": "horizontal",
+            "points": [
+                [
+                    336,
+                    215
+                ],
+                [
+                    1170,
+                    215
+                ],
+                [
+                    1170,
+                    289
+                ],
+                [
+                    336,
+                    289
+                ]
+            ],
+            "rec_score": 0.20887909829616547
+        },
+        {
+            "content": "小泉進次郎防防衛大臣",
+            "det_score": 0.827070985201488,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1128,
+                    206
+                ],
+                [
+                    1658,
+                    213
+                ],
+                [
+                    1658,
+                    290
+                ],
+                [
+                    1127,
+                    284
+                ]
+            ],
+            "rec_score": 0.4101480543613434
+        },
+        {
+            "content": "日本の未来をつくる",
+            "det_score": 0.9013614475247037,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1796,
+                    47
+                ],
+                [
+                    3658,
+                    47
+                ],
+                [
+                    3658,
+                    300
+                ],
+                [
+                    1796,
+                    300
+                ]
+            ],
+            "rec_score": 0.999203085899353
+        },
+        {
+            "content": "古川さんを応援します!",
+            "det_score": 0.8952460412483982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    374,
+                    91
+                ],
+                [
+                    1617,
+                    91
+                ],
+                [
+                    1617,
+                    198
+                ],
+                [
+                    374,
+                    198
+                ]
+            ],
+            "rec_score": 0.7340406179428101
+        }
+    ]
+}

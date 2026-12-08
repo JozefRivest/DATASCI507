@@ -1,0 +1,2443 @@
+{
+    "figures": [
+        {
+            "box": [
+                361,
+                7,
+                558,
+                304
+            ],
+            "direction": "horizontal",
+            "order": 18,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2140,
+                15,
+                2387,
+                279
+            ],
+            "direction": "horizontal",
+            "order": 43,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                35,
+                28,
+                326,
+                125
+            ],
+            "contents": "厚生労働副大臣\n長坂やすまさ",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                129,
+                138,
+                233,
+                163
+            ],
+            "contents": "主な経歴",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                178,
+                255,
+                201
+            ],
+            "contents": "●自民党厚生労働部会長",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                208,
+                255,
+                230
+            ],
+            "contents": "●衆議院国土交通委員長",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                238,
+                193,
+                260
+            ],
+            "contents": "●経済産業副大臣",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                268,
+                298,
+                290
+            ],
+            "contents": "兼 内閣府副大臣(万博担当)",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                298,
+                213,
+                320
+            ],
+            "contents": "●内閣府大臣政務官",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                48,
+                328,
+                192,
+                350
+            ],
+            "contents": "復興大臣政務官",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                358,
+                186,
+                380
+            ],
+            "contents": "●衆議院当選5回",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                32,
+                388,
+                226,
+                409
+            ],
+            "contents": "●愛知県議会当選6回",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                50,
+                417,
+                308,
+                440
+            ],
+            "contents": "自民党県議団長、県連幹事長",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                32,
+                448,
+                213,
+                470
+            ],
+            "contents": "●内閣総理大臣秘書",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                53,
+                478,
+                208,
+                500
+            ],
+            "contents": "(内閣官房調査員)",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                508,
+                275,
+                530
+            ],
+            "contents": "●衆議院議員海部俊樹秘書",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                537,
+                296,
+                560
+            ],
+            "contents": "●青山学院大学経済学部卒業",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                31,
+                567,
+                297,
+                590
+            ],
+            "contents": "●東海学園東海高等学校卒業",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                46,
+                624,
+                195,
+                694
+            ],
+            "contents": "日々の活動更新中\n長坂康正\nInstagram",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                34,
+                719,
+                337,
+                739
+            ],
+            "contents": "ユーザー名\nnagasaka.yasumasa.koho",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                385,
+                319,
+                543,
+                392
+            ],
+            "contents": "日本の\n誇りを守る",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                383,
+                407,
+                626,
+                438
+            ],
+            "contents": "民主主義の国々と協力",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                386,
+                443,
+                626,
+                467
+            ],
+            "contents": "し、世界における日本",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                384,
+                474,
+                624,
+                498
+            ],
+            "contents": "の誇りと国際社会の",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                383,
+                505,
+                620,
+                531
+            ],
+            "contents": "平和を守っていきます。",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                384,
+                562,
+                574,
+                597
+            ],
+            "contents": "こどもたちの",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                381,
+                599,
+                484,
+                635
+            ],
+            "contents": "未来を",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                383,
+                653,
+                674,
+                742
+            ],
+            "contents": "高校教育や給食無償化や、\n保育の保護者負担を軽減し、\n子育てを支援します。",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                578,
+                8,
+                1720,
+                79
+            ],
+            "contents": "高市総理の下、日本の誇りを守り、強い日本経済を",
+            "direction": "horizontal",
+            "order": 27,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                575,
+                99,
+                1693,
+                174
+            ],
+            "contents": "★厚生労働副大臣として医療や介護·年金など、安心した生活の実現を図ります。\n★私の政治の基本は地元の声を国政に届けること。",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                604,
+                180,
+                1551,
+                215
+            ],
+            "contents": "地元の小さな声にも耳を傾け、現場の厳しさを反映させていきます。",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                575,
+                220,
+                1276,
+                255
+            ],
+            "contents": "★防災減災の対応に全力を上げ、地域を守ります。",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                575,
+                260,
+                1562,
+                296
+            ],
+            "contents": "★5期にわたる信頼と実績。(経済産業副大臣、衆議院国土交通委員長",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                671,
+                316,
+                990,
+                357
+            ],
+            "contents": "日本の経済を強くする",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                670,
+                380,
+                1183,
+                531
+            ],
+            "contents": "積極財政による積極投資を進め、日本経済の未来\nを拓きます。地球環境を守るため脱炭素化を進め\nるGXや半導体、AIといったDXなどの先端分野\nの強化を図ります。中小企業の賃上げや生産性向上\nを支援し、日本経済の足腰を強化します。",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                723,
+                561,
+                1047,
+                635
+            ],
+            "contents": "防災·減災の推進は\n私のライフワークです",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                723,
+                654,
+                1209,
+                743
+            ],
+            "contents": "温暖化に伴う異常気象に対処できるよう、防災\n道路になりうる一宮西港道路の早期着工や\n日光川大型排水機場の増設を進めます。",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1228,
+                318,
+                1507,
+                392
+            ],
+            "contents": "すべての人が\n安心できる社会保障",
+            "direction": "horizontal",
+            "order": 36,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1225,
+                411,
+                1700,
+                531
+            ],
+            "contents": "現役世代の手取りを確保しつつ、どこでも医\n療や介護などの安定したサービスが受けられ\nるようにします。あわせて、医療品不足や年金\n制度への不安も解消します。",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                1251,
+                563,
+                1654,
+                598
+            ],
+            "contents": "安全な食料確保と強い農業",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                1250,
+                622,
+                1698,
+                742
+            ],
+            "contents": "気候変動にも対応できる強い農業づくりを\n支援していきます。小規模農家を守り、いつも\n安心·安全な食料が確保できる体制を整え\nていきます。",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                1738,
+                11,
+                2026,
+                677
+            ],
+            "contents": "私の政治の基本は地元の声を国政に届けること、\n小さな声、厳しい声も真面目に誠実に届けます。\n地元の防災減災政策に全力で頑張ります。\n国政においては高市総理の下、厚生労働副大臣として\n医療や介護、年金など皆様が安心した\n生活が送れますよう多くの課題に取り組んでいます。\n誰もが納得できるクリーンで分かりやすい\n政治をめざして働きます。",
+            "direction": "vertical",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                1740,
+                710,
+                2007,
+                758
+            ],
+            "contents": "長坂康正公式 WEBサイト\nhttps://nagasakayasumasa.com/",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2039,
+                11,
+                2102,
+                637
+            ],
+            "contents": "地元の声を国政に届ける。",
+            "direction": "vertical",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                2124,
+                291,
+                2170,
+                505
+            ],
+            "contents": "自民党公認",
+            "direction": "vertical",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                2172,
+                279,
+                2342,
+                774
+            ],
+            "contents": "長坂やすぎ",
+            "direction": "vertical",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                2359,
+                293,
+                2412,
+                625
+            ],
+            "contents": "厚生労働副大臣",
+            "direction": "vertical",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                2327,
+                313,
+                2362,
+                391
+            ],
+            "contents": "な が",
+            "direction": "vertical",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                2327,
+                428,
+                2360,
+                514
+            ],
+            "contents": "さ か",
+            "direction": "vertical",
+            "order": 48,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "https://nagasakayasumasa.com/",
+            "det_score": 0.8329128509438775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1738,
+                    735
+                ],
+                [
+                    2008,
+                    734
+                ],
+                [
+                    2008,
+                    758
+                ],
+                [
+                    1738,
+                    760
+                ]
+            ],
+            "rec_score": 0.9963470697402954
+        },
+        {
+            "content": "日光川大型排水機場の増設を進めます。",
+            "det_score": 0.8090166343352194,
+            "direction": "horizontal",
+            "points": [
+                [
+                    726,
+                    717
+                ],
+                [
+                    1132,
+                    717
+                ],
+                [
+                    1132,
+                    742
+                ],
+                [
+                    726,
+                    742
+                ]
+            ],
+            "rec_score": 0.9955151677131653
+        },
+        {
+            "content": "nagasaka.yasumasa.koho",
+            "det_score": 0.8227154212283472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    119,
+                    719
+                ],
+                [
+                    334,
+                    719
+                ],
+                [
+                    334,
+                    738
+                ],
+                [
+                    119,
+                    738
+                ]
+            ],
+            "rec_score": 0.9661411046981812
+        },
+        {
+            "content": "ていきます。",
+            "det_score": 0.8396785505950698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1251,
+                    714
+                ],
+                [
+                    1376,
+                    714
+                ],
+                [
+                    1376,
+                    743
+                ],
+                [
+                    1251,
+                    743
+                ]
+            ],
+            "rec_score": 0.9999545812606812
+        },
+        {
+            "content": "子育てを支援します。",
+            "det_score": 0.8555420211576796,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    716
+                ],
+                [
+                    600,
+                    716
+                ],
+                [
+                    600,
+                    740
+                ],
+                [
+                    384,
+                    740
+                ]
+            ],
+            "rec_score": 0.9999476671218872
+        },
+        {
+            "content": "ユーザー名",
+            "det_score": 0.8427182268189347,
+            "direction": "horizontal",
+            "points": [
+                [
+                    34,
+                    717
+                ],
+                [
+                    110,
+                    717
+                ],
+                [
+                    110,
+                    738
+                ],
+                [
+                    34,
+                    738
+                ]
+            ],
+            "rec_score": 0.9977875351905823
+        },
+        {
+            "content": "長坂康正公式 WEBサイト",
+            "det_score": 0.8805742549781616,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1754,
+                    709
+                ],
+                [
+                    2006,
+                    709
+                ],
+                [
+                    2006,
+                    734
+                ],
+                [
+                    1754,
+                    734
+                ]
+            ],
+            "rec_score": 0.9220588207244873
+        },
+        {
+            "content": "道路になりうる一宮西港道路の早期着工や",
+            "det_score": 0.8589888432715821,
+            "direction": "horizontal",
+            "points": [
+                [
+                    726,
+                    688
+                ],
+                [
+                    1202,
+                    688
+                ],
+                [
+                    1202,
+                    708
+                ],
+                [
+                    726,
+                    708
+                ]
+            ],
+            "rec_score": 0.960301399230957
+        },
+        {
+            "content": "安心·安全な食料が確保できる体制を整え",
+            "det_score": 0.8209235119120626,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1253,
+                    685
+                ],
+                [
+                    1693,
+                    685
+                ],
+                [
+                    1693,
+                    709
+                ],
+                [
+                    1253,
+                    709
+                ]
+            ],
+            "rec_score": 0.9996015429496765
+        },
+        {
+            "content": "保育の保護者負担を軽減し、",
+            "det_score": 0.7850462667311655,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    685
+                ],
+                [
+                    673,
+                    685
+                ],
+                [
+                    673,
+                    709
+                ],
+                [
+                    384,
+                    709
+                ]
+            ],
+            "rec_score": 0.9998542070388794
+        },
+        {
+            "content": "Instagram",
+            "det_score": 0.9226560953773971,
+            "direction": "horizontal",
+            "points": [
+                [
+                    66,
+                    672
+                ],
+                [
+                    172,
+                    672
+                ],
+                [
+                    172,
+                    696
+                ],
+                [
+                    66,
+                    696
+                ]
+            ],
+            "rec_score": 0.9986051917076111
+        },
+        {
+            "content": "温暖化に伴う異常気象に対処できるよう、防災",
+            "det_score": 0.8679181786346936,
+            "direction": "horizontal",
+            "points": [
+                [
+                    726,
+                    657
+                ],
+                [
+                    1202,
+                    657
+                ],
+                [
+                    1202,
+                    677
+                ],
+                [
+                    726,
+                    677
+                ]
+            ],
+            "rec_score": 0.997541606426239
+        },
+        {
+            "content": "支援していきます。小規模農家を守り、いつも",
+            "det_score": 0.8426493339635535,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1253,
+                    654
+                ],
+                [
+                    1695,
+                    654
+                ],
+                [
+                    1695,
+                    678
+                ],
+                [
+                    1253,
+                    678
+                ]
+            ],
+            "rec_score": 0.9997093677520752
+        },
+        {
+            "content": "高校教育や給食無償化や、",
+            "det_score": 0.786643858393219,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    654
+                ],
+                [
+                    671,
+                    654
+                ],
+                [
+                    671,
+                    678
+                ],
+                [
+                    384,
+                    678
+                ]
+            ],
+            "rec_score": 0.9568196535110474
+        },
+        {
+            "content": "長坂康正",
+            "det_score": 0.8676215116421663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    78,
+                    646
+                ],
+                [
+                    162,
+                    646
+                ],
+                [
+                    162,
+                    672
+                ],
+                [
+                    78,
+                    672
+                ]
+            ],
+            "rec_score": 0.9929474592208862
+        },
+        {
+            "content": "気候変動にも対応できる強い農業づくりを",
+            "det_score": 0.857158725275748,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1254,
+                    625
+                ],
+                [
+                    1693,
+                    625
+                ],
+                [
+                    1693,
+                    644
+                ],
+                [
+                    1254,
+                    644
+                ]
+            ],
+            "rec_score": 0.9601888060569763
+        },
+        {
+            "content": "日々の活動更新中",
+            "det_score": 0.8251325965638663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    622
+                ],
+                [
+                    194,
+                    622
+                ],
+                [
+                    194,
+                    646
+                ],
+                [
+                    44,
+                    646
+                ]
+            ],
+            "rec_score": 0.999791145324707
+        },
+        {
+            "content": "私のライフワークです",
+            "det_score": 0.8870279490380276,
+            "direction": "horizontal",
+            "points": [
+                [
+                    725,
+                    599
+                ],
+                [
+                    1045,
+                    599
+                ],
+                [
+                    1045,
+                    633
+                ],
+                [
+                    725,
+                    633
+                ]
+            ],
+            "rec_score": 0.9995152354240417
+        },
+        {
+            "content": "未来を",
+            "det_score": 0.8926379520492435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    381,
+                    599
+                ],
+                [
+                    484,
+                    599
+                ],
+                [
+                    484,
+                    635
+                ],
+                [
+                    381,
+                    635
+                ]
+            ],
+            "rec_score": 0.9992197751998901
+        },
+        {
+            "content": "安全な食料確保と強い農業",
+            "det_score": 0.927275632458185,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1253,
+                    562
+                ],
+                [
+                    1651,
+                    562
+                ],
+                [
+                    1651,
+                    596
+                ],
+                [
+                    1253,
+                    596
+                ]
+            ],
+            "rec_score": 0.9973534345626831
+        },
+        {
+            "content": "●東海学園東海高等学校卒業",
+            "det_score": 0.8206652599799021,
+            "direction": "horizontal",
+            "points": [
+                [
+                    32,
+                    568
+                ],
+                [
+                    294,
+                    568
+                ],
+                [
+                    294,
+                    587
+                ],
+                [
+                    32,
+                    587
+                ]
+            ],
+            "rec_score": 0.9935404062271118
+        },
+        {
+            "content": "防災·減災の推進は",
+            "det_score": 0.8971405082749433,
+            "direction": "horizontal",
+            "points": [
+                [
+                    728,
+                    563
+                ],
+                [
+                    1002,
+                    563
+                ],
+                [
+                    1002,
+                    592
+                ],
+                [
+                    728,
+                    592
+                ]
+            ],
+            "rec_score": 0.9974973797798157
+        },
+        {
+            "content": "こどもたちの",
+            "det_score": 0.8875703940469554,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    562
+                ],
+                [
+                    574,
+                    562
+                ],
+                [
+                    574,
+                    597
+                ],
+                [
+                    384,
+                    597
+                ]
+            ],
+            "rec_score": 0.9998102188110352
+        },
+        {
+            "content": "●青山学院大学経済学部卒業",
+            "det_score": 0.821215833245101,
+            "direction": "horizontal",
+            "points": [
+                [
+                    34,
+                    539
+                ],
+                [
+                    294,
+                    539
+                ],
+                [
+                    294,
+                    558
+                ],
+                [
+                    34,
+                    558
+                ]
+            ],
+            "rec_score": 0.9971619844436646
+        },
+        {
+            "content": "●衆議院議員海部俊樹秘書",
+            "det_score": 0.8396106528282834,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    506
+                ],
+                [
+                    275,
+                    506
+                ],
+                [
+                    275,
+                    531
+                ],
+                [
+                    31,
+                    531
+                ]
+            ],
+            "rec_score": 0.9911378622055054
+        },
+        {
+            "content": "制度への不安も解消します。",
+            "det_score": 0.8294999265850868,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1228,
+                    505
+                ],
+                [
+                    1510,
+                    505
+                ],
+                [
+                    1510,
+                    529
+                ],
+                [
+                    1228,
+                    529
+                ]
+            ],
+            "rec_score": 0.9998742341995239
+        },
+        {
+            "content": "を支援し、日本経済の足腰を強化します。",
+            "det_score": 0.8869278743643461,
+            "direction": "horizontal",
+            "points": [
+                [
+                    673,
+                    505
+                ],
+                [
+                    1080,
+                    505
+                ],
+                [
+                    1080,
+                    529
+                ],
+                [
+                    673,
+                    529
+                ]
+            ],
+            "rec_score": 0.9955011010169983
+        },
+        {
+            "content": "平和を守っていきます。",
+            "det_score": 0.83356854412595,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    505
+                ],
+                [
+                    618,
+                    505
+                ],
+                [
+                    618,
+                    529
+                ],
+                [
+                    384,
+                    529
+                ]
+            ],
+            "rec_score": 0.9999561309814453
+        },
+        {
+            "content": "(内閣官房調査員)",
+            "det_score": 0.905182415642679,
+            "direction": "horizontal",
+            "points": [
+                [
+                    50,
+                    476
+                ],
+                [
+                    211,
+                    476
+                ],
+                [
+                    211,
+                    500
+                ],
+                [
+                    50,
+                    500
+                ]
+            ],
+            "rec_score": 0.9924230575561523
+        },
+        {
+            "content": "るようにします。あわせて、医療品不足や年金",
+            "det_score": 0.8424367544650243,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1230,
+                    474
+                ],
+                [
+                    1695,
+                    474
+                ],
+                [
+                    1695,
+                    498
+                ],
+                [
+                    1230,
+                    498
+                ]
+            ],
+            "rec_score": 0.998268723487854
+        },
+        {
+            "content": "の強化を図ります。中小企業の賃上げや生産性向上",
+            "det_score": 0.8026797908976255,
+            "direction": "horizontal",
+            "points": [
+                [
+                    673,
+                    474
+                ],
+                [
+                    1179,
+                    474
+                ],
+                [
+                    1179,
+                    498
+                ],
+                [
+                    673,
+                    498
+                ]
+            ],
+            "rec_score": 0.9835730791091919
+        },
+        {
+            "content": "の誇りと国際社会の",
+            "det_score": 0.8530626672736101,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    474
+                ],
+                [
+                    624,
+                    474
+                ],
+                [
+                    624,
+                    498
+                ],
+                [
+                    384,
+                    498
+                ]
+            ],
+            "rec_score": 0.9949302077293396
+        },
+        {
+            "content": "●内閣総理大臣秘書",
+            "det_score": 0.8029901539021949,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    446
+                ],
+                [
+                    214,
+                    446
+                ],
+                [
+                    214,
+                    471
+                ],
+                [
+                    31,
+                    471
+                ]
+            ],
+            "rec_score": 0.9931352138519287
+        },
+        {
+            "content": "療や介護などの安定したサービスが受けられ",
+            "det_score": 0.8700838471961151,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1228,
+                    443
+                ],
+                [
+                    1695,
+                    443
+                ],
+                [
+                    1695,
+                    467
+                ],
+                [
+                    1228,
+                    467
+                ]
+            ],
+            "rec_score": 0.9998818635940552
+        },
+        {
+            "content": "るGXや半導体、AIといったDXなどの先端分野",
+            "det_score": 0.8213335490608734,
+            "direction": "horizontal",
+            "points": [
+                [
+                    674,
+                    443
+                ],
+                [
+                    1179,
+                    443
+                ],
+                [
+                    1179,
+                    467
+                ],
+                [
+                    674,
+                    467
+                ]
+            ],
+            "rec_score": 0.8260103464126587
+        },
+        {
+            "content": "し、世界における日本",
+            "det_score": 0.8467568797602806,
+            "direction": "horizontal",
+            "points": [
+                [
+                    386,
+                    443
+                ],
+                [
+                    626,
+                    443
+                ],
+                [
+                    626,
+                    467
+                ],
+                [
+                    386,
+                    467
+                ]
+            ],
+            "rec_score": 0.9999430179595947
+        },
+        {
+            "content": "さ か",
+            "det_score": 0.569791330397129,
+            "direction": "vertical",
+            "points": [
+                [
+                    2327,
+                    428
+                ],
+                [
+                    2360,
+                    428
+                ],
+                [
+                    2360,
+                    514
+                ],
+                [
+                    2327,
+                    514
+                ]
+            ],
+            "rec_score": 0.9941037893295288
+        },
+        {
+            "content": "自民党県議団長、県連幹事長",
+            "det_score": 0.8595422640108408,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    419
+                ],
+                [
+                    305,
+                    419
+                ],
+                [
+                    305,
+                    438
+                ],
+                [
+                    49,
+                    438
+                ]
+            ],
+            "rec_score": 0.9960164427757263
+        },
+        {
+            "content": "現役世代の手取りを確保しつつ、どこでも医",
+            "det_score": 0.8711097469380373,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1230,
+                    414
+                ],
+                [
+                    1695,
+                    414
+                ],
+                [
+                    1695,
+                    433
+                ],
+                [
+                    1230,
+                    433
+                ]
+            ],
+            "rec_score": 0.9664931297302246
+        },
+        {
+            "content": "を拓きます。地球環境を守るため脱炭素化を進め",
+            "det_score": 0.840434968056838,
+            "direction": "horizontal",
+            "points": [
+                [
+                    673,
+                    412
+                ],
+                [
+                    1178,
+                    412
+                ],
+                [
+                    1178,
+                    437
+                ],
+                [
+                    673,
+                    437
+                ]
+            ],
+            "rec_score": 0.9856114387512207
+        },
+        {
+            "content": "民主主義の国々と協力",
+            "det_score": 0.8352832308304544,
+            "direction": "horizontal",
+            "points": [
+                [
+                    383,
+                    407
+                ],
+                [
+                    626,
+                    409
+                ],
+                [
+                    625,
+                    438
+                ],
+                [
+                    383,
+                    436
+                ]
+            ],
+            "rec_score": 0.9995599985122681
+        },
+        {
+            "content": "●愛知県議会当選6回",
+            "det_score": 0.8377933861563603,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    386
+                ],
+                [
+                    224,
+                    386
+                ],
+                [
+                    224,
+                    411
+                ],
+                [
+                    31,
+                    411
+                ]
+            ],
+            "rec_score": 0.9945565462112427
+        },
+        {
+            "content": "積極財政による積極投資を進め、日本経済の未来",
+            "det_score": 0.8536083311802688,
+            "direction": "horizontal",
+            "points": [
+                [
+                    674,
+                    383
+                ],
+                [
+                    1178,
+                    383
+                ],
+                [
+                    1178,
+                    402
+                ],
+                [
+                    674,
+                    402
+                ]
+            ],
+            "rec_score": 0.9911933541297913
+        },
+        {
+            "content": "安心できる社会保障",
+            "det_score": 0.8811295657218258,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1230,
+                    357
+                ],
+                [
+                    1507,
+                    357
+                ],
+                [
+                    1507,
+                    391
+                ],
+                [
+                    1230,
+                    391
+                ]
+            ],
+            "rec_score": 0.9994116425514221
+        },
+        {
+            "content": "誇りを守る",
+            "det_score": 0.8541648016315908,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    355
+                ],
+                [
+                    542,
+                    355
+                ],
+                [
+                    542,
+                    391
+                ],
+                [
+                    384,
+                    391
+                ]
+            ],
+            "rec_score": 0.9964823126792908
+        },
+        {
+            "content": "●衆議院当選5回",
+            "det_score": 0.805370218896323,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    357
+                ],
+                [
+                    185,
+                    357
+                ],
+                [
+                    185,
+                    381
+                ],
+                [
+                    31,
+                    381
+                ]
+            ],
+            "rec_score": 0.996121346950531
+        },
+        {
+            "content": "長坂やすぎ",
+            "det_score": 0.8247970135182427,
+            "direction": "vertical",
+            "points": [
+                [
+                    2172,
+                    279
+                ],
+                [
+                    2342,
+                    279
+                ],
+                [
+                    2342,
+                    774
+                ],
+                [
+                    2172,
+                    774
+                ]
+            ],
+            "rec_score": 0.43652743101119995
+        },
+        {
+            "content": "復興大臣政務官",
+            "det_score": 0.8256977465121992,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    326
+                ],
+                [
+                    192,
+                    326
+                ],
+                [
+                    192,
+                    351
+                ],
+                [
+                    46,
+                    351
+                ]
+            ],
+            "rec_score": 0.9990813136100769
+        },
+        {
+            "content": "日本の経済を強くする",
+            "det_score": 0.8882801469846543,
+            "direction": "horizontal",
+            "points": [
+                [
+                    671,
+                    316
+                ],
+                [
+                    990,
+                    318
+                ],
+                [
+                    990,
+                    357
+                ],
+                [
+                    671,
+                    355
+                ]
+            ],
+            "rec_score": 0.9992355704307556
+        },
+        {
+            "content": "すべての人が",
+            "det_score": 0.8823184504064622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1230,
+                    316
+                ],
+                [
+                    1419,
+                    316
+                ],
+                [
+                    1419,
+                    352
+                ],
+                [
+                    1230,
+                    352
+                ]
+            ],
+            "rec_score": 0.9998689889907837
+        },
+        {
+            "content": "日本の",
+            "det_score": 0.8804816769999128,
+            "direction": "horizontal",
+            "points": [
+                [
+                    383,
+                    315
+                ],
+                [
+                    485,
+                    315
+                ],
+                [
+                    485,
+                    355
+                ],
+                [
+                    383,
+                    355
+                ]
+            ],
+            "rec_score": 0.9998259544372559
+        },
+        {
+            "content": "な が",
+            "det_score": 0.677320162891905,
+            "direction": "vertical",
+            "points": [
+                [
+                    2327,
+                    313
+                ],
+                [
+                    2362,
+                    313
+                ],
+                [
+                    2362,
+                    391
+                ],
+                [
+                    2327,
+                    391
+                ]
+            ],
+            "rec_score": 0.9806272387504578
+        },
+        {
+            "content": "厚生労働副大臣",
+            "det_score": 0.8549741632820306,
+            "direction": "vertical",
+            "points": [
+                [
+                    2365,
+                    290
+                ],
+                [
+                    2412,
+                    291
+                ],
+                [
+                    2409,
+                    623
+                ],
+                [
+                    2361,
+                    623
+                ]
+            ],
+            "rec_score": 0.9681506752967834
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8694908062672749,
+            "direction": "vertical",
+            "points": [
+                [
+                    2124,
+                    289
+                ],
+                [
+                    2171,
+                    289
+                ],
+                [
+                    2171,
+                    506
+                ],
+                [
+                    2124,
+                    506
+                ]
+            ],
+            "rec_score": 0.999647319316864
+        },
+        {
+            "content": "●内閣府大臣政務官",
+            "det_score": 0.8264772136043124,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    297
+                ],
+                [
+                    214,
+                    297
+                ],
+                [
+                    214,
+                    321
+                ],
+                [
+                    31,
+                    321
+                ]
+            ],
+            "rec_score": 0.9952376484870911
+        },
+        {
+            "content": "兼 内閣府副大臣(万博担当)",
+            "det_score": 0.8546685633972344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    266
+                ],
+                [
+                    301,
+                    266
+                ],
+                [
+                    301,
+                    291
+                ],
+                [
+                    46,
+                    291
+                ]
+            ],
+            "rec_score": 0.9715263247489929
+        },
+        {
+            "content": "★5期にわたる信頼と実績。(経済産業副大臣、衆議院国土交通委員長",
+            "det_score": 0.8144092227731432,
+            "direction": "horizontal",
+            "points": [
+                [
+                    580,
+                    263
+                ],
+                [
+                    1559,
+                    263
+                ],
+                [
+                    1559,
+                    292
+                ],
+                [
+                    580,
+                    292
+                ]
+            ],
+            "rec_score": 0.7457393407821655
+        },
+        {
+            "content": "●経済産業副大臣",
+            "det_score": 0.7773401206990947,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    237
+                ],
+                [
+                    194,
+                    237
+                ],
+                [
+                    194,
+                    261
+                ],
+                [
+                    31,
+                    261
+                ]
+            ],
+            "rec_score": 0.9985787868499756
+        },
+        {
+            "content": "★防災減災の対応に全力を上げ、地域を守ります。",
+            "det_score": 0.8188601255739225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    578,
+                    221
+                ],
+                [
+                    1271,
+                    221
+                ],
+                [
+                    1271,
+                    250
+                ],
+                [
+                    578,
+                    250
+                ]
+            ],
+            "rec_score": 0.49016138911247253
+        },
+        {
+            "content": "●衆議院国土交通委員長",
+            "det_score": 0.8558222789181409,
+            "direction": "horizontal",
+            "points": [
+                [
+                    32,
+                    209
+                ],
+                [
+                    252,
+                    209
+                ],
+                [
+                    252,
+                    229
+                ],
+                [
+                    32,
+                    229
+                ]
+            ],
+            "rec_score": 0.9909785985946655
+        },
+        {
+            "content": "地元の小さな声にも耳を傾け、現場の厳しさを反映させていきます。",
+            "det_score": 0.860872344488128,
+            "direction": "horizontal",
+            "points": [
+                [
+                    609,
+                    182
+                ],
+                [
+                    1545,
+                    182
+                ],
+                [
+                    1545,
+                    211
+                ],
+                [
+                    609,
+                    211
+                ]
+            ],
+            "rec_score": 0.9989860653877258
+        },
+        {
+            "content": "●自民党厚生労働部会長",
+            "det_score": 0.8237808505736526,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    177
+                ],
+                [
+                    253,
+                    177
+                ],
+                [
+                    253,
+                    201
+                ],
+                [
+                    31,
+                    201
+                ]
+            ],
+            "rec_score": 0.9923128485679626
+        },
+        {
+            "content": "★私の政治の基本は地元の声を国政に届けること。",
+            "det_score": 0.8830406443347784,
+            "direction": "horizontal",
+            "points": [
+                [
+                    578,
+                    140
+                ],
+                [
+                    1288,
+                    140
+                ],
+                [
+                    1288,
+                    174
+                ],
+                [
+                    578,
+                    174
+                ]
+            ],
+            "rec_score": 0.9941371083259583
+        },
+        {
+            "content": "主な経歴",
+            "det_score": 0.8665998446056001,
+            "direction": "horizontal",
+            "points": [
+                [
+                    128,
+                    138
+                ],
+                [
+                    232,
+                    138
+                ],
+                [
+                    232,
+                    164
+                ],
+                [
+                    128,
+                    164
+                ]
+            ],
+            "rec_score": 0.9999544620513916
+        },
+        {
+            "content": "★厚生労働副大臣として医療や介護·年金など、安心した生活の実現を図ります。",
+            "det_score": 0.8692556712229329,
+            "direction": "horizontal",
+            "points": [
+                [
+                    580,
+                    102
+                ],
+                [
+                    1690,
+                    102
+                ],
+                [
+                    1690,
+                    131
+                ],
+                [
+                    580,
+                    131
+                ]
+            ],
+            "rec_score": 0.9687341451644897
+        },
+        {
+            "content": "長坂やすまさ",
+            "det_score": 0.9094549366611783,
+            "direction": "horizontal",
+            "points": [
+                [
+                    35,
+                    75
+                ],
+                [
+                    323,
+                    75
+                ],
+                [
+                    323,
+                    120
+                ],
+                [
+                    35,
+                    120
+                ]
+            ],
+            "rec_score": 0.9977819919586182
+        },
+        {
+            "content": "厚生労働副大臣",
+            "det_score": 0.9002780808911197,
+            "direction": "horizontal",
+            "points": [
+                [
+                    55,
+                    26
+                ],
+                [
+                    305,
+                    26
+                ],
+                [
+                    305,
+                    65
+                ],
+                [
+                    55,
+                    65
+                ]
+            ],
+            "rec_score": 0.9998854398727417
+        },
+        {
+            "content": "高市総理の下、日本の誇りを守り、強い日本経済を",
+            "det_score": 0.8898098064823895,
+            "direction": "horizontal",
+            "points": [
+                [
+                    581,
+                    11
+                ],
+                [
+                    1716,
+                    11
+                ],
+                [
+                    1716,
+                    75
+                ],
+                [
+                    581,
+                    75
+                ]
+            ],
+            "rec_score": 0.9944085478782654
+        },
+        {
+            "content": "地元の声を国政に届ける。",
+            "det_score": 0.8715863920439293,
+            "direction": "vertical",
+            "points": [
+                [
+                    2044,
+                    10
+                ],
+                [
+                    2096,
+                    10
+                ],
+                [
+                    2098,
+                    634
+                ],
+                [
+                    2046,
+                    635
+                ]
+            ],
+            "rec_score": 0.992405354976654
+        },
+        {
+            "content": "私の政治の基本は地元の声を国政に届けること、",
+            "det_score": 0.853322315804736,
+            "direction": "vertical",
+            "points": [
+                [
+                    1996,
+                    11
+                ],
+                [
+                    2028,
+                    11
+                ],
+                [
+                    2028,
+                    617
+                ],
+                [
+                    1996,
+                    617
+                ]
+            ],
+            "rec_score": 0.9976264834403992
+        },
+        {
+            "content": "地元の防災減災政策に全力で頑張ります。",
+            "det_score": 0.8067011355223677,
+            "direction": "vertical",
+            "points": [
+                [
+                    1922,
+                    13
+                ],
+                [
+                    1950,
+                    13
+                ],
+                [
+                    1950,
+                    532
+                ],
+                [
+                    1922,
+                    532
+                ]
+            ],
+            "rec_score": 0.9749625325202942
+        },
+        {
+            "content": "国政においては高市総理の下、厚生労働副大臣として",
+            "det_score": 0.8158517674917476,
+            "direction": "vertical",
+            "points": [
+                [
+                    1883,
+                    10
+                ],
+                [
+                    1915,
+                    10
+                ],
+                [
+                    1918,
+                    677
+                ],
+                [
+                    1886,
+                    677
+                ]
+            ],
+            "rec_score": 0.9956343770027161
+        },
+        {
+            "content": "生活が送れますよう多くの課題に取り組んでいます。",
+            "det_score": 0.8393566229501408,
+            "direction": "vertical",
+            "points": [
+                [
+                    1809,
+                    10
+                ],
+                [
+                    1843,
+                    10
+                ],
+                [
+                    1845,
+                    678
+                ],
+                [
+                    1811,
+                    678
+                ]
+            ],
+            "rec_score": 0.9996864199638367
+        },
+        {
+            "content": "小さな声、厳しい声も真面目に誠実に届けます。",
+            "det_score": 0.8205465971390663,
+            "direction": "vertical",
+            "points": [
+                [
+                    1959,
+                    10
+                ],
+                [
+                    1988,
+                    10
+                ],
+                [
+                    1989,
+                    607
+                ],
+                [
+                    1960,
+                    607
+                ]
+            ],
+            "rec_score": 0.9973293542861938
+        },
+        {
+            "content": "医療や介護、年金など皆様が安心した",
+            "det_score": 0.8405592151960882,
+            "direction": "vertical",
+            "points": [
+                [
+                    1846,
+                    10
+                ],
+                [
+                    1878,
+                    10
+                ],
+                [
+                    1878,
+                    484
+                ],
+                [
+                    1846,
+                    484
+                ]
+            ],
+            "rec_score": 0.9992595314979553
+        },
+        {
+            "content": "誰もが納得できるクリーンで分かりやすい",
+            "det_score": 0.8332932591294945,
+            "direction": "vertical",
+            "points": [
+                [
+                    1770,
+                    8
+                ],
+                [
+                    1806,
+                    8
+                ],
+                [
+                    1806,
+                    552
+                ],
+                [
+                    1770,
+                    552
+                ]
+            ],
+            "rec_score": 0.9994875192642212
+        },
+        {
+            "content": "政治をめざして働きます。",
+            "det_score": 0.8226843830495196,
+            "direction": "vertical",
+            "points": [
+                [
+                    1738,
+                    10
+                ],
+                [
+                    1770,
+                    10
+                ],
+                [
+                    1770,
+                    341
+                ],
+                [
+                    1738,
+                    341
+                ]
+            ],
+            "rec_score": 0.9996870756149292
+        }
+    ]
+}

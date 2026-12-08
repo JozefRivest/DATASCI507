@@ -1,0 +1,2588 @@
+{
+    "figures": [
+        {
+            "box": [
+                66,
+                107,
+                818,
+                1082
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        112,
+                        842,
+                        771,
+                        1069
+                    ],
+                    "contents": "日本の未来は\n地域の再建から",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                63,
+                1396,
+                836,
+                1619
+            ],
+            "direction": "horizontal",
+            "order": 2,
+            "paragraphs": [
+                {
+                    "box": [
+                        62,
+                        1400,
+                        321,
+                        1456
+                    ],
+                    "contents": "比例代表は",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        78,
+                        1465,
+                        835,
+                        1614
+                    ],
+                    "contents": "日本維新の会へ",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3680,
+                52,
+                4197,
+                588
+            ],
+            "direction": "horizontal",
+            "order": 57,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3805,
+                682,
+                4077,
+                1639
+            ],
+            "direction": "vertical",
+            "order": 58,
+            "paragraphs": [
+                {
+                    "box": [
+                        3809,
+                        684,
+                        4073,
+                        1638
+                    ],
+                    "contents": "まさ\nやがみ雅義",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": "section_headings"
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                62,
+                1123,
+                829,
+                1362
+            ],
+            "contents": "日本維新の会は、政策実現政党として、\n国民の皆様との約束を必ず果たして行\nきます。大切なのは踏み込む勇気とスピ\nードです!",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                897,
+                115,
+                1829,
+                222
+            ],
+            "contents": "日本再起への12本の矢",
+            "direction": "horizontal",
+            "order": 3,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1075,
+                243,
+                1661,
+                289
+            ],
+            "contents": "自民党との連立合意の主な内容",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                896,
+                314,
+                1416,
+                398
+            ],
+            "contents": "01\n経済財政関連施策",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                901,
+                412,
+                1828,
+                456
+            ],
+            "contents": "●ガソリン暫定税率廃止法案の成立 ⇒ 連立により実現",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                902,
+                466,
+                1832,
+                510
+            ],
+            "contents": "●電気ガス料金補助などの物価対策 → 連立により実現",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                902,
+                522,
+                1420,
+                564
+            ],
+            "contents": "●2年間の飲食料品消費税ゼロ",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                897,
+                589,
+                1318,
+                673
+            ],
+            "contents": "02 社会保障政策",
+            "direction": "horizontal",
+            "order": 9,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                903,
+                688,
+                1773,
+                731
+            ],
+            "contents": "●令和7年締結の医療制度改革「三党合意書」の実現",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                903,
+                743,
+                1836,
+                786
+            ],
+            "contents": "●現役世代の保険料負担引き下げを徹底して目指します",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                903,
+                798,
+                1433,
+                840
+            ],
+            "contents": "●社会保障改革項目の制度設計",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                903,
+                852,
+                1621,
+                895
+            ],
+            "contents": "●病院及び介護施設の経営好転施策の実行",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                897,
+                923,
+                1612,
+                1008
+            ],
+            "contents": "13 皇室·憲法改正·家族制度等",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                902,
+                1023,
+                1804,
+                1066
+            ],
+            "contents": "●安定した皇位継承に向けた養子縁組の導入を目指す",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                905,
+                1078,
+                1671,
+                1120
+            ],
+            "contents": "●憲法9条改正に向けた条文起草協議会の設置",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                900,
+                1133,
+                1244,
+                1175
+            ],
+            "contents": "●旧姓使用を法制化",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                898,
+                1187,
+                1399,
+                1229
+            ],
+            "contents": "●「日本国国章損壊罪」の制定",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                894,
+                1257,
+                1315,
+                1342
+            ],
+            "contents": "04 外交安全保障",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                901,
+                1357,
+                1349,
+                1400
+            ],
+            "contents": "●戦略三文書の改定前倒し",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                901,
+                1413,
+                1395,
+                1455
+            ],
+            "contents": "●和平調停に係る部署の創設",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                901,
+                1467,
+                1548,
+                1509
+            ],
+            "contents": "●自衛隊の組織改革による運用効率化",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                898,
+                1521,
+                1780,
+                1564
+            ],
+            "contents": "●「防衛装備移転三原則の運用指針」の五類型の撤廃",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                900,
+                1575,
+                1823,
+                1620
+            ],
+            "contents": "●自衛隊の「階級」、「服制」及び「職種」等の国際標準化",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1874,
+                209,
+                2457,
+                294
+            ],
+            "contents": "15 インテリジェンス政策",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1882,
+                308,
+                2589,
+                352
+            ],
+            "contents": "●インテリジェンスに関する国家機能の強化",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1882,
+                365,
+                2557,
+                407
+            ],
+            "contents": "●国家情報局 情報要昌創成機関の創設",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1877,
+                448,
+                2343,
+                533
+            ],
+            "contents": "06 エネルギー政策",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1882,
+                548,
+                2297,
+                590
+            ],
+            "contents": "●原子力発電所の再稼働",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1884,
+                606,
+                2373,
+                647
+            ],
+            "contents": "●次世代型エネルギーの開発",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1883,
+                662,
+                2375,
+                703
+            ],
+            "contents": "●国産海洋資源開発を加速化",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1879,
+                741,
+                2519,
+                822
+            ],
+            "contents": "07:\n食料安全保障·国土政策",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1880,
+                839,
+                2588,
+                937
+            ],
+            "contents": "●食料の安定供給確保のため、植物工場\nや陸上養殖等への大型投資",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1880,
+                952,
+                2587,
+                1051
+            ],
+            "contents": "●環境破壊·災害に配慮した大規模太陽\n光発電所(メガソーラー)の規制",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1876,
+                1088,
+                2395,
+                1172
+            ],
+            "contents": "03 経済安全保障政策",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1880,
+                1187,
+                2580,
+                1287
+            ],
+            "contents": "●半導体を始めとする最先端技術の推進、\n人材の育成",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                1880,
+                1301,
+                2586,
+                1400
+            ],
+            "contents": "●南西諸島における海底ケーブルの強靭\n性強化策推進",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                1895,
+                1469,
+                2089,
+                1567
+            ],
+            "contents": "矢上雅義\nPROFILE",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                2642,
+                208,
+                3309,
+                294
+            ],
+            "contents": "19 人口政策及び外国人政策",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2647,
+                308,
+                3481,
+                351
+            ],
+            "contents": "●子育て政策を含む抜本的な人口減少対策の実行",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2648,
+                360,
+                3067,
+                401
+            ],
+            "contents": "●外国人の移入管理対策",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2649,
+                410,
+                3483,
+                452
+            ],
+            "contents": "●外国人及び外国資本による土地取得の規制強化",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                2645,
+                484,
+                2963,
+                569
+            ],
+            "contents": "10 *\n教育政策",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                2647,
+                583,
+                3567,
+                676
+            ],
+            "contents": "●令和8年4月からの私立高校無償化に向けた制度設\n計の確定 ⇒ 連立により実現(4日より実現予定)",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                2647,
+                690,
+                3402,
+                782
+            ],
+            "contents": "●小学校給食無償化に向けた制度設計の確定\n⇒ 連立により実現(4月より実現予定)",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                2646,
+                797,
+                3474,
+                839
+            ],
+            "contents": "●保育料負担軽減をはじめとした支援施策の拡充",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                2646,
+                852,
+                3558,
+                895
+            ],
+            "contents": "●科学技術創造立国復活に向けた研究費への投資拡充",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                2644,
+                927,
+                3060,
+                1009
+            ],
+            "contents": "10\n統治機構改革",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                2645,
+                1026,
+                3256,
+                1069
+            ],
+            "contents": "●『副首都』実現に向けた協議を加速",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                2645,
+                1103,
+                2962,
+                1185
+            ],
+            "contents": "2 政治改革",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                2646,
+                1203,
+                3025,
+                1244
+            ],
+            "contents": "●企業団体献金の禁止",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                2645,
+                1253,
+                3566,
+                1346
+            ],
+            "contents": "●衆議院議員定数1割の削減を目標に議員立法案の提\n出と成立を目指す",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                2645,
+                1355,
+                2912,
+                1396
+            ],
+            "contents": "●選挙制度改革",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                2136,
+                1448,
+                3125,
+                1488
+            ],
+            "contents": "1960年8月8日生まれ 65歳 上智大学経済学部経営学科卒業",
+            "direction": "horizontal",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                2139,
+                1498,
+                3491,
+                1539
+            ],
+            "contents": "●衆議院議員 3期 衆議院国土交通委員会 筆頭理事、衆議院農林水産委員会 筆頭理事",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        },
+        {
+            "box": [
+                2141,
+                1549,
+                3523,
+                1591
+            ],
+            "contents": "●相良村·村長 2期 ●元相良村土地改良区 理事長 ●元熊本県猟友会人吉支部 支部長",
+            "direction": "horizontal",
+            "order": 56,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "●自衛隊の「階級」、「服制」及び「職種」等の国際標準化",
+            "det_score": 0.8301161265316667,
+            "direction": "horizontal",
+            "points": [
+                [
+                    899,
+                    1578
+                ],
+                [
+                    1818,
+                    1578
+                ],
+                [
+                    1818,
+                    1618
+                ],
+                [
+                    899,
+                    1618
+                ]
+            ],
+            "rec_score": 0.9847519993782043
+        },
+        {
+            "content": "●相良村·村長 2期 ●元相良村土地改良区 理事長 ●元熊本県猟友会人吉支部 支部長",
+            "det_score": 0.8271125114028013,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2142,
+                    1548
+                ],
+                [
+                    3520,
+                    1548
+                ],
+                [
+                    3520,
+                    1588
+                ],
+                [
+                    2142,
+                    1588
+                ]
+            ],
+            "rec_score": 0.970317542552948
+        },
+        {
+            "content": "PROFILE",
+            "det_score": 0.8497509861856828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1893,
+                    1518
+                ],
+                [
+                    2091,
+                    1518
+                ],
+                [
+                    2091,
+                    1570
+                ],
+                [
+                    1893,
+                    1570
+                ]
+            ],
+            "rec_score": 0.9990606904029846
+        },
+        {
+            "content": "●「防衛装備移転三原則の運用指針」の五類型の撤廃",
+            "det_score": 0.8261166651913194,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    1521
+                ],
+                [
+                    1776,
+                    1521
+                ],
+                [
+                    1776,
+                    1561
+                ],
+                [
+                    901,
+                    1561
+                ]
+            ],
+            "rec_score": 0.9938033819198608
+        },
+        {
+            "content": "日本維新の会へ",
+            "det_score": 0.879564824059867,
+            "direction": "horizontal",
+            "points": [
+                [
+                    224,
+                    1464
+                ],
+                [
+                    838,
+                    1473
+                ],
+                [
+                    836,
+                    1616
+                ],
+                [
+                    222,
+                    1607
+                ]
+            ],
+            "rec_score": 0.555225670337677
+        },
+        {
+            "content": "●衆議院議員 3期 衆議院国土交通委員会 筆頭理事、衆議院農林水産委員会 筆頭理事",
+            "det_score": 0.8344444275237956,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2144,
+                    1502
+                ],
+                [
+                    3483,
+                    1502
+                ],
+                [
+                    3483,
+                    1535
+                ],
+                [
+                    2144,
+                    1535
+                ]
+            ],
+            "rec_score": 0.9807093739509583
+        },
+        {
+            "content": "矢上雅義",
+            "det_score": 0.8585283818924537,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1900,
+                    1465
+                ],
+                [
+                    2081,
+                    1465
+                ],
+                [
+                    2081,
+                    1516
+                ],
+                [
+                    1900,
+                    1516
+                ]
+            ],
+            "rec_score": 0.9957745671272278
+        },
+        {
+            "content": "●自衛隊の組織改革による運用効率化",
+            "det_score": 0.8322659488007121,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    1467
+                ],
+                [
+                    1543,
+                    1467
+                ],
+                [
+                    1543,
+                    1508
+                ],
+                [
+                    901,
+                    1508
+                ]
+            ],
+            "rec_score": 0.9994457960128784
+        },
+        {
+            "content": "1960年8月8日生まれ 65歳 上智大学経済学部経営学科卒業",
+            "det_score": 0.7920412937398099,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2142,
+                    1451
+                ],
+                [
+                    3117,
+                    1451
+                ],
+                [
+                    3117,
+                    1483
+                ],
+                [
+                    2142,
+                    1483
+                ]
+            ],
+            "rec_score": 0.8997899293899536
+        },
+        {
+            "content": "●和平調停に係る部署の創設",
+            "det_score": 0.8635192250699869,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    1413
+                ],
+                [
+                    1394,
+                    1413
+                ],
+                [
+                    1394,
+                    1454
+                ],
+                [
+                    901,
+                    1454
+                ]
+            ],
+            "rec_score": 0.9992702007293701
+        },
+        {
+            "content": "比例代表は",
+            "det_score": 0.8688945055711926,
+            "direction": "horizontal",
+            "points": [
+                [
+                    61,
+                    1395
+                ],
+                [
+                    318,
+                    1395
+                ],
+                [
+                    318,
+                    1454
+                ],
+                [
+                    61,
+                    1454
+                ]
+            ],
+            "rec_score": 0.9996320605278015
+        },
+        {
+            "content": "性強化策推進",
+            "det_score": 0.8018102707300901,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1914,
+                    1354
+                ],
+                [
+                    2147,
+                    1354
+                ],
+                [
+                    2147,
+                    1403
+                ],
+                [
+                    1914,
+                    1403
+                ]
+            ],
+            "rec_score": 0.9997650980949402
+        },
+        {
+            "content": "●戦略三文書の改定前倒し",
+            "det_score": 0.8936822315666574,
+            "direction": "horizontal",
+            "points": [
+                [
+                    899,
+                    1357
+                ],
+                [
+                    1347,
+                    1357
+                ],
+                [
+                    1347,
+                    1397
+                ],
+                [
+                    899,
+                    1397
+                ]
+            ],
+            "rec_score": 0.9952231049537659
+        },
+        {
+            "content": "●選挙制度改革",
+            "det_score": 0.8414814857714767,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2645,
+                    1354
+                ],
+                [
+                    2910,
+                    1354
+                ],
+                [
+                    2910,
+                    1395
+                ],
+                [
+                    2645,
+                    1395
+                ]
+            ],
+            "rec_score": 0.9990196824073792
+        },
+        {
+            "content": "ードです!",
+            "det_score": 0.8721555044705217,
+            "direction": "horizontal",
+            "points": [
+                [
+                    58,
+                    1308
+                ],
+                [
+                    247,
+                    1308
+                ],
+                [
+                    247,
+                    1368
+                ],
+                [
+                    58,
+                    1368
+                ]
+            ],
+            "rec_score": 0.9934971332550049
+        },
+        {
+            "content": "出と成立を目指す",
+            "det_score": 0.8809167861729704,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2677,
+                    1300
+                ],
+                [
+                    2982,
+                    1300
+                ],
+                [
+                    2982,
+                    1349
+                ],
+                [
+                    2677,
+                    1349
+                ]
+            ],
+            "rec_score": 0.9998340606689453
+        },
+        {
+            "content": "●南西諸島における海底ケーブルの強靭",
+            "det_score": 0.8537023592801463,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1885,
+                    1306
+                ],
+                [
+                    2582,
+                    1306
+                ],
+                [
+                    2582,
+                    1338
+                ],
+                [
+                    1885,
+                    1338
+                ]
+            ],
+            "rec_score": 0.9326719641685486
+        },
+        {
+            "content": "04 外交安全保障",
+            "det_score": 0.7619136178957557,
+            "direction": "horizontal",
+            "points": [
+                [
+                    885,
+                    1252
+                ],
+                [
+                    1328,
+                    1252
+                ],
+                [
+                    1328,
+                    1351
+                ],
+                [
+                    885,
+                    1351
+                ]
+            ],
+            "rec_score": 0.8123996257781982
+        },
+        {
+            "content": "まさ",
+            "det_score": 0.6455130713459636,
+            "direction": "vertical",
+            "points": [
+                [
+                    4029,
+                    1268
+                ],
+                [
+                    4071,
+                    1268
+                ],
+                [
+                    4071,
+                    1397
+                ],
+                [
+                    4029,
+                    1397
+                ]
+            ],
+            "rec_score": 0.3569987118244171
+        },
+        {
+            "content": "●衆議院議員定数1割の削減を目標に議員立法案の提",
+            "det_score": 0.8331405094006632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2651,
+                    1257
+                ],
+                [
+                    3560,
+                    1257
+                ],
+                [
+                    3560,
+                    1290
+                ],
+                [
+                    2651,
+                    1290
+                ]
+            ],
+            "rec_score": 0.8849518299102783
+        },
+        {
+            "content": "きます。大切なのは踏み込む勇気とスピ",
+            "det_score": 0.8555520639884638,
+            "direction": "horizontal",
+            "points": [
+                [
+                    64,
+                    1249
+                ],
+                [
+                    827,
+                    1249
+                ],
+                [
+                    827,
+                    1298
+                ],
+                [
+                    64,
+                    1298
+                ]
+            ],
+            "rec_score": 0.9982661604881287
+        },
+        {
+            "content": "人材の育成",
+            "det_score": 0.8195757430751123,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1916,
+                    1244
+                ],
+                [
+                    2107,
+                    1244
+                ],
+                [
+                    2107,
+                    1287
+                ],
+                [
+                    1916,
+                    1287
+                ]
+            ],
+            "rec_score": 0.9999830722808838
+        },
+        {
+            "content": "●企業団体献金の禁止",
+            "det_score": 0.7759147769197672,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2648,
+                    1203
+                ],
+                [
+                    3024,
+                    1203
+                ],
+                [
+                    3024,
+                    1244
+                ],
+                [
+                    2648,
+                    1244
+                ]
+            ],
+            "rec_score": 0.9905587434768677
+        },
+        {
+            "content": "国民の皆様との約束を必ず果たして行",
+            "det_score": 0.8604186005637193,
+            "direction": "horizontal",
+            "points": [
+                [
+                    69,
+                    1190
+                ],
+                [
+                    822,
+                    1190
+                ],
+                [
+                    822,
+                    1230
+                ],
+                [
+                    69,
+                    1230
+                ]
+            ],
+            "rec_score": 0.9993258118629456
+        },
+        {
+            "content": "●半導体を始めとする最先端技術の推進、",
+            "det_score": 0.8413681428010661,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1882,
+                    1187
+                ],
+                [
+                    2584,
+                    1187
+                ],
+                [
+                    2584,
+                    1228
+                ],
+                [
+                    1882,
+                    1228
+                ]
+            ],
+            "rec_score": 0.9997280836105347
+        },
+        {
+            "content": "●「日本国国章損壊罪」の制定",
+            "det_score": 0.8270684553658575,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    1187
+                ],
+                [
+                    1397,
+                    1187
+                ],
+                [
+                    1397,
+                    1228
+                ],
+                [
+                    901,
+                    1228
+                ]
+            ],
+            "rec_score": 0.9919975399971008
+        },
+        {
+            "content": "●旧姓使用を法制化",
+            "det_score": 0.8501883089802292,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    1133
+                ],
+                [
+                    1240,
+                    1133
+                ],
+                [
+                    1240,
+                    1174
+                ],
+                [
+                    901,
+                    1174
+                ]
+            ],
+            "rec_score": 0.9975258111953735
+        },
+        {
+            "content": "日本維新の会は、政策実現政党として、",
+            "det_score": 0.8483494784223894,
+            "direction": "horizontal",
+            "points": [
+                [
+                    72,
+                    1128
+                ],
+                [
+                    816,
+                    1128
+                ],
+                [
+                    816,
+                    1168
+                ],
+                [
+                    72,
+                    1168
+                ]
+            ],
+            "rec_score": 0.9958229660987854
+        },
+        {
+            "content": "2 政治改革",
+            "det_score": 0.7716525616326897,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2629,
+                    1088
+                ],
+                [
+                    2977,
+                    1088
+                ],
+                [
+                    2977,
+                    1198
+                ],
+                [
+                    2629,
+                    1198
+                ]
+            ],
+            "rec_score": 0.7923750877380371
+        },
+        {
+            "content": "03 経済安全保障政策",
+            "det_score": 0.7904778641602439,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1858,
+                    1071
+                ],
+                [
+                    2412,
+                    1071
+                ],
+                [
+                    2412,
+                    1187
+                ],
+                [
+                    1858,
+                    1187
+                ]
+            ],
+            "rec_score": 0.33188503980636597
+        },
+        {
+            "content": "●憲法9条改正に向けた条文起草協議会の設置",
+            "det_score": 0.8648169558455512,
+            "direction": "horizontal",
+            "points": [
+                [
+                    904,
+                    1082
+                ],
+                [
+                    1667,
+                    1082
+                ],
+                [
+                    1667,
+                    1115
+                ],
+                [
+                    904,
+                    1115
+                ]
+            ],
+            "rec_score": 0.9637073278427124
+        },
+        {
+            "content": "●『副首都』実現に向けた協議を加速",
+            "det_score": 0.8299501910285592,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2651,
+                    1026
+                ],
+                [
+                    3255,
+                    1026
+                ],
+                [
+                    3255,
+                    1066
+                ],
+                [
+                    2651,
+                    1066
+                ]
+            ],
+            "rec_score": 0.981781005859375
+        },
+        {
+            "content": "●安定した皇位継承に向けた養子縁組の導入を目指す",
+            "det_score": 0.8508324848880232,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    1023
+                ],
+                [
+                    1800,
+                    1023
+                ],
+                [
+                    1800,
+                    1063
+                ],
+                [
+                    901,
+                    1063
+                ]
+            ],
+            "rec_score": 0.9767457842826843
+        },
+        {
+            "content": "光発電所(メガソーラー)の規制",
+            "det_score": 0.8937090692014217,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1919,
+                    1010
+                ],
+                [
+                    2449,
+                    1010
+                ],
+                [
+                    2449,
+                    1050
+                ],
+                [
+                    1919,
+                    1050
+                ]
+            ],
+            "rec_score": 0.9993571639060974
+        },
+        {
+            "content": "地域の再建から",
+            "det_score": 0.8941670914360769,
+            "direction": "horizontal",
+            "points": [
+                [
+                    119,
+                    966
+                ],
+                [
+                    766,
+                    966
+                ],
+                [
+                    766,
+                    1058
+                ],
+                [
+                    119,
+                    1058
+                ]
+            ],
+            "rec_score": 0.9996220469474792
+        },
+        {
+            "content": "●環境破壊·災害に配慮した大規模太陽",
+            "det_score": 0.8543087117420364,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1882,
+                    953
+                ],
+                [
+                    2584,
+                    953
+                ],
+                [
+                    2584,
+                    993
+                ],
+                [
+                    1882,
+                    993
+                ]
+            ],
+            "rec_score": 0.9988659620285034
+        },
+        {
+            "content": "統治機構改革",
+            "det_score": 0.8455335761929674,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2752,
+                    939
+                ],
+                [
+                    3065,
+                    945
+                ],
+                [
+                    3063,
+                    1013
+                ],
+                [
+                    2751,
+                    1006
+                ]
+            ],
+            "rec_score": 0.993323028087616
+        },
+        {
+            "content": "13 皇室·憲法改正·家族制度等",
+            "det_score": 0.7683457397227075,
+            "direction": "horizontal",
+            "points": [
+                [
+                    888,
+                    921
+                ],
+                [
+                    1622,
+                    921
+                ],
+                [
+                    1622,
+                    1012
+                ],
+                [
+                    888,
+                    1012
+                ]
+            ],
+            "rec_score": 0.7889726161956787
+        },
+        {
+            "content": "10",
+            "det_score": 0.8155357341947954,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2635,
+                    915
+                ],
+                [
+                    2751,
+                    915
+                ],
+                [
+                    2751,
+                    1018
+                ],
+                [
+                    2635,
+                    1018
+                ]
+            ],
+            "rec_score": 0.5312622785568237
+        },
+        {
+            "content": "や陸上養殖等への大型投資",
+            "det_score": 0.9369064610331289,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1922,
+                    899
+                ],
+                [
+                    2370,
+                    899
+                ],
+                [
+                    2370,
+                    931
+                ],
+                [
+                    1922,
+                    931
+                ]
+            ],
+            "rec_score": 0.9607897400856018
+        },
+        {
+            "content": "日本の未来は",
+            "det_score": 0.9012897769498959,
+            "direction": "horizontal",
+            "points": [
+                [
+                    119,
+                    845
+                ],
+                [
+                    692,
+                    845
+                ],
+                [
+                    692,
+                    945
+                ],
+                [
+                    119,
+                    945
+                ]
+            ],
+            "rec_score": 0.9996324777603149
+        },
+        {
+            "content": "●科学技術創造立国復活に向けた研究費への投資拡充",
+            "det_score": 0.8398946874901553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2648,
+                    853
+                ],
+                [
+                    3554,
+                    853
+                ],
+                [
+                    3554,
+                    894
+                ],
+                [
+                    2648,
+                    894
+                ]
+            ],
+            "rec_score": 0.995621919631958
+        },
+        {
+            "content": "●病院及び介護施設の経営好転施策の実行",
+            "det_score": 0.8170130668998622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    853
+                ],
+                [
+                    1620,
+                    853
+                ],
+                [
+                    1620,
+                    894
+                ],
+                [
+                    901,
+                    894
+                ]
+            ],
+            "rec_score": 0.9989569783210754
+        },
+        {
+            "content": "●食料の安定供給確保のため、植物工場",
+            "det_score": 0.8739524844132462,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1885,
+                    843
+                ],
+                [
+                    2582,
+                    843
+                ],
+                [
+                    2582,
+                    875
+                ],
+                [
+                    1885,
+                    875
+                ]
+            ],
+            "rec_score": 0.9970018267631531
+        },
+        {
+            "content": "●保育料負担軽減をはじめとした支援施策の拡充",
+            "det_score": 0.8226826597103163,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2648,
+                    797
+                ],
+                [
+                    3470,
+                    797
+                ],
+                [
+                    3470,
+                    837
+                ],
+                [
+                    2648,
+                    837
+                ]
+            ],
+            "rec_score": 0.9986830949783325
+        },
+        {
+            "content": "●社会保障改革項目の制度設計",
+            "det_score": 0.8820702127070007,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    797
+                ],
+                [
+                    1431,
+                    797
+                ],
+                [
+                    1431,
+                    837
+                ],
+                [
+                    901,
+                    837
+                ]
+            ],
+            "rec_score": 0.9980478882789612
+        },
+        {
+            "content": "食料安全保障·国土政策",
+            "det_score": 0.8549304917167052,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1988,
+                    759
+                ],
+                [
+                    2513,
+                    759
+                ],
+                [
+                    2513,
+                    816
+                ],
+                [
+                    1988,
+                    816
+                ]
+            ],
+            "rec_score": 0.9849382042884827
+        },
+        {
+            "content": "07:",
+            "det_score": 0.7516320239413868,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1861,
+                    727
+                ],
+                [
+                    2022,
+                    727
+                ],
+                [
+                    2022,
+                    837
+                ],
+                [
+                    1861,
+                    837
+                ]
+            ],
+            "rec_score": 0.19732972979545593
+        },
+        {
+            "content": "●現役世代の保険料負担引き下げを徹底して目指します",
+            "det_score": 0.8039991445509733,
+            "direction": "horizontal",
+            "points": [
+                [
+                    901,
+                    743
+                ],
+                [
+                    1829,
+                    743
+                ],
+                [
+                    1829,
+                    783
+                ],
+                [
+                    901,
+                    783
+                ]
+            ],
+            "rec_score": 0.9991903305053711
+        },
+        {
+            "content": "⇒ 連立により実現(4月より実現予定)",
+            "det_score": 0.8461275949397473,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2682,
+                    740
+                ],
+                [
+                    3319,
+                    740
+                ],
+                [
+                    3319,
+                    781
+                ],
+                [
+                    2682,
+                    781
+                ]
+            ],
+            "rec_score": 0.9341490864753723
+        },
+        {
+            "content": "やがみ雅義",
+            "det_score": 0.8340718157933114,
+            "direction": "vertical",
+            "points": [
+                [
+                    3789,
+                    650
+                ],
+                [
+                    4062,
+                    654
+                ],
+                [
+                    4049,
+                    1654
+                ],
+                [
+                    3776,
+                    1651
+                ]
+            ],
+            "rec_score": 0.8754528760910034
+        },
+        {
+            "content": "●小学校給食無償化に向けた制度設計の確定",
+            "det_score": 0.8818831736274818,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2648,
+                    689
+                ],
+                [
+                    3401,
+                    689
+                ],
+                [
+                    3401,
+                    730
+                ],
+                [
+                    2648,
+                    730
+                ]
+            ],
+            "rec_score": 0.9983349442481995
+        },
+        {
+            "content": "●令和7年締結の医療制度改革「三党合意書」の実現",
+            "det_score": 0.8344549390591371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    904,
+                    689
+                ],
+                [
+                    1771,
+                    689
+                ],
+                [
+                    1771,
+                    730
+                ],
+                [
+                    904,
+                    730
+                ]
+            ],
+            "rec_score": 0.9735928773880005
+        },
+        {
+            "content": "●国産海洋資源開発を加速化",
+            "det_score": 0.7941665037915693,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1885,
+                    662
+                ],
+                [
+                    2372,
+                    662
+                ],
+                [
+                    2372,
+                    703
+                ],
+                [
+                    1885,
+                    703
+                ]
+            ],
+            "rec_score": 0.9981374740600586
+        },
+        {
+            "content": "計の確定 ⇒ 連立により実現(4日より実現予定)",
+            "det_score": 0.8517840827877492,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2685,
+                    638
+                ],
+                [
+                    3483,
+                    638
+                ],
+                [
+                    3483,
+                    670
+                ],
+                [
+                    2685,
+                    670
+                ]
+            ],
+            "rec_score": 0.4377794861793518
+        },
+        {
+            "content": "●次世代型エネルギーの開発",
+            "det_score": 0.7830448141590708,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1885,
+                    606
+                ],
+                [
+                    2370,
+                    606
+                ],
+                [
+                    2370,
+                    646
+                ],
+                [
+                    1885,
+                    646
+                ]
+            ],
+            "rec_score": 0.9994031190872192
+        },
+        {
+            "content": "02 社会保障政策",
+            "det_score": 0.7677952351248727,
+            "direction": "horizontal",
+            "points": [
+                [
+                    883,
+                    576
+                ],
+                [
+                    1331,
+                    576
+                ],
+                [
+                    1331,
+                    684
+                ],
+                [
+                    883,
+                    684
+                ]
+            ],
+            "rec_score": 0.7079921364784241
+        },
+        {
+            "content": "●令和8年4月からの私立高校無償化に向けた制度設",
+            "det_score": 0.8382594120389008,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2651,
+                    587
+                ],
+                [
+                    3562,
+                    587
+                ],
+                [
+                    3562,
+                    619
+                ],
+                [
+                    2651,
+                    619
+                ]
+            ],
+            "rec_score": 0.9322881102561951
+        },
+        {
+            "content": "●原子力発電所の再稼働",
+            "det_score": 0.8472221807803128,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1882,
+                    549
+                ],
+                [
+                    2298,
+                    549
+                ],
+                [
+                    2298,
+                    590
+                ],
+                [
+                    1882,
+                    590
+                ]
+            ],
+            "rec_score": 0.9979175925254822
+        },
+        {
+            "content": "●2年間の飲食料品消費税ゼロ",
+            "det_score": 0.7916654802577675,
+            "direction": "horizontal",
+            "points": [
+                [
+                    904,
+                    522
+                ],
+                [
+                    1418,
+                    522
+                ],
+                [
+                    1418,
+                    563
+                ],
+                [
+                    904,
+                    563
+                ]
+            ],
+            "rec_score": 0.9956599473953247
+        },
+        {
+            "content": "教育政策",
+            "det_score": 0.849691860841923,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2749,
+                    498
+                ],
+                [
+                    2969,
+                    498
+                ],
+                [
+                    2969,
+                    573
+                ],
+                [
+                    2749,
+                    573
+                ]
+            ],
+            "rec_score": 0.9998588562011719
+        },
+        {
+            "content": "10 *",
+            "det_score": 0.7334818515323457,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2632,
+                    477
+                ],
+                [
+                    2794,
+                    477
+                ],
+                [
+                    2794,
+                    579
+                ],
+                [
+                    2632,
+                    579
+                ]
+            ],
+            "rec_score": 0.11881044507026672
+        },
+        {
+            "content": "●電気ガス料金補助などの物価対策 → 連立により実現",
+            "det_score": 0.8320083592457381,
+            "direction": "horizontal",
+            "points": [
+                [
+                    904,
+                    468
+                ],
+                [
+                    1829,
+                    468
+                ],
+                [
+                    1829,
+                    509
+                ],
+                [
+                    904,
+                    509
+                ]
+            ],
+            "rec_score": 0.7158931493759155
+        },
+        {
+            "content": "06 エネルギー政策",
+            "det_score": 0.7690506370140697,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1866,
+                    447
+                ],
+                [
+                    2351,
+                    447
+                ],
+                [
+                    2351,
+                    538
+                ],
+                [
+                    1866,
+                    538
+                ]
+            ],
+            "rec_score": 0.34200602769851685
+        },
+        {
+            "content": "●ガソリン暫定税率廃止法案の成立 ⇒ 連立により実現",
+            "det_score": 0.8275013975070366,
+            "direction": "horizontal",
+            "points": [
+                [
+                    904,
+                    417
+                ],
+                [
+                    1824,
+                    417
+                ],
+                [
+                    1824,
+                    450
+                ],
+                [
+                    904,
+                    450
+                ]
+            ],
+            "rec_score": 0.7793534398078918
+        },
+        {
+            "content": "●外国人及び外国資本による土地取得の規制強化",
+            "det_score": 0.8349886490363377,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2651,
+                    415
+                ],
+                [
+                    3475,
+                    415
+                ],
+                [
+                    3475,
+                    447
+                ],
+                [
+                    2651,
+                    447
+                ]
+            ],
+            "rec_score": 0.9952423572540283
+        },
+        {
+            "content": "●国家情報局 情報要昌創成機関の創設",
+            "det_score": 0.8476234866829815,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1887,
+                    366
+                ],
+                [
+                    2553,
+                    366
+                ],
+                [
+                    2553,
+                    398
+                ],
+                [
+                    1887,
+                    398
+                ]
+            ],
+            "rec_score": 0.6713147759437561
+        },
+        {
+            "content": "●外国人の移入管理対策",
+            "det_score": 0.9057818736176233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2651,
+                    363
+                ],
+                [
+                    3061,
+                    363
+                ],
+                [
+                    3061,
+                    396
+                ],
+                [
+                    2651,
+                    396
+                ]
+            ],
+            "rec_score": 0.9985619783401489
+        },
+        {
+            "content": "経済財政関連施策",
+            "det_score": 0.8029070296446339,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1007,
+                    331
+                ],
+                [
+                    1418,
+                    331
+                ],
+                [
+                    1418,
+                    396
+                ],
+                [
+                    1007,
+                    396
+                ]
+            ],
+            "rec_score": 0.9988681077957153
+        },
+        {
+            "content": "01",
+            "det_score": 0.7375197711986365,
+            "direction": "horizontal",
+            "points": [
+                [
+                    888,
+                    307
+                ],
+                [
+                    1020,
+                    307
+                ],
+                [
+                    1020,
+                    404
+                ],
+                [
+                    888,
+                    404
+                ]
+            ],
+            "rec_score": 0.7615158557891846
+        },
+        {
+            "content": "●子育て政策を含む抜本的な人口減少対策の実行",
+            "det_score": 0.8449275337958797,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2648,
+                    310
+                ],
+                [
+                    3478,
+                    310
+                ],
+                [
+                    3478,
+                    350
+                ],
+                [
+                    2648,
+                    350
+                ]
+            ],
+            "rec_score": 0.9979974627494812
+        },
+        {
+            "content": "●インテリジェンスに関する国家機能の強化",
+            "det_score": 0.860423130445264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1887,
+                    312
+                ],
+                [
+                    2584,
+                    312
+                ],
+                [
+                    2584,
+                    345
+                ],
+                [
+                    1887,
+                    345
+                ]
+            ],
+            "rec_score": 0.9933293461799622
+        },
+        {
+            "content": "自民党との連立合意の主な内容",
+            "det_score": 0.8022010091004099,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1079,
+                    245
+                ],
+                [
+                    1659,
+                    245
+                ],
+                [
+                    1659,
+                    285
+                ],
+                [
+                    1079,
+                    285
+                ]
+            ],
+            "rec_score": 0.988949179649353
+        },
+        {
+            "content": "19 人口政策及び外国人政策",
+            "det_score": 0.7756648697586775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2637,
+                    207
+                ],
+                [
+                    3316,
+                    207
+                ],
+                [
+                    3316,
+                    296
+                ],
+                [
+                    2637,
+                    296
+                ]
+            ],
+            "rec_score": 0.7818695306777954
+        },
+        {
+            "content": "15 インテリジェンス政策",
+            "det_score": 0.807233091660634,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1874,
+                    207
+                ],
+                [
+                    2460,
+                    213
+                ],
+                [
+                    2459,
+                    294
+                ],
+                [
+                    1874,
+                    288
+                ]
+            ],
+            "rec_score": 0.7711743116378784
+        },
+        {
+            "content": "日本再起への12本の矢",
+            "det_score": 0.886845366739346,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1089,
+                    124
+                ],
+                [
+                    1824,
+                    124
+                ],
+                [
+                    1824,
+                    215
+                ],
+                [
+                    1089,
+                    215
+                ]
+            ],
+            "rec_score": 0.6669814586639404
+        }
+    ]
+}

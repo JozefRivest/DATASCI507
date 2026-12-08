@@ -1,0 +1,1183 @@
+{
+    "figures": [
+        {
+            "box": [
+                962,
+                43,
+                1197,
+                361
+            ],
+            "direction": "horizontal",
+            "order": 26,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                953,
+                1031,
+                1207,
+                1443
+            ],
+            "direction": "horizontal",
+            "order": 29,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                29,
+                70,
+                151,
+                1445
+            ],
+            "contents": "新しい選択、新しい答え。",
+            "direction": "vertical",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                206,
+                63,
+                898,
+                184
+            ],
+            "contents": "西濃で暮らす人の声を国政へ。\n人が主役の政治を目指します。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                227,
+                225,
+                687,
+                263
+            ],
+            "contents": "1 くらしの安心·安全を守ります",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                213,
+                292,
+                769,
+                327
+            ],
+            "contents": "● 物価高から家計を守る減税·負担軽減策",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                340,
+                886,
+                374
+            ],
+            "contents": "● 流域治水の考え方に基づく防災·減災対策の推進",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                388,
+                605,
+                422
+            ],
+            "contents": "● 社会のセーフティネット強化",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                435,
+                805,
+                469
+            ],
+            "contents": "●暮らしを守る現実的な安全保障政策の推進",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                226,
+                513,
+                604,
+                551
+            ],
+            "contents": "2 健康·いのちを支えます",
+            "direction": "horizontal",
+            "order": 7,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                213,
+                581,
+                540,
+                614
+            ],
+            "contents": "● 予防医療·検診の充実",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                628,
+                674,
+                662
+            ],
+            "contents": "●ミッドライフクライシス対策の推進",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                676,
+                639,
+                709
+            ],
+            "contents": "● 女性の健康課題への対応強化",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                723,
+                632,
+                756
+            ],
+            "contents": "● 医療·介護DXによる質の向上",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                226,
+                801,
+                729,
+                838
+            ],
+            "contents": "3 子どもの明るい未来をつくります",
+            "direction": "horizontal",
+            "order": 12,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                213,
+                869,
+                623,
+                902
+            ],
+            "contents": "● 教育·人への投資を最優先に",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                916,
+                685,
+                949
+            ],
+            "contents": "● 出産·子育ての経済的負担を軽減",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                963,
+                721,
+                997
+            ],
+            "contents": "● 家庭環境に左右されない学びの保障",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                1010,
+                768,
+                1044
+            ],
+            "contents": "● 困難を抱える子どもへの切れ目ない支援",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                227,
+                1091,
+                895,
+                1126
+            ],
+            "contents": "4 地域経済を振興し、安定した雇用を創出します",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                1156,
+                689,
+                1190
+            ],
+            "contents": "●中小企業·地場産業の底上げ支援",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                1204,
+                690,
+                1238
+            ],
+            "contents": "●農業·地域産業の持続可能性強化",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                1251,
+                814,
+                1285
+            ],
+            "contents": "●安定した雇用と「給料が上がる経済」の実現",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                213,
+                1298,
+                831,
+                1332
+            ],
+            "contents": "●ハラスメントを許さない職場環境づくりの推進",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                234,
+                1501,
+                312,
+                1524
+            ],
+            "contents": "公式HP",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                412,
+                1503,
+                516,
+                1525
+            ],
+            "contents": "Facebook",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                602,
+                1504,
+                708,
+                1527
+            ],
+            "contents": "Instagram",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                789,
+                1501,
+                902,
+                1526
+            ],
+            "contents": "X(エックス)",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                982,
+                425,
+                1187,
+                515
+            ],
+            "contents": "国民民主党\n公 認",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                955,
+                556,
+                1208,
+                1445
+            ],
+            "contents": "\"\"\n野:\n美穂\nみ\nほ",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Instagram",
+            "det_score": 0.8603276765564593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    602,
+                    1502
+                ],
+                [
+                    709,
+                    1504
+                ],
+                [
+                    708,
+                    1529
+                ],
+                [
+                    601,
+                    1527
+                ]
+            ],
+            "rec_score": 0.9995847344398499
+        },
+        {
+            "content": "X(エックス)",
+            "det_score": 0.8973681048360641,
+            "direction": "horizontal",
+            "points": [
+                [
+                    789,
+                    1502
+                ],
+                [
+                    902,
+                    1502
+                ],
+                [
+                    902,
+                    1527
+                ],
+                [
+                    789,
+                    1527
+                ]
+            ],
+            "rec_score": 0.9648951888084412
+        },
+        {
+            "content": "Facebook",
+            "det_score": 0.897172972710636,
+            "direction": "horizontal",
+            "points": [
+                [
+                    411,
+                    1501
+                ],
+                [
+                    518,
+                    1501
+                ],
+                [
+                    518,
+                    1526
+                ],
+                [
+                    411,
+                    1526
+                ]
+            ],
+            "rec_score": 0.9997017979621887
+        },
+        {
+            "content": "公式HP",
+            "det_score": 0.8860142262428334,
+            "direction": "horizontal",
+            "points": [
+                [
+                    232,
+                    1499
+                ],
+                [
+                    315,
+                    1499
+                ],
+                [
+                    315,
+                    1527
+                ],
+                [
+                    232,
+                    1527
+                ]
+            ],
+            "rec_score": 0.9997268915176392
+        },
+        {
+            "content": "ほ",
+            "det_score": 0.6505630287334664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1155,
+                    1305
+                ],
+                [
+                    1201,
+                    1305
+                ],
+                [
+                    1201,
+                    1353
+                ],
+                [
+                    1155,
+                    1353
+                ]
+            ],
+            "rec_score": 0.582120954990387
+        },
+        {
+            "content": "●ハラスメントを許さない職場環境づくりの推進",
+            "det_score": 0.876020106169263,
+            "direction": "horizontal",
+            "points": [
+                [
+                    215,
+                    1301
+                ],
+                [
+                    829,
+                    1300
+                ],
+                [
+                    830,
+                    1328
+                ],
+                [
+                    216,
+                    1329
+                ]
+            ],
+            "rec_score": 0.9959465861320496
+        },
+        {
+            "content": "●安定した雇用と「給料が上がる経済」の実現",
+            "det_score": 0.896409418373119,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    1254
+                ],
+                [
+                    812,
+                    1254
+                ],
+                [
+                    812,
+                    1281
+                ],
+                [
+                    217,
+                    1281
+                ]
+            ],
+            "rec_score": 0.7953303456306458
+        },
+        {
+            "content": "●農業·地域産業の持続可能性強化",
+            "det_score": 0.9002473093326735,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    1208
+                ],
+                [
+                    688,
+                    1208
+                ],
+                [
+                    688,
+                    1235
+                ],
+                [
+                    217,
+                    1235
+                ]
+            ],
+            "rec_score": 0.9798147678375244
+        },
+        {
+            "content": "●中小企業·地場産業の底上げ支援",
+            "det_score": 0.8893636517307583,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    1158
+                ],
+                [
+                    688,
+                    1158
+                ],
+                [
+                    688,
+                    1188
+                ],
+                [
+                    216,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9889096617698669
+        },
+        {
+            "content": "み",
+            "det_score": 0.6252392472857136,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1156,
+                    1104
+                ],
+                [
+                    1205,
+                    1104
+                ],
+                [
+                    1205,
+                    1156
+                ],
+                [
+                    1156,
+                    1156
+                ]
+            ],
+            "rec_score": 0.8714146614074707
+        },
+        {
+            "content": "4 地域経済を振興し、安定した雇用を創出します",
+            "det_score": 0.8876453836007666,
+            "direction": "horizontal",
+            "points": [
+                [
+                    230,
+                    1092
+                ],
+                [
+                    892,
+                    1092
+                ],
+                [
+                    892,
+                    1124
+                ],
+                [
+                    230,
+                    1124
+                ]
+            ],
+            "rec_score": 0.9982902407646179
+        },
+        {
+            "content": "美穂",
+            "det_score": 0.7206599797891662,
+            "direction": "horizontal",
+            "points": [
+                [
+                    928,
+                    996
+                ],
+                [
+                    1205,
+                    994
+                ],
+                [
+                    1209,
+                    1477
+                ],
+                [
+                    933,
+                    1480
+                ]
+            ],
+            "rec_score": 0.8499972224235535
+        },
+        {
+            "content": "● 困難を抱える子どもへの切れ目ない支援",
+            "det_score": 0.8869692507155036,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    1014
+                ],
+                [
+                    767,
+                    1014
+                ],
+                [
+                    767,
+                    1041
+                ],
+                [
+                    217,
+                    1041
+                ]
+            ],
+            "rec_score": 0.9810692071914673
+        },
+        {
+            "content": "● 家庭環境に左右されない学びの保障",
+            "det_score": 0.8702214796670732,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    967
+                ],
+                [
+                    717,
+                    967
+                ],
+                [
+                    717,
+                    994
+                ],
+                [
+                    217,
+                    994
+                ]
+            ],
+            "rec_score": 0.9569627642631531
+        },
+        {
+            "content": "● 出産·子育ての経済的負担を軽減",
+            "det_score": 0.8723422415426677,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    919
+                ],
+                [
+                    683,
+                    919
+                ],
+                [
+                    683,
+                    946
+                ],
+                [
+                    217,
+                    946
+                ]
+            ],
+            "rec_score": 0.976643443107605
+        },
+        {
+            "content": "● 教育·人への投資を最優先に",
+            "det_score": 0.8540187770700367,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    871
+                ],
+                [
+                    623,
+                    871
+                ],
+                [
+                    623,
+                    901
+                ],
+                [
+                    216,
+                    901
+                ]
+            ],
+            "rec_score": 0.9791263937950134
+        },
+        {
+            "content": "3 子どもの明るい未来をつくります",
+            "det_score": 0.8932681654627678,
+            "direction": "horizontal",
+            "points": [
+                [
+                    232,
+                    804
+                ],
+                [
+                    727,
+                    804
+                ],
+                [
+                    727,
+                    836
+                ],
+                [
+                    232,
+                    836
+                ]
+            ],
+            "rec_score": 0.9993612766265869
+        },
+        {
+            "content": "\"\"",
+            "det_score": 0.7295392954107696,
+            "direction": "horizontal",
+            "points": [
+                [
+                    908,
+                    686
+                ],
+                [
+                    1228,
+                    686
+                ],
+                [
+                    1228,
+                    1000
+                ],
+                [
+                    908,
+                    1000
+                ]
+            ],
+            "rec_score": 0.051468122750520706
+        },
+        {
+            "content": "● 医療·介護DXによる質の向上",
+            "det_score": 0.8613883154319947,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    726
+                ],
+                [
+                    630,
+                    726
+                ],
+                [
+                    630,
+                    753
+                ],
+                [
+                    216,
+                    753
+                ]
+            ],
+            "rec_score": 0.9692935347557068
+        },
+        {
+            "content": "● 女性の健康課題への対応強化",
+            "det_score": 0.8703295184865725,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    679
+                ],
+                [
+                    637,
+                    679
+                ],
+                [
+                    637,
+                    706
+                ],
+                [
+                    217,
+                    706
+                ]
+            ],
+            "rec_score": 0.9440838694572449
+        },
+        {
+            "content": "●ミッドライフクライシス対策の推進",
+            "det_score": 0.8786688372362828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    631
+                ],
+                [
+                    672,
+                    630
+                ],
+                [
+                    672,
+                    658
+                ],
+                [
+                    217,
+                    659
+                ]
+            ],
+            "rec_score": 0.9944292306900024
+        },
+        {
+            "content": "野:",
+            "det_score": 0.6529819981375709,
+            "direction": "horizontal",
+            "points": [
+                [
+                    938,
+                    518
+                ],
+                [
+                    1219,
+                    521
+                ],
+                [
+                    1215,
+                    841
+                ],
+                [
+                    934,
+                    837
+                ]
+            ],
+            "rec_score": 0.1430211216211319
+        },
+        {
+            "content": "● 予防医療·検診の充実",
+            "det_score": 0.8637738989121249,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    584
+                ],
+                [
+                    537,
+                    584
+                ],
+                [
+                    537,
+                    611
+                ],
+                [
+                    217,
+                    611
+                ]
+            ],
+            "rec_score": 0.9713810086250305
+        },
+        {
+            "content": "2 健康·いのちを支えます",
+            "det_score": 0.889214631714178,
+            "direction": "horizontal",
+            "points": [
+                [
+                    231,
+                    515
+                ],
+                [
+                    601,
+                    515
+                ],
+                [
+                    601,
+                    548
+                ],
+                [
+                    231,
+                    548
+                ]
+            ],
+            "rec_score": 0.9973968267440796
+        },
+        {
+            "content": "公 認",
+            "det_score": 0.9025235188113792,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1031,
+                    471
+                ],
+                [
+                    1139,
+                    471
+                ],
+                [
+                    1139,
+                    518
+                ],
+                [
+                    1031,
+                    518
+                ]
+            ],
+            "rec_score": 0.9783294796943665
+        },
+        {
+            "content": "●暮らしを守る現実的な安全保障政策の推進",
+            "det_score": 0.8802234617668183,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    438
+                ],
+                [
+                    804,
+                    438
+                ],
+                [
+                    804,
+                    465
+                ],
+                [
+                    217,
+                    465
+                ]
+            ],
+            "rec_score": 0.9616177082061768
+        },
+        {
+            "content": "国民民主党",
+            "det_score": 0.898697339652246,
+            "direction": "horizontal",
+            "points": [
+                [
+                    982,
+                    425
+                ],
+                [
+                    1187,
+                    425
+                ],
+                [
+                    1187,
+                    467
+                ],
+                [
+                    982,
+                    467
+                ]
+            ],
+            "rec_score": 0.9996251463890076
+        },
+        {
+            "content": "● 社会のセーフティネット強化",
+            "det_score": 0.8677357324805659,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    391
+                ],
+                [
+                    602,
+                    391
+                ],
+                [
+                    602,
+                    417
+                ],
+                [
+                    217,
+                    417
+                ]
+            ],
+            "rec_score": 0.9746623039245605
+        },
+        {
+            "content": "● 流域治水の考え方に基づく防災·減災対策の推進",
+            "det_score": 0.8733542799235908,
+            "direction": "horizontal",
+            "points": [
+                [
+                    217,
+                    343
+                ],
+                [
+                    883,
+                    343
+                ],
+                [
+                    883,
+                    369
+                ],
+                [
+                    217,
+                    369
+                ]
+            ],
+            "rec_score": 0.9775192141532898
+        },
+        {
+            "content": "● 物価高から家計を守る減税·負担軽減策",
+            "det_score": 0.8612387840898348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    295
+                ],
+                [
+                    767,
+                    295
+                ],
+                [
+                    767,
+                    324
+                ],
+                [
+                    216,
+                    324
+                ]
+            ],
+            "rec_score": 0.9925633668899536
+        },
+        {
+            "content": "1 くらしの安心·安全を守ります",
+            "det_score": 0.8829316952878755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    229,
+                    226
+                ],
+                [
+                    686,
+                    224
+                ],
+                [
+                    686,
+                    260
+                ],
+                [
+                    229,
+                    262
+                ]
+            ],
+            "rec_score": 0.998849630355835
+        },
+        {
+            "content": "人が主役の政治を目指します。",
+            "det_score": 0.8994291167133129,
+            "direction": "horizontal",
+            "points": [
+                [
+                    212,
+                    129
+                ],
+                [
+                    891,
+                    129
+                ],
+                [
+                    891,
+                    179
+                ],
+                [
+                    212,
+                    179
+                ]
+            ],
+            "rec_score": 0.9996052980422974
+        },
+        {
+            "content": "新しい選択、新しい答え。",
+            "det_score": 0.8413535475711512,
+            "direction": "vertical",
+            "points": [
+                [
+                    20,
+                    47
+                ],
+                [
+                    163,
+                    47
+                ],
+                [
+                    163,
+                    1472
+                ],
+                [
+                    20,
+                    1472
+                ]
+            ],
+            "rec_score": 0.9995226860046387
+        },
+        {
+            "content": "西濃で暮らす人の声を国政へ。",
+            "det_score": 0.8903021907639249,
+            "direction": "horizontal",
+            "points": [
+                [
+                    209,
+                    65
+                ],
+                [
+                    893,
+                    67
+                ],
+                [
+                    892,
+                    118
+                ],
+                [
+                    209,
+                    116
+                ]
+            ],
+            "rec_score": 0.9308120608329773
+        }
+    ]
+}

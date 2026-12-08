@@ -1,0 +1,4039 @@
+{
+    "figures": [
+        {
+            "box": [
+                52,
+                143,
+                2429,
+                665
+            ],
+            "direction": "horizontal",
+            "order": 2,
+            "paragraphs": [
+                {
+                    "box": [
+                        271,
+                        155,
+                        412,
+                        265
+                    ],
+                    "contents": "減税",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        55,
+                        198,
+                        273,
+                        287
+                    ],
+                    "contents": "ガソリン税\n暫定税率廃止",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        82,
+                        331,
+                        334,
+                        442
+                    ],
+                    "contents": "約1.2万円\n(1世帯/年)",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        60,
+                        510,
+                        363,
+                        631
+                    ],
+                    "contents": "2026年4月\n自動車取得時にかかる\n環境性能割も廃止!",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        660,
+                        163,
+                        791,
+                        260
+                    ],
+                    "contents": "補助",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        442,
+                        229,
+                        668,
+                        268
+                    ],
+                    "contents": "電気·ガス料金",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        445,
+                        330,
+                        747,
+                        442
+                    ],
+                    "contents": "約7,300円\n(1世帯)2026年1~3月",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        419,
+                        510,
+                        737,
+                        652
+                    ],
+                    "contents": "支援総額の例\n4人家族\n(父·母·高校生以下の子ども2人)",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        929,
+                        227,
+                        1480,
+                        270
+                    ],
+                    "contents": "(生活者支援) 重点支援地方交付会",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1518,
+                        157,
+                        1656,
+                        265
+                    ],
+                    "contents": "補助",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        841,
+                        319,
+                        1601,
+                        378
+                    ],
+                    "contents": "消費下支え生活者支援 ...\n·1万円程度(2人/世帯)",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        822,
+                        391,
+                        1615,
+                        458
+                    ],
+                    "contents": "食料品の物価高騰特別加算 ··\n3,000円程度(1人)",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1454,
+                        511,
+                        1665,
+                        652
+                    ],
+                    "contents": "2人家族\n支援総額の例\n(夫·妻)",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        786,
+                        512,
+                        1361,
+                        630
+                    ],
+                    "contents": "物価高対策\n所得税減税\n約9万円 +約3~6万円",
+                    "direction": "horizontal",
+                    "order": 13,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1940,
+                        163,
+                        2080,
+                        266
+                    ],
+                    "contents": "給付",
+                    "direction": "horizontal",
+                    "order": 14,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1684,
+                        197,
+                        1941,
+                        288
+                    ],
+                    "contents": "物価高対応\n子育て応援手当",
+                    "direction": "horizontal",
+                    "order": 15,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1682,
+                        318,
+                        2043,
+                        454
+                    ],
+                    "contents": "2万円(子供1人)\n子ども2人の場合 !!\n4万円",
+                    "direction": "horizontal",
+                    "order": 16,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2108,
+                        227,
+                        2294,
+                        265
+                    ],
+                    "contents": "所得税減税",
+                    "direction": "horizontal",
+                    "order": 17,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2303,
+                        166,
+                        2439,
+                        260
+                    ],
+                    "contents": "減税",
+                    "direction": "horizontal",
+                    "order": 18,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2116,
+                        331,
+                        2389,
+                        442
+                    ],
+                    "contents": "約3~6万円\n(納税者1人あたり)",
+                    "direction": "horizontal",
+                    "order": 19,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1740,
+                        512,
+                        2391,
+                        631
+                    ],
+                    "contents": "物価高対策\n所得税減税\n約3.5万円+約3~6万円",
+                    "direction": "horizontal",
+                    "order": 20,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                36,
+                1850,
+                169,
+                1976
+            ],
+            "direction": "horizontal",
+            "order": 10,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                521,
+                1834,
+                951,
+                1981
+            ],
+            "direction": "horizontal",
+            "order": 15,
+            "paragraphs": [
+                {
+                    "box": [
+                        531,
+                        1833,
+                        949,
+                        1984
+                    ],
+                    "contents": "中道警\n連合",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2473,
+                1047,
+                3741,
+                1745
+            ],
+            "direction": "horizontal",
+            "order": 26,
+            "paragraphs": [
+                {
+                    "box": [
+                        2473,
+                        1095,
+                        2528,
+                        1702
+                    ],
+                    "contents": "武村展英(のぶひで)プロフィール",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2580,
+                        1070,
+                        2963,
+                        1118
+                    ],
+                    "contents": "● 衆議院議員 五期",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3029,
+                        1069,
+                        3658,
+                        1118
+                    ],
+                    "contents": "● 国際公認投資アナリスト(CIIA®)",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2582,
+                        1124,
+                        3506,
+                        1172
+                    ],
+                    "contents": "● 元農林水産副大臣\n● 農業経営アドバイザー",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3025,
+                        1125,
+                        3527,
+                        1217
+                    ],
+                    "contents": "● 農業経営アドバイザー\n(日本政策金融公庫大津支店)",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2581,
+                        1177,
+                        3527,
+                        1226
+                    ],
+                    "contents": "● 公認会計士\n(日本政策金融公庫大津支店)",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2574,
+                        1240,
+                        3505,
+                        1322
+                    ],
+                    "contents": "昭和47年1月21日 草津生まれ草津育ち。祖父の本家は栗東市林。\n草津第二小学校·草津中学校·大谷高校·慶應義塾大学卒業",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2576,
+                        1333,
+                        3401,
+                        1415
+                    ],
+                    "contents": "平成6年 衆議院議員政策担当秘書\n児童虐待防止法、NPO促進法などの法案策定",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2573,
+                        1421,
+                        3349,
+                        1460
+                    ],
+                    "contents": "平成15年 公認会計士として民間企業、自治体の監査",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2576,
+                        1465,
+                        3207,
+                        1504
+                    ],
+                    "contents": "平成24年 自民党公認で衆議員選挙初当選",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2575,
+                        1509,
+                        3010,
+                        1547
+                    ],
+                    "contents": "平成28年 内閣府大臣政務官",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2576,
+                        1552,
+                        3045,
+                        1590
+                    ],
+                    "contents": "令和 2年 自由民主党副幹事長",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2576,
+                        1597,
+                        2976,
+                        1635
+                    ],
+                    "contents": "令和5年 農林水産副大臣",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2573,
+                        1640,
+                        3468,
+                        1723
+                    ],
+                    "contents": "令和6年 衆議院総選挙で五期目当選 農林水産副大臣再任\n令和7年 自民党副幹事長、法務部会長",
+                    "direction": "horizontal",
+                    "order": 13,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3596,
+                        1429,
+                        3658,
+                        1465
+                    ],
+                    "contents": "HP",
+                    "direction": "horizontal",
+                    "order": 14,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3579,
+                        1678,
+                        3677,
+                        1715
+                    ],
+                    "contents": "LINE",
+                    "direction": "horizontal",
+                    "order": 15,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3838,
+                39,
+                4391,
+                612
+            ],
+            "direction": "horizontal",
+            "order": 28,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3851,
+                677,
+                4386,
+                1759
+            ],
+            "direction": "vertical",
+            "order": 29,
+            "paragraphs": [
+                {
+                    "box": [
+                        3968,
+                        680,
+                        4383,
+                        1754
+                    ],
+                    "contents": "自民党公認\nお ら\nた け\n武村のぶひで",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3858,
+                        1040,
+                        3943,
+                        1746
+                    ],
+                    "contents": "SON\n昭和47年1月1日生 1",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                25,
+                12,
+                1205,
+                129
+            ],
+            "contents": "日本列島を、強く豊かに。高面的な値の取り組みとがある。",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1250,
+                40,
+                2381,
+                112
+            ],
+            "contents": "《家計支援の主な内容》",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                37,
+                697,
+                2398,
+                774
+            ],
+            "contents": "パフォーマンスではない、実務家としての政治家をめざして取り組んでいます!",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                43,
+                821,
+                2335,
+                877
+            ],
+            "contents": "● 高市政権が掲げる「責任ある積極財政」により経済を立て直し、大胆な危機管理投資により力強い成長を",
+            "direction": "horizontal",
+            "order": 4,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                37,
+                911,
+                2418,
+                1011
+            ],
+            "contents": "●戦略的財政出動により、所得を増加、消費マインドを改善、事業収益を向上、税率を上げず税収増加を目指す。●政府債務残高の対GDP比を引\n下げ、財政の持続可能性に配慮。●経済、食料、エネルギー、健康医療の安全保障、国土強靭化対策などのリスクに対し、官民の戦略投資を促進",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                45,
+                1058,
+                674,
+                1110
+            ],
+            "contents": "●外交力·防衛力/外国人問題",
+            "direction": "horizontal",
+            "order": 6,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                35,
+                1148,
+                793,
+                1458
+            ],
+            "contents": "●欧米各国よりも遥かに厳しい安全保障環境\nにある現状を正しく評価し、対処能力を向上。\n●日米関係を基軸に、準同盟国との関係を深\n化、開かれたインド太平洋構想を推進。●在留\n外国人の社会保険料未納や制度悪用の根絶。\n●不法滞在者ゼロプランの早期実現",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                43,
+                1510,
+                712,
+                1562
+            ],
+            "contents": "● 地域のインフラ整備を加速化",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                34,
+                1598,
+                801,
+                1752
+            ],
+            "contents": "●国土強靭化中期計画の予算を5年間で総\n額25兆円確保し、湖南·甲賀地域の渋滞解消\n及び安全対策、河川の防災対策を推進。",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                862,
+                1059,
+                1198,
+                1109
+            ],
+            "contents": "●中小企業支援",
+            "direction": "horizontal",
+            "order": 11,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                843,
+                1147,
+                1607,
+                1353
+            ],
+            "contents": "●人手不足対応の省力化投資補助金の拡充\n●小規模·中小企業の投資促進税制、賃上げ\n促進税制を強化。●建設業の「第三次担い手\n三法|の価格転嫁の取組を他産業にも導入。",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                855,
+                1403,
+                1225,
+                1454
+            ],
+            "contents": "● 農業/動物愛護",
+            "direction": "horizontal",
+            "order": 13,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                837,
+                1492,
+                1607,
+                1752
+            ],
+            "contents": "●多面的機能支払、中川間直接支払制度等\nの日本型直接支払制度を抜本的に強化。\n●「食料システム法」の活用による農業者の\n所得確保。●「動物愛護管理法改正法」を検\n証し、「アニマルウェルフェア」を推進",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1676,
+                1059,
+                2286,
+                1109
+            ],
+            "contents": "● 夢と希望が持てる滋賀県に",
+            "direction": "horizontal",
+            "order": 16,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1650,
+                1148,
+                2417,
+                1460
+            ],
+            "contents": "●県内の大学や企業と連携して次世代の一\n大産業集積地を滋賀県に。●県内JAと連携\nし、滋賀県産の農産物の価値を向上。●「地\n域医療連携推進法人|を活用し滋賀県を医\n療·介護のモデルに。●滋賀県林業組合のス\nマート林業を推進、全国のモデルに。",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1684,
+                1585,
+                2176,
+                1675
+            ],
+            "contents": "その他の政策、および政策の詳細\nについてはこちらから ▶▶▶▶",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1039,
+                1853,
+                2071,
+                1960
+            ],
+            "contents": "くらしを支える中道改革",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                199,
+                1881,
+                443,
+                1983
+            ],
+            "contents": "連合滋賀\n#苗",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                2464,
+                21,
+                2716,
+                1006
+            ],
+            "contents": "地域の課題については、国道1号バイパス(栗東水口道路I)\nの開通などの成果を上げることができました。今後は、湖南\n市域での4車線化や国道8号バイパスの早期供用、名神名阪\n連絡道路や大津山科バイパスの早期実現に引き続き全力で\n取り組んでまいります。",
+            "direction": "vertical",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2719,
+                23,
+                3074,
+                1008
+            ],
+            "contents": "現在、私は自民党法務部会長として、外国人との真の共生社\n会をめざして、在留資格の厳格な運用、在留外国人の社会保\n険料未納や制度悪用の根絶など、方向性をとりまとめまし\nた。また農林水産副大臣の経験から、今後5年間を「農業構\n造転換集中対策期間」とし、別枠予算を計上いたしました。\n圃場整備や生産性向上への集中投資を行い、我が国の農業を\n次世代に繋いでまいります。",
+            "direction": "vertical",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                3096,
+                22,
+                3334,
+                1009
+            ],
+            "contents": "政権が掲げる「責任ある積極財政」の下、昨年末には18兆円\nの補正予算と22兆円の令和8年度予算を編成いたしました。\n今後も公認会計士の実務経験を生かし、物価上昇を上回る\n賃上げの実現と、中小企業振興に向けた経済環境の整備に\n邁進いたします。",
+            "direction": "vertical",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                3352,
+                23,
+                3641,
+                1010
+            ],
+            "contents": "地元の皆さまにお支えいただき、5期13年にわたり国政で活\n動できましたことに心より感謝申し上げます。\n昨年発足した高市政権は、「強い経済を作り、日本列島を強\nく豊かにする。そして世界の真ん中で咲き誇る日本外交を取\nり戻す」ことを公約としています。私は与党の一員として、こ\nの政権を全身全霊で支えてまいります。",
+            "direction": "vertical",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                3655,
+                24,
+                3750,
+                1006
+            ],
+            "contents": "誠実に、ひたむきに、実直に。",
+            "direction": "vertical",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                2559,
+                1879,
+                3447,
+                1984
+            ],
+            "contents": "土浦会 爆乳",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "#苗",
+            "det_score": 0.7242573532501507,
+            "direction": "horizontal",
+            "points": [
+                [
+                    252,
+                    1943
+                ],
+                [
+                    376,
+                    1943
+                ],
+                [
+                    376,
+                    1985
+                ],
+                [
+                    252,
+                    1985
+                ]
+            ],
+            "rec_score": 0.25134220719337463
+        },
+        {
+            "content": "連合",
+            "det_score": 0.7285270743347981,
+            "direction": "horizontal",
+            "points": [
+                [
+                    782,
+                    1883
+                ],
+                [
+                    964,
+                    1894
+                ],
+                [
+                    958,
+                    1985
+                ],
+                [
+                    775,
+                    1985
+                ]
+            ],
+            "rec_score": 0.7976213097572327
+        },
+        {
+            "content": "土浦会 爆乳",
+            "det_score": 0.5898668316820167,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2879,
+                    1902
+                ],
+                [
+                    3444,
+                    1867
+                ],
+                [
+                    3450,
+                    1977
+                ],
+                [
+                    2885,
+                    1985
+                ]
+            ],
+            "rec_score": 0.22823089361190796
+        },
+        {
+            "content": "連合滋賀",
+            "det_score": 0.8695113088550238,
+            "direction": "horizontal",
+            "points": [
+                [
+                    194,
+                    1878
+                ],
+                [
+                    448,
+                    1878
+                ],
+                [
+                    448,
+                    1948
+                ],
+                [
+                    194,
+                    1948
+                ]
+            ],
+            "rec_score": 0.9998319149017334
+        },
+        {
+            "content": "くらしを支える中道改革",
+            "det_score": 0.8789843213428865,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    1864
+                ],
+                [
+                    2063,
+                    1864
+                ],
+                [
+                    2063,
+                    1948
+                ],
+                [
+                    1045,
+                    1948
+                ]
+            ],
+            "rec_score": 0.9728966355323792
+        },
+        {
+            "content": "中道警",
+            "det_score": 0.771803012732955,
+            "direction": "horizontal",
+            "points": [
+                [
+                    500,
+                    1805
+                ],
+                [
+                    998,
+                    1805
+                ],
+                [
+                    998,
+                    1985
+                ],
+                [
+                    500,
+                    1985
+                ]
+            ],
+            "rec_score": 0.19631053507328033
+        },
+        {
+            "content": "証し、「アニマルウェルフェア」を推進",
+            "det_score": 0.896793432082605,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1711
+                ],
+                [
+                    1471,
+                    1711
+                ],
+                [
+                    1471,
+                    1745
+                ],
+                [
+                    846,
+                    1745
+                ]
+            ],
+            "rec_score": 0.6333151459693909
+        },
+        {
+            "content": "及び安全対策、河川の防災対策を推進。",
+            "det_score": 0.8552886446059677,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    1711
+                ],
+                [
+                    697,
+                    1711
+                ],
+                [
+                    697,
+                    1745
+                ],
+                [
+                    36,
+                    1745
+                ]
+            ],
+            "rec_score": 0.940401554107666
+        },
+        {
+            "content": "令和7年 自民党副幹事長、法務部会長",
+            "det_score": 0.8139571171856211,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2569,
+                    1680
+                ],
+                [
+                    3158,
+                    1680
+                ],
+                [
+                    3158,
+                    1723
+                ],
+                [
+                    2569,
+                    1723
+                ]
+            ],
+            "rec_score": 0.995775580406189
+        },
+        {
+            "content": "LINE",
+            "det_score": 0.8167757899893655,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3572,
+                    1669
+                ],
+                [
+                    3683,
+                    1669
+                ],
+                [
+                    3683,
+                    1723
+                ],
+                [
+                    3572,
+                    1723
+                ]
+            ],
+            "rec_score": 0.9964118599891663
+        },
+        {
+            "content": "所得確保。●「動物愛護管理法改正法」を検",
+            "det_score": 0.8621096082810982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    843,
+                    1652
+                ],
+                [
+                    1604,
+                    1652
+                ],
+                [
+                    1604,
+                    1695
+                ],
+                [
+                    843,
+                    1695
+                ]
+            ],
+            "rec_score": 0.9378605484962463
+        },
+        {
+            "content": "額25兆円確保し、湖南·甲賀地域の渋滞解消",
+            "det_score": 0.8537368473347485,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    1652
+                ],
+                [
+                    794,
+                    1652
+                ],
+                [
+                    794,
+                    1695
+                ],
+                [
+                    36,
+                    1695
+                ]
+            ],
+            "rec_score": 0.9981766939163208
+        },
+        {
+            "content": "令和6年 衆議院総選挙で五期目当選 農林水産副大臣再任",
+            "det_score": 0.8510932559277112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2571,
+                    1641
+                ],
+                [
+                    3462,
+                    1641
+                ],
+                [
+                    3462,
+                    1675
+                ],
+                [
+                    2571,
+                    1675
+                ]
+            ],
+            "rec_score": 0.7208384871482849
+        },
+        {
+            "content": "についてはこちらから ▶▶▶▶",
+            "det_score": 0.7555501890907312,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1684,
+                    1633
+                ],
+                [
+                    2170,
+                    1630
+                ],
+                [
+                    2171,
+                    1672
+                ],
+                [
+                    1684,
+                    1675
+                ]
+            ],
+            "rec_score": 0.2558678686618805
+        },
+        {
+            "content": "●「食料システム法」の活用による農業者の",
+            "det_score": 0.8260019360985383,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1599
+                ],
+                [
+                    1604,
+                    1599
+                ],
+                [
+                    1604,
+                    1641
+                ],
+                [
+                    846,
+                    1641
+                ]
+            ],
+            "rec_score": 0.9990679621696472
+        },
+        {
+            "content": "●国土強靭化中期計画の予算を5年間で総",
+            "det_score": 0.8934885315052497,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    1599
+                ],
+                [
+                    794,
+                    1599
+                ],
+                [
+                    794,
+                    1641
+                ],
+                [
+                    36,
+                    1641
+                ]
+            ],
+            "rec_score": 0.9578537940979004
+        },
+        {
+            "content": "令和5年 農林水産副大臣",
+            "det_score": 0.8482881044534166,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2571,
+                    1599
+                ],
+                [
+                    2975,
+                    1599
+                ],
+                [
+                    2975,
+                    1633
+                ],
+                [
+                    2571,
+                    1633
+                ]
+            ],
+            "rec_score": 0.9981712698936462
+        },
+        {
+            "content": "その他の政策、および政策の詳細",
+            "det_score": 0.8419258559169303,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    1585
+                ],
+                [
+                    2171,
+                    1585
+                ],
+                [
+                    2171,
+                    1618
+                ],
+                [
+                    1687,
+                    1618
+                ]
+            ],
+            "rec_score": 0.9979455471038818
+        },
+        {
+            "content": "令和 2年 自由民主党副幹事長",
+            "det_score": 0.8188527832404147,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2569,
+                    1551
+                ],
+                [
+                    3042,
+                    1551
+                ],
+                [
+                    3042,
+                    1593
+                ],
+                [
+                    2569,
+                    1593
+                ]
+            ],
+            "rec_score": 0.9962888360023499
+        },
+        {
+            "content": "の日本型直接支払制度を抜本的に強化。",
+            "det_score": 0.818706082531637,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1545
+                ],
+                [
+                    1598,
+                    1545
+                ],
+                [
+                    1598,
+                    1587
+                ],
+                [
+                    846,
+                    1587
+                ]
+            ],
+            "rec_score": 0.9977425932884216
+        },
+        {
+            "content": "SON",
+            "det_score": 0.7748270704838875,
+            "direction": "vertical",
+            "points": [
+                [
+                    3844,
+                    1490
+                ],
+                [
+                    3971,
+                    1500
+                ],
+                [
+                    3951,
+                    1755
+                ],
+                [
+                    3824,
+                    1745
+                ]
+            ],
+            "rec_score": 0.017653297632932663
+        },
+        {
+            "content": "● 地域のインフラ整備を加速化",
+            "det_score": 0.8243868992038487,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    1511
+                ],
+                [
+                    705,
+                    1511
+                ],
+                [
+                    705,
+                    1554
+                ],
+                [
+                    44,
+                    1554
+                ]
+            ],
+            "rec_score": 0.9858393669128418
+        },
+        {
+            "content": "平成28年 内閣府大臣政務官",
+            "det_score": 0.8390154820212815,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2569,
+                    1506
+                ],
+                [
+                    3008,
+                    1506
+                ],
+                [
+                    3008,
+                    1548
+                ],
+                [
+                    2569,
+                    1548
+                ]
+            ],
+            "rec_score": 0.9942951798439026
+        },
+        {
+            "content": "●多面的機能支払、中川間直接支払制度等",
+            "det_score": 0.843931568328936,
+            "direction": "horizontal",
+            "points": [
+                [
+                    849,
+                    1494
+                ],
+                [
+                    1601,
+                    1494
+                ],
+                [
+                    1601,
+                    1528
+                ],
+                [
+                    849,
+                    1528
+                ]
+            ],
+            "rec_score": 0.8057898283004761
+        },
+        {
+            "content": "平成24年 自民党公認で衆議員選挙初当選",
+            "det_score": 0.7905159904693969,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2571,
+                    1466
+                ],
+                [
+                    3205,
+                    1466
+                ],
+                [
+                    3205,
+                    1500
+                ],
+                [
+                    2571,
+                    1500
+                ]
+            ],
+            "rec_score": 0.9718755483627319
+        },
+        {
+            "content": "HP",
+            "det_score": 0.8812385544437786,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3589,
+                    1424
+                ],
+                [
+                    3661,
+                    1424
+                ],
+                [
+                    3661,
+                    1472
+                ],
+                [
+                    3589,
+                    1472
+                ]
+            ],
+            "rec_score": 0.9993110299110413
+        },
+        {
+            "content": "平成15年 公認会計士として民間企業、自治体の監査",
+            "det_score": 0.884385288554165,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2569,
+                    1418
+                ],
+                [
+                    3348,
+                    1418
+                ],
+                [
+                    3348,
+                    1461
+                ],
+                [
+                    2569,
+                    1461
+                ]
+            ],
+            "rec_score": 0.9996391534805298
+        },
+        {
+            "content": "マート林業を推進、全国のモデルに。",
+            "det_score": 0.8709283746292598,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1662,
+                    1421
+                ],
+                [
+                    2267,
+                    1421
+                ],
+                [
+                    2267,
+                    1455
+                ],
+                [
+                    1662,
+                    1455
+                ]
+            ],
+            "rec_score": 0.9819977879524231
+        },
+        {
+            "content": "●不法滞在者ゼロプランの早期実現",
+            "det_score": 0.8818015862897386,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    1421
+                ],
+                [
+                    650,
+                    1421
+                ],
+                [
+                    650,
+                    1455
+                ],
+                [
+                    39,
+                    1455
+                ]
+            ],
+            "rec_score": 0.5844557285308838
+        },
+        {
+            "content": "● 農業/動物愛護",
+            "det_score": 0.8214141961058972,
+            "direction": "horizontal",
+            "points": [
+                [
+                    849,
+                    1399
+                ],
+                [
+                    1228,
+                    1399
+                ],
+                [
+                    1228,
+                    1458
+                ],
+                [
+                    849,
+                    1458
+                ]
+            ],
+            "rec_score": 0.9936826229095459
+        },
+        {
+            "content": "児童虐待防止法、NPO促進法などの法案策定",
+            "det_score": 0.7786285028858457,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2740,
+                    1379
+                ],
+                [
+                    3398,
+                    1379
+                ],
+                [
+                    3398,
+                    1413
+                ],
+                [
+                    2740,
+                    1413
+                ]
+            ],
+            "rec_score": 0.9969741106033325
+        },
+        {
+            "content": "療·介護のモデルに。●滋賀県林業組合のス",
+            "det_score": 0.8124566611176093,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1659,
+                    1368
+                ],
+                [
+                    2411,
+                    1368
+                ],
+                [
+                    2411,
+                    1401
+                ],
+                [
+                    1659,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9133350849151611
+        },
+        {
+            "content": "外国人の社会保険料未納や制度悪用の根絶。",
+            "det_score": 0.8453977760959958,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    1368
+                ],
+                [
+                    785,
+                    1368
+                ],
+                [
+                    785,
+                    1401
+                ],
+                [
+                    36,
+                    1401
+                ]
+            ],
+            "rec_score": 0.2494775503873825
+        },
+        {
+            "content": "平成6年 衆議院議員政策担当秘書",
+            "det_score": 0.8931047533727755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2569,
+                    1331
+                ],
+                [
+                    3108,
+                    1331
+                ],
+                [
+                    3108,
+                    1373
+                ],
+                [
+                    2569,
+                    1373
+                ]
+            ],
+            "rec_score": 0.9929678440093994
+        },
+        {
+            "content": "域医療連携推進法人|を活用し滋賀県を医",
+            "det_score": 0.8494852507397174,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1659,
+                    1314
+                ],
+                [
+                    2414,
+                    1314
+                ],
+                [
+                    2414,
+                    1348
+                ],
+                [
+                    1659,
+                    1348
+                ]
+            ],
+            "rec_score": 0.5828967094421387
+        },
+        {
+            "content": "三法|の価格転嫁の取組を他産業にも導入。",
+            "det_score": 0.8559236825546487,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1314
+                ],
+                [
+                    1584,
+                    1314
+                ],
+                [
+                    1584,
+                    1348
+                ],
+                [
+                    846,
+                    1348
+                ]
+            ],
+            "rec_score": 0.6703938245773315
+        },
+        {
+            "content": "化、開かれたインド太平洋構想を推進。●在留",
+            "det_score": 0.8743668669408344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    1314
+                ],
+                [
+                    791,
+                    1314
+                ],
+                [
+                    791,
+                    1348
+                ],
+                [
+                    36,
+                    1348
+                ]
+            ],
+            "rec_score": 0.8282260298728943
+        },
+        {
+            "content": "草津第二小学校·草津中学校·大谷高校·慶應義塾大学卒業",
+            "det_score": 0.8403359471284079,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2574,
+                    1286
+                ],
+                [
+                    3415,
+                    1286
+                ],
+                [
+                    3415,
+                    1320
+                ],
+                [
+                    2574,
+                    1320
+                ]
+            ],
+            "rec_score": 0.5758845806121826
+        },
+        {
+            "content": "し、滋賀県産の農産物の価値を向上。●「地",
+            "det_score": 0.8301862360236284,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1653,
+                    1252
+                ],
+                [
+                    2419,
+                    1252
+                ],
+                [
+                    2419,
+                    1303
+                ],
+                [
+                    1653,
+                    1303
+                ]
+            ],
+            "rec_score": 0.955385148525238
+        },
+        {
+            "content": "促進税制を強化。●建設業の「第三次担い手",
+            "det_score": 0.8122650712525149,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1255
+                ],
+                [
+                    1604,
+                    1255
+                ],
+                [
+                    1604,
+                    1297
+                ],
+                [
+                    846,
+                    1297
+                ]
+            ],
+            "rec_score": 0.9790250062942505
+        },
+        {
+            "content": "●日米関係を基軸に、準同盟国との関係を深",
+            "det_score": 0.852549899896642,
+            "direction": "horizontal",
+            "points": [
+                [
+                    33,
+                    1255
+                ],
+                [
+                    796,
+                    1255
+                ],
+                [
+                    796,
+                    1297
+                ],
+                [
+                    33,
+                    1297
+                ]
+            ],
+            "rec_score": 0.9904630780220032
+        },
+        {
+            "content": "昭和47年1月21日 草津生まれ草津育ち。祖父の本家は栗東市林。",
+            "det_score": 0.8016818863234896,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2574,
+                    1241
+                ],
+                [
+                    3509,
+                    1241
+                ],
+                [
+                    3509,
+                    1274
+                ],
+                [
+                    2574,
+                    1274
+                ]
+            ],
+            "rec_score": 0.4256630837917328
+        },
+        {
+            "content": "大産業集積地を滋賀県に。●県内JAと連携",
+            "det_score": 0.7941923631043393,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1656,
+                    1201
+                ],
+                [
+                    2417,
+                    1201
+                ],
+                [
+                    2417,
+                    1243
+                ],
+                [
+                    1656,
+                    1243
+                ]
+            ],
+            "rec_score": 0.9738078117370605
+        },
+        {
+            "content": "●小規模·中小企業の投資促進税制、賃上げ",
+            "det_score": 0.8314196638897196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    849,
+                    1201
+                ],
+                [
+                    1604,
+                    1201
+                ],
+                [
+                    1604,
+                    1243
+                ],
+                [
+                    849,
+                    1243
+                ]
+            ],
+            "rec_score": 0.9938485026359558
+        },
+        {
+            "content": "にある現状を正しく評価し、対処能力を向上。",
+            "det_score": 0.8046706084988333,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    1201
+                ],
+                [
+                    788,
+                    1201
+                ],
+                [
+                    788,
+                    1243
+                ],
+                [
+                    36,
+                    1243
+                ]
+            ],
+            "rec_score": 0.9923794865608215
+        },
+        {
+            "content": "● 公認会計士",
+            "det_score": 0.8776224057053352,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2574,
+                    1176
+                ],
+                [
+                    2859,
+                    1176
+                ],
+                [
+                    2859,
+                    1227
+                ],
+                [
+                    2574,
+                    1227
+                ]
+            ],
+            "rec_score": 0.9800056219100952
+        },
+        {
+            "content": "(日本政策金融公庫大津支店)",
+            "det_score": 0.8919393075005645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3075,
+                    1176
+                ],
+                [
+                    3528,
+                    1176
+                ],
+                [
+                    3528,
+                    1218
+                ],
+                [
+                    3075,
+                    1218
+                ]
+            ],
+            "rec_score": 0.998720109462738
+        },
+        {
+            "content": "●県内の大学や企業と連携して次世代の一",
+            "det_score": 0.8405729170485394,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1659,
+                    1150
+                ],
+                [
+                    2411,
+                    1150
+                ],
+                [
+                    2411,
+                    1184
+                ],
+                [
+                    1659,
+                    1184
+                ]
+            ],
+            "rec_score": 0.9554728269577026
+        },
+        {
+            "content": "●人手不足対応の省力化投資補助金の拡充",
+            "det_score": 0.8421298630524297,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1148
+                ],
+                [
+                    1606,
+                    1148
+                ],
+                [
+                    1606,
+                    1190
+                ],
+                [
+                    846,
+                    1190
+                ]
+            ],
+            "rec_score": 0.9972590804100037
+        },
+        {
+            "content": "●欧米各国よりも遥かに厳しい安全保障環境",
+            "det_score": 0.847971710214075,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    1150
+                ],
+                [
+                    791,
+                    1150
+                ],
+                [
+                    791,
+                    1184
+                ],
+                [
+                    39,
+                    1184
+                ]
+            ],
+            "rec_score": 0.9199123382568359
+        },
+        {
+            "content": "● 農業経営アドバイザー",
+            "det_score": 0.8319518499904208,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3022,
+                    1125
+                ],
+                [
+                    3503,
+                    1125
+                ],
+                [
+                    3503,
+                    1167
+                ],
+                [
+                    3022,
+                    1167
+                ]
+            ],
+            "rec_score": 0.9891114830970764
+        },
+        {
+            "content": "● 元農林水産副大臣",
+            "det_score": 0.8472851820740247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2577,
+                    1122
+                ],
+                [
+                    2992,
+                    1122
+                ],
+                [
+                    2992,
+                    1173
+                ],
+                [
+                    2577,
+                    1173
+                ]
+            ],
+            "rec_score": 0.9948598146438599
+        },
+        {
+            "content": "武村展英(のぶひで)プロフィール",
+            "det_score": 0.808276884054543,
+            "direction": "vertical",
+            "points": [
+                [
+                    2472,
+                    1091
+                ],
+                [
+                    2530,
+                    1091
+                ],
+                [
+                    2530,
+                    1711
+                ],
+                [
+                    2472,
+                    1711
+                ]
+            ],
+            "rec_score": 0.758086621761322
+        },
+        {
+            "content": "● 国際公認投資アナリスト(CIIA®)",
+            "det_score": 0.8362229167423312,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3019,
+                    1071
+                ],
+                [
+                    3653,
+                    1071
+                ],
+                [
+                    3653,
+                    1114
+                ],
+                [
+                    3019,
+                    1114
+                ]
+            ],
+            "rec_score": 0.8393495082855225
+        },
+        {
+            "content": "● 衆議院議員 五期",
+            "det_score": 0.8490109708552553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2574,
+                    1069
+                ],
+                [
+                    2964,
+                    1069
+                ],
+                [
+                    2964,
+                    1119
+                ],
+                [
+                    2574,
+                    1119
+                ]
+            ],
+            "rec_score": 0.9879099726676941
+        },
+        {
+            "content": "● 夢と希望が持てる滋賀県に",
+            "det_score": 0.840927079910099,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1667,
+                    1063
+                ],
+                [
+                    2284,
+                    1063
+                ],
+                [
+                    2284,
+                    1105
+                ],
+                [
+                    1667,
+                    1105
+                ]
+            ],
+            "rec_score": 0.8414099812507629
+        },
+        {
+            "content": "●中小企業支援",
+            "det_score": 0.8293364113828742,
+            "direction": "horizontal",
+            "points": [
+                [
+                    852,
+                    1057
+                ],
+                [
+                    1200,
+                    1057
+                ],
+                [
+                    1200,
+                    1108
+                ],
+                [
+                    852,
+                    1108
+                ]
+            ],
+            "rec_score": 0.9275974035263062
+        },
+        {
+            "content": "●外交力·防衛力/外国人問題",
+            "det_score": 0.8543208181466533,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    1057
+                ],
+                [
+                    672,
+                    1057
+                ],
+                [
+                    672,
+                    1108
+                ],
+                [
+                    41,
+                    1108
+                ]
+            ],
+            "rec_score": 0.9658452272415161
+        },
+        {
+            "content": "昭和47年1月1日生 1",
+            "det_score": 0.8205678387063331,
+            "direction": "vertical",
+            "points": [
+                [
+                    3871,
+                    1040
+                ],
+                [
+                    3929,
+                    1040
+                ],
+                [
+                    3929,
+                    1551
+                ],
+                [
+                    3871,
+                    1551
+                ]
+            ],
+            "rec_score": 0.1761920005083084
+        },
+        {
+            "content": "下げ、財政の持続可能性に配慮。●経済、食料、エネルギー、健康医療の安全保障、国土強靭化対策などのリスクに対し、官民の戦略投資を促進",
+            "det_score": 0.8078919415237454,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    967
+                ],
+                [
+                    2375,
+                    967
+                ],
+                [
+                    2375,
+                    1001
+                ],
+                [
+                    41,
+                    1001
+                ]
+            ],
+            "rec_score": 0.05872496962547302
+        },
+        {
+            "content": "お ら",
+            "det_score": 0.6212989945209563,
+            "direction": "vertical",
+            "points": [
+                [
+                    4211,
+                    914
+                ],
+                [
+                    4275,
+                    914
+                ],
+                [
+                    4275,
+                    1069
+                ],
+                [
+                    4211,
+                    1069
+                ]
+            ],
+            "rec_score": 0.37381088733673096
+        },
+        {
+            "content": "●戦略的財政出動により、所得を増加、消費マインドを改善、事業収益を向上、税率を上げず税収増加を目指す。●政府債務残高の対GDP比を引",
+            "det_score": 0.8469779683890168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    39,
+                    916
+                ],
+                [
+                    2414,
+                    916
+                ],
+                [
+                    2414,
+                    950
+                ],
+                [
+                    39,
+                    950
+                ]
+            ],
+            "rec_score": 0.13203780353069305
+        },
+        {
+            "content": "● 高市政権が掲げる「責任ある積極財政」により経済を立て直し、大胆な危機管理投資により力強い成長を",
+            "det_score": 0.9180693507511565,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    826
+                ],
+                [
+                    2328,
+                    823
+                ],
+                [
+                    2328,
+                    868
+                ],
+                [
+                    42,
+                    871
+                ]
+            ],
+            "rec_score": 0.8628470301628113
+        },
+        {
+            "content": "武村のぶひで",
+            "det_score": 0.8613088515306161,
+            "direction": "vertical",
+            "points": [
+                [
+                    3967,
+                    664
+                ],
+                [
+                    4224,
+                    662
+                ],
+                [
+                    4231,
+                    1750
+                ],
+                [
+                    3974,
+                    1752
+                ]
+            ],
+            "rec_score": 0.9541639089584351
+        },
+        {
+            "content": "た け",
+            "det_score": 0.5348417132216341,
+            "direction": "vertical",
+            "points": [
+                [
+                    4207,
+                    704
+                ],
+                [
+                    4271,
+                    701
+                ],
+                [
+                    4278,
+                    861
+                ],
+                [
+                    4215,
+                    864
+                ]
+            ],
+            "rec_score": 0.9910513758659363
+        },
+        {
+            "content": "パフォーマンスではない、実務家としての政治家をめざして取り組んでいます!",
+            "det_score": 0.8781369206983722,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    702
+                ],
+                [
+                    2392,
+                    702
+                ],
+                [
+                    2392,
+                    761
+                ],
+                [
+                    44,
+                    761
+                ]
+            ],
+            "rec_score": 0.8635206818580627
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8601648881627834,
+            "direction": "vertical",
+            "points": [
+                [
+                    4286,
+                    682
+                ],
+                [
+                    4380,
+                    682
+                ],
+                [
+                    4380,
+                    1170
+                ],
+                [
+                    4286,
+                    1170
+                ]
+            ],
+            "rec_score": 0.9984961748123169
+        },
+        {
+            "content": "(夫·妻)",
+            "det_score": 0.8353080843705588,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1507,
+                    612
+                ],
+                [
+                    1615,
+                    612
+                ],
+                [
+                    1615,
+                    657
+                ],
+                [
+                    1507,
+                    657
+                ]
+            ],
+            "rec_score": 0.9258655905723572
+        },
+        {
+            "content": "(父·母·高校生以下の子ども2人)",
+            "det_score": 0.8076795157099116,
+            "direction": "horizontal",
+            "points": [
+                [
+                    412,
+                    612
+                ],
+                [
+                    747,
+                    612
+                ],
+                [
+                    747,
+                    654
+                ],
+                [
+                    412,
+                    654
+                ]
+            ],
+            "rec_score": 0.9851358532905579
+        },
+        {
+            "content": "環境性能割も廃止!",
+            "det_score": 0.8614835470640165,
+            "direction": "horizontal",
+            "points": [
+                [
+                    80,
+                    595
+                ],
+                [
+                    340,
+                    595
+                ],
+                [
+                    340,
+                    629
+                ],
+                [
+                    80,
+                    629
+                ]
+            ],
+            "rec_score": 0.9723632335662842
+        },
+        {
+            "content": "約3.5万円+約3~6万円",
+            "det_score": 0.8704120395484305,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1742,
+                    561
+                ],
+                [
+                    2392,
+                    561
+                ],
+                [
+                    2392,
+                    629
+                ],
+                [
+                    1742,
+                    629
+                ]
+            ],
+            "rec_score": 0.9722616672515869
+        },
+        {
+            "content": "約9万円 +約3~6万円",
+            "det_score": 0.8398252823506329,
+            "direction": "horizontal",
+            "points": [
+                [
+                    780,
+                    561
+                ],
+                [
+                    1358,
+                    561
+                ],
+                [
+                    1358,
+                    629
+                ],
+                [
+                    780,
+                    629
+                ]
+            ],
+            "rec_score": 0.9800677299499512
+        },
+        {
+            "content": "2人家族",
+            "det_score": 0.8785031316894116,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1456,
+                    546
+                ],
+                [
+                    1668,
+                    553
+                ],
+                [
+                    1666,
+                    624
+                ],
+                [
+                    1454,
+                    617
+                ]
+            ],
+            "rec_score": 0.9998359680175781
+        },
+        {
+            "content": "4人家族",
+            "det_score": 0.8904948526712163,
+            "direction": "horizontal",
+            "points": [
+                [
+                    478,
+                    555
+                ],
+                [
+                    680,
+                    555
+                ],
+                [
+                    680,
+                    617
+                ],
+                [
+                    478,
+                    617
+                ]
+            ],
+            "rec_score": 0.9998340606689453
+        },
+        {
+            "content": "自動車取得時にかかる",
+            "det_score": 0.8485507818726682,
+            "direction": "horizontal",
+            "points": [
+                [
+                    64,
+                    553
+                ],
+                [
+                    365,
+                    553
+                ],
+                [
+                    365,
+                    586
+                ],
+                [
+                    64,
+                    586
+                ]
+            ],
+            "rec_score": 0.9994436502456665
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.8100617536781732,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2093,
+                    510
+                ],
+                [
+                    2267,
+                    510
+                ],
+                [
+                    2267,
+                    553
+                ],
+                [
+                    2093,
+                    553
+                ]
+            ],
+            "rec_score": 0.9947018623352051
+        },
+        {
+            "content": "物価高対策",
+            "det_score": 0.8159129332786069,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1736,
+                    510
+                ],
+                [
+                    1913,
+                    510
+                ],
+                [
+                    1913,
+                    553
+                ],
+                [
+                    1736,
+                    553
+                ]
+            ],
+            "rec_score": 0.9998096227645874
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.8518689108543656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1065,
+                    510
+                ],
+                [
+                    1241,
+                    510
+                ],
+                [
+                    1241,
+                    553
+                ],
+                [
+                    1065,
+                    553
+                ]
+            ],
+            "rec_score": 0.98468017578125
+        },
+        {
+            "content": "物価高対策",
+            "det_score": 0.8135136160999537,
+            "direction": "horizontal",
+            "points": [
+                [
+                    780,
+                    510
+                ],
+                [
+                    954,
+                    510
+                ],
+                [
+                    954,
+                    553
+                ],
+                [
+                    780,
+                    553
+                ]
+            ],
+            "rec_score": 0.9996025562286377
+        },
+        {
+            "content": "支援総額の例",
+            "det_score": 0.8557531699164664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1457,
+                    508
+                ],
+                [
+                    1665,
+                    508
+                ],
+                [
+                    1665,
+                    550
+                ],
+                [
+                    1457,
+                    550
+                ]
+            ],
+            "rec_score": 0.9999042749404907
+        },
+        {
+            "content": "支援総額の例",
+            "det_score": 0.8851186655074186,
+            "direction": "horizontal",
+            "points": [
+                [
+                    470,
+                    508
+                ],
+                [
+                    683,
+                    508
+                ],
+                [
+                    683,
+                    550
+                ],
+                [
+                    470,
+                    550
+                ]
+            ],
+            "rec_score": 0.9998607635498047
+        },
+        {
+            "content": "2026年4月",
+            "det_score": 0.8542431551256364,
+            "direction": "horizontal",
+            "points": [
+                [
+                    127,
+                    505
+                ],
+                [
+                    296,
+                    505
+                ],
+                [
+                    296,
+                    547
+                ],
+                [
+                    127,
+                    547
+                ]
+            ],
+            "rec_score": 0.990480363368988
+        },
+        {
+            "content": "食料品の物価高騰特別加算 ··",
+            "det_score": 0.8401936097329274,
+            "direction": "horizontal",
+            "points": [
+                [
+                    821,
+                    412
+                ],
+                [
+                    1175,
+                    412
+                ],
+                [
+                    1175,
+                    445
+                ],
+                [
+                    821,
+                    445
+                ]
+            ],
+            "rec_score": 0.757906436920166
+        },
+        {
+            "content": "子ども2人の場合 !!",
+            "det_score": 0.7687535688218449,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1681,
+                    403
+                ],
+                [
+                    1916,
+                    403
+                ],
+                [
+                    1916,
+                    454
+                ],
+                [
+                    1681,
+                    454
+                ]
+            ],
+            "rec_score": 0.5155020356178284
+        },
+        {
+            "content": "(納税者1人あたり)",
+            "det_score": 0.8099888143105287,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2118,
+                    400
+                ],
+                [
+                    2392,
+                    400
+                ],
+                [
+                    2392,
+                    443
+                ],
+                [
+                    2118,
+                    443
+                ]
+            ],
+            "rec_score": 0.9996548891067505
+        },
+        {
+            "content": "(1世帯)2026年1~3月",
+            "det_score": 0.7714098637992343,
+            "direction": "horizontal",
+            "points": [
+                [
+                    440,
+                    400
+                ],
+                [
+                    744,
+                    400
+                ],
+                [
+                    744,
+                    443
+                ],
+                [
+                    440,
+                    443
+                ]
+            ],
+            "rec_score": 0.9938735365867615
+        },
+        {
+            "content": "(1世帯/年)",
+            "det_score": 0.8275945239927063,
+            "direction": "horizontal",
+            "points": [
+                [
+                    113,
+                    398
+                ],
+                [
+                    299,
+                    398
+                ],
+                [
+                    299,
+                    440
+                ],
+                [
+                    113,
+                    440
+                ]
+            ],
+            "rec_score": 0.9943440556526184
+        },
+        {
+            "content": "4万円",
+            "det_score": 0.8649096638658942,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1886,
+                    392
+                ],
+                [
+                    2046,
+                    392
+                ],
+                [
+                    2046,
+                    457
+                ],
+                [
+                    1886,
+                    457
+                ]
+            ],
+            "rec_score": 0.9999667406082153
+        },
+        {
+            "content": "3,000円程度(1人)",
+            "det_score": 0.8403049541287387,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1192,
+                    386
+                ],
+                [
+                    1618,
+                    392
+                ],
+                [
+                    1617,
+                    463
+                ],
+                [
+                    1191,
+                    456
+                ]
+            ],
+            "rec_score": 0.9634045958518982
+        },
+        {
+            "content": "約3~6万円",
+            "det_score": 0.848433973891626,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2112,
+                    330
+                ],
+                [
+                    2392,
+                    330
+                ],
+                [
+                    2392,
+                    400
+                ],
+                [
+                    2112,
+                    400
+                ]
+            ],
+            "rec_score": 0.9908376336097717
+        },
+        {
+            "content": "約7,300円",
+            "det_score": 0.8596362387802142,
+            "direction": "horizontal",
+            "points": [
+                [
+                    440,
+                    330
+                ],
+                [
+                    744,
+                    330
+                ],
+                [
+                    744,
+                    400
+                ],
+                [
+                    440,
+                    400
+                ]
+            ],
+            "rec_score": 0.9992009997367859
+        },
+        {
+            "content": "約1.2万円",
+            "det_score": 0.86370529497371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    77,
+                    330
+                ],
+                [
+                    337,
+                    330
+                ],
+                [
+                    337,
+                    400
+                ],
+                [
+                    77,
+                    400
+                ]
+            ],
+            "rec_score": 0.9995040893554688
+        },
+        {
+            "content": "消費下支え生活者支援 ...",
+            "det_score": 0.7740698122689801,
+            "direction": "horizontal",
+            "points": [
+                [
+                    841,
+                    330
+                ],
+                [
+                    1206,
+                    330
+                ],
+                [
+                    1206,
+                    372
+                ],
+                [
+                    841,
+                    372
+                ]
+            ],
+            "rec_score": 0.41341325640678406
+        },
+        {
+            "content": "2万円(子供1人)",
+            "det_score": 0.8365558679752912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1710,
+                    310
+                ],
+                [
+                    2022,
+                    316
+                ],
+                [
+                    2020,
+                    390
+                ],
+                [
+                    1708,
+                    383
+                ]
+            ],
+            "rec_score": 0.999660313129425
+        },
+        {
+            "content": "·1万円程度(2人/世帯)",
+            "det_score": 0.7899337250247317,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1179,
+                    310
+                ],
+                [
+                    1601,
+                    316
+                ],
+                [
+                    1600,
+                    384
+                ],
+                [
+                    1178,
+                    377
+                ]
+            ],
+            "rec_score": 0.8523587584495544
+        },
+        {
+            "content": "子育て応援手当",
+            "det_score": 0.8191954669983763,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    245
+                ],
+                [
+                    1944,
+                    245
+                ],
+                [
+                    1944,
+                    288
+                ],
+                [
+                    1687,
+                    288
+                ]
+            ],
+            "rec_score": 0.9999264478683472
+        },
+        {
+            "content": "暫定税率廃止",
+            "det_score": 0.8245426746553155,
+            "direction": "horizontal",
+            "points": [
+                [
+                    53,
+                    245
+                ],
+                [
+                    274,
+                    245
+                ],
+                [
+                    274,
+                    288
+                ],
+                [
+                    53,
+                    288
+                ]
+            ],
+            "rec_score": 0.9988158345222473
+        },
+        {
+            "content": "(生活者支援) 重点支援地方交付会",
+            "det_score": 0.8548013862800699,
+            "direction": "horizontal",
+            "points": [
+                [
+                    926,
+                    228
+                ],
+                [
+                    1471,
+                    228
+                ],
+                [
+                    1471,
+                    262
+                ],
+                [
+                    926,
+                    262
+                ]
+            ],
+            "rec_score": 0.6767049431800842
+        },
+        {
+            "content": "電気·ガス料金",
+            "det_score": 0.9243204692749292,
+            "direction": "horizontal",
+            "points": [
+                [
+                    435,
+                    220
+                ],
+                [
+                    675,
+                    226
+                ],
+                [
+                    674,
+                    271
+                ],
+                [
+                    434,
+                    265
+                ]
+            ],
+            "rec_score": 0.9699360132217407
+        },
+        {
+            "content": "所得税減税",
+            "det_score": 0.8565405845304387,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2107,
+                    223
+                ],
+                [
+                    2298,
+                    223
+                ],
+                [
+                    2298,
+                    268
+                ],
+                [
+                    2107,
+                    268
+                ]
+            ],
+            "rec_score": 0.9955416321754456
+        },
+        {
+            "content": "物価高対応",
+            "det_score": 0.8540425791484969,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    195
+                ],
+                [
+                    1872,
+                    195
+                ],
+                [
+                    1872,
+                    240
+                ],
+                [
+                    1687,
+                    240
+                ]
+            ],
+            "rec_score": 0.9997715950012207
+        },
+        {
+            "content": "ガソリン税",
+            "det_score": 0.8503535839496847,
+            "direction": "horizontal",
+            "points": [
+                [
+                    53,
+                    195
+                ],
+                [
+                    227,
+                    195
+                ],
+                [
+                    227,
+                    240
+                ],
+                [
+                    53,
+                    240
+                ]
+            ],
+            "rec_score": 0.9932981729507446
+        },
+        {
+            "content": "補助",
+            "det_score": 0.731938931286335,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1518,
+                    189
+                ],
+                [
+                    1635,
+                    157
+                ],
+                [
+                    1656,
+                    233
+                ],
+                [
+                    1538,
+                    265
+                ]
+            ],
+            "rec_score": 0.99612957239151
+        },
+        {
+            "content": "減税",
+            "det_score": 0.5380956545639574,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2303,
+                    184
+                ],
+                [
+                    2429,
+                    166
+                ],
+                [
+                    2439,
+                    242
+                ],
+                [
+                    2313,
+                    260
+                ]
+            ],
+            "rec_score": 0.5763484239578247
+        },
+        {
+            "content": "給付",
+            "det_score": 0.7134232321200339,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1940,
+                    181
+                ],
+                [
+                    2068,
+                    163
+                ],
+                [
+                    2080,
+                    247
+                ],
+                [
+                    1952,
+                    266
+                ]
+            ],
+            "rec_score": 0.9716149568557739
+        },
+        {
+            "content": "補助",
+            "det_score": 0.7526092199456225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    660,
+                    181
+                ],
+                [
+                    780,
+                    163
+                ],
+                [
+                    791,
+                    242
+                ],
+                [
+                    672,
+                    260
+                ]
+            ],
+            "rec_score": 0.9993326663970947
+        },
+        {
+            "content": "減税",
+            "det_score": 0.7052988914712783,
+            "direction": "horizontal",
+            "points": [
+                [
+                    271,
+                    186
+                ],
+                [
+                    393,
+                    155
+                ],
+                [
+                    412,
+                    234
+                ],
+                [
+                    290,
+                    265
+                ]
+            ],
+            "rec_score": 0.9717170000076294
+        },
+        {
+            "content": "《家計支援の主な内容》",
+            "det_score": 0.8037469515622876,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1958,
+                    45
+                ],
+                [
+                    2378,
+                    45
+                ],
+                [
+                    2378,
+                    104
+                ],
+                [
+                    1958,
+                    104
+                ]
+            ],
+            "rec_score": 0.9959808588027954
+        },
+        {
+            "content": "誠実に、ひたむきに、実直に。",
+            "det_score": 0.8478416829399086,
+            "direction": "vertical",
+            "points": [
+                [
+                    3664,
+                    25
+                ],
+                [
+                    3747,
+                    25
+                ],
+                [
+                    3747,
+                    1004
+                ],
+                [
+                    3664,
+                    1004
+                ]
+            ],
+            "rec_score": 0.788390040397644
+        },
+        {
+            "content": "日本列島を、強く豊かに。高面的な値の取り組みとがある。",
+            "det_score": 0.8564543907834984,
+            "direction": "horizontal",
+            "points": [
+                [
+                    33,
+                    20
+                ],
+                [
+                    1980,
+                    20
+                ],
+                [
+                    1980,
+                    121
+                ],
+                [
+                    33,
+                    121
+                ]
+            ],
+            "rec_score": 0.006284160539507866
+        },
+        {
+            "content": "地元の皆さまにお支えいただき、5期13年にわたり国政で活",
+            "det_score": 0.8112409852128528,
+            "direction": "vertical",
+            "points": [
+                [
+                    3597,
+                    25
+                ],
+                [
+                    3639,
+                    25
+                ],
+                [
+                    3639,
+                    1007
+                ],
+                [
+                    3597,
+                    1007
+                ]
+            ],
+            "rec_score": 0.9919424057006836
+        },
+        {
+            "content": "動できましたことに心より感謝申し上げます。",
+            "det_score": 0.8129421603063849,
+            "direction": "vertical",
+            "points": [
+                [
+                    3545,
+                    25
+                ],
+                [
+                    3586,
+                    25
+                ],
+                [
+                    3586,
+                    778
+                ],
+                [
+                    3545,
+                    778
+                ]
+            ],
+            "rec_score": 0.9995445013046265
+        },
+        {
+            "content": "政権が掲げる「責任ある積極財政」の下、昨年末には18兆円",
+            "det_score": 0.830084384368769,
+            "direction": "vertical",
+            "points": [
+                [
+                    3274,
+                    17
+                ],
+                [
+                    3340,
+                    17
+                ],
+                [
+                    3340,
+                    1015
+                ],
+                [
+                    3274,
+                    1015
+                ]
+            ],
+            "rec_score": 0.9073630571365356
+        },
+        {
+            "content": "圃場整備や生産性向上への集中投資を行い、我が国の農業を",
+            "det_score": 0.8444325600768317,
+            "direction": "vertical",
+            "points": [
+                [
+                    2765,
+                    23
+                ],
+                [
+                    2815,
+                    23
+                ],
+                [
+                    2815,
+                    1007
+                ],
+                [
+                    2765,
+                    1007
+                ]
+            ],
+            "rec_score": 0.982593297958374
+        },
+        {
+            "content": "次世代に繋いでまいります。",
+            "det_score": 0.7532635587508714,
+            "direction": "vertical",
+            "points": [
+                [
+                    2712,
+                    20
+                ],
+                [
+                    2762,
+                    20
+                ],
+                [
+                    2765,
+                    488
+                ],
+                [
+                    2715,
+                    488
+                ]
+            ],
+            "rec_score": 0.9883455634117126
+        },
+        {
+            "content": "地域の課題については、国道1号バイパス(栗東水口道路I)",
+            "det_score": 0.8396560500933852,
+            "direction": "vertical",
+            "points": [
+                [
+                    2663,
+                    23
+                ],
+                [
+                    2712,
+                    23
+                ],
+                [
+                    2712,
+                    1004
+                ],
+                [
+                    2663,
+                    1004
+                ]
+            ],
+            "rec_score": 0.8827105164527893
+        },
+        {
+            "content": "昨年発足した高市政権は、「強い経済を作り、日本列島を強",
+            "det_score": 0.7827043203858409,
+            "direction": "vertical",
+            "points": [
+                [
+                    3481,
+                    14
+                ],
+                [
+                    3539,
+                    14
+                ],
+                [
+                    3542,
+                    1012
+                ],
+                [
+                    3484,
+                    1012
+                ]
+            ],
+            "rec_score": 0.9986570477485657
+        },
+        {
+            "content": "く豊かにする。そして世界の真ん中で咲き誇る日本外交を取",
+            "det_score": 0.8425919678795081,
+            "direction": "vertical",
+            "points": [
+                [
+                    3434,
+                    17
+                ],
+                [
+                    3484,
+                    17
+                ],
+                [
+                    3487,
+                    1009
+                ],
+                [
+                    3437,
+                    1009
+                ]
+            ],
+            "rec_score": 0.9931429624557495
+        },
+        {
+            "content": "り戻す」ことを公約としています。私は与党の一員として、こ",
+            "det_score": 0.82001675771381,
+            "direction": "vertical",
+            "points": [
+                [
+                    3390,
+                    23
+                ],
+                [
+                    3431,
+                    23
+                ],
+                [
+                    3431,
+                    1007
+                ],
+                [
+                    3390,
+                    1007
+                ]
+            ],
+            "rec_score": 0.8651363849639893
+        },
+        {
+            "content": "の政権を全身全霊で支えてまいります。",
+            "det_score": 0.7695414831491266,
+            "direction": "vertical",
+            "points": [
+                [
+                    3337,
+                    23
+                ],
+                [
+                    3379,
+                    23
+                ],
+                [
+                    3379,
+                    665
+                ],
+                [
+                    3337,
+                    665
+                ]
+            ],
+            "rec_score": 0.9972427487373352
+        },
+        {
+            "content": "の補正予算と22兆円の令和8年度予算を編成いたしました。",
+            "det_score": 0.8054793584289491,
+            "direction": "vertical",
+            "points": [
+                [
+                    3230,
+                    20
+                ],
+                [
+                    3279,
+                    20
+                ],
+                [
+                    3279,
+                    1004
+                ],
+                [
+                    3230,
+                    1004
+                ]
+            ],
+            "rec_score": 0.36200088262557983
+        },
+        {
+            "content": "今後も公認会計士の実務経験を生かし、物価上昇を上回る",
+            "det_score": 0.7538598209130959,
+            "direction": "vertical",
+            "points": [
+                [
+                    3180,
+                    17
+                ],
+                [
+                    3230,
+                    17
+                ],
+                [
+                    3224,
+                    1010
+                ],
+                [
+                    3174,
+                    1009
+                ]
+            ],
+            "rec_score": 0.998056948184967
+        },
+        {
+            "content": "賃上げの実現と、中小企業振興に向けた経済環境の整備に",
+            "det_score": 0.8345348679608195,
+            "direction": "vertical",
+            "points": [
+                [
+                    3122,
+                    17
+                ],
+                [
+                    3180,
+                    17
+                ],
+                [
+                    3180,
+                    1009
+                ],
+                [
+                    3122,
+                    1009
+                ]
+            ],
+            "rec_score": 0.864481508731842
+        },
+        {
+            "content": "邁進いたします。",
+            "det_score": 0.8247014532300914,
+            "direction": "vertical",
+            "points": [
+                [
+                    3075,
+                    20
+                ],
+                [
+                    3124,
+                    20
+                ],
+                [
+                    3124,
+                    305
+                ],
+                [
+                    3075,
+                    305
+                ]
+            ],
+            "rec_score": 0.9783819317817688
+        },
+        {
+            "content": "現在、私は自民党法務部会長として、外国人との真の共生社",
+            "det_score": 0.7976932539287881,
+            "direction": "vertical",
+            "points": [
+                [
+                    3025,
+                    20
+                ],
+                [
+                    3075,
+                    20
+                ],
+                [
+                    3075,
+                    1009
+                ],
+                [
+                    3025,
+                    1009
+                ]
+            ],
+            "rec_score": 0.9988549947738647
+        },
+        {
+            "content": "会をめざして、在留資格の厳格な運用、在留外国人の社会保",
+            "det_score": 0.8133980472848215,
+            "direction": "vertical",
+            "points": [
+                [
+                    2975,
+                    23
+                ],
+                [
+                    3017,
+                    23
+                ],
+                [
+                    3017,
+                    1007
+                ],
+                [
+                    2975,
+                    1007
+                ]
+            ],
+            "rec_score": 0.9892470836639404
+        },
+        {
+            "content": "険料未納や制度悪用の根絶など、方向性をとりまとめまし",
+            "det_score": 0.821367902727304,
+            "direction": "vertical",
+            "points": [
+                [
+                    2920,
+                    20
+                ],
+                [
+                    2970,
+                    20
+                ],
+                [
+                    2970,
+                    1007
+                ],
+                [
+                    2920,
+                    1007
+                ]
+            ],
+            "rec_score": 0.9954373240470886
+        },
+        {
+            "content": "た。また農林水産副大臣の経験から、今後5年間を「農業構",
+            "det_score": 0.7779192728853868,
+            "direction": "vertical",
+            "points": [
+                [
+                    2873,
+                    23
+                ],
+                [
+                    2914,
+                    23
+                ],
+                [
+                    2914,
+                    1004
+                ],
+                [
+                    2873,
+                    1004
+                ]
+            ],
+            "rec_score": 0.936601459980011
+        },
+        {
+            "content": "造転換集中対策期間」とし、別枠予算を計上いたしました。",
+            "det_score": 0.8161721412525621,
+            "direction": "vertical",
+            "points": [
+                [
+                    2815,
+                    20
+                ],
+                [
+                    2865,
+                    20
+                ],
+                [
+                    2865,
+                    1004
+                ],
+                [
+                    2815,
+                    1004
+                ]
+            ],
+            "rec_score": 0.9570252299308777
+        },
+        {
+            "content": "の開通などの成果を上げることができました。今後は、湖南",
+            "det_score": 0.8335597703430785,
+            "direction": "vertical",
+            "points": [
+                [
+                    2613,
+                    20
+                ],
+                [
+                    2657,
+                    20
+                ],
+                [
+                    2654,
+                    1007
+                ],
+                [
+                    2610,
+                    1007
+                ]
+            ],
+            "rec_score": 0.9963425993919373
+        },
+        {
+            "content": "市域での4車線化や国道8号バイパスの早期供用、名神名阪",
+            "det_score": 0.7778353090351602,
+            "direction": "vertical",
+            "points": [
+                [
+                    2563,
+                    23
+                ],
+                [
+                    2605,
+                    23
+                ],
+                [
+                    2605,
+                    1007
+                ],
+                [
+                    2563,
+                    1007
+                ]
+            ],
+            "rec_score": 0.9458357095718384
+        },
+        {
+            "content": "連絡道路や大津山科バイパスの早期実現に引き続き全力で",
+            "det_score": 0.8071873915179268,
+            "direction": "vertical",
+            "points": [
+                [
+                    2505,
+                    20
+                ],
+                [
+                    2555,
+                    20
+                ],
+                [
+                    2555,
+                    1009
+                ],
+                [
+                    2505,
+                    1009
+                ]
+            ],
+            "rec_score": 0.9972087144851685
+        },
+        {
+            "content": "取り組んでまいります。",
+            "det_score": 0.8368401747663932,
+            "direction": "vertical",
+            "points": [
+                [
+                    2455,
+                    20
+                ],
+                [
+                    2500,
+                    20
+                ],
+                [
+                    2502,
+                    406
+                ],
+                [
+                    2458,
+                    406
+                ]
+            ],
+            "rec_score": 0.9998998641967773
+        }
+    ]
+}

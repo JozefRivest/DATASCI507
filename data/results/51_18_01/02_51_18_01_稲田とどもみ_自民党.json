@@ -1,0 +1,2947 @@
+{
+    "figures": [
+        {
+            "box": [
+                162,
+                178,
+                829,
+                513
+            ],
+            "direction": "horizontal",
+            "order": 2,
+            "paragraphs": [
+                {
+                    "box": [
+                        307,
+                        191,
+                        420,
+                        256
+                    ],
+                    "contents": "18800000000000",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        387,
+                        242,
+                        437,
+                        270
+                    ],
+                    "contents": "8-",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        603,
+                        200,
+                        666,
+                        225
+                    ],
+                    "contents": "保険料",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        653,
+                        324,
+                        697,
+                        352
+                    ],
+                    "contents": "医療",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        735,
+                        324,
+                        780,
+                        352
+                    ],
+                    "contents": "介護",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        744,
+                        380,
+                        771,
+                        416
+                    ],
+                    "contents": "図",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                172,
+                710,
+                847,
+                1048
+            ],
+            "direction": "horizontal",
+            "order": 4,
+            "paragraphs": [
+                {
+                    "box": [
+                        221,
+                        855,
+                        243,
+                        878
+                    ],
+                    "contents": "@",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        246,
+                        895,
+                        274,
+                        923
+                    ],
+                    "contents": "○",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        304,
+                        895,
+                        332,
+                        923
+                    ],
+                    "contents": "◎",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        384,
+                        976,
+                        434,
+                        996
+                    ],
+                    "contents": "000",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        655,
+                        791,
+                        727,
+                        839
+                    ],
+                    "contents": "食品",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        645,
+                        873,
+                        823,
+                        925
+                    ],
+                    "contents": "憲法\n| 自衛隊 √\n| 緊急事態条項",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        589,
+                        968,
+                        655,
+                        1021
+                    ],
+                    "contents": "00000",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                524,
+                1076,
+                933,
+                1640
+            ],
+            "direction": "horizontal",
+            "order": 8,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                940,
+                174,
+                1652,
+                505
+            ],
+            "direction": "horizontal",
+            "order": 11,
+            "paragraphs": [
+                {
+                    "box": [
+                        1001,
+                        413,
+                        1178,
+                        450
+                    ],
+                    "contents": "インバウンドの地方誘客",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1059,
+                        447,
+                        1134,
+                        476
+                    ],
+                    "contents": "N",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1020,
+                        476,
+                        1172,
+                        501
+                    ],
+                    "contents": "¥ 国際観光旅客税",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1463,
+                        411,
+                        1529,
+                        447
+                    ],
+                    "contents": "20009",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                972,
+                713,
+                1637,
+                1038
+            ],
+            "direction": "horizontal",
+            "order": 14,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                955,
+                1243,
+                1645,
+                1589
+            ],
+            "direction": "horizontal",
+            "order": 16,
+            "paragraphs": [
+                {
+                    "box": [
+                        1239,
+                        1263,
+                        1391,
+                        1326
+                    ],
+                    "contents": "学童保育",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1423,
+                        1326,
+                        1517,
+                        1350
+                    ],
+                    "contents": "子ども食堂",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1399,
+                        1345,
+                        1540,
+                        1382
+                    ],
+                    "contents": "100",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1526,
+                        1520,
+                        1634,
+                        1565
+                    ],
+                    "contents": "合会",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1812,
+                183,
+                2388,
+                498
+            ],
+            "direction": "horizontal",
+            "order": 18,
+            "paragraphs": [
+                {
+                    "box": [
+                        1842,
+                        289,
+                        1935,
+                        312
+                    ],
+                    "contents": "小浜ルート",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1906,
+                        338,
+                        1957,
+                        376
+                    ],
+                    "contents": "京都",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1911,
+                        425,
+                        1971,
+                        453
+                    ],
+                    "contents": "新大阪",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2190,
+                        405,
+                        2248,
+                        442
+                    ],
+                    "contents": "..",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2298,
+                        411,
+                        2339,
+                        431
+                    ],
+                    "contents": "...",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1823,
+                716,
+                2381,
+                1042
+            ],
+            "direction": "horizontal",
+            "order": 21,
+            "paragraphs": [
+                {
+                    "box": [
+                        1888,
+                        723,
+                        1977,
+                        751
+                    ],
+                    "contents": "国道8号線",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1949,
+                        833,
+                        2046,
+                        864
+                    ],
+                    "contents": "◎渋滞緩和",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1940,
+                        849,
+                        2050,
+                        893
+                    ],
+                    "contents": "19日目",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1733,
+                1246,
+                2465,
+                1588
+            ],
+            "direction": "horizontal",
+            "order": 23,
+            "paragraphs": [
+                {
+                    "box": [
+                        1933,
+                        1238,
+                        2021,
+                        1283
+                    ],
+                    "contents": ",¥10",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2162,
+                        1399,
+                        2198,
+                        1491
+                    ],
+                    "contents": "□□□",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2278,
+                        1460,
+                        2425,
+                        1494
+                    ],
+                    "contents": "\\100億宣言/",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2523,
+                4,
+                4302,
+                1600
+            ],
+            "direction": "vertical",
+            "order": 24,
+            "paragraphs": [
+                {
+                    "box": [
+                        4183,
+                        537,
+                        4293,
+                        1512
+                    ],
+                    "contents": "福井一区 自民党公認",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4076,
+                        574,
+                        4156,
+                        788
+                    ],
+                    "contents": "いなだ",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3841,
+                        428,
+                        4106,
+                        1581
+                    ],
+                    "contents": "稲田ともみ",
+                    "direction": "vertical",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3259,
+                        0,
+                        3908,
+                        1698
+                    ],
+                    "contents": "全ての力を",
+                    "direction": "vertical",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2972,
+                        0,
+                        3457,
+                        939
+                    ],
+                    "contents": "福井く",
+                    "direction": "vertical",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2893,
+                        7,
+                        3018,
+                        193
+                    ],
+                    "contents": "伝統",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2829,
+                        92,
+                        2900,
+                        228
+                    ],
+                    "contents": "創造",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2864,
+                        906,
+                        3152,
+                        961
+                    ],
+                    "contents": "プロフィール",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3224,
+                        1003,
+                        3350,
+                        1561
+                    ],
+                    "contents": "福井県今立郡今立町(現·越前市)生まれ\n早稲田大学法学部卒業\n●弁護士",
+                    "direction": "vertical",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3171,
+                        974,
+                        3213,
+                        1373
+                    ],
+                    "contents": "●平成17年初当選·当選7回",
+                    "direction": "vertical",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3124,
+                        993,
+                        3166,
+                        1562
+                    ],
+                    "contents": "安倍内閣において、内閣府特命担当大臣、",
+                    "direction": "vertical",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3077,
+                        999,
+                        3119,
+                        1258
+                    ],
+                    "contents": "防衛大臣を務める",
+                    "direction": "vertical",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3042,
+                        1005,
+                        3075,
+                        1534
+                    ],
+                    "contents": "自民党政務調査会長2期、幹事長代行",
+                    "direction": "vertical",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2992,
+                        1002,
+                        3033,
+                        1325
+                    ],
+                    "contents": "幹事長代理などを歴任",
+                    "direction": "vertical",
+                    "order": 13,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2953,
+                        1005,
+                        2986,
+                        1522
+                    ],
+                    "contents": "自民党整備新幹線等鉄道調査会会長、",
+                    "direction": "vertical",
+                    "order": 14,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2909,
+                        1005,
+                        2942,
+                        1570
+                    ],
+                    "contents": "豪雪地帯対策に関するPT座長を務める",
+                    "direction": "vertical",
+                    "order": 15,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2862,
+                        993,
+                        2903,
+                        1384
+                    ],
+                    "contents": "ランニングとサウナが日課",
+                    "direction": "vertical",
+                    "order": 16,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2520,
+                        15,
+                        2767,
+                        1600
+                    ],
+                    "contents": "「強くて優しい国」のための八策\n走って走って走って、全ての力を福井へ",
+                    "direction": "vertical",
+                    "order": 17,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                131,
+                6,
+                629,
+                75
+            ],
+            "contents": "7 医療·介護·福祉",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                126,
+                84,
+                896,
+                165
+            ],
+            "contents": "サービスの受け手·提供者両方にとって持続可能で良質\nな医療·社会保障制度へ改革します",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                124,
+                542,
+                895,
+                701
+            ],
+            "contents": "· 外交·安全保障·憲法改正\n適切な防衛力の裏付けのもと法と秩序を重んじる日本\n外交を展開し、憲法改正の実現に取り組みます",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                124,
+                1306,
+                301,
+                1338
+            ],
+            "contents": "ホームページ",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                398,
+                1306,
+                431,
+                1339
+            ],
+            "contents": "×",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                145,
+                1543,
+                487,
+                1577
+            ],
+            "contents": "Facebook\nInstagram",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                958,
+                7,
+                1261,
+                73
+            ],
+            "contents": "4\n観光立国",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                939,
+                83,
+                1517,
+                165
+            ],
+            "contents": "福井が誇る文化財インフラを活用し、\nインバウンドの力で福井を元気にします",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                952,
+                545,
+                1325,
+                610
+            ],
+            "contents": "5\n農林水産業",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                938,
+                621,
+                1701,
+                702
+            ],
+            "contents": "デジタルの力も使い、食料安全保障や輸出など世界を\n見据えた強靭な農林水産業へと転換します",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                940,
+                1080,
+                1695,
+                1236
+            ],
+            "contents": "女性活躍·子育て支援\nすべての女性と子どもが安心·安全に生き生きと暮らす\nことができる選択肢を示します",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                1748,
+                8,
+                2306,
+                165
+            ],
+            "contents": "1新幹線\n北陸新幹線小浜ルートの早期決定と\n日本の新幹線技術を世界にひろげます",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1757,
+                543,
+                2128,
+                610
+            ],
+            "contents": "国土強靭化",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1746,
+                621,
+                2361,
+                701
+            ],
+            "contents": "どこにいても災害に強く\n便利で暮らしやすい日本列島を実現します",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1746,
+                1081,
+                2364,
+                1237
+            ],
+            "contents": "中小·中堅企業支援\n賃上げと価格転嫁を確実に実現できるよう\n福井の中小·中堅企業を応援します",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Instagram",
+            "det_score": 0.8720995926072078,
+            "direction": "horizontal",
+            "points": [
+                [
+                    332,
+                    1539
+                ],
+                [
+                    489,
+                    1539
+                ],
+                [
+                    489,
+                    1581
+                ],
+                [
+                    332,
+                    1581
+                ]
+            ],
+            "rec_score": 0.9989274740219116
+        },
+        {
+            "content": "Facebook",
+            "det_score": 0.8469583453759865,
+            "direction": "horizontal",
+            "points": [
+                [
+                    141,
+                    1542
+                ],
+                [
+                    293,
+                    1542
+                ],
+                [
+                    293,
+                    1576
+                ],
+                [
+                    141,
+                    1576
+                ]
+            ],
+            "rec_score": 0.9996512532234192
+        },
+        {
+            "content": "合会",
+            "det_score": 0.5429994439730397,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1526,
+                    1520
+                ],
+                [
+                    1634,
+                    1520
+                ],
+                [
+                    1634,
+                    1565
+                ],
+                [
+                    1526,
+                    1565
+                ]
+            ],
+            "rec_score": 0.13732251524925232
+        },
+        {
+            "content": "\\100億宣言/",
+            "det_score": 0.6431546614846991,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2278,
+                    1460
+                ],
+                [
+                    2425,
+                    1460
+                ],
+                [
+                    2425,
+                    1494
+                ],
+                [
+                    2278,
+                    1494
+                ]
+            ],
+            "rec_score": 0.740481436252594
+        },
+        {
+            "content": "□□□",
+            "det_score": 0.6228459507226944,
+            "direction": "vertical",
+            "points": [
+                [
+                    2162,
+                    1399
+                ],
+                [
+                    2198,
+                    1399
+                ],
+                [
+                    2198,
+                    1491
+                ],
+                [
+                    2162,
+                    1491
+                ]
+            ],
+            "rec_score": 0.9817616939544678
+        },
+        {
+            "content": "100",
+            "det_score": 0.6977849511704485,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1399,
+                    1345
+                ],
+                [
+                    1540,
+                    1345
+                ],
+                [
+                    1540,
+                    1382
+                ],
+                [
+                    1399,
+                    1382
+                ]
+            ],
+            "rec_score": 0.030470887199044228
+        },
+        {
+            "content": "子ども食堂",
+            "det_score": 0.8051194185896438,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1416,
+                    1320
+                ],
+                [
+                    1521,
+                    1320
+                ],
+                [
+                    1521,
+                    1354
+                ],
+                [
+                    1416,
+                    1354
+                ]
+            ],
+            "rec_score": 0.9944988489151001
+        },
+        {
+            "content": "×",
+            "det_score": 0.7252351269125938,
+            "direction": "horizontal",
+            "points": [
+                [
+                    398,
+                    1306
+                ],
+                [
+                    431,
+                    1306
+                ],
+                [
+                    431,
+                    1339
+                ],
+                [
+                    398,
+                    1339
+                ]
+            ],
+            "rec_score": 0.534417986869812
+        },
+        {
+            "content": "ホームページ",
+            "det_score": 0.9169954911825505,
+            "direction": "horizontal",
+            "points": [
+                [
+                    122,
+                    1303
+                ],
+                [
+                    304,
+                    1303
+                ],
+                [
+                    304,
+                    1337
+                ],
+                [
+                    122,
+                    1337
+                ]
+            ],
+            "rec_score": 0.9999263286590576
+        },
+        {
+            "content": "学童保育",
+            "det_score": 0.7959676643814704,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1277,
+                    1261
+                ],
+                [
+                    1360,
+                    1261
+                ],
+                [
+                    1360,
+                    1286
+                ],
+                [
+                    1277,
+                    1286
+                ]
+            ],
+            "rec_score": 0.9965996146202087
+        },
+        {
+            "content": ",¥10",
+            "det_score": 0.5076450402183191,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1933,
+                    1238
+                ],
+                [
+                    2021,
+                    1238
+                ],
+                [
+                    2021,
+                    1283
+                ],
+                [
+                    1933,
+                    1283
+                ]
+            ],
+            "rec_score": 0.1978674978017807
+        },
+        {
+            "content": "福井の中小·中堅企業を応援します",
+            "det_score": 0.9330532328145844,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1750,
+                    1202
+                ],
+                [
+                    2251,
+                    1202
+                ],
+                [
+                    2251,
+                    1235
+                ],
+                [
+                    1750,
+                    1235
+                ]
+            ],
+            "rec_score": 0.9989745020866394
+        },
+        {
+            "content": "ことができる選択肢を示します",
+            "det_score": 0.8638043470423796,
+            "direction": "horizontal",
+            "points": [
+                [
+                    943,
+                    1202
+                ],
+                [
+                    1385,
+                    1202
+                ],
+                [
+                    1385,
+                    1235
+                ],
+                [
+                    943,
+                    1235
+                ]
+            ],
+            "rec_score": 0.9998844861984253
+        },
+        {
+            "content": "賃上げと価格転嫁を確実に実現できるよう",
+            "det_score": 0.8931463092203699,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1747,
+                    1154
+                ],
+                [
+                    2364,
+                    1154
+                ],
+                [
+                    2364,
+                    1196
+                ],
+                [
+                    1747,
+                    1196
+                ]
+            ],
+            "rec_score": 0.9968246221542358
+        },
+        {
+            "content": "すべての女性と子どもが安心·安全に生き生きと暮らす",
+            "det_score": 0.9023839507646825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    943,
+                    1154
+                ],
+                [
+                    1700,
+                    1154
+                ],
+                [
+                    1700,
+                    1196
+                ],
+                [
+                    943,
+                    1196
+                ]
+            ],
+            "rec_score": 0.9993173480033875
+        },
+        {
+            "content": "女性活躍·子育て支援",
+            "det_score": 0.8306906170016523,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1004,
+                    1083
+                ],
+                [
+                    1587,
+                    1083
+                ],
+                [
+                    1587,
+                    1142
+                ],
+                [
+                    1004,
+                    1142
+                ]
+            ],
+            "rec_score": 0.9993376731872559
+        },
+        {
+            "content": "中小·中堅企業支援",
+            "det_score": 0.8560959597176869,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1811,
+                    1078
+                ],
+                [
+                    2339,
+                    1078
+                ],
+                [
+                    2339,
+                    1145
+                ],
+                [
+                    1811,
+                    1145
+                ]
+            ],
+            "rec_score": 0.9965634942054749
+        },
+        {
+            "content": "防衛大臣を務める",
+            "det_score": 0.7845763057255402,
+            "direction": "vertical",
+            "points": [
+                [
+                    3077,
+                    999
+                ],
+                [
+                    3119,
+                    999
+                ],
+                [
+                    3119,
+                    1258
+                ],
+                [
+                    3077,
+                    1258
+                ]
+            ],
+            "rec_score": 0.9991146326065063
+        },
+        {
+            "content": "自民党政務調査会長2期、幹事長代行",
+            "det_score": 0.75894549629189,
+            "direction": "vertical",
+            "points": [
+                [
+                    3042,
+                    1005
+                ],
+                [
+                    3075,
+                    1005
+                ],
+                [
+                    3075,
+                    1534
+                ],
+                [
+                    3042,
+                    1534
+                ]
+            ],
+            "rec_score": 0.9967981576919556
+        },
+        {
+            "content": "幹事長代理などを歴任",
+            "det_score": 0.7676731403881996,
+            "direction": "vertical",
+            "points": [
+                [
+                    2992,
+                    1002
+                ],
+                [
+                    3033,
+                    1002
+                ],
+                [
+                    3033,
+                    1325
+                ],
+                [
+                    2992,
+                    1325
+                ]
+            ],
+            "rec_score": 0.9993371963500977
+        },
+        {
+            "content": "自民党整備新幹線等鉄道調査会会長、",
+            "det_score": 0.751714317295058,
+            "direction": "vertical",
+            "points": [
+                [
+                    2953,
+                    1005
+                ],
+                [
+                    2986,
+                    1005
+                ],
+                [
+                    2986,
+                    1522
+                ],
+                [
+                    2953,
+                    1522
+                ]
+            ],
+            "rec_score": 0.8818149566650391
+        },
+        {
+            "content": "豪雪地帯対策に関するPT座長を務める",
+            "det_score": 0.763409344589009,
+            "direction": "vertical",
+            "points": [
+                [
+                    2909,
+                    1005
+                ],
+                [
+                    2942,
+                    1005
+                ],
+                [
+                    2942,
+                    1570
+                ],
+                [
+                    2909,
+                    1570
+                ]
+            ],
+            "rec_score": 0.9931269288063049
+        },
+        {
+            "content": "安倍内閣において、内閣府特命担当大臣、",
+            "det_score": 0.7917631251254567,
+            "direction": "vertical",
+            "points": [
+                [
+                    3124,
+                    993
+                ],
+                [
+                    3166,
+                    993
+                ],
+                [
+                    3166,
+                    1562
+                ],
+                [
+                    3124,
+                    1562
+                ]
+            ],
+            "rec_score": 0.8296915888786316
+        },
+        {
+            "content": "福井県今立郡今立町(現·越前市)生まれ",
+            "det_score": 0.7877735874257251,
+            "direction": "vertical",
+            "points": [
+                [
+                    3304,
+                    993
+                ],
+                [
+                    3337,
+                    993
+                ],
+                [
+                    3337,
+                    1556
+                ],
+                [
+                    3304,
+                    1556
+                ]
+            ],
+            "rec_score": 0.6350277662277222
+        },
+        {
+            "content": "早稲田大学法学部卒業",
+            "det_score": 0.7866881104692294,
+            "direction": "vertical",
+            "points": [
+                [
+                    3260,
+                    993
+                ],
+                [
+                    3293,
+                    993
+                ],
+                [
+                    3293,
+                    1323
+                ],
+                [
+                    3260,
+                    1323
+                ]
+            ],
+            "rec_score": 0.9995551109313965
+        },
+        {
+            "content": "ランニングとサウナが日課",
+            "det_score": 0.7901733647021212,
+            "direction": "vertical",
+            "points": [
+                [
+                    2862,
+                    993
+                ],
+                [
+                    2903,
+                    993
+                ],
+                [
+                    2903,
+                    1384
+                ],
+                [
+                    2862,
+                    1384
+                ]
+            ],
+            "rec_score": 0.9967098832130432
+        },
+        {
+            "content": "●平成17年初当選·当選7回",
+            "det_score": 0.7848866692781449,
+            "direction": "vertical",
+            "points": [
+                [
+                    3171,
+                    974
+                ],
+                [
+                    3213,
+                    974
+                ],
+                [
+                    3213,
+                    1373
+                ],
+                [
+                    3171,
+                    1373
+                ]
+            ],
+            "rec_score": 0.9500131011009216
+        },
+        {
+            "content": "●弁護士",
+            "det_score": 0.7601634234053903,
+            "direction": "vertical",
+            "points": [
+                [
+                    3213,
+                    971
+                ],
+                [
+                    3257,
+                    971
+                ],
+                [
+                    3257,
+                    1109
+                ],
+                [
+                    3213,
+                    1109
+                ]
+            ],
+            "rec_score": 0.9962464570999146
+        },
+        {
+            "content": "00000",
+            "det_score": 0.5546076731490237,
+            "direction": "horizontal",
+            "points": [
+                [
+                    589,
+                    968
+                ],
+                [
+                    655,
+                    968
+                ],
+                [
+                    655,
+                    1021
+                ],
+                [
+                    589,
+                    1021
+                ]
+            ],
+            "rec_score": 0.0756964161992073
+        },
+        {
+            "content": "000",
+            "det_score": 0.5629132962946234,
+            "direction": "horizontal",
+            "points": [
+                [
+                    384,
+                    976
+                ],
+                [
+                    434,
+                    976
+                ],
+                [
+                    434,
+                    996
+                ],
+                [
+                    384,
+                    996
+                ]
+            ],
+            "rec_score": 0.712546169757843
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8560919332280323,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2865,
+                    903
+                ],
+                [
+                    3152,
+                    903
+                ],
+                [
+                    3152,
+                    965
+                ],
+                [
+                    2865,
+                    965
+                ]
+            ],
+            "rec_score": 0.9999232292175293
+        },
+        {
+            "content": "| 緊急事態条項",
+            "det_score": 0.8493589070970065,
+            "direction": "horizontal",
+            "points": [
+                [
+                    683,
+                    895
+                ],
+                [
+                    824,
+                    895
+                ],
+                [
+                    824,
+                    929
+                ],
+                [
+                    683,
+                    929
+                ]
+            ],
+            "rec_score": 0.308695912361145
+        },
+        {
+            "content": "◎",
+            "det_score": 0.520699228706031,
+            "direction": "horizontal",
+            "points": [
+                [
+                    304,
+                    895
+                ],
+                [
+                    332,
+                    895
+                ],
+                [
+                    332,
+                    923
+                ],
+                [
+                    304,
+                    923
+                ]
+            ],
+            "rec_score": 0.3338449001312256
+        },
+        {
+            "content": "○",
+            "det_score": 0.5395265550448977,
+            "direction": "horizontal",
+            "points": [
+                [
+                    246,
+                    895
+                ],
+                [
+                    274,
+                    895
+                ],
+                [
+                    274,
+                    923
+                ],
+                [
+                    246,
+                    923
+                ]
+            ],
+            "rec_score": 0.670063316822052
+        },
+        {
+            "content": "| 自衛隊 √",
+            "det_score": 0.6670641068552362,
+            "direction": "horizontal",
+            "points": [
+                [
+                    680,
+                    873
+                ],
+                [
+                    790,
+                    866
+                ],
+                [
+                    791,
+                    894
+                ],
+                [
+                    681,
+                    901
+                ]
+            ],
+            "rec_score": 0.03937439247965813
+        },
+        {
+            "content": "憲法",
+            "det_score": 0.7141972755899234,
+            "direction": "horizontal",
+            "points": [
+                [
+                    630,
+                    870
+                ],
+                [
+                    677,
+                    870
+                ],
+                [
+                    677,
+                    898
+                ],
+                [
+                    630,
+                    898
+                ]
+            ],
+            "rec_score": 0.9998866319656372
+        },
+        {
+            "content": "19日目",
+            "det_score": 0.6957729724671343,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1940,
+                    856
+                ],
+                [
+                    2047,
+                    849
+                ],
+                [
+                    2050,
+                    886
+                ],
+                [
+                    1943,
+                    893
+                ]
+            ],
+            "rec_score": 0.08948775380849838
+        },
+        {
+            "content": "@",
+            "det_score": 0.5111716580059793,
+            "direction": "horizontal",
+            "points": [
+                [
+                    221,
+                    855
+                ],
+                [
+                    243,
+                    855
+                ],
+                [
+                    243,
+                    878
+                ],
+                [
+                    221,
+                    878
+                ]
+            ],
+            "rec_score": 0.6970643997192383
+        },
+        {
+            "content": "◎渋滞緩和",
+            "det_score": 0.7279650507604375,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1949,
+                    833
+                ],
+                [
+                    2046,
+                    833
+                ],
+                [
+                    2046,
+                    864
+                ],
+                [
+                    1949,
+                    864
+                ]
+            ],
+            "rec_score": 0.9958498477935791
+        },
+        {
+            "content": "食品",
+            "det_score": 0.6944432999742658,
+            "direction": "horizontal",
+            "points": [
+                [
+                    655,
+                    791
+                ],
+                [
+                    727,
+                    791
+                ],
+                [
+                    727,
+                    839
+                ],
+                [
+                    655,
+                    839
+                ]
+            ],
+            "rec_score": 0.4616797864437103
+        },
+        {
+            "content": "国道8号線",
+            "det_score": 0.7923862510002577,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1888,
+                    723
+                ],
+                [
+                    1977,
+                    723
+                ],
+                [
+                    1977,
+                    751
+                ],
+                [
+                    1888,
+                    751
+                ]
+            ],
+            "rec_score": 0.9998257160186768
+        },
+        {
+            "content": "便利で暮らしやすい日本列島を実現します",
+            "det_score": 0.7613645964271109,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1747,
+                    664
+                ],
+                [
+                    2353,
+                    664
+                ],
+                [
+                    2353,
+                    698
+                ],
+                [
+                    1747,
+                    698
+                ]
+            ],
+            "rec_score": 0.99955153465271
+        },
+        {
+            "content": "見据えた強靭な農林水産業へと転換します",
+            "det_score": 0.7370828382945264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    946,
+                    664
+                ],
+                [
+                    1551,
+                    664
+                ],
+                [
+                    1551,
+                    698
+                ],
+                [
+                    946,
+                    698
+                ]
+            ],
+            "rec_score": 0.9892324209213257
+        },
+        {
+            "content": "外交を展開し、憲法改正の実現に取り組みます",
+            "det_score": 0.7583955277306367,
+            "direction": "horizontal",
+            "points": [
+                [
+                    127,
+                    664
+                ],
+                [
+                    788,
+                    664
+                ],
+                [
+                    788,
+                    698
+                ],
+                [
+                    127,
+                    698
+                ]
+            ],
+            "rec_score": 0.9993305802345276
+        },
+        {
+            "content": "どこにいても災害に強く",
+            "det_score": 0.8566591215789415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1750,
+                    622
+                ],
+                [
+                    2107,
+                    622
+                ],
+                [
+                    2107,
+                    656
+                ],
+                [
+                    1750,
+                    656
+                ]
+            ],
+            "rec_score": 0.7706516981124878
+        },
+        {
+            "content": "デジタルの力も使い、食料安全保障や輸出など世界を",
+            "det_score": 0.7356675118547108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    943,
+                    622
+                ],
+                [
+                    1700,
+                    622
+                ],
+                [
+                    1700,
+                    656
+                ],
+                [
+                    943,
+                    656
+                ]
+            ],
+            "rec_score": 0.9968721270561218
+        },
+        {
+            "content": "適切な防衛力の裏付けのもと法と秩序を重んじる日本",
+            "det_score": 0.7761183774182157,
+            "direction": "horizontal",
+            "points": [
+                [
+                    127,
+                    622
+                ],
+                [
+                    896,
+                    622
+                ],
+                [
+                    896,
+                    656
+                ],
+                [
+                    127,
+                    656
+                ]
+            ],
+            "rec_score": 0.996583104133606
+        },
+        {
+            "content": "いなだ",
+            "det_score": 0.780905914748763,
+            "direction": "vertical",
+            "points": [
+                [
+                    4076,
+                    574
+                ],
+                [
+                    4156,
+                    574
+                ],
+                [
+                    4156,
+                    788
+                ],
+                [
+                    4076,
+                    788
+                ]
+            ],
+            "rec_score": 0.9928022027015686
+        },
+        {
+            "content": "福井一区 自民党公認",
+            "det_score": 0.8554268573491045,
+            "direction": "vertical",
+            "points": [
+                [
+                    4189,
+                    537
+                ],
+                [
+                    4291,
+                    537
+                ],
+                [
+                    4291,
+                    1508
+                ],
+                [
+                    4189,
+                    1508
+                ]
+            ],
+            "rec_score": 0.6933120489120483
+        },
+        {
+            "content": "国土強靭化",
+            "det_score": 0.8589488003394264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1817,
+                    546
+                ],
+                [
+                    2129,
+                    546
+                ],
+                [
+                    2129,
+                    608
+                ],
+                [
+                    1817,
+                    608
+                ]
+            ],
+            "rec_score": 0.984146237373352
+        },
+        {
+            "content": "農林水産業",
+            "det_score": 0.8751876389557691,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1009,
+                    540
+                ],
+                [
+                    1319,
+                    540
+                ],
+                [
+                    1319,
+                    611
+                ],
+                [
+                    1009,
+                    611
+                ]
+            ],
+            "rec_score": 0.9998939037322998
+        },
+        {
+            "content": "· 外交·安全保障·憲法改正",
+            "det_score": 0.8451573608318964,
+            "direction": "horizontal",
+            "points": [
+                [
+                    133,
+                    537
+                ],
+                [
+                    868,
+                    537
+                ],
+                [
+                    868,
+                    613
+                ],
+                [
+                    133,
+                    613
+                ]
+            ],
+            "rec_score": 0.26187822222709656
+        },
+        {
+            "content": "5",
+            "det_score": 0.504214302444261,
+            "direction": "horizontal",
+            "points": [
+                [
+                    943,
+                    542
+                ],
+                [
+                    1007,
+                    532
+                ],
+                [
+                    1017,
+                    602
+                ],
+                [
+                    954,
+                    612
+                ]
+            ],
+            "rec_score": 0.22849513590335846
+        },
+        {
+            "content": "稲田ともみ",
+            "det_score": 0.8451036946894933,
+            "direction": "vertical",
+            "points": [
+                [
+                    3841,
+                    428
+                ],
+                [
+                    4106,
+                    428
+                ],
+                [
+                    4106,
+                    1581
+                ],
+                [
+                    3841,
+                    1581
+                ]
+            ],
+            "rec_score": 0.9932231307029724
+        },
+        {
+            "content": "¥ 国際観光旅客税",
+            "det_score": 0.781005714924968,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1020,
+                    476
+                ],
+                [
+                    1172,
+                    476
+                ],
+                [
+                    1172,
+                    501
+                ],
+                [
+                    1020,
+                    501
+                ]
+            ],
+            "rec_score": 0.5004880428314209
+        },
+        {
+            "content": "N",
+            "det_score": 0.6726778051919408,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1059,
+                    447
+                ],
+                [
+                    1134,
+                    447
+                ],
+                [
+                    1134,
+                    476
+                ],
+                [
+                    1059,
+                    476
+                ]
+            ],
+            "rec_score": 0.024980692192912102
+        },
+        {
+            "content": "新大阪",
+            "det_score": 0.6576323598623276,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1911,
+                    425
+                ],
+                [
+                    1971,
+                    425
+                ],
+                [
+                    1971,
+                    453
+                ],
+                [
+                    1911,
+                    453
+                ]
+            ],
+            "rec_score": 0.999791145324707
+        },
+        {
+            "content": "インバウンドの地方誘客",
+            "det_score": 0.7105219871828369,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1001,
+                    417
+                ],
+                [
+                    1178,
+                    413
+                ],
+                [
+                    1178,
+                    447
+                ],
+                [
+                    1001,
+                    450
+                ]
+            ],
+            "rec_score": 0.5333369970321655
+        },
+        {
+            "content": "20009",
+            "det_score": 0.5260784555049169,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1463,
+                    411
+                ],
+                [
+                    1529,
+                    411
+                ],
+                [
+                    1529,
+                    447
+                ],
+                [
+                    1463,
+                    447
+                ]
+            ],
+            "rec_score": 0.017004862427711487
+        },
+        {
+            "content": "...",
+            "det_score": 0.6381357960079027,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2298,
+                    411
+                ],
+                [
+                    2339,
+                    411
+                ],
+                [
+                    2339,
+                    431
+                ],
+                [
+                    2298,
+                    431
+                ]
+            ],
+            "rec_score": 0.5750032067298889
+        },
+        {
+            "content": "..",
+            "det_score": 0.6742807157539032,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2190,
+                    405
+                ],
+                [
+                    2248,
+                    405
+                ],
+                [
+                    2248,
+                    442
+                ],
+                [
+                    2190,
+                    442
+                ]
+            ],
+            "rec_score": 0.48562929034233093
+        },
+        {
+            "content": "図",
+            "det_score": 0.5101155715603982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    744,
+                    380
+                ],
+                [
+                    771,
+                    380
+                ],
+                [
+                    771,
+                    416
+                ],
+                [
+                    744,
+                    416
+                ]
+            ],
+            "rec_score": 0.14269329607486725
+        },
+        {
+            "content": "京都",
+            "det_score": 0.5253440701380009,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1906,
+                    348
+                ],
+                [
+                    1951,
+                    338
+                ],
+                [
+                    1957,
+                    367
+                ],
+                [
+                    1912,
+                    376
+                ]
+            ],
+            "rec_score": 0.9999104738235474
+        },
+        {
+            "content": "介護",
+            "det_score": 0.6569202280774408,
+            "direction": "horizontal",
+            "points": [
+                [
+                    735,
+                    324
+                ],
+                [
+                    780,
+                    324
+                ],
+                [
+                    780,
+                    352
+                ],
+                [
+                    735,
+                    352
+                ]
+            ],
+            "rec_score": 0.9999662637710571
+        },
+        {
+            "content": "医療",
+            "det_score": 0.6570933483265065,
+            "direction": "horizontal",
+            "points": [
+                [
+                    653,
+                    324
+                ],
+                [
+                    697,
+                    324
+                ],
+                [
+                    697,
+                    352
+                ],
+                [
+                    653,
+                    352
+                ]
+            ],
+            "rec_score": 0.9948969483375549
+        },
+        {
+            "content": "小浜ルート",
+            "det_score": 0.6265987525383632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1836,
+                    284
+                ],
+                [
+                    1941,
+                    284
+                ],
+                [
+                    1941,
+                    318
+                ],
+                [
+                    1836,
+                    318
+                ]
+            ],
+            "rec_score": 0.9524931907653809
+        },
+        {
+            "content": "8-",
+            "det_score": 0.5398849747501887,
+            "direction": "horizontal",
+            "points": [
+                [
+                    387,
+                    242
+                ],
+                [
+                    437,
+                    242
+                ],
+                [
+                    437,
+                    270
+                ],
+                [
+                    387,
+                    270
+                ]
+            ],
+            "rec_score": 0.14787951111793518
+        },
+        {
+            "content": "18800000000000",
+            "det_score": 0.580127827703634,
+            "direction": "horizontal",
+            "points": [
+                [
+                    307,
+                    191
+                ],
+                [
+                    420,
+                    191
+                ],
+                [
+                    420,
+                    256
+                ],
+                [
+                    307,
+                    256
+                ]
+            ],
+            "rec_score": 0.00011414006439736113
+        },
+        {
+            "content": "保険料",
+            "det_score": 0.6055348377961379,
+            "direction": "horizontal",
+            "points": [
+                [
+                    603,
+                    200
+                ],
+                [
+                    666,
+                    200
+                ],
+                [
+                    666,
+                    225
+                ],
+                [
+                    603,
+                    225
+                ]
+            ],
+            "rec_score": 0.9897873401641846
+        },
+        {
+            "content": "日本の新幹線技術を世界にひろげます",
+            "det_score": 0.9214808051194877,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1753,
+                    127
+                ],
+                [
+                    2303,
+                    127
+                ],
+                [
+                    2303,
+                    160
+                ],
+                [
+                    1753,
+                    160
+                ]
+            ],
+            "rec_score": 0.9994906187057495
+        },
+        {
+            "content": "インバウンドの力で福井を元気にします",
+            "det_score": 0.8722259739252257,
+            "direction": "horizontal",
+            "points": [
+                [
+                    946,
+                    127
+                ],
+                [
+                    1510,
+                    127
+                ],
+                [
+                    1510,
+                    160
+                ],
+                [
+                    946,
+                    160
+                ]
+            ],
+            "rec_score": 0.9661621451377869
+        },
+        {
+            "content": "な医療·社会保障制度へ改革します",
+            "det_score": 0.9241774300333402,
+            "direction": "horizontal",
+            "points": [
+                [
+                    130,
+                    127
+                ],
+                [
+                    628,
+                    127
+                ],
+                [
+                    628,
+                    160
+                ],
+                [
+                    130,
+                    160
+                ]
+            ],
+            "rec_score": 0.9959854483604431
+        },
+        {
+            "content": "全ての力を",
+            "det_score": 0.7830553623405749,
+            "direction": "vertical",
+            "points": [
+                [
+                    3259,
+                    0
+                ],
+                [
+                    3817,
+                    0
+                ],
+                [
+                    3908,
+                    1668
+                ],
+                [
+                    3350,
+                    1698
+                ]
+            ],
+            "rec_score": 0.9240748882293701
+        },
+        {
+            "content": "創造",
+            "det_score": 0.7677234369037035,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2809,
+                    79
+                ],
+                [
+                    2914,
+                    79
+                ],
+                [
+                    2914,
+                    245
+                ],
+                [
+                    2809,
+                    245
+                ]
+            ],
+            "rec_score": 0.8861234188079834
+        },
+        {
+            "content": "福井く",
+            "det_score": 0.807613593754561,
+            "direction": "vertical",
+            "points": [
+                [
+                    2972,
+                    0
+                ],
+                [
+                    3433,
+                    0
+                ],
+                [
+                    3457,
+                    928
+                ],
+                [
+                    2995,
+                    939
+                ]
+            ],
+            "rec_score": 0.14054147899150848
+        },
+        {
+            "content": "北陸新幹線小浜ルートの早期決定と",
+            "det_score": 0.8275217586593379,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1747,
+                    82
+                ],
+                [
+                    2267,
+                    82
+                ],
+                [
+                    2267,
+                    124
+                ],
+                [
+                    1747,
+                    124
+                ]
+            ],
+            "rec_score": 0.9998337030410767
+        },
+        {
+            "content": "福井が誇る文化財インフラを活用し、",
+            "det_score": 0.8381664504885941,
+            "direction": "horizontal",
+            "points": [
+                [
+                    940,
+                    82
+                ],
+                [
+                    1471,
+                    82
+                ],
+                [
+                    1471,
+                    124
+                ],
+                [
+                    940,
+                    124
+                ]
+            ],
+            "rec_score": 0.998831033706665
+        },
+        {
+            "content": "サービスの受け手·提供者両方にとって持続可能で良質",
+            "det_score": 0.884994463182366,
+            "direction": "horizontal",
+            "points": [
+                [
+                    127,
+                    84
+                ],
+                [
+                    893,
+                    84
+                ],
+                [
+                    893,
+                    118
+                ],
+                [
+                    127,
+                    118
+                ]
+            ],
+            "rec_score": 0.9445124268531799
+        },
+        {
+            "content": "「強くて優しい国」のための八策",
+            "det_score": 0.8811670196803317,
+            "direction": "vertical",
+            "points": [
+                [
+                    2632,
+                    17
+                ],
+                [
+                    2757,
+                    17
+                ],
+                [
+                    2757,
+                    1593
+                ],
+                [
+                    2632,
+                    1593
+                ]
+            ],
+            "rec_score": 0.9871765375137329
+        },
+        {
+            "content": "伝統",
+            "det_score": 0.8022264766242401,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2902,
+                    7
+                ],
+                [
+                    3018,
+                    13
+                ],
+                [
+                    3009,
+                    193
+                ],
+                [
+                    2893,
+                    187
+                ]
+            ],
+            "rec_score": 0.7293891310691833
+        },
+        {
+            "content": "走って走って走って、全ての力を福井へ",
+            "det_score": 0.8659526986284662,
+            "direction": "vertical",
+            "points": [
+                [
+                    2530,
+                    6
+                ],
+                [
+                    2613,
+                    6
+                ],
+                [
+                    2613,
+                    1193
+                ],
+                [
+                    2530,
+                    1193
+                ]
+            ],
+            "rec_score": 0.9800925254821777
+        },
+        {
+            "content": "観光立国",
+            "det_score": 0.8998987178647296,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1004,
+                    0
+                ],
+                [
+                    1264,
+                    0
+                ],
+                [
+                    1264,
+                    79
+                ],
+                [
+                    1004,
+                    79
+                ]
+            ],
+            "rec_score": 0.9977340698242188
+        },
+        {
+            "content": "7 医療·介護·福祉",
+            "det_score": 0.797971171464517,
+            "direction": "horizontal",
+            "points": [
+                [
+                    116,
+                    0
+                ],
+                [
+                    633,
+                    0
+                ],
+                [
+                    634,
+                    76
+                ],
+                [
+                    117,
+                    82
+                ]
+            ],
+            "rec_score": 0.9077253937721252
+        },
+        {
+            "content": "1新幹線",
+            "det_score": 0.7407959487454953,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1739,
+                    0
+                ],
+                [
+                    2018,
+                    0
+                ],
+                [
+                    2018,
+                    82
+                ],
+                [
+                    1739,
+                    82
+                ]
+            ],
+            "rec_score": 0.9148833751678467
+        },
+        {
+            "content": "4",
+            "det_score": 0.5012461268644539,
+            "direction": "horizontal",
+            "points": [
+                [
+                    926,
+                    18
+                ],
+                [
+                    996,
+                    0
+                ],
+                [
+                    1026,
+                    51
+                ],
+                [
+                    956,
+                    84
+                ]
+            ],
+            "rec_score": 0.01959129236638546
+        }
+    ]
+}

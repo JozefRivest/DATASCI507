@@ -1,0 +1,2552 @@
+{
+    "figures": [
+        {
+            "box": [
+                1330,
+                376,
+                1535,
+                596
+            ],
+            "direction": "horizontal",
+            "order": 17,
+            "paragraphs": [
+                {
+                    "box": [
+                        1349,
+                        395,
+                        1521,
+                        572
+                    ],
+                    "contents": "10",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                23,
+                1632,
+                661,
+                1916
+            ],
+            "direction": "horizontal",
+            "order": 32,
+            "paragraphs": [
+                {
+                    "box": [
+                        249,
+                        1619,
+                        481,
+                        1678
+                    ],
+                    "contents": "比例区は",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        28,
+                        1650,
+                        661,
+                        1909
+                    ],
+                    "contents": "中道\n連合\n改革",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2037,
+                1822,
+                2317,
+                1957
+            ],
+            "direction": "horizontal",
+            "order": 41,
+            "paragraphs": [
+                {
+                    "box": [
+                        2049,
+                        1830,
+                        2303,
+                        1948
+                    ],
+                    "contents": "推薦\n連合福岡",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2428,
+                94,
+                2713,
+                490
+            ],
+            "direction": "horizontal",
+            "order": 42,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                33,
+                46,
+                2313,
+                230
+            ],
+            "contents": "生活者ファーストの政治の実現へ",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                37,
+                253,
+                1552,
+                377
+            ],
+            "contents": "物価高で国民の皆さんは困っています。暮らしの安定なくして、成長なし。\n物価や税金が上がっても、賃金は増えず社会保障も不安。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                38,
+                392,
+                871,
+                446
+            ],
+            "contents": "国民が求めているのは「数字」ではなく、",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                41,
+                460,
+                724,
+                515
+            ],
+            "contents": "「実感できる暮らしの安定」です。",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                38,
+                528,
+                985,
+                584
+            ],
+            "contents": "生活者と地域の声をまっすぐ国会に届けます。",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                67,
+                637,
+                114,
+                887
+            ],
+            "contents": "1次世代支援",
+            "direction": "vertical",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                67,
+                942,
+                115,
+                1144
+            ],
+            "contents": "4.農林水産",
+            "direction": "vertical",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                63,
+                1251,
+                104,
+                1378
+            ],
+            "contents": "外環境",
+            "direction": "vertical",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                144,
+                652,
+                454,
+                728
+            ],
+            "contents": "教育の無償化",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                476,
+                658,
+                779,
+                732
+            ],
+            "contents": "出産費用ゼロ",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                136,
+                762,
+                708,
+                914
+            ],
+            "contents": "子どもファーストの\n政策を推進します。",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                136,
+                989,
+                761,
+                1219
+            ],
+            "contents": "直接支払制度を\n通じて、食料自給率を\n向上させます。",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                106,
+                1273,
+                568,
+                1445
+            ],
+            "contents": "地球環境に配慮した\n持続可能なエネルギー\n政策に取り組みます。",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                656,
+                1256,
+                699,
+                1441
+            ],
+            "contents": "8安全保障",
+            "direction": "vertical",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                877,
+                640,
+                924,
+                862
+            ],
+            "contents": "○ 所得·雇用",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                881,
+                945,
+                923,
+                1144
+            ],
+            "contents": "5居住支援",
+            "direction": "vertical",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                1082,
+                454,
+                1311,
+                536
+            ],
+            "contents": "国民とともに\n政治を進める",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                940,
+                684,
+                1539,
+                914
+            ],
+            "contents": "平均年収を100万円\nアップさせる政策で\n生活を豊かに。",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                944,
+                988,
+                1530,
+                1219
+            ],
+            "contents": "家賃補助·安価な\n住宅の提供で\n「住まいの安心」を。",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                701,
+                1274,
+                1137,
+                1446
+            ],
+            "contents": "平和国家を堅持し、\n自立した安全·安心の\n国創りをします。",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1207,
+                1254,
+                1248,
+                1444
+            ],
+            "contents": "9共生社会",
+            "direction": "vertical",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1544,
+                450,
+                1754,
+                530
+            ],
+            "contents": "の約束",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1669,
+                639,
+                1715,
+                843
+            ],
+            "contents": "3社会保障",
+            "direction": "vertical",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1671,
+                942,
+                1716,
+                1205
+            ],
+            "contents": "6サイバー対策",
+            "direction": "vertical",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1770,
+                254,
+                2275,
+                617
+            ],
+            "contents": "食料品消費税\nずっと\n0\n%",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1731,
+                683,
+                2259,
+                914
+            ],
+            "contents": "老後の不安なく\n安心して暮らせる\n社会を創ります。",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1731,
+                988,
+                2237,
+                1219
+            ],
+            "contents": "偽情報·\n詐欺広告から\n国民を守ります。",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1253,
+                1276,
+                1759,
+                1445
+            ],
+            "contents": "多様性を認め合う共生\n社会づくりへあらゆる\n格差と差別を解消します。",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1794,
+                1236,
+                1879,
+                1448
+            ],
+            "contents": "S同価格く",
+            "direction": "vertical",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1870,
+                1274,
+                2265,
+                1445
+            ],
+            "contents": "福岡への首都機能\nバックアップ拠点の\n整備を目指します。",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                76,
+                1480,
+                2319,
+                1588
+            ],
+            "contents": "3\nつの\n改革\n正直で清潔な政治を貫く!\n2階\n国民の生活が第一」~福岡市、糸島市の課題解決に全力を尽くす!",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                151,
+                1925,
+                524,
+                1958
+            ],
+            "contents": "Centrist Reform Alliance",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                699,
+                1614,
+                2019,
+                1679
+            ],
+            "contents": "プロフィール\n松下政経塾出身/元福岡県議会 副議長",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                687,
+                1699,
+                1983,
+                1742
+            ],
+            "contents": "●1979年生まれ(46歳) ●日本大学法学部卒 ◎立憲民主党福岡県連 幹事長",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                688,
+                1754,
+                1329,
+                1839
+            ],
+            "contents": "●神戸製鋼所を経て松下政経塾 卒塾\n(パナソニック創業者松下幸之助氏が設立)",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                688,
+                1851,
+                1121,
+                1891
+            ],
+            "contents": "●衆議院議員 秘書(元首相)",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                687,
+                1904,
+                1354,
+                1947
+            ],
+            "contents": "◎福岡県議会議員 福岡市西区選出(4期)",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                1472,
+                1758,
+                2006,
+                1847
+            ],
+            "contents": "●JA福岡市正組合員\n福岡市西消防団今宿分団所属",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                1472,
+                1865,
+                1876,
+                1953
+            ],
+            "contents": "●妻(福岡女学院高卒、薬剤師)\n娘(6歳)·愛犬(いと)",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2343,
+                564,
+                2801,
+                1961
+            ],
+            "contents": "伝えだ\n中道改革連合\n乳",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Centrist Reform Alliance",
+            "det_score": 0.7960556542771494,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    1928
+                ],
+                [
+                    521,
+                    1928
+                ],
+                [
+                    521,
+                    1956
+                ],
+                [
+                    155,
+                    1956
+                ]
+            ],
+            "rec_score": 0.9983378648757935
+        },
+        {
+            "content": "娘(6歳)·愛犬(いと)",
+            "det_score": 0.8747789585163073,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1508,
+                    1908
+                ],
+                [
+                    1830,
+                    1908
+                ],
+                [
+                    1830,
+                    1952
+                ],
+                [
+                    1508,
+                    1952
+                ]
+            ],
+            "rec_score": 0.9956730604171753
+        },
+        {
+            "content": "◎福岡県議会議員 福岡市西区選出(4期)",
+            "det_score": 0.867882764244059,
+            "direction": "horizontal",
+            "points": [
+                [
+                    688,
+                    1908
+                ],
+                [
+                    1350,
+                    1906
+                ],
+                [
+                    1350,
+                    1941
+                ],
+                [
+                    688,
+                    1943
+                ]
+            ],
+            "rec_score": 0.685049295425415
+        },
+        {
+            "content": "連合福岡",
+            "det_score": 0.9050082699017679,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2048,
+                    1884
+                ],
+                [
+                    2304,
+                    1884
+                ],
+                [
+                    2304,
+                    1946
+                ],
+                [
+                    2048,
+                    1946
+                ]
+            ],
+            "rec_score": 0.9998470544815063
+        },
+        {
+            "content": "●妻(福岡女学院高卒、薬剤師)",
+            "det_score": 0.8836011085250535,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1478,
+                    1870
+                ],
+                [
+                    1872,
+                    1870
+                ],
+                [
+                    1872,
+                    1897
+                ],
+                [
+                    1478,
+                    1897
+                ]
+            ],
+            "rec_score": 0.5813918709754944
+        },
+        {
+            "content": "●衆議院議員 秘書(元首相)",
+            "det_score": 0.8803540933765843,
+            "direction": "horizontal",
+            "points": [
+                [
+                    688,
+                    1852
+                ],
+                [
+                    1120,
+                    1852
+                ],
+                [
+                    1120,
+                    1890
+                ],
+                [
+                    688,
+                    1890
+                ]
+            ],
+            "rec_score": 0.627798318862915
+        },
+        {
+            "content": "推薦",
+            "det_score": 0.8921927272694782,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2127,
+                    1824
+                ],
+                [
+                    2230,
+                    1824
+                ],
+                [
+                    2230,
+                    1886
+                ],
+                [
+                    2127,
+                    1886
+                ]
+            ],
+            "rec_score": 0.9987002015113831
+        },
+        {
+            "content": "福岡市西消防団今宿分団所属",
+            "det_score": 0.8540654876592532,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1508,
+                    1806
+                ],
+                [
+                    2004,
+                    1806
+                ],
+                [
+                    2004,
+                    1844
+                ],
+                [
+                    1508,
+                    1844
+                ]
+            ],
+            "rec_score": 0.9949297308921814
+        },
+        {
+            "content": "(パナソニック創業者松下幸之助氏が設立)",
+            "det_score": 0.9100959364526238,
+            "direction": "horizontal",
+            "points": [
+                [
+                    725,
+                    1804
+                ],
+                [
+                    1282,
+                    1804
+                ],
+                [
+                    1282,
+                    1837
+                ],
+                [
+                    725,
+                    1837
+                ]
+            ],
+            "rec_score": 0.8961920738220215
+        },
+        {
+            "content": "連合",
+            "det_score": 0.7990391698261263,
+            "direction": "horizontal",
+            "points": [
+                [
+                    414,
+                    1737
+                ],
+                [
+                    681,
+                    1737
+                ],
+                [
+                    681,
+                    1928
+                ],
+                [
+                    414,
+                    1928
+                ]
+            ],
+            "rec_score": 0.9833025336265564
+        },
+        {
+            "content": "●JA福岡市正組合員",
+            "det_score": 0.855026307781426,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1474,
+                    1761
+                ],
+                [
+                    1840,
+                    1761
+                ],
+                [
+                    1840,
+                    1799
+                ],
+                [
+                    1474,
+                    1799
+                ]
+            ],
+            "rec_score": 0.9050623774528503
+        },
+        {
+            "content": "●神戸製鋼所を経て松下政経塾 卒塾",
+            "det_score": 0.9109412639556206,
+            "direction": "horizontal",
+            "points": [
+                [
+                    690,
+                    1759
+                ],
+                [
+                    1325,
+                    1759
+                ],
+                [
+                    1325,
+                    1792
+                ],
+                [
+                    690,
+                    1792
+                ]
+            ],
+            "rec_score": 0.8487433195114136
+        },
+        {
+            "content": "乳",
+            "det_score": 0.5668168111023641,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2326,
+                    1639
+                ],
+                [
+                    2818,
+                    1639
+                ],
+                [
+                    2818,
+                    1981
+                ],
+                [
+                    2326,
+                    1981
+                ]
+            ],
+            "rec_score": 0.8337220549583435
+        },
+        {
+            "content": "改革",
+            "det_score": 0.7881707685708443,
+            "direction": "horizontal",
+            "points": [
+                [
+                    420,
+                    1677
+                ],
+                [
+                    670,
+                    1677
+                ],
+                [
+                    670,
+                    1832
+                ],
+                [
+                    420,
+                    1832
+                ]
+            ],
+            "rec_score": 0.9987362623214722
+        },
+        {
+            "content": "中道",
+            "det_score": 0.8491147177576082,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4,
+                    1620
+                ],
+                [
+                    468,
+                    1641
+                ],
+                [
+                    455,
+                    1939
+                ],
+                [
+                    0,
+                    1918
+                ]
+            ],
+            "rec_score": 0.9927918314933777
+        },
+        {
+            "content": "●1979年生まれ(46歳) ●日本大学法学部卒 ◎立憲民主党福岡県連 幹事長",
+            "det_score": 0.8290515984755535,
+            "direction": "horizontal",
+            "points": [
+                [
+                    688,
+                    1702
+                ],
+                [
+                    1979,
+                    1702
+                ],
+                [
+                    1979,
+                    1741
+                ],
+                [
+                    688,
+                    1741
+                ]
+            ],
+            "rec_score": 0.39973339438438416
+        },
+        {
+            "content": "松下政経塾出身/元福岡県議会 副議長",
+            "det_score": 0.8974541673731965,
+            "direction": "horizontal",
+            "points": [
+                [
+                    982,
+                    1619
+                ],
+                [
+                    2015,
+                    1619
+                ],
+                [
+                    2015,
+                    1673
+                ],
+                [
+                    982,
+                    1673
+                ]
+            ],
+            "rec_score": 0.9449160695075989
+        },
+        {
+            "content": "比例区は",
+            "det_score": 0.8849381560343149,
+            "direction": "horizontal",
+            "points": [
+                [
+                    247,
+                    1617
+                ],
+                [
+                    482,
+                    1617
+                ],
+                [
+                    482,
+                    1679
+                ],
+                [
+                    247,
+                    1679
+                ]
+            ],
+            "rec_score": 0.9992823600769043
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8226373210374389,
+            "direction": "horizontal",
+            "points": [
+                [
+                    702,
+                    1622
+                ],
+                [
+                    930,
+                    1622
+                ],
+                [
+                    930,
+                    1662
+                ],
+                [
+                    702,
+                    1662
+                ]
+            ],
+            "rec_score": 0.9999635219573975
+        },
+        {
+            "content": "改革",
+            "det_score": 0.8309874739018331,
+            "direction": "horizontal",
+            "points": [
+                [
+                    176,
+                    1513
+                ],
+                [
+                    326,
+                    1502
+                ],
+                [
+                    333,
+                    1593
+                ],
+                [
+                    182,
+                    1604
+                ]
+            ],
+            "rec_score": 0.9637296199798584
+        },
+        {
+            "content": "正直で清潔な政治を貫く!",
+            "det_score": 0.8073695265228558,
+            "direction": "horizontal",
+            "points": [
+                [
+                    370,
+                    1511
+                ],
+                [
+                    906,
+                    1506
+                ],
+                [
+                    907,
+                    1567
+                ],
+                [
+                    370,
+                    1573
+                ]
+            ],
+            "rec_score": 0.9435339570045471
+        },
+        {
+            "content": "国民の生活が第一」~福岡市、糸島市の課題解決に全力を尽くす!",
+            "det_score": 0.7920020360979871,
+            "direction": "horizontal",
+            "points": [
+                [
+                    958,
+                    1471
+                ],
+                [
+                    2335,
+                    1471
+                ],
+                [
+                    2335,
+                    1588
+                ],
+                [
+                    958,
+                    1588
+                ]
+            ],
+            "rec_score": 0.0304127000272274
+        },
+        {
+            "content": "2階",
+            "det_score": 0.6111215233851334,
+            "direction": "horizontal",
+            "points": [
+                [
+                    903,
+                    1478
+                ],
+                [
+                    1017,
+                    1478
+                ],
+                [
+                    1017,
+                    1580
+                ],
+                [
+                    903,
+                    1580
+                ]
+            ],
+            "rec_score": 0.5213609337806702
+        },
+        {
+            "content": "3",
+            "det_score": 0.6976581479122382,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    1473
+                ],
+                [
+                    151,
+                    1473
+                ],
+                [
+                    151,
+                    1604
+                ],
+                [
+                    46,
+                    1604
+                ]
+            ],
+            "rec_score": 0.9985780715942383
+        },
+        {
+            "content": "つの",
+            "det_score": 0.7806438827418289,
+            "direction": "horizontal",
+            "points": [
+                [
+                    158,
+                    1475
+                ],
+                [
+                    256,
+                    1475
+                ],
+                [
+                    256,
+                    1529
+                ],
+                [
+                    158,
+                    1529
+                ]
+            ],
+            "rec_score": 0.6573144793510437
+        },
+        {
+            "content": "整備を目指します。",
+            "det_score": 0.8825658120699393,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1871,
+                    1398
+                ],
+                [
+                    2260,
+                    1398
+                ],
+                [
+                    2260,
+                    1442
+                ],
+                [
+                    1871,
+                    1442
+                ]
+            ],
+            "rec_score": 0.9991471767425537
+        },
+        {
+            "content": "格差と差別を解消します。",
+            "det_score": 0.8845640369182141,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1261,
+                    1398
+                ],
+                [
+                    1759,
+                    1398
+                ],
+                [
+                    1759,
+                    1442
+                ],
+                [
+                    1261,
+                    1442
+                ]
+            ],
+            "rec_score": 0.9979277849197388
+        },
+        {
+            "content": "国創りをします。",
+            "det_score": 0.8919211455893736,
+            "direction": "horizontal",
+            "points": [
+                [
+                    713,
+                    1398
+                ],
+                [
+                    1044,
+                    1398
+                ],
+                [
+                    1044,
+                    1442
+                ],
+                [
+                    713,
+                    1442
+                ]
+            ],
+            "rec_score": 0.9967600703239441
+        },
+        {
+            "content": "政策に取り組みます。",
+            "det_score": 0.8796962604415348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    119,
+                    1398
+                ],
+                [
+                    553,
+                    1398
+                ],
+                [
+                    553,
+                    1442
+                ],
+                [
+                    119,
+                    1442
+                ]
+            ],
+            "rec_score": 0.9997756481170654
+        },
+        {
+            "content": "バックアップ拠点の",
+            "det_score": 0.9139770648967136,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1872,
+                    1336
+                ],
+                [
+                    2256,
+                    1336
+                ],
+                [
+                    2256,
+                    1386
+                ],
+                [
+                    1872,
+                    1386
+                ]
+            ],
+            "rec_score": 0.9994872212409973
+        },
+        {
+            "content": "社会づくりへあらゆる",
+            "det_score": 0.8878979652312927,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1259,
+                    1338
+                ],
+                [
+                    1707,
+                    1338
+                ],
+                [
+                    1707,
+                    1382
+                ],
+                [
+                    1259,
+                    1382
+                ]
+            ],
+            "rec_score": 0.9996064901351929
+        },
+        {
+            "content": "自立した安全·安心の",
+            "det_score": 0.8964644860093658,
+            "direction": "horizontal",
+            "points": [
+                [
+                    711,
+                    1338
+                ],
+                [
+                    1133,
+                    1336
+                ],
+                [
+                    1133,
+                    1382
+                ],
+                [
+                    711,
+                    1384
+                ]
+            ],
+            "rec_score": 0.9994820356369019
+        },
+        {
+            "content": "持続可能なエネルギー",
+            "det_score": 0.8836099025635722,
+            "direction": "horizontal",
+            "points": [
+                [
+                    117,
+                    1338
+                ],
+                [
+                    578,
+                    1338
+                ],
+                [
+                    578,
+                    1382
+                ],
+                [
+                    117,
+                    1382
+                ]
+            ],
+            "rec_score": 0.9997442960739136
+        },
+        {
+            "content": "福岡への首都機能",
+            "det_score": 0.8562185560510204,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1872,
+                    1278
+                ],
+                [
+                    2256,
+                    1278
+                ],
+                [
+                    2256,
+                    1327
+                ],
+                [
+                    1872,
+                    1327
+                ]
+            ],
+            "rec_score": 0.9992733001708984
+        },
+        {
+            "content": "多様性を認め合う共生",
+            "det_score": 0.8952983761275256,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1259,
+                    1280
+                ],
+                [
+                    1723,
+                    1278
+                ],
+                [
+                    1723,
+                    1324
+                ],
+                [
+                    1259,
+                    1326
+                ]
+            ],
+            "rec_score": 0.9988837242126465
+        },
+        {
+            "content": "平和国家を堅持し、",
+            "det_score": 0.8639199878024418,
+            "direction": "horizontal",
+            "points": [
+                [
+                    708,
+                    1278
+                ],
+                [
+                    1102,
+                    1278
+                ],
+                [
+                    1102,
+                    1327
+                ],
+                [
+                    708,
+                    1327
+                ]
+            ],
+            "rec_score": 0.9937482476234436
+        },
+        {
+            "content": "地球環境に配慮した",
+            "det_score": 0.8981376614106735,
+            "direction": "horizontal",
+            "points": [
+                [
+                    116,
+                    1278
+                ],
+                [
+                    535,
+                    1278
+                ],
+                [
+                    535,
+                    1327
+                ],
+                [
+                    116,
+                    1327
+                ]
+            ],
+            "rec_score": 0.9998811483383179
+        },
+        {
+            "content": "8安全保障",
+            "det_score": 0.772104422668886,
+            "direction": "vertical",
+            "points": [
+                [
+                    656,
+                    1251
+                ],
+                [
+                    701,
+                    1251
+                ],
+                [
+                    701,
+                    1442
+                ],
+                [
+                    656,
+                    1442
+                ]
+            ],
+            "rec_score": 0.991120457649231
+        },
+        {
+            "content": "S同価格く",
+            "det_score": 0.7416892649019556,
+            "direction": "vertical",
+            "points": [
+                [
+                    1794,
+                    1236
+                ],
+                [
+                    1879,
+                    1236
+                ],
+                [
+                    1879,
+                    1448
+                ],
+                [
+                    1794,
+                    1448
+                ]
+            ],
+            "rec_score": 0.10131984204053879
+        },
+        {
+            "content": "9共生社会",
+            "det_score": 0.7599325105276316,
+            "direction": "vertical",
+            "points": [
+                [
+                    1206,
+                    1249
+                ],
+                [
+                    1250,
+                    1249
+                ],
+                [
+                    1250,
+                    1444
+                ],
+                [
+                    1206,
+                    1444
+                ]
+            ],
+            "rec_score": 0.9518262147903442
+        },
+        {
+            "content": "外環境",
+            "det_score": 0.7669935362745625,
+            "direction": "vertical",
+            "points": [
+                [
+                    52,
+                    1242
+                ],
+                [
+                    116,
+                    1242
+                ],
+                [
+                    116,
+                    1386
+                ],
+                [
+                    52,
+                    1386
+                ]
+            ],
+            "rec_score": 0.4226665496826172
+        },
+        {
+            "content": "国民を守ります。",
+            "det_score": 0.9075929310823654,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1741,
+                    1153
+                ],
+                [
+                    2232,
+                    1153
+                ],
+                [
+                    2232,
+                    1214
+                ],
+                [
+                    1741,
+                    1214
+                ]
+            ],
+            "rec_score": 0.994936466217041
+        },
+        {
+            "content": "「住まいの安心」を。",
+            "det_score": 0.8896003966182603,
+            "direction": "horizontal",
+            "points": [
+                [
+                    957,
+                    1153
+                ],
+                [
+                    1526,
+                    1153
+                ],
+                [
+                    1526,
+                    1213
+                ],
+                [
+                    957,
+                    1213
+                ]
+            ],
+            "rec_score": 0.9002759456634521
+        },
+        {
+            "content": "向上させます。",
+            "det_score": 0.8863984621611526,
+            "direction": "horizontal",
+            "points": [
+                [
+                    142,
+                    1153
+                ],
+                [
+                    557,
+                    1153
+                ],
+                [
+                    557,
+                    1214
+                ],
+                [
+                    142,
+                    1214
+                ]
+            ],
+            "rec_score": 0.9969891905784607
+        },
+        {
+            "content": "通じて、食料自給率を",
+            "det_score": 0.8922718642412664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    139,
+                    1074
+                ],
+                [
+                    757,
+                    1074
+                ],
+                [
+                    757,
+                    1134
+                ],
+                [
+                    139,
+                    1134
+                ]
+            ],
+            "rec_score": 0.9978584051132202
+        },
+        {
+            "content": "詐欺広告から",
+            "det_score": 0.9072354060229787,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1737,
+                    1071
+                ],
+                [
+                    2139,
+                    1071
+                ],
+                [
+                    2139,
+                    1138
+                ],
+                [
+                    1737,
+                    1138
+                ]
+            ],
+            "rec_score": 0.9998964071273804
+        },
+        {
+            "content": "住宅の提供で",
+            "det_score": 0.8934935730169802,
+            "direction": "horizontal",
+            "points": [
+                [
+                    946,
+                    1072
+                ],
+                [
+                    1358,
+                    1072
+                ],
+                [
+                    1358,
+                    1134
+                ],
+                [
+                    946,
+                    1134
+                ]
+            ],
+            "rec_score": 0.9999434947967529
+        },
+        {
+            "content": "家賃補助·安価な",
+            "det_score": 0.888738850709611,
+            "direction": "horizontal",
+            "points": [
+                [
+                    948,
+                    994
+                ],
+                [
+                    1465,
+                    994
+                ],
+                [
+                    1465,
+                    1054
+                ],
+                [
+                    948,
+                    1054
+                ]
+            ],
+            "rec_score": 0.9976140260696411
+        },
+        {
+            "content": "直接支払制度を",
+            "det_score": 0.8989971263323572,
+            "direction": "horizontal",
+            "points": [
+                [
+                    140,
+                    994
+                ],
+                [
+                    603,
+                    994
+                ],
+                [
+                    603,
+                    1054
+                ],
+                [
+                    140,
+                    1054
+                ]
+            ],
+            "rec_score": 0.9997003078460693
+        },
+        {
+            "content": "偽情報·",
+            "det_score": 0.8926352661170663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1732,
+                    987
+                ],
+                [
+                    1970,
+                    987
+                ],
+                [
+                    1970,
+                    1062
+                ],
+                [
+                    1732,
+                    1062
+                ]
+            ],
+            "rec_score": 0.9757261276245117
+        },
+        {
+            "content": "5居住支援",
+            "det_score": 0.8166742494085052,
+            "direction": "vertical",
+            "points": [
+                [
+                    878,
+                    941
+                ],
+                [
+                    928,
+                    941
+                ],
+                [
+                    928,
+                    1149
+                ],
+                [
+                    878,
+                    1149
+                ]
+            ],
+            "rec_score": 0.9925852417945862
+        },
+        {
+            "content": "6サイバー対策",
+            "det_score": 0.8219088178128003,
+            "direction": "vertical",
+            "points": [
+                [
+                    1671,
+                    940
+                ],
+                [
+                    1716,
+                    940
+                ],
+                [
+                    1716,
+                    1207
+                ],
+                [
+                    1671,
+                    1207
+                ]
+            ],
+            "rec_score": 0.9877219200134277
+        },
+        {
+            "content": "4.農林水産",
+            "det_score": 0.8216831514220329,
+            "direction": "vertical",
+            "points": [
+                [
+                    64,
+                    936
+                ],
+                [
+                    119,
+                    936
+                ],
+                [
+                    119,
+                    1149
+                ],
+                [
+                    64,
+                    1149
+                ]
+            ],
+            "rec_score": 0.5333123803138733
+        },
+        {
+            "content": "社会を創ります。",
+            "det_score": 0.899034950916916,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1739,
+                    847
+                ],
+                [
+                    2233,
+                    847
+                ],
+                [
+                    2233,
+                    909
+                ],
+                [
+                    1739,
+                    909
+                ]
+            ],
+            "rec_score": 0.9981898069381714
+        },
+        {
+            "content": "生活を豊かに。",
+            "det_score": 0.8886702289627287,
+            "direction": "horizontal",
+            "points": [
+                [
+                    948,
+                    847
+                ],
+                [
+                    1369,
+                    847
+                ],
+                [
+                    1369,
+                    909
+                ],
+                [
+                    948,
+                    909
+                ]
+            ],
+            "rec_score": 0.9870336055755615
+        },
+        {
+            "content": "政策を推進します。",
+            "det_score": 0.8903091734426026,
+            "direction": "horizontal",
+            "points": [
+                [
+                    139,
+                    847
+                ],
+                [
+                    697,
+                    847
+                ],
+                [
+                    697,
+                    907
+                ],
+                [
+                    139,
+                    907
+                ]
+            ],
+            "rec_score": 0.9976891875267029
+        },
+        {
+            "content": "安心して暮らせる",
+            "det_score": 0.8834612417576492,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1737,
+                    768
+                ],
+                [
+                    2253,
+                    768
+                ],
+                [
+                    2253,
+                    828
+                ],
+                [
+                    1737,
+                    828
+                ]
+            ],
+            "rec_score": 0.9994800686836243
+        },
+        {
+            "content": "アップさせる政策で",
+            "det_score": 0.8819359209013525,
+            "direction": "horizontal",
+            "points": [
+                [
+                    950,
+                    768
+                ],
+                [
+                    1522,
+                    768
+                ],
+                [
+                    1522,
+                    828
+                ],
+                [
+                    950,
+                    828
+                ]
+            ],
+            "rec_score": 0.9994009733200073
+        },
+        {
+            "content": "子どもファーストの",
+            "det_score": 0.8950140207996653,
+            "direction": "horizontal",
+            "points": [
+                [
+                    140,
+                    768
+                ],
+                [
+                    704,
+                    768
+                ],
+                [
+                    704,
+                    828
+                ],
+                [
+                    140,
+                    828
+                ]
+            ],
+            "rec_score": 0.9993003606796265
+        },
+        {
+            "content": "老後の不安なく",
+            "det_score": 0.8891165837969469,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1739,
+                    688
+                ],
+                [
+                    2201,
+                    688
+                ],
+                [
+                    2201,
+                    750
+                ],
+                [
+                    1739,
+                    750
+                ]
+            ],
+            "rec_score": 0.9994077682495117
+        },
+        {
+            "content": "平均年収を100万円",
+            "det_score": 0.8940914195061355,
+            "direction": "horizontal",
+            "points": [
+                [
+                    946,
+                    686
+                ],
+                [
+                    1536,
+                    686
+                ],
+                [
+                    1536,
+                    752
+                ],
+                [
+                    946,
+                    752
+                ]
+            ],
+            "rec_score": 0.9998041391372681
+        },
+        {
+            "content": "出産費用ゼロ",
+            "det_score": 0.8449804253242014,
+            "direction": "horizontal",
+            "points": [
+                [
+                    475,
+                    677
+                ],
+                [
+                    774,
+                    654
+                ],
+                [
+                    778,
+                    711
+                ],
+                [
+                    479,
+                    733
+                ]
+            ],
+            "rec_score": 0.9994808435440063
+        },
+        {
+            "content": "教育の無償化",
+            "det_score": 0.8703177478694685,
+            "direction": "horizontal",
+            "points": [
+                [
+                    141,
+                    668
+                ],
+                [
+                    451,
+                    649
+                ],
+                [
+                    455,
+                    709
+                ],
+                [
+                    145,
+                    728
+                ]
+            ],
+            "rec_score": 0.9999144077301025
+        },
+        {
+            "content": "3社会保障",
+            "det_score": 0.8181928126476583,
+            "direction": "vertical",
+            "points": [
+                [
+                    1668,
+                    641
+                ],
+                [
+                    1718,
+                    641
+                ],
+                [
+                    1718,
+                    848
+                ],
+                [
+                    1668,
+                    848
+                ]
+            ],
+            "rec_score": 0.9947613477706909
+        },
+        {
+            "content": "○ 所得·雇用",
+            "det_score": 0.8207232866705079,
+            "direction": "vertical",
+            "points": [
+                [
+                    877,
+                    637
+                ],
+                [
+                    926,
+                    637
+                ],
+                [
+                    926,
+                    865
+                ],
+                [
+                    877,
+                    865
+                ]
+            ],
+            "rec_score": 0.37630173563957214
+        },
+        {
+            "content": "1次世代支援",
+            "det_score": 0.8025233771766412,
+            "direction": "vertical",
+            "points": [
+                [
+                    64,
+                    634
+                ],
+                [
+                    119,
+                    634
+                ],
+                [
+                    119,
+                    890
+                ],
+                [
+                    64,
+                    890
+                ]
+            ],
+            "rec_score": 0.965185284614563
+        },
+        {
+            "content": "伝えだ",
+            "det_score": 0.8258605583519144,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2355,
+                    505
+                ],
+                [
+                    2684,
+                    508
+                ],
+                [
+                    2679,
+                    1164
+                ],
+                [
+                    2350,
+                    1162
+                ]
+            ],
+            "rec_score": 0.20146869122982025
+        },
+        {
+            "content": "中道改革連合",
+            "det_score": 0.8639577145370726,
+            "direction": "vertical",
+            "points": [
+                [
+                    2659,
+                    564
+                ],
+                [
+                    2763,
+                    565
+                ],
+                [
+                    2759,
+                    1111
+                ],
+                [
+                    2654,
+                    1110
+                ]
+            ],
+            "rec_score": 0.9975593686103821
+        },
+        {
+            "content": "生活者と地域の声をまっすぐ国会に届けます。",
+            "det_score": 0.8750550396000649,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    537
+                ],
+                [
+                    980,
+                    537
+                ],
+                [
+                    980,
+                    575
+                ],
+                [
+                    44,
+                    575
+                ]
+            ],
+            "rec_score": 0.6946752071380615
+        },
+        {
+            "content": "政治を進める",
+            "det_score": 0.8875704169020814,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1083,
+                    492
+                ],
+                [
+                    1316,
+                    492
+                ],
+                [
+                    1316,
+                    537
+                ],
+                [
+                    1083,
+                    537
+                ]
+            ],
+            "rec_score": 0.9997072219848633
+        },
+        {
+            "content": "「実感できる暮らしの安定」です。",
+            "det_score": 0.8712263655789355,
+            "direction": "horizontal",
+            "points": [
+                [
+                    43,
+                    466
+                ],
+                [
+                    722,
+                    466
+                ],
+                [
+                    722,
+                    510
+                ],
+                [
+                    43,
+                    510
+                ]
+            ],
+            "rec_score": 0.9997081756591797
+        },
+        {
+            "content": "の約束",
+            "det_score": 0.8425945953549615,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1526,
+                    441
+                ],
+                [
+                    1762,
+                    434
+                ],
+                [
+                    1765,
+                    535
+                ],
+                [
+                    1529,
+                    542
+                ]
+            ],
+            "rec_score": 0.9989688396453857
+        },
+        {
+            "content": "国民とともに",
+            "det_score": 0.9021024161577225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1085,
+                    453
+                ],
+                [
+                    1307,
+                    453
+                ],
+                [
+                    1307,
+                    493
+                ],
+                [
+                    1085,
+                    493
+                ]
+            ],
+            "rec_score": 0.9998807907104492
+        },
+        {
+            "content": "%",
+            "det_score": 0.6492475753790037,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2095,
+                    410
+                ],
+                [
+                    2271,
+                    410
+                ],
+                [
+                    2271,
+                    523
+                ],
+                [
+                    2095,
+                    523
+                ]
+            ],
+            "rec_score": 0.0950661450624466
+        },
+        {
+            "content": "10",
+            "det_score": 0.8851702789250706,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1337,
+                    388
+                ],
+                [
+                    1536,
+                    388
+                ],
+                [
+                    1536,
+                    590
+                ],
+                [
+                    1337,
+                    590
+                ]
+            ],
+            "rec_score": 0.9932246208190918
+        },
+        {
+            "content": "国民が求めているのは「数字」ではなく、",
+            "det_score": 0.8623887835570887,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    397
+                ],
+                [
+                    866,
+                    397
+                ],
+                [
+                    866,
+                    441
+                ],
+                [
+                    44,
+                    441
+                ]
+            ],
+            "rec_score": 0.9913134574890137
+        },
+        {
+            "content": "0",
+            "det_score": 0.8363762364672017,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1914,
+                    320
+                ],
+                [
+                    2143,
+                    328
+                ],
+                [
+                    2133,
+                    630
+                ],
+                [
+                    1904,
+                    623
+                ]
+            ],
+            "rec_score": 0.9861775040626526
+        },
+        {
+            "content": "ずっと",
+            "det_score": 0.8898200503280086,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1766,
+                    370
+                ],
+                [
+                    1933,
+                    370
+                ],
+                [
+                    1933,
+                    441
+                ],
+                [
+                    1766,
+                    441
+                ]
+            ],
+            "rec_score": 0.9898533821105957
+        },
+        {
+            "content": "物価や税金が上がっても、賃金は増えず社会保障も不安。",
+            "det_score": 0.9162814096686247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    41,
+                    328
+                ],
+                [
+                    1218,
+                    328
+                ],
+                [
+                    1218,
+                    371
+                ],
+                [
+                    41,
+                    371
+                ]
+            ],
+            "rec_score": 0.9637640118598938
+        },
+        {
+            "content": "食料品消費税",
+            "det_score": 0.8973623259916282,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1792,
+                    257
+                ],
+                [
+                    2256,
+                    257
+                ],
+                [
+                    2256,
+                    335
+                ],
+                [
+                    1792,
+                    335
+                ]
+            ],
+            "rec_score": 0.9993266463279724
+        },
+        {
+            "content": "物価高で国民の皆さんは困っています。暮らしの安定なくして、成長なし。",
+            "det_score": 0.8739447948415723,
+            "direction": "horizontal",
+            "points": [
+                [
+                    43,
+                    260
+                ],
+                [
+                    1549,
+                    260
+                ],
+                [
+                    1549,
+                    304
+                ],
+                [
+                    43,
+                    304
+                ]
+            ],
+            "rec_score": 0.9935881495475769
+        },
+        {
+            "content": "生活者ファーストの政治の実現へ",
+            "det_score": 0.894933700253794,
+            "direction": "horizontal",
+            "points": [
+                [
+                    22,
+                    29
+                ],
+                [
+                    2319,
+                    39
+                ],
+                [
+                    2318,
+                    248
+                ],
+                [
+                    21,
+                    238
+                ]
+            ],
+            "rec_score": 0.9880121350288391
+        }
+    ]
+}

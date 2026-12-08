@@ -1,0 +1,2168 @@
+{
+    "figures": [
+        {
+            "box": [
+                59,
+                617,
+                191,
+                764
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        67,
+                        637,
+                        184,
+                        705
+                    ],
+                    "contents": "政策",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        99,
+                        691,
+                        148,
+                        757
+                    ],
+                    "contents": "1",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                58,
+                872,
+                193,
+                1018
+            ],
+            "direction": "horizontal",
+            "order": 2,
+            "paragraphs": [
+                {
+                    "box": [
+                        74,
+                        900,
+                        179,
+                        1002
+                    ],
+                    "contents": "政策\n2",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                59,
+                1127,
+                191,
+                1272
+            ],
+            "direction": "horizontal",
+            "order": 3,
+            "paragraphs": [
+                {
+                    "box": [
+                        74,
+                        1153,
+                        180,
+                        1256
+                    ],
+                    "contents": "政策\n3",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                60,
+                1351,
+                190,
+                1495
+            ],
+            "direction": "horizontal",
+            "order": 4,
+            "paragraphs": [
+                {
+                    "box": [
+                        74,
+                        1376,
+                        179,
+                        1479
+                    ],
+                    "contents": "政策\n4",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1219,
+                616,
+                1357,
+                760
+            ],
+            "direction": "horizontal",
+            "order": 18,
+            "paragraphs": [
+                {
+                    "box": [
+                        1235,
+                        638,
+                        1342,
+                        745
+                    ],
+                    "contents": "政策\n5",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1218,
+                887,
+                1356,
+                1039
+            ],
+            "direction": "horizontal",
+            "order": 19,
+            "paragraphs": [
+                {
+                    "box": [
+                        1235,
+                        918,
+                        1343,
+                        1021
+                    ],
+                    "contents": "政策\n6",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1219,
+                1124,
+                1356,
+                1272
+            ],
+            "direction": "horizontal",
+            "order": 20,
+            "paragraphs": [
+                {
+                    "box": [
+                        1235,
+                        1151,
+                        1342,
+                        1255
+                    ],
+                    "contents": "政策\n7",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1218,
+                1345,
+                1356,
+                1496
+            ],
+            "direction": "horizontal",
+            "order": 21,
+            "paragraphs": [
+                {
+                    "box": [
+                        1235,
+                        1375,
+                        1341,
+                        1478
+                    ],
+                    "contents": "政策\n8",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2088,
+                1596,
+                2238,
+                1753
+            ],
+            "direction": "horizontal",
+            "order": 36,
+            "paragraphs": [
+                {
+                    "box": [
+                        2102,
+                        1613,
+                        2219,
+                        1738
+                    ],
+                    "contents": "二鳩\n郎み",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2411,
+                73,
+                2689,
+                467
+            ],
+            "direction": "horizontal",
+            "order": 38,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2367,
+                593,
+                2595,
+                1901
+            ],
+            "direction": "vertical",
+            "order": 39,
+            "paragraphs": [
+                {
+                    "box": [
+                        2369,
+                        596,
+                        2590,
+                        1897
+                    ],
+                    "contents": "はとやま二郎",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                56,
+                87,
+                2269,
+                277
+            ],
+            "contents": "経済を強く、生活を豊かに、人には笑顔を",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                86,
+                1575,
+                139,
+                1933
+            ],
+            "contents": "鳩山二郎プロフィール",
+            "direction": "vertical",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                462,
+                407,
+                1845,
+                535
+            ],
+            "contents": "ーはとやま二郎の基本政策一",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                215,
+                614,
+                1113,
+                775
+            ],
+            "contents": "物価高対応で生活を支援、中小企業·\n小規模事業者の賃上げ環境を整備",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                216,
+                869,
+                1119,
+                1028
+            ],
+            "contents": "農業生産の安定と食料安全保障\n夢と希望の持てる農林水産新時代へ",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                216,
+                1120,
+                1111,
+                1283
+            ],
+            "contents": "災害から生命・財産・暮らしを守る\n強靭な国土づくり",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                216,
+                1344,
+                1111,
+                1506
+            ],
+            "contents": "政治資金の透明化など、政治改革を\n推進",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                196,
+                1575,
+                867,
+                1615
+            ],
+            "contents": "平成15年 3月 杏林大学社会科学部 卒業",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                197,
+                1617,
+                938,
+                1657
+            ],
+            "contents": "平成15年 4月 杏林大学大学院修士課程 入学",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                196,
+                1661,
+                763,
+                1701
+            ],
+            "contents": "平成19年 8月 法務大臣政務秘書官",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                197,
+                1706,
+                591,
+                1745
+            ],
+            "contents": "平成25年 7月 大川市長",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                196,
+                1747,
+                1090,
+                1787
+            ],
+            "contents": "平成28年10月 衆議院福岡県第6選挙区補欠選挙 初当選",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                196,
+                1791,
+                1036,
+                1831
+            ],
+            "contents": "平成29年10月 第48回衆議院議員総選挙 2期目当選",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                198,
+                1842,
+                1099,
+                1925
+            ],
+            "contents": "令和 2年 9月\n~令和3年10月\n国土交通大臣政務官 兼 内閣府大臣政務官",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1381,
+                612,
+                2254,
+                826
+            ],
+            "contents": "少子化対策·子育て支援·女性活躍·\n社会保障など安心できる健康長寿\n日本を実現",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1376,
+                882,
+                2246,
+                1047
+            ],
+            "contents": "地方創生で生活基盤の充実した\n元気な地方(地元)を作る",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1376,
+                1120,
+                2242,
+                1283
+            ],
+            "contents": "力強い外交·宇宙やサイバーに\n対応した防衛で国益を守る",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1381,
+                1339,
+                2246,
+                1506
+            ],
+            "contents": "教育は国家の基本」時代を切り拓く\n人づくり",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1178,
+                1574,
+                1411,
+                1651
+            ],
+            "contents": "令和 3年10月\n~令和4年8月",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1179,
+                1659,
+                1412,
+                1697
+            ],
+            "contents": "令和 3年10月",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1179,
+                1697,
+                1413,
+                1737
+            ],
+            "contents": "令和 6年10月",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1179,
+                1742,
+                1410,
+                1780
+            ],
+            "contents": "令和 6年11月",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1178,
+                1783,
+                1410,
+                1819
+            ],
+            "contents": "~令和7年10月",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1179,
+                1826,
+                1412,
+                1865
+            ],
+            "contents": "令和 7年10月",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1430,
+                1598,
+                1674,
+                1637
+            ],
+            "contents": "総務大臣政務官",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1429,
+                1659,
+                2017,
+                1738
+            ],
+            "contents": "第49回衆議院議員総選挙 3期目当選\n第50回衆議院議員総選挙 4期目当選",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1429,
+                1757,
+                1640,
+                1796
+            ],
+            "contents": "内閣府副大臣",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1428,
+                1823,
+                1814,
+                1942
+            ],
+            "contents": "自由民主党 副幹事長\n衆議院予算委員会 理事\n衆議院内閣委員会 理事",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2088,
+                1912,
+                2226,
+                1940
+            ],
+            "contents": "Facebook",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2653,
+                599,
+                2737,
+                1901
+            ],
+            "contents": "自民党公認 衆議院議員候補 農政連推薦",
+            "direction": "vertical",
+            "order": 40,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Facebook",
+            "det_score": 0.8464849324621819,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2088,
+                    1912
+                ],
+                [
+                    2226,
+                    1912
+                ],
+                [
+                    2226,
+                    1940
+                ],
+                [
+                    2088,
+                    1940
+                ]
+            ],
+            "rec_score": 0.9997925758361816
+        },
+        {
+            "content": "衆議院内閣委員会 理事",
+            "det_score": 0.805969911584652,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1431,
+                    1905
+                ],
+                [
+                    1811,
+                    1905
+                ],
+                [
+                    1811,
+                    1938
+                ],
+                [
+                    1431,
+                    1938
+                ]
+            ],
+            "rec_score": 0.9925763607025146
+        },
+        {
+            "content": "~令和3年10月",
+            "det_score": 0.8856957990890262,
+            "direction": "horizontal",
+            "points": [
+                [
+                    199,
+                    1883
+                ],
+                [
+                    433,
+                    1883
+                ],
+                [
+                    433,
+                    1922
+                ],
+                [
+                    199,
+                    1922
+                ]
+            ],
+            "rec_score": 0.9999438524246216
+        },
+        {
+            "content": "衆議院予算委員会 理事",
+            "det_score": 0.8445804741160753,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1430,
+                    1863
+                ],
+                [
+                    1813,
+                    1863
+                ],
+                [
+                    1813,
+                    1902
+                ],
+                [
+                    1430,
+                    1902
+                ]
+            ],
+            "rec_score": 0.9999443292617798
+        },
+        {
+            "content": "国土交通大臣政務官 兼 内閣府大臣政務官",
+            "det_score": 0.8729987904457472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    449,
+                    1863
+                ],
+                [
+                    1093,
+                    1862
+                ],
+                [
+                    1093,
+                    1896
+                ],
+                [
+                    449,
+                    1898
+                ]
+            ],
+            "rec_score": 0.9811620712280273
+        },
+        {
+            "content": "令和 2年 9月",
+            "det_score": 0.8899247441246119,
+            "direction": "horizontal",
+            "points": [
+                [
+                    197,
+                    1843
+                ],
+                [
+                    431,
+                    1843
+                ],
+                [
+                    431,
+                    1882
+                ],
+                [
+                    197,
+                    1882
+                ]
+            ],
+            "rec_score": 0.999969482421875
+        },
+        {
+            "content": "自由民主党 副幹事長",
+            "det_score": 0.8302469181767301,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1431,
+                    1827
+                ],
+                [
+                    1777,
+                    1827
+                ],
+                [
+                    1777,
+                    1860
+                ],
+                [
+                    1431,
+                    1860
+                ]
+            ],
+            "rec_score": 0.9992557764053345
+        },
+        {
+            "content": "令和 7年10月",
+            "det_score": 0.874183662807505,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1825
+                ],
+                [
+                    1417,
+                    1825
+                ],
+                [
+                    1417,
+                    1863
+                ],
+                [
+                    1180,
+                    1863
+                ]
+            ],
+            "rec_score": 0.999971866607666
+        },
+        {
+            "content": "平成29年10月 第48回衆議院議員総選挙 2期目当選",
+            "det_score": 0.8417299126447979,
+            "direction": "horizontal",
+            "points": [
+                [
+                    199,
+                    1794
+                ],
+                [
+                    1032,
+                    1794
+                ],
+                [
+                    1032,
+                    1827
+                ],
+                [
+                    199,
+                    1827
+                ]
+            ],
+            "rec_score": 0.9879528880119324
+        },
+        {
+            "content": "~令和7年10月",
+            "det_score": 0.871314532283453,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1782
+                ],
+                [
+                    1412,
+                    1782
+                ],
+                [
+                    1412,
+                    1820
+                ],
+                [
+                    1180,
+                    1820
+                ]
+            ],
+            "rec_score": 0.9998639822006226
+        },
+        {
+            "content": "内閣府副大臣",
+            "det_score": 0.9079021015794086,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1428,
+                    1756
+                ],
+                [
+                    1639,
+                    1756
+                ],
+                [
+                    1639,
+                    1796
+                ],
+                [
+                    1428,
+                    1796
+                ]
+            ],
+            "rec_score": 0.9986110329627991
+        },
+        {
+            "content": "平成28年10月 衆議院福岡県第6選挙区補欠選挙 初当選",
+            "det_score": 0.825195835800398,
+            "direction": "horizontal",
+            "points": [
+                [
+                    199,
+                    1751
+                ],
+                [
+                    1084,
+                    1751
+                ],
+                [
+                    1084,
+                    1783
+                ],
+                [
+                    199,
+                    1783
+                ]
+            ],
+            "rec_score": 0.9842650294303894
+        },
+        {
+            "content": "令和 6年11月",
+            "det_score": 0.9012474457115041,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1742
+                ],
+                [
+                    1412,
+                    1742
+                ],
+                [
+                    1412,
+                    1782
+                ],
+                [
+                    1180,
+                    1782
+                ]
+            ],
+            "rec_score": 0.9999616146087646
+        },
+        {
+            "content": "平成25年 7月 大川市長",
+            "det_score": 0.8549994422505934,
+            "direction": "horizontal",
+            "points": [
+                [
+                    197,
+                    1705
+                ],
+                [
+                    591,
+                    1705
+                ],
+                [
+                    591,
+                    1744
+                ],
+                [
+                    197,
+                    1744
+                ]
+            ],
+            "rec_score": 0.9995489716529846
+        },
+        {
+            "content": "第50回衆議院議員総選挙 4期目当選",
+            "det_score": 0.8508456266101668,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1430,
+                    1700
+                ],
+                [
+                    2013,
+                    1700
+                ],
+                [
+                    2013,
+                    1733
+                ],
+                [
+                    1430,
+                    1733
+                ]
+            ],
+            "rec_score": 0.9879173040390015
+        },
+        {
+            "content": "令和 6年10月",
+            "det_score": 0.8092362625484771,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1698
+                ],
+                [
+                    1414,
+                    1698
+                ],
+                [
+                    1414,
+                    1736
+                ],
+                [
+                    1180,
+                    1736
+                ]
+            ],
+            "rec_score": 0.9999488592147827
+        },
+        {
+            "content": "郎み",
+            "det_score": 0.837716688062543,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2091,
+                    1667
+                ],
+                [
+                    2224,
+                    1667
+                ],
+                [
+                    2224,
+                    1753
+                ],
+                [
+                    2091,
+                    1753
+                ]
+            ],
+            "rec_score": 0.06482062488794327
+        },
+        {
+            "content": "平成19年 8月 法務大臣政務秘書官",
+            "det_score": 0.836148866333481,
+            "direction": "horizontal",
+            "points": [
+                [
+                    195,
+                    1660
+                ],
+                [
+                    761,
+                    1662
+                ],
+                [
+                    761,
+                    1700
+                ],
+                [
+                    195,
+                    1698
+                ]
+            ],
+            "rec_score": 0.9973133206367493
+        },
+        {
+            "content": "第49回衆議院議員総選挙 3期目当選",
+            "det_score": 0.7970333305296345,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1431,
+                    1662
+                ],
+                [
+                    2013,
+                    1662
+                ],
+                [
+                    2013,
+                    1694
+                ],
+                [
+                    1431,
+                    1694
+                ]
+            ],
+            "rec_score": 0.9976286292076111
+        },
+        {
+            "content": "令和 3年10月",
+            "det_score": 0.8372062468509561,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1658
+                ],
+                [
+                    1414,
+                    1658
+                ],
+                [
+                    1414,
+                    1698
+                ],
+                [
+                    1180,
+                    1698
+                ]
+            ],
+            "rec_score": 0.9999438524246216
+        },
+        {
+            "content": "平成15年 4月 杏林大学大学院修士課程 入学",
+            "det_score": 0.8147689753669053,
+            "direction": "horizontal",
+            "points": [
+                [
+                    199,
+                    1622
+                ],
+                [
+                    935,
+                    1622
+                ],
+                [
+                    935,
+                    1655
+                ],
+                [
+                    199,
+                    1655
+                ]
+            ],
+            "rec_score": 0.9963921308517456
+        },
+        {
+            "content": "~令和4年8月",
+            "det_score": 0.8508112728769205,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1615
+                ],
+                [
+                    1412,
+                    1615
+                ],
+                [
+                    1412,
+                    1653
+                ],
+                [
+                    1180,
+                    1653
+                ]
+            ],
+            "rec_score": 0.9991057515144348
+        },
+        {
+            "content": "二鳩",
+            "det_score": 0.8465954141104803,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2095,
+                    1602
+                ],
+                [
+                    2228,
+                    1602
+                ],
+                [
+                    2228,
+                    1680
+                ],
+                [
+                    2095,
+                    1680
+                ]
+            ],
+            "rec_score": 0.31338784098625183
+        },
+        {
+            "content": "総務大臣政務官",
+            "det_score": 0.8189124460748541,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1430,
+                    1598
+                ],
+                [
+                    1673,
+                    1598
+                ],
+                [
+                    1673,
+                    1636
+                ],
+                [
+                    1430,
+                    1636
+                ]
+            ],
+            "rec_score": 0.9998207092285156
+        },
+        {
+            "content": "鳩山二郎プロフィール",
+            "det_score": 0.8652708896927906,
+            "direction": "vertical",
+            "points": [
+                [
+                    89,
+                    1578
+                ],
+                [
+                    137,
+                    1578
+                ],
+                [
+                    137,
+                    1934
+                ],
+                [
+                    89,
+                    1934
+                ]
+            ],
+            "rec_score": 0.9696606397628784
+        },
+        {
+            "content": "平成15年 3月 杏林大学社会科学部 卒業",
+            "det_score": 0.7911098997841359,
+            "direction": "horizontal",
+            "points": [
+                [
+                    199,
+                    1578
+                ],
+                [
+                    864,
+                    1578
+                ],
+                [
+                    864,
+                    1611
+                ],
+                [
+                    199,
+                    1611
+                ]
+            ],
+            "rec_score": 0.9975898861885071
+        },
+        {
+            "content": "令和 3年10月",
+            "det_score": 0.8547741761950196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1180,
+                    1575
+                ],
+                [
+                    1412,
+                    1575
+                ],
+                [
+                    1412,
+                    1615
+                ],
+                [
+                    1180,
+                    1615
+                ]
+            ],
+            "rec_score": 0.9999101161956787
+        },
+        {
+            "content": "人づくり",
+            "det_score": 0.8995030347945964,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1392,
+                    1442
+                ],
+                [
+                    1603,
+                    1442
+                ],
+                [
+                    1603,
+                    1506
+                ],
+                [
+                    1392,
+                    1506
+                ]
+            ],
+            "rec_score": 0.9998015761375427
+        },
+        {
+            "content": "推進",
+            "det_score": 0.8833338244658178,
+            "direction": "horizontal",
+            "points": [
+                [
+                    209,
+                    1438
+                ],
+                [
+                    335,
+                    1438
+                ],
+                [
+                    335,
+                    1511
+                ],
+                [
+                    209,
+                    1511
+                ]
+            ],
+            "rec_score": 0.9999103546142578
+        },
+        {
+            "content": "4",
+            "det_score": 0.8155712479964281,
+            "direction": "horizontal",
+            "points": [
+                [
+                    103,
+                    1429
+                ],
+                [
+                    149,
+                    1429
+                ],
+                [
+                    149,
+                    1484
+                ],
+                [
+                    103,
+                    1484
+                ]
+            ],
+            "rec_score": 0.9990578889846802
+        },
+        {
+            "content": "8",
+            "det_score": 0.7993359708537657,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1266,
+                    1428
+                ],
+                [
+                    1311,
+                    1428
+                ],
+                [
+                    1311,
+                    1482
+                ],
+                [
+                    1266,
+                    1482
+                ]
+            ],
+            "rec_score": 0.9968529343605042
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8898594589741738,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1227,
+                    1368
+                ],
+                [
+                    1345,
+                    1368
+                ],
+                [
+                    1345,
+                    1433
+                ],
+                [
+                    1227,
+                    1433
+                ]
+            ],
+            "rec_score": 0.9936219453811646
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8898892331431808,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    1369
+                ],
+                [
+                    184,
+                    1369
+                ],
+                [
+                    184,
+                    1437
+                ],
+                [
+                    67,
+                    1437
+                ]
+            ],
+            "rec_score": 0.9336708784103394
+        },
+        {
+            "content": "政治資金の透明化など、政治改革を",
+            "det_score": 0.826018166675587,
+            "direction": "horizontal",
+            "points": [
+                [
+                    213,
+                    1340
+                ],
+                [
+                    1119,
+                    1340
+                ],
+                [
+                    1119,
+                    1429
+                ],
+                [
+                    213,
+                    1429
+                ]
+            ],
+            "rec_score": 0.9941227436065674
+        },
+        {
+            "content": "教育は国家の基本」時代を切り拓く",
+            "det_score": 0.8171804720463657,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1377,
+                    1334
+                ],
+                [
+                    2250,
+                    1346
+                ],
+                [
+                    2248,
+                    1435
+                ],
+                [
+                    1376,
+                    1423
+                ]
+            ],
+            "rec_score": 0.9967877864837646
+        },
+        {
+            "content": "強靭な国土づくり",
+            "det_score": 0.8619084241447144,
+            "direction": "horizontal",
+            "points": [
+                [
+                    218,
+                    1222
+                ],
+                [
+                    640,
+                    1222
+                ],
+                [
+                    640,
+                    1277
+                ],
+                [
+                    218,
+                    1277
+                ]
+            ],
+            "rec_score": 0.984713077545166
+        },
+        {
+            "content": "対応した防衛で国益を守る",
+            "det_score": 0.8716771538590795,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1384,
+                    1224
+                ],
+                [
+                    2082,
+                    1224
+                ],
+                [
+                    2082,
+                    1273
+                ],
+                [
+                    1384,
+                    1273
+                ]
+            ],
+            "rec_score": 0.9941062331199646
+        },
+        {
+            "content": "7",
+            "det_score": 0.7915354492562311,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1266,
+                    1200
+                ],
+                [
+                    1314,
+                    1200
+                ],
+                [
+                    1314,
+                    1264
+                ],
+                [
+                    1266,
+                    1264
+                ]
+            ],
+            "rec_score": 0.9985516667366028
+        },
+        {
+            "content": "3",
+            "det_score": 0.8268723934240964,
+            "direction": "horizontal",
+            "points": [
+                [
+                    103,
+                    1200
+                ],
+                [
+                    149,
+                    1200
+                ],
+                [
+                    149,
+                    1260
+                ],
+                [
+                    103,
+                    1260
+                ]
+            ],
+            "rec_score": 0.8702741265296936
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8708035440277447,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    1146
+                ],
+                [
+                    186,
+                    1146
+                ],
+                [
+                    186,
+                    1213
+                ],
+                [
+                    67,
+                    1213
+                ]
+            ],
+            "rec_score": 0.9428803324699402
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8730296073810142,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1229,
+                    1144
+                ],
+                [
+                    1350,
+                    1144
+                ],
+                [
+                    1350,
+                    1211
+                ],
+                [
+                    1229,
+                    1211
+                ]
+            ],
+            "rec_score": 0.9923760294914246
+        },
+        {
+            "content": "力強い外交·宇宙やサイバーに",
+            "det_score": 0.8170478429818798,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1368,
+                    1110
+                ],
+                [
+                    2253,
+                    1110
+                ],
+                [
+                    2253,
+                    1210
+                ],
+                [
+                    1368,
+                    1210
+                ]
+            ],
+            "rec_score": 0.9892594814300537
+        },
+        {
+            "content": "災害から生命・財産・暮らしを守る",
+            "det_score": 0.8298267182802023,
+            "direction": "horizontal",
+            "points": [
+                [
+                    195,
+                    1097
+                ],
+                [
+                    1130,
+                    1097
+                ],
+                [
+                    1130,
+                    1224
+                ],
+                [
+                    195,
+                    1224
+                ]
+            ],
+            "rec_score": 0.8441484570503235
+        },
+        {
+            "content": "元気な地方(地元)を作る",
+            "det_score": 0.8599332583425626,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1380,
+                    988
+                ],
+                [
+                    2043,
+                    988
+                ],
+                [
+                    2043,
+                    1037
+                ],
+                [
+                    1380,
+                    1037
+                ]
+            ],
+            "rec_score": 0.9949857592582703
+        },
+        {
+            "content": "夢と希望の持てる農林水産新時代へ",
+            "det_score": 0.8980155236536651,
+            "direction": "horizontal",
+            "points": [
+                [
+                    222,
+                    972
+                ],
+                [
+                    1114,
+                    972
+                ],
+                [
+                    1114,
+                    1021
+                ],
+                [
+                    222,
+                    1021
+                ]
+            ],
+            "rec_score": 0.9976099133491516
+        },
+        {
+            "content": "6",
+            "det_score": 0.8200458763855432,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1266,
+                    968
+                ],
+                [
+                    1313,
+                    968
+                ],
+                [
+                    1313,
+                    1026
+                ],
+                [
+                    1266,
+                    1026
+                ]
+            ],
+            "rec_score": 0.997519314289093
+        },
+        {
+            "content": "2",
+            "det_score": 0.812680582555247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    105,
+                    948
+                ],
+                [
+                    151,
+                    948
+                ],
+                [
+                    151,
+                    1006
+                ],
+                [
+                    105,
+                    1006
+                ]
+            ],
+            "rec_score": 0.9356426000595093
+        },
+        {
+            "content": "政策",
+            "det_score": 0.891465699021058,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1229,
+                    912
+                ],
+                [
+                    1348,
+                    912
+                ],
+                [
+                    1348,
+                    977
+                ],
+                [
+                    1229,
+                    977
+                ]
+            ],
+            "rec_score": 0.9950367212295532
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8639068202087373,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    892
+                ],
+                [
+                    186,
+                    892
+                ],
+                [
+                    186,
+                    959
+                ],
+                [
+                    67,
+                    959
+                ]
+            ],
+            "rec_score": 0.9971950650215149
+        },
+        {
+            "content": "地方創生で生活基盤の充実した",
+            "det_score": 0.8298964858707216,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1371,
+                    877
+                ],
+                [
+                    2251,
+                    877
+                ],
+                [
+                    2251,
+                    966
+                ],
+                [
+                    1371,
+                    966
+                ]
+            ],
+            "rec_score": 0.9996567964553833
+        },
+        {
+            "content": "農業生産の安定と食料安全保障",
+            "det_score": 0.8127697908027411,
+            "direction": "horizontal",
+            "points": [
+                [
+                    211,
+                    857
+                ],
+                [
+                    1045,
+                    857
+                ],
+                [
+                    1045,
+                    952
+                ],
+                [
+                    211,
+                    952
+                ]
+            ],
+            "rec_score": 0.9991759061813354
+        },
+        {
+            "content": "日本を実現",
+            "det_score": 0.9038141349199953,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1384,
+                    763
+                ],
+                [
+                    1671,
+                    763
+                ],
+                [
+                    1671,
+                    825
+                ],
+                [
+                    1384,
+                    825
+                ]
+            ],
+            "rec_score": 0.9998310804367065
+        },
+        {
+            "content": "小規模事業者の賃上げ環境を整備",
+            "det_score": 0.8798614205451499,
+            "direction": "horizontal",
+            "points": [
+                [
+                    223,
+                    717
+                ],
+                [
+                    1031,
+                    717
+                ],
+                [
+                    1031,
+                    766
+                ],
+                [
+                    223,
+                    766
+                ]
+            ],
+            "rec_score": 0.9794597625732422
+        },
+        {
+            "content": "社会保障など安心できる健康長寿",
+            "det_score": 0.8939265870254435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1384,
+                    703
+                ],
+                [
+                    2246,
+                    703
+                ],
+                [
+                    2246,
+                    752
+                ],
+                [
+                    1384,
+                    752
+                ]
+            ],
+            "rec_score": 0.9979244470596313
+        },
+        {
+            "content": "1",
+            "det_score": 0.7072623514748634,
+            "direction": "horizontal",
+            "points": [
+                [
+                    99,
+                    695
+                ],
+                [
+                    143,
+                    691
+                ],
+                [
+                    148,
+                    753
+                ],
+                [
+                    104,
+                    757
+                ]
+            ],
+            "rec_score": 0.6615737676620483
+        },
+        {
+            "content": "5",
+            "det_score": 0.7693798053523768,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1266,
+                    692
+                ],
+                [
+                    1313,
+                    692
+                ],
+                [
+                    1313,
+                    752
+                ],
+                [
+                    1266,
+                    752
+                ]
+            ],
+            "rec_score": 0.9881660342216492
+        },
+        {
+            "content": "政策",
+            "det_score": 0.872709338456436,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    637
+                ],
+                [
+                    184,
+                    637
+                ],
+                [
+                    184,
+                    705
+                ],
+                [
+                    67,
+                    705
+                ]
+            ],
+            "rec_score": 0.9965400099754333
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8805819006524597,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1231,
+                    636
+                ],
+                [
+                    1350,
+                    636
+                ],
+                [
+                    1350,
+                    703
+                ],
+                [
+                    1231,
+                    703
+                ]
+            ],
+            "rec_score": 0.9849374294281006
+        },
+        {
+            "content": "はとやま二郎",
+            "det_score": 0.8520951756228666,
+            "direction": "vertical",
+            "points": [
+                [
+                    2337,
+                    542
+                ],
+                [
+                    2657,
+                    546
+                ],
+                [
+                    2638,
+                    1956
+                ],
+                [
+                    2319,
+                    1951
+                ]
+            ],
+            "rec_score": 0.9985451102256775
+        },
+        {
+            "content": "物価高対応で生活を支援、中小企業·",
+            "det_score": 0.8521805984622453,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    612
+                ],
+                [
+                    1116,
+                    612
+                ],
+                [
+                    1116,
+                    694
+                ],
+                [
+                    216,
+                    694
+                ]
+            ],
+            "rec_score": 0.9910012483596802
+        },
+        {
+            "content": "少子化対策·子育て支援·女性活躍·",
+            "det_score": 0.8184495601521435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1371,
+                    605
+                ],
+                [
+                    2242,
+                    609
+                ],
+                [
+                    2242,
+                    698
+                ],
+                [
+                    1371,
+                    694
+                ]
+            ],
+            "rec_score": 0.9818518161773682
+        },
+        {
+            "content": "自民党公認 衆議院議員候補 農政連推薦",
+            "det_score": 0.8720787538829655,
+            "direction": "vertical",
+            "points": [
+                [
+                    2662,
+                    597
+                ],
+                [
+                    2733,
+                    598
+                ],
+                [
+                    2730,
+                    1896
+                ],
+                [
+                    2659,
+                    1896
+                ]
+            ],
+            "rec_score": 0.5844576358795166
+        },
+        {
+            "content": "ーはとやま二郎の基本政策一",
+            "det_score": 0.8886484701946351,
+            "direction": "horizontal",
+            "points": [
+                [
+                    461,
+                    414
+                ],
+                [
+                    1841,
+                    410
+                ],
+                [
+                    1841,
+                    527
+                ],
+                [
+                    461,
+                    530
+                ]
+            ],
+            "rec_score": 0.44898200035095215
+        },
+        {
+            "content": "経済を強く、生活を豊かに、人には笑顔を",
+            "det_score": 0.9040345483309107,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    80
+                ],
+                [
+                    2274,
+                    74
+                ],
+                [
+                    2274,
+                    280
+                ],
+                [
+                    45,
+                    285
+                ]
+            ],
+            "rec_score": 0.9987714886665344
+        }
+    ]
+}

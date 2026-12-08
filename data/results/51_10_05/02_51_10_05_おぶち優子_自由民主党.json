@@ -1,0 +1,2936 @@
+{
+    "figures": [
+        {
+            "box": [
+                3825,
+                13,
+                4241,
+                508
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                4169,
+                603,
+                4256,
+                1101
+            ],
+            "contents": "自由民主党公認",
+            "direction": "vertical",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                3890,
+                608,
+                4162,
+                1404
+            ],
+            "contents": "う\nゆ\nおぶち優子",
+            "direction": "vertical",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                3413,
+                44,
+                3729,
+                1344
+            ],
+            "contents": "希望あふれる\nくらしの実現",
+            "direction": "vertical",
+            "order": 3,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3294,
+                326,
+                3360,
+                706
+            ],
+            "contents": "強い経済の実現",
+            "direction": "vertical",
+            "order": 4,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3060,
+                314,
+                3277,
+                1401
+            ],
+            "contents": "経済対策とりわけ物価高対策の裏付けとなる補正予算が昨年\n末成立致しました。予算を着実に執行し、皆様に「暮らしが\n良くなった」と実感してもらえるように全力を尽くします。\n·中小企業にも賃上げを波及させ、経済の好循環を創出してい",
+            "direction": "vertical",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                3024,
+                333,
+                3080,
+                482
+            ],
+            "contents": "きます。",
+            "direction": "vertical",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                2979,
+                309,
+                3028,
+                1401
+            ],
+            "contents": "·将来世代に負担を先送りすることがないように、経済成長と",
+            "direction": "vertical",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                2930,
+                340,
+                2976,
+                1083
+            ],
+            "contents": "財政健全化を両立できるように尽力します。",
+            "direction": "vertical",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                2847,
+                325,
+                2917,
+                865
+            ],
+            "contents": "防災·減災対策の強化",
+            "direction": "vertical",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                2781,
+                334,
+                2822,
+                1398
+            ],
+            "contents": "砂防工事や、老朽化した道路や橋梁、公民館などの改修工事",
+            "direction": "vertical",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                2732,
+                343,
+                2773,
+                1398
+            ],
+            "contents": "を進め、次世代にしっかりとしたインフラを残し、災害時は",
+            "direction": "vertical",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                2683,
+                340,
+                2724,
+                1119
+            ],
+            "contents": "もとより日頃の安心安全な暮らしに繋げます。",
+            "direction": "vertical",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                2634,
+                312,
+                2675,
+                1395
+            ],
+            "contents": "·上信自動車道や西毛広域幹線道路など、緊急時の代替道路と",
+            "direction": "vertical",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                2586,
+                340,
+                2626,
+                1080
+            ],
+            "contents": "しても活用されるべき道路網を整備します。",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                2537,
+                334,
+                2577,
+                1398
+            ],
+            "contents": "自治体の避難計画の策定、消防団の拡充等、共助の推進によ",
+            "direction": "vertical",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                2488,
+                340,
+                2529,
+                1401
+            ],
+            "contents": "り安心して生活できるコミュニティ、災害に強い地域づくり",
+            "direction": "vertical",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                2438,
+                347,
+                2479,
+                552
+            ],
+            "contents": "を進めます。",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                2351,
+                320,
+                2418,
+                864
+            ],
+            "contents": "ふるさと群馬の活性化",
+            "direction": "vertical",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                2129,
+                325,
+                2336,
+                1401
+            ],
+            "contents": "宿泊業や観光業に従事する関係者の皆様と協力して、二〇三〇\n年に、温泉文化のユネスコ無形文化遺産登録を実現し、群馬\n県が誇る数々の温泉をONSENとして世界へ発信していき\nます。世界遺産·富岡製糸場など県内観光地との周遊も促進し、",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                2089,
+                343,
+                2130,
+                740
+            ],
+            "contents": "交流人口を増やします。",
+            "direction": "vertical",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                2032,
+                312,
+                2081,
+                1398
+            ],
+            "contents": "·群馬の美味しい農畜産物のブランド化を進め、海外に販路を",
+            "direction": "vertical",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1986,
+                340,
+                2035,
+                1401
+            ],
+            "contents": "拡大します。家畜の感染症対策や農作物の有害鳥獣対策にも",
+            "direction": "vertical",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1932,
+                334,
+                1994,
+                1404
+            ],
+            "contents": "力を尽くします。特に熊への対策は、これ以上の人的被害を",
+            "direction": "vertical",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1886,
+                337,
+                1937,
+                1401
+            ],
+            "contents": "出さないために、政府が取りまとめた対策パッケージの着実",
+            "direction": "vertical",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1839,
+                340,
+                1886,
+                669
+            ],
+            "contents": "な履行を進めます。",
+            "direction": "vertical",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1712,
+                323,
+                1846,
+                1405
+            ],
+            "contents": "設備投資や起業を支援することで産業を創出し、後継者不足\n.\nに悩む産業を守り、中小·小規模事業者の皆様の更なる発展\nに繋げます。",
+            "direction": "vertical",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1612,
+                324,
+                1677,
+                1027
+            ],
+            "contents": "将来世代に持続可能な社会を",
+            "direction": "vertical",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1528,
+                315,
+                1591,
+                1404
+            ],
+            "contents": "·国民皆保険制度を堅持し、持続可能なより良い社会保障制度",
+            "direction": "vertical",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1486,
+                337,
+                1541,
+                597
+            ],
+            "contents": "を構築します。",
+            "direction": "vertical",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1433,
+                329,
+                1498,
+                1409
+            ],
+            "contents": "二〇五〇年カーボンニュートラルの実現に向け、様々な新技",
+            "direction": "vertical",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1397,
+                340,
+                1438,
+                1398
+            ],
+            "contents": "術の実装化を進めるとともに、電力を安定的かつ安価に供給",
+            "direction": "vertical",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1343,
+                340,
+                1392,
+                746
+            ],
+            "contents": "できる体系を築きます。",
+            "direction": "vertical",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1297,
+                332,
+                1338,
+                1392
+            ],
+            "contents": "希望する皆様が、安心して結婚、出産、子育てができるように、",
+            "direction": "vertical",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1305,
+                318,
+                1327,
+                345
+            ],
+            "contents": "·",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1245,
+                337,
+                1294,
+                1401
+            ],
+            "contents": "サポート体制を充実させるとともに、学校施設の整備やIC",
+            "direction": "vertical",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1196,
+                337,
+                1245,
+                1398
+            ],
+            "contents": "Tの導入により、子どもたちの学びの場をより良いものにし",
+            "direction": "vertical",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                1145,
+                340,
+                1196,
+                555
+            ],
+            "contents": "ていきます。",
+            "direction": "vertical",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                1062,
+                326,
+                1128,
+                920
+            ],
+            "contents": "諸外国との友好関係構築",
+            "direction": "vertical",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                713,
+                315,
+                1042,
+                1403
+            ],
+            "contents": "世界各地で国と国との緊張が高まる中、「分断や対立」から「融\n和と協調」へと繋がる外交に注力します。\n·日本を取り巻く環境を平和で安定的なものにするため、アジア\n諸国をはじめ各国と様々なレベルでの交流を続けていきます。\n違法者には毅然とした対応をとり、日本で生活する外国の方々\nが、私たち日本人と互いに理解し、尊敬し合える社会を構築\nしていきます。",
+            "direction": "vertical",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                602,
+                398,
+                643,
+                1050
+            ],
+            "contents": "昭和四十八(一九七三)年十二月十一日生まれ",
+            "direction": "vertical",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                556,
+                395,
+                597,
+                961
+            ],
+            "contents": "早稲田大学大学院公共経営研究科修了",
+            "direction": "vertical",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                513,
+                627,
+                545,
+                1086
+            ],
+            "contents": "株式会社東京放送(TBS入社",
+            "direction": "vertical",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                461,
+                624,
+                502,
+                1169
+            ],
+            "contents": "衆議院議員 小渕恵三事務所 入所(総理秘書)",
+            "direction": "vertical",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                415,
+                627,
+                448,
+                1169
+            ],
+            "contents": "群馬石区から初出黒し当選(現在力期",
+            "direction": "vertical",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                366,
+                622,
+                407,
+                1169
+            ],
+            "contents": "内閣府特命担当大臣(少子化対策·男女共同参画)",
+            "direction": "vertical",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                317,
+                622,
+                361,
+                796
+            ],
+            "contents": "財務副大臣",
+            "direction": "vertical",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                271,
+                622,
+                312,
+                956
+            ],
+            "contents": "衆議院文部科学委員長",
+            "direction": "vertical",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                222,
+                624,
+                266,
+                829
+            ],
+            "contents": "経済産業大臣",
+            "direction": "vertical",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                171,
+                619,
+                223,
+                923
+            ],
+            "contents": "党政務調査会長代理",
+            "direction": "vertical",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                130,
+                622,
+                171,
+                892
+            ],
+            "contents": "党組織運動本部長",
+            "direction": "vertical",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                84,
+                624,
+                125,
+                890
+            ],
+            "contents": "党選挙対策委員長",
+            "direction": "vertical",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                35,
+                629,
+                94,
+                890
+            ],
+            "contents": "党組織運動本部長",
+            "direction": "vertical",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                518,
+                1365,
+                657,
+                1401
+            ],
+            "contents": "YouTube",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                386,
+                1349,
+                452,
+                1408
+            ],
+            "contents": "HP",
+            "direction": "horizontal",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                187,
+                1369,
+                327,
+                1405
+            ],
+            "contents": "Instagram",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        },
+        {
+            "box": [
+                29,
+                1233,
+                157,
+                1399
+            ],
+            "contents": "ブログ",
+            "direction": "horizontal",
+            "order": 56,
+            "role": null
+        },
+        {
+            "box": [
+                95,
+                317,
+                588,
+                367
+            ],
+            "contents": "おぶち優子プロフィール",
+            "direction": "horizontal",
+            "order": 57,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                507,
+                390,
+                551,
+                533
+            ],
+            "contents": "平成八年",
+            "direction": "vertical",
+            "order": 58,
+            "role": null
+        },
+        {
+            "box": [
+                456,
+                390,
+                507,
+                569
+            ],
+            "contents": "平成十一年",
+            "direction": "vertical",
+            "order": 59,
+            "role": null
+        },
+        {
+            "box": [
+                410,
+                390,
+                461,
+                569
+            ],
+            "contents": "平成十二年",
+            "direction": "vertical",
+            "order": 60,
+            "role": null
+        },
+        {
+            "box": [
+                366,
+                392,
+                410,
+                569
+            ],
+            "contents": "平成二〇年",
+            "direction": "vertical",
+            "order": 61,
+            "role": null
+        },
+        {
+            "box": [
+                317,
+                395,
+                361,
+                600
+            ],
+            "contents": "平成二十四年",
+            "direction": "vertical",
+            "order": 62,
+            "role": null
+        },
+        {
+            "box": [
+                271,
+                395,
+                315,
+                600
+            ],
+            "contents": "平成二十五年",
+            "direction": "vertical",
+            "order": 63,
+            "role": null
+        },
+        {
+            "box": [
+                220,
+                392,
+                271,
+                602
+            ],
+            "contents": "平成二十六年",
+            "direction": "vertical",
+            "order": 64,
+            "role": null
+        },
+        {
+            "box": [
+                171,
+                392,
+                222,
+                536
+            ],
+            "contents": "令和元年",
+            "direction": "vertical",
+            "order": 65,
+            "role": null
+        },
+        {
+            "box": [
+                125,
+                392,
+                176,
+                536
+            ],
+            "contents": "令和三年",
+            "direction": "vertical",
+            "order": 66,
+            "role": null
+        },
+        {
+            "box": [
+                72,
+                389,
+                131,
+                537
+            ],
+            "contents": "令和五年",
+            "direction": "vertical",
+            "order": 67,
+            "role": null
+        },
+        {
+            "box": [
+                35,
+                402,
+                98,
+                530
+            ],
+            "contents": "令和六年",
+            "direction": "vertical",
+            "order": 68,
+            "role": null
+        },
+        {
+            "box": [
+                395,
+                46,
+                2917,
+                273
+            ],
+            "contents": "特殊営業者制送機械業務",
+            "direction": "horizontal",
+            "order": 69,
+            "role": "section_headings"
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "YouTube",
+            "det_score": 0.8460920827614294,
+            "direction": "horizontal",
+            "points": [
+                [
+                    518,
+                    1365
+                ],
+                [
+                    657,
+                    1365
+                ],
+                [
+                    657,
+                    1401
+                ],
+                [
+                    518,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9997161626815796
+        },
+        {
+            "content": "Instagram",
+            "det_score": 0.8211527307828268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    184,
+                    1362
+                ],
+                [
+                    331,
+                    1362
+                ],
+                [
+                    331,
+                    1406
+                ],
+                [
+                    184,
+                    1406
+                ]
+            ],
+            "rec_score": 0.9996525645256042
+        },
+        {
+            "content": "ブログ",
+            "det_score": 0.8174747642543582,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    1359
+                ],
+                [
+                    144,
+                    1359
+                ],
+                [
+                    144,
+                    1404
+                ],
+                [
+                    38,
+                    1404
+                ]
+            ],
+            "rec_score": 0.9989604353904724
+        },
+        {
+            "content": "HP",
+            "det_score": 0.7933799745339267,
+            "direction": "horizontal",
+            "points": [
+                [
+                    392,
+                    1349
+                ],
+                [
+                    452,
+                    1356
+                ],
+                [
+                    446,
+                    1408
+                ],
+                [
+                    386,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9897068738937378
+        },
+        {
+            "content": "う",
+            "det_score": 0.5379331314617449,
+            "direction": "vertical",
+            "points": [
+                [
+                    4121,
+                    1127
+                ],
+                [
+                    4157,
+                    1127
+                ],
+                [
+                    4157,
+                    1224
+                ],
+                [
+                    4121,
+                    1224
+                ]
+            ],
+            "rec_score": 0.46492597460746765
+        },
+        {
+            "content": "ゆ",
+            "det_score": 0.6202760798966184,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4119,
+                    1094
+                ],
+                [
+                    4159,
+                    1094
+                ],
+                [
+                    4159,
+                    1144
+                ],
+                [
+                    4119,
+                    1144
+                ]
+            ],
+            "rec_score": 0.8630461096763611
+        },
+        {
+            "content": "おぶち優子",
+            "det_score": 0.8541066571703098,
+            "direction": "vertical",
+            "points": [
+                [
+                    3880,
+                    588
+                ],
+                [
+                    4138,
+                    588
+                ],
+                [
+                    4138,
+                    1404
+                ],
+                [
+                    3880,
+                    1404
+                ]
+            ],
+            "rec_score": 0.3565645217895508
+        },
+        {
+            "content": "株式会社東京放送(TBS入社",
+            "det_score": 0.8099777479517845,
+            "direction": "vertical",
+            "points": [
+                [
+                    513,
+                    627
+                ],
+                [
+                    545,
+                    627
+                ],
+                [
+                    545,
+                    1086
+                ],
+                [
+                    513,
+                    1086
+                ]
+            ],
+            "rec_score": 0.9827331304550171
+        },
+        {
+            "content": "衆議院議員 小渕恵三事務所 入所(総理秘書)",
+            "det_score": 0.8356839931598472,
+            "direction": "vertical",
+            "points": [
+                [
+                    461,
+                    624
+                ],
+                [
+                    502,
+                    624
+                ],
+                [
+                    502,
+                    1169
+                ],
+                [
+                    461,
+                    1169
+                ]
+            ],
+            "rec_score": 0.9831995964050293
+        },
+        {
+            "content": "群馬石区から初出黒し当選(現在力期",
+            "det_score": 0.8088604965231428,
+            "direction": "vertical",
+            "points": [
+                [
+                    415,
+                    627
+                ],
+                [
+                    448,
+                    627
+                ],
+                [
+                    448,
+                    1169
+                ],
+                [
+                    415,
+                    1169
+                ]
+            ],
+            "rec_score": 0.14677473902702332
+        },
+        {
+            "content": "経済産業大臣",
+            "det_score": 0.8202449363254454,
+            "direction": "vertical",
+            "points": [
+                [
+                    222,
+                    624
+                ],
+                [
+                    266,
+                    624
+                ],
+                [
+                    266,
+                    829
+                ],
+                [
+                    222,
+                    829
+                ]
+            ],
+            "rec_score": 0.9999275207519531
+        },
+        {
+            "content": "党選挙対策委員長",
+            "det_score": 0.8636840882897378,
+            "direction": "vertical",
+            "points": [
+                [
+                    84,
+                    624
+                ],
+                [
+                    125,
+                    624
+                ],
+                [
+                    125,
+                    890
+                ],
+                [
+                    84,
+                    890
+                ]
+            ],
+            "rec_score": 0.9920945167541504
+        },
+        {
+            "content": "内閣府特命担当大臣(少子化対策·男女共同参画)",
+            "det_score": 0.8074090009209065,
+            "direction": "vertical",
+            "points": [
+                [
+                    366,
+                    622
+                ],
+                [
+                    407,
+                    622
+                ],
+                [
+                    407,
+                    1169
+                ],
+                [
+                    366,
+                    1169
+                ]
+            ],
+            "rec_score": 0.9841850399971008
+        },
+        {
+            "content": "財務副大臣",
+            "det_score": 0.8336726933811741,
+            "direction": "vertical",
+            "points": [
+                [
+                    317,
+                    622
+                ],
+                [
+                    361,
+                    622
+                ],
+                [
+                    361,
+                    796
+                ],
+                [
+                    317,
+                    796
+                ]
+            ],
+            "rec_score": 0.9997936487197876
+        },
+        {
+            "content": "衆議院文部科学委員長",
+            "det_score": 0.880654647098533,
+            "direction": "vertical",
+            "points": [
+                [
+                    271,
+                    622
+                ],
+                [
+                    312,
+                    622
+                ],
+                [
+                    312,
+                    956
+                ],
+                [
+                    271,
+                    956
+                ]
+            ],
+            "rec_score": 0.9966051578521729
+        },
+        {
+            "content": "党政務調査会長代理",
+            "det_score": 0.8635527485860262,
+            "direction": "vertical",
+            "points": [
+                [
+                    171,
+                    619
+                ],
+                [
+                    220,
+                    619
+                ],
+                [
+                    223,
+                    922
+                ],
+                [
+                    174,
+                    923
+                ]
+            ],
+            "rec_score": 0.9994366765022278
+        },
+        {
+            "content": "党組織運動本部長",
+            "det_score": 0.8027439224232739,
+            "direction": "vertical",
+            "points": [
+                [
+                    130,
+                    622
+                ],
+                [
+                    171,
+                    622
+                ],
+                [
+                    171,
+                    892
+                ],
+                [
+                    130,
+                    892
+                ]
+            ],
+            "rec_score": 0.9978975057601929
+        },
+        {
+            "content": "党組織運動本部長",
+            "det_score": 0.8120552385581359,
+            "direction": "vertical",
+            "points": [
+                [
+                    35,
+                    622
+                ],
+                [
+                    76,
+                    622
+                ],
+                [
+                    76,
+                    895
+                ],
+                [
+                    35,
+                    895
+                ]
+            ],
+            "rec_score": 0.9981889724731445
+        },
+        {
+            "content": "自由民主党公認",
+            "det_score": 0.8538556709062834,
+            "direction": "vertical",
+            "points": [
+                [
+                    4175,
+                    602
+                ],
+                [
+                    4251,
+                    602
+                ],
+                [
+                    4251,
+                    1102
+                ],
+                [
+                    4175,
+                    1102
+                ]
+            ],
+            "rec_score": 0.9995304346084595
+        },
+        {
+            "content": "くらしの実現",
+            "det_score": 0.8579155827339218,
+            "direction": "vertical",
+            "points": [
+                [
+                    3418,
+                    550
+                ],
+                [
+                    3543,
+                    549
+                ],
+                [
+                    3549,
+                    1331
+                ],
+                [
+                    3424,
+                    1332
+                ]
+            ],
+            "rec_score": 0.9994475245475769
+        },
+        {
+            "content": "昭和四十八(一九七三)年十二月十一日生まれ",
+            "det_score": 0.8039586638908869,
+            "direction": "vertical",
+            "points": [
+                [
+                    602,
+                    398
+                ],
+                [
+                    643,
+                    398
+                ],
+                [
+                    643,
+                    1050
+                ],
+                [
+                    602,
+                    1050
+                ]
+            ],
+            "rec_score": 0.9952590465545654
+        },
+        {
+            "content": "早稲田大学大学院公共経営研究科修了",
+            "det_score": 0.8067159551394534,
+            "direction": "vertical",
+            "points": [
+                [
+                    556,
+                    395
+                ],
+                [
+                    597,
+                    395
+                ],
+                [
+                    597,
+                    961
+                ],
+                [
+                    556,
+                    961
+                ]
+            ],
+            "rec_score": 0.9994527101516724
+        },
+        {
+            "content": "平成二十四年",
+            "det_score": 0.7742247464322927,
+            "direction": "vertical",
+            "points": [
+                [
+                    317,
+                    395
+                ],
+                [
+                    361,
+                    395
+                ],
+                [
+                    361,
+                    600
+                ],
+                [
+                    317,
+                    600
+                ]
+            ],
+            "rec_score": 0.9995361566543579
+        },
+        {
+            "content": "平成二十五年",
+            "det_score": 0.7665507338923315,
+            "direction": "vertical",
+            "points": [
+                [
+                    271,
+                    395
+                ],
+                [
+                    315,
+                    395
+                ],
+                [
+                    315,
+                    600
+                ],
+                [
+                    271,
+                    600
+                ]
+            ],
+            "rec_score": 0.9991937875747681
+        },
+        {
+            "content": "平成二十六年",
+            "det_score": 0.7979588552255824,
+            "direction": "vertical",
+            "points": [
+                [
+                    220,
+                    392
+                ],
+                [
+                    271,
+                    392
+                ],
+                [
+                    271,
+                    602
+                ],
+                [
+                    220,
+                    602
+                ]
+            ],
+            "rec_score": 0.9984673261642456
+        },
+        {
+            "content": "令和元年",
+            "det_score": 0.7792126925119175,
+            "direction": "vertical",
+            "points": [
+                [
+                    171,
+                    392
+                ],
+                [
+                    222,
+                    392
+                ],
+                [
+                    222,
+                    536
+                ],
+                [
+                    171,
+                    536
+                ]
+            ],
+            "rec_score": 0.9996222257614136
+        },
+        {
+            "content": "令和三年",
+            "det_score": 0.758206030582228,
+            "direction": "vertical",
+            "points": [
+                [
+                    125,
+                    392
+                ],
+                [
+                    176,
+                    392
+                ],
+                [
+                    176,
+                    536
+                ],
+                [
+                    125,
+                    536
+                ]
+            ],
+            "rec_score": 0.9995203614234924
+        },
+        {
+            "content": "令和五年",
+            "det_score": 0.8095981364941779,
+            "direction": "vertical",
+            "points": [
+                [
+                    80,
+                    389
+                ],
+                [
+                    131,
+                    391
+                ],
+                [
+                    124,
+                    537
+                ],
+                [
+                    72,
+                    534
+                ]
+            ],
+            "rec_score": 0.9993164539337158
+        },
+        {
+            "content": "令和六年",
+            "det_score": 0.8852657933914384,
+            "direction": "vertical",
+            "points": [
+                [
+                    33,
+                    389
+                ],
+                [
+                    85,
+                    391
+                ],
+                [
+                    78,
+                    537
+                ],
+                [
+                    26,
+                    534
+                ]
+            ],
+            "rec_score": 0.9996739029884338
+        },
+        {
+            "content": "平成八年",
+            "det_score": 0.8023510380885079,
+            "direction": "vertical",
+            "points": [
+                [
+                    507,
+                    390
+                ],
+                [
+                    551,
+                    390
+                ],
+                [
+                    551,
+                    533
+                ],
+                [
+                    507,
+                    533
+                ]
+            ],
+            "rec_score": 0.9991527199745178
+        },
+        {
+            "content": "平成十一年",
+            "det_score": 0.8039695155690084,
+            "direction": "vertical",
+            "points": [
+                [
+                    456,
+                    390
+                ],
+                [
+                    507,
+                    390
+                ],
+                [
+                    507,
+                    569
+                ],
+                [
+                    456,
+                    569
+                ]
+            ],
+            "rec_score": 0.9995629787445068
+        },
+        {
+            "content": "平成十二年",
+            "det_score": 0.7922128896569945,
+            "direction": "vertical",
+            "points": [
+                [
+                    410,
+                    390
+                ],
+                [
+                    461,
+                    390
+                ],
+                [
+                    461,
+                    569
+                ],
+                [
+                    410,
+                    569
+                ]
+            ],
+            "rec_score": 0.9927706122398376
+        },
+        {
+            "content": "平成二〇年",
+            "det_score": 0.7897787479593543,
+            "direction": "vertical",
+            "points": [
+                [
+                    366,
+                    392
+                ],
+                [
+                    410,
+                    392
+                ],
+                [
+                    410,
+                    569
+                ],
+                [
+                    366,
+                    569
+                ]
+            ],
+            "rec_score": 0.9946227073669434
+        },
+        {
+            "content": "末成立致しました。予算を着実に執行し、皆様に「暮らしが",
+            "det_score": 0.7987107494596918,
+            "direction": "vertical",
+            "points": [
+                [
+                    3180,
+                    343
+                ],
+                [
+                    3220,
+                    343
+                ],
+                [
+                    3220,
+                    1398
+                ],
+                [
+                    3180,
+                    1398
+                ]
+            ],
+            "rec_score": 0.8764609694480896
+        },
+        {
+            "content": "良くなった」と実感してもらえるように全力を尽くします。",
+            "det_score": 0.8133741475039266,
+            "direction": "vertical",
+            "points": [
+                [
+                    3131,
+                    343
+                ],
+                [
+                    3172,
+                    343
+                ],
+                [
+                    3172,
+                    1348
+                ],
+                [
+                    3131,
+                    1348
+                ]
+            ],
+            "rec_score": 0.9975581765174866
+        },
+        {
+            "content": "財政健全化を両立できるように尽力します。",
+            "det_score": 0.8358491377559657,
+            "direction": "vertical",
+            "points": [
+                [
+                    2930,
+                    340
+                ],
+                [
+                    2971,
+                    340
+                ],
+                [
+                    2976,
+                    1083
+                ],
+                [
+                    2936,
+                    1083
+                ]
+            ],
+            "rec_score": 0.9903188347816467
+        },
+        {
+            "content": "を進め、次世代にしっかりとしたインフラを残し、災害時は",
+            "det_score": 0.7990758956705166,
+            "direction": "vertical",
+            "points": [
+                [
+                    2732,
+                    343
+                ],
+                [
+                    2773,
+                    343
+                ],
+                [
+                    2773,
+                    1398
+                ],
+                [
+                    2732,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9977768659591675
+        },
+        {
+            "content": "年に、温泉文化のユネスコ無形文化遺産登録を実現し、群馬",
+            "det_score": 0.787584188883457,
+            "direction": "vertical",
+            "points": [
+                [
+                    2236,
+                    343
+                ],
+                [
+                    2276,
+                    343
+                ],
+                [
+                    2276,
+                    1401
+                ],
+                [
+                    2236,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9965223670005798
+        },
+        {
+            "content": "県が誇る数々の温泉をONSENとして世界へ発信していき",
+            "det_score": 0.8289061578439544,
+            "direction": "vertical",
+            "points": [
+                [
+                    2187,
+                    343
+                ],
+                [
+                    2227,
+                    343
+                ],
+                [
+                    2227,
+                    1398
+                ],
+                [
+                    2187,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9050252437591553
+        },
+        {
+            "content": "ます。世界遺産·富岡製糸場など県内観光地との周遊も促進し、",
+            "det_score": 0.7915764154246102,
+            "direction": "vertical",
+            "points": [
+                [
+                    2138,
+                    343
+                ],
+                [
+                    2179,
+                    343
+                ],
+                [
+                    2179,
+                    1395
+                ],
+                [
+                    2138,
+                    1395
+                ]
+            ],
+            "rec_score": 0.9844302535057068
+        },
+        {
+            "content": "交流人口を増やします。",
+            "det_score": 0.7768684176653042,
+            "direction": "vertical",
+            "points": [
+                [
+                    2089,
+                    343
+                ],
+                [
+                    2130,
+                    343
+                ],
+                [
+                    2130,
+                    740
+                ],
+                [
+                    2089,
+                    740
+                ]
+            ],
+            "rec_score": 0.9991540908813477
+        },
+        {
+            "content": "拡大します。家畜の感染症対策や農作物の有害鳥獣対策にも",
+            "det_score": 0.8199126529702995,
+            "direction": "vertical",
+            "points": [
+                [
+                    1986,
+                    340
+                ],
+                [
+                    2035,
+                    340
+                ],
+                [
+                    2035,
+                    1401
+                ],
+                [
+                    1986,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9792717695236206
+        },
+        {
+            "content": "力を尽くします。特に熊への対策は、これ以上の人的被害を",
+            "det_score": 0.7970690560236755,
+            "direction": "vertical",
+            "points": [
+                [
+                    1932,
+                    335
+                ],
+                [
+                    1989,
+                    334
+                ],
+                [
+                    1994,
+                    1403
+                ],
+                [
+                    1937,
+                    1404
+                ]
+            ],
+            "rec_score": 0.9911683201789856
+        },
+        {
+            "content": "出さないために、政府が取りまとめた対策パッケージの着実",
+            "det_score": 0.816066619182822,
+            "direction": "vertical",
+            "points": [
+                [
+                    1888,
+                    337
+                ],
+                [
+                    1937,
+                    337
+                ],
+                [
+                    1934,
+                    1401
+                ],
+                [
+                    1886,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9961817860603333
+        },
+        {
+            "content": "な履行を進めます。",
+            "det_score": 0.807353580966467,
+            "direction": "vertical",
+            "points": [
+                [
+                    1839,
+                    340
+                ],
+                [
+                    1883,
+                    340
+                ],
+                [
+                    1886,
+                    668
+                ],
+                [
+                    1842,
+                    669
+                ]
+            ],
+            "rec_score": 0.9970283508300781
+        },
+        {
+            "content": "に繋げます。",
+            "det_score": 0.8454615950027359,
+            "direction": "vertical",
+            "points": [
+                [
+                    1690,
+                    340
+                ],
+                [
+                    1742,
+                    340
+                ],
+                [
+                    1742,
+                    555
+                ],
+                [
+                    1690,
+                    555
+                ]
+            ],
+            "rec_score": 0.9987926483154297
+        },
+        {
+            "content": "できる体系を築きます。",
+            "det_score": 0.8382672097924706,
+            "direction": "vertical",
+            "points": [
+                [
+                    1343,
+                    340
+                ],
+                [
+                    1392,
+                    340
+                ],
+                [
+                    1392,
+                    746
+                ],
+                [
+                    1343,
+                    746
+                ]
+            ],
+            "rec_score": 0.9993377327919006
+        },
+        {
+            "content": "ていきます。",
+            "det_score": 0.8135577078664813,
+            "direction": "vertical",
+            "points": [
+                [
+                    1145,
+                    340
+                ],
+                [
+                    1196,
+                    340
+                ],
+                [
+                    1196,
+                    555
+                ],
+                [
+                    1145,
+                    555
+                ]
+            ],
+            "rec_score": 0.9999719858169556
+        },
+        {
+            "content": "が、私たち日本人と互いに理解し、尊敬し合える社会を構築",
+            "det_score": 0.795828438501105,
+            "direction": "vertical",
+            "points": [
+                [
+                    752,
+                    343
+                ],
+                [
+                    792,
+                    343
+                ],
+                [
+                    792,
+                    1401
+                ],
+                [
+                    752,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9982571601867676
+        },
+        {
+            "content": "もとより日頃の安心安全な暮らしに繋げます。",
+            "det_score": 0.783258280907275,
+            "direction": "vertical",
+            "points": [
+                [
+                    2683,
+                    340
+                ],
+                [
+                    2724,
+                    340
+                ],
+                [
+                    2724,
+                    1119
+                ],
+                [
+                    2683,
+                    1119
+                ]
+            ],
+            "rec_score": 0.9986802339553833
+        },
+        {
+            "content": "しても活用されるべき道路網を整備します。",
+            "det_score": 0.7858952507835169,
+            "direction": "vertical",
+            "points": [
+                [
+                    2586,
+                    340
+                ],
+                [
+                    2626,
+                    340
+                ],
+                [
+                    2626,
+                    1080
+                ],
+                [
+                    2586,
+                    1080
+                ]
+            ],
+            "rec_score": 0.9590780735015869
+        },
+        {
+            "content": "り安心して生活できるコミュニティ、災害に強い地域づくり",
+            "det_score": 0.8169013232088292,
+            "direction": "vertical",
+            "points": [
+                [
+                    2488,
+                    340
+                ],
+                [
+                    2529,
+                    340
+                ],
+                [
+                    2529,
+                    1401
+                ],
+                [
+                    2488,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9986847043037415
+        },
+        {
+            "content": "を進めます。",
+            "det_score": 0.7830629360744322,
+            "direction": "vertical",
+            "points": [
+                [
+                    2434,
+                    337
+                ],
+                [
+                    2483,
+                    337
+                ],
+                [
+                    2483,
+                    555
+                ],
+                [
+                    2434,
+                    555
+                ]
+            ],
+            "rec_score": 0.999974250793457
+        },
+        {
+            "content": "に悩む産業を守り、中小·小規模事業者の皆様の更なる発展",
+            "det_score": 0.7882973877386039,
+            "direction": "vertical",
+            "points": [
+                [
+                    1742,
+                    334
+                ],
+                [
+                    1791,
+                    334
+                ],
+                [
+                    1788,
+                    1401
+                ],
+                [
+                    1739,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9928395748138428
+        },
+        {
+            "content": "を構築します。",
+            "det_score": 0.7984764116808651,
+            "direction": "vertical",
+            "points": [
+                [
+                    1486,
+                    338
+                ],
+                [
+                    1535,
+                    337
+                ],
+                [
+                    1541,
+                    596
+                ],
+                [
+                    1493,
+                    597
+                ]
+            ],
+            "rec_score": 0.9999138116836548
+        },
+        {
+            "content": "術の実装化を進めるとともに、電力を安定的かつ安価に供給",
+            "det_score": 0.8042660579324663,
+            "direction": "vertical",
+            "points": [
+                [
+                    1397,
+                    340
+                ],
+                [
+                    1438,
+                    340
+                ],
+                [
+                    1438,
+                    1398
+                ],
+                [
+                    1397,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9888242483139038
+        },
+        {
+            "content": "サポート体制を充実させるとともに、学校施設の整備やIC",
+            "det_score": 0.8185721817464531,
+            "direction": "vertical",
+            "points": [
+                [
+                    1245,
+                    337
+                ],
+                [
+                    1294,
+                    337
+                ],
+                [
+                    1294,
+                    1401
+                ],
+                [
+                    1245,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9606637954711914
+        },
+        {
+            "content": "Tの導入により、子どもたちの学びの場をより良いものにし",
+            "det_score": 0.8068787641123425,
+            "direction": "vertical",
+            "points": [
+                [
+                    1196,
+                    337
+                ],
+                [
+                    1245,
+                    337
+                ],
+                [
+                    1245,
+                    1398
+                ],
+                [
+                    1196,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9923559427261353
+        },
+        {
+            "content": "和と協調」へと繋がる外交に注力します。",
+            "det_score": 0.8210929517488741,
+            "direction": "vertical",
+            "points": [
+                [
+                    944,
+                    340
+                ],
+                [
+                    985,
+                    340
+                ],
+                [
+                    985,
+                    1044
+                ],
+                [
+                    944,
+                    1044
+                ]
+            ],
+            "rec_score": 0.987841010093689
+        },
+        {
+            "content": "諸国をはじめ各国と様々なレベルでの交流を続けていきます。",
+            "det_score": 0.8025917921259983,
+            "direction": "vertical",
+            "points": [
+                [
+                    849,
+                    340
+                ],
+                [
+                    890,
+                    340
+                ],
+                [
+                    890,
+                    1381
+                ],
+                [
+                    849,
+                    1381
+                ]
+            ],
+            "rec_score": 0.9975020289421082
+        },
+        {
+            "content": "していきます。",
+            "det_score": 0.8053573878602155,
+            "direction": "vertical",
+            "points": [
+                [
+                    700,
+                    337
+                ],
+                [
+                    749,
+                    337
+                ],
+                [
+                    749,
+                    594
+                ],
+                [
+                    700,
+                    594
+                ]
+            ],
+            "rec_score": 0.9999555349349976
+        },
+        {
+            "content": "きます。",
+            "det_score": 0.8277786770340209,
+            "direction": "vertical",
+            "points": [
+                [
+                    3024,
+                    336
+                ],
+                [
+                    3073,
+                    333
+                ],
+                [
+                    3080,
+                    479
+                ],
+                [
+                    3031,
+                    482
+                ]
+            ],
+            "rec_score": 0.9999308586120605
+        },
+        {
+            "content": "設備投資や起業を支援することで産業を創出し、後継者不足",
+            "det_score": 0.8131540754556781,
+            "direction": "vertical",
+            "points": [
+                [
+                    1791,
+                    334
+                ],
+                [
+                    1839,
+                    334
+                ],
+                [
+                    1839,
+                    1404
+                ],
+                [
+                    1791,
+                    1404
+                ]
+            ],
+            "rec_score": 0.9988653659820557
+        },
+        {
+            "content": "二〇五〇年カーボンニュートラルの実現に向け、様々な新技",
+            "det_score": 0.8006611680607134,
+            "direction": "vertical",
+            "points": [
+                [
+                    1433,
+                    329
+                ],
+                [
+                    1498,
+                    329
+                ],
+                [
+                    1498,
+                    1409
+                ],
+                [
+                    1433,
+                    1409
+                ]
+            ],
+            "rec_score": 0.7187435030937195
+        },
+        {
+            "content": "経済対策とりわけ物価高対策の裏付けとなる補正予算が昨年",
+            "det_score": 0.8302892383780575,
+            "direction": "vertical",
+            "points": [
+                [
+                    3229,
+                    334
+                ],
+                [
+                    3269,
+                    334
+                ],
+                [
+                    3269,
+                    1398
+                ],
+                [
+                    3229,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9968503713607788
+        },
+        {
+            "content": "砂防工事や、老朽化した道路や橋梁、公民館などの改修工事",
+            "det_score": 0.7967147141619764,
+            "direction": "vertical",
+            "points": [
+                [
+                    2781,
+                    334
+                ],
+                [
+                    2822,
+                    334
+                ],
+                [
+                    2822,
+                    1398
+                ],
+                [
+                    2781,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9951381087303162
+        },
+        {
+            "content": "自治体の避難計画の策定、消防団の拡充等、共助の推進によ",
+            "det_score": 0.7706726957708443,
+            "direction": "vertical",
+            "points": [
+                [
+                    2537,
+                    334
+                ],
+                [
+                    2577,
+                    334
+                ],
+                [
+                    2577,
+                    1398
+                ],
+                [
+                    2537,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9848990440368652
+        },
+        {
+            "content": "ふるさと群馬の活性化",
+            "det_score": 0.821419265147559,
+            "direction": "vertical",
+            "points": [
+                [
+                    2352,
+                    326
+                ],
+                [
+                    2417,
+                    326
+                ],
+                [
+                    2417,
+                    868
+                ],
+                [
+                    2352,
+                    868
+                ]
+            ],
+            "rec_score": 0.999735951423645
+        },
+        {
+            "content": "違法者には毅然とした対応をとり、日本で生活する外国の方々",
+            "det_score": 0.790367541396206,
+            "direction": "vertical",
+            "points": [
+                [
+                    800,
+                    334
+                ],
+                [
+                    841,
+                    334
+                ],
+                [
+                    841,
+                    1398
+                ],
+                [
+                    800,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9380401968955994
+        },
+        {
+            "content": "強い経済の実現",
+            "det_score": 0.8494162187805588,
+            "direction": "vertical",
+            "points": [
+                [
+                    3291,
+                    323
+                ],
+                [
+                    3356,
+                    323
+                ],
+                [
+                    3356,
+                    707
+                ],
+                [
+                    3291,
+                    707
+                ]
+            ],
+            "rec_score": 0.9998172521591187
+        },
+        {
+            "content": "防災·減災対策の強化",
+            "det_score": 0.876045082270919,
+            "direction": "vertical",
+            "points": [
+                [
+                    2846,
+                    323
+                ],
+                [
+                    2911,
+                    323
+                ],
+                [
+                    2911,
+                    865
+                ],
+                [
+                    2846,
+                    865
+                ]
+            ],
+            "rec_score": 0.8797928690910339
+        },
+        {
+            "content": "宿泊業や観光業に従事する関係者の皆様と協力して、二〇三〇",
+            "det_score": 0.8147456374171644,
+            "direction": "vertical",
+            "points": [
+                [
+                    2284,
+                    332
+                ],
+                [
+                    2325,
+                    332
+                ],
+                [
+                    2325,
+                    1398
+                ],
+                [
+                    2284,
+                    1398
+                ]
+            ],
+            "rec_score": 0.4937772750854492
+        },
+        {
+            "content": "希望する皆様が、安心して結婚、出産、子育てができるように、",
+            "det_score": 0.7977693072807832,
+            "direction": "vertical",
+            "points": [
+                [
+                    1297,
+                    332
+                ],
+                [
+                    1338,
+                    332
+                ],
+                [
+                    1338,
+                    1392
+                ],
+                [
+                    1297,
+                    1392
+                ]
+            ],
+            "rec_score": 0.9995757341384888
+        },
+        {
+            "content": "諸外国との友好関係構築",
+            "det_score": 0.8584023681306396,
+            "direction": "vertical",
+            "points": [
+                [
+                    1064,
+                    323
+                ],
+                [
+                    1129,
+                    323
+                ],
+                [
+                    1129,
+                    920
+                ],
+                [
+                    1064,
+                    920
+                ]
+            ],
+            "rec_score": 0.9851049184799194
+        },
+        {
+            "content": "世界各地で国と国との緊張が高まる中、「分断や対立」から「融",
+            "det_score": 0.8156763861316662,
+            "direction": "vertical",
+            "points": [
+                [
+                    993,
+                    329
+                ],
+                [
+                    1042,
+                    329
+                ],
+                [
+                    1042,
+                    1404
+                ],
+                [
+                    993,
+                    1404
+                ]
+            ],
+            "rec_score": 0.9788151383399963
+        },
+        {
+            "content": "将来世代に持続可能な社会を",
+            "det_score": 0.8389497920068685,
+            "direction": "vertical",
+            "points": [
+                [
+                    1609,
+                    323
+                ],
+                [
+                    1666,
+                    323
+                ],
+                [
+                    1666,
+                    1017
+                ],
+                [
+                    1609,
+                    1017
+                ]
+            ],
+            "rec_score": 0.9876917004585266
+        },
+        {
+            "content": "おぶち優子プロフィール",
+            "det_score": 0.8595262611714126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    100,
+                    320
+                ],
+                [
+                    583,
+                    320
+                ],
+                [
+                    583,
+                    362
+                ],
+                [
+                    100,
+                    362
+                ]
+            ],
+            "rec_score": 0.9953941106796265
+        },
+        {
+            "content": "·群馬の美味しい農畜産物のブランド化を進め、海外に販路を",
+            "det_score": 0.7910382716649742,
+            "direction": "vertical",
+            "points": [
+                [
+                    2032,
+                    312
+                ],
+                [
+                    2081,
+                    312
+                ],
+                [
+                    2081,
+                    1398
+                ],
+                [
+                    2032,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9908649325370789
+        },
+        {
+            "content": ".",
+            "det_score": 0.5073879938572645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1804,
+                    323
+                ],
+                [
+                    1823,
+                    323
+                ],
+                [
+                    1823,
+                    345
+                ],
+                [
+                    1804,
+                    345
+                ]
+            ],
+            "rec_score": 0.21681024134159088
+        },
+        {
+            "content": "·国民皆保険制度を堅持し、持続可能なより良い社会保障制度",
+            "det_score": 0.8129571260535221,
+            "direction": "vertical",
+            "points": [
+                [
+                    1544,
+                    315
+                ],
+                [
+                    1584,
+                    315
+                ],
+                [
+                    1584,
+                    1398
+                ],
+                [
+                    1544,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9370825290679932
+        },
+        {
+            "content": "·中小企業にも賃上げを波及させ、経済の好循環を創出してい",
+            "det_score": 0.8036269815461494,
+            "direction": "vertical",
+            "points": [
+                [
+                    3077,
+                    309
+                ],
+                [
+                    3126,
+                    309
+                ],
+                [
+                    3126,
+                    1401
+                ],
+                [
+                    3077,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9166854619979858
+        },
+        {
+            "content": "·将来世代に負担を先送りすることがないように、経済成長と",
+            "det_score": 0.8237285061297401,
+            "direction": "vertical",
+            "points": [
+                [
+                    2979,
+                    309
+                ],
+                [
+                    3028,
+                    309
+                ],
+                [
+                    3028,
+                    1401
+                ],
+                [
+                    2979,
+                    1401
+                ]
+            ],
+            "rec_score": 0.9159213900566101
+        },
+        {
+            "content": "·上信自動車道や西毛広域幹線道路など、緊急時の代替道路と",
+            "det_score": 0.7555493641282789,
+            "direction": "vertical",
+            "points": [
+                [
+                    2634,
+                    312
+                ],
+                [
+                    2675,
+                    312
+                ],
+                [
+                    2675,
+                    1395
+                ],
+                [
+                    2634,
+                    1395
+                ]
+            ],
+            "rec_score": 0.8535864353179932
+        },
+        {
+            "content": "·日本を取り巻く環境を平和で安定的なものにするため、アジア",
+            "det_score": 0.7947878362861603,
+            "direction": "vertical",
+            "points": [
+                [
+                    895,
+                    309
+                ],
+                [
+                    944,
+                    309
+                ],
+                [
+                    944,
+                    1398
+                ],
+                [
+                    895,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9599717855453491
+        },
+        {
+            "content": "·",
+            "det_score": 0.6002882031294016,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1305,
+                    318
+                ],
+                [
+                    1327,
+                    318
+                ],
+                [
+                    1327,
+                    345
+                ],
+                [
+                    1305,
+                    345
+                ]
+            ],
+            "rec_score": 0.282879114151001
+        },
+        {
+            "content": "特殊営業者制送機械業務",
+            "det_score": 0.8795396641204455,
+            "direction": "horizontal",
+            "points": [
+                [
+                    363,
+                    14
+                ],
+                [
+                    2943,
+                    8
+                ],
+                [
+                    2944,
+                    301
+                ],
+                [
+                    364,
+                    307
+                ]
+            ],
+            "rec_score": 0.002855716971680522
+        },
+        {
+            "content": "希望あふれる",
+            "det_score": 0.8749882843375705,
+            "direction": "vertical",
+            "points": [
+                [
+                    3584,
+                    36
+                ],
+                [
+                    3725,
+                    36
+                ],
+                [
+                    3725,
+                    818
+                ],
+                [
+                    3584,
+                    818
+                ]
+            ],
+            "rec_score": 0.9996480941772461
+        }
+    ]
+}

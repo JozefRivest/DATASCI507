@@ -1,0 +1,2910 @@
+{
+    "figures": [
+        {
+            "box": [
+                27,
+                129,
+                145,
+                250
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        40,
+                        148,
+                        134,
+                        233
+                    ],
+                    "contents": "国民\n民主党の\n実現",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                26,
+                323,
+                146,
+                445
+            ],
+            "direction": "horizontal",
+            "order": 2,
+            "paragraphs": [
+                {
+                    "box": [
+                        36,
+                        345,
+                        137,
+                        428
+                    ],
+                    "contents": "せんだ\nあきひろの\n実現",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                804,
+                361,
+                937,
+                540
+            ],
+            "direction": "horizontal",
+            "order": 13,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                721,
+                793,
+                932,
+                961
+            ],
+            "direction": "horizontal",
+            "order": 40,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                498,
+                986,
+                933,
+                1269
+            ],
+            "direction": "horizontal",
+            "order": 41,
+            "paragraphs": [
+                {
+                    "box": [
+                        514,
+                        992,
+                        918,
+                        1036
+                    ],
+                    "contents": "4. 正直な政治をつらぬく",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": "section_headings"
+                },
+                {
+                    "box": [
+                        530,
+                        1047,
+                        910,
+                        1070
+                    ],
+                    "contents": "献金上限規制や政治資金の透明化の断行",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        532,
+                        1073,
+                        852,
+                        1096
+                    ],
+                    "contents": "第三者による政治資金監視の強化",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        523,
+                        1099,
+                        788,
+                        1173
+                    ],
+                    "contents": "しがらみや既得権益に左右\nされない、是々非々の政策\n判断をつらぬく",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        523,
+                        1177,
+                        788,
+                        1227
+                    ],
+                    "contents": "国民の利益を最優先にした\n政策判断をつらぬく",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        887,
+                        1114,
+                        924,
+                        1258
+                    ],
+                    "contents": "和志貫樹",
+                    "direction": "vertical",
+                    "order": 5,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                662,
+                1431,
+                849,
+                1530
+            ],
+            "direction": "horizontal",
+            "order": 49,
+            "paragraphs": [
+                {
+                    "box": [
+                        670,
+                        1439,
+                        840,
+                        1516
+                    ],
+                    "contents": "国民 亡く\n民主党 み ん",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                966,
+                27,
+                1192,
+                349
+            ],
+            "direction": "horizontal",
+            "order": 53,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                29,
+                5,
+                935,
+                150
+            ],
+            "contents": "政治で生活が変化したと\n「実感」できる社会の実現",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                158,
+                170,
+                506,
+                210
+            ],
+            "contents": "3.5兆円の減税実現",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                161,
+                225,
+                634,
+                258
+            ],
+            "contents": "ガソリン暫定税率の廃止(1.5兆円) 実現",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                159,
+                269,
+                717,
+                299
+            ],
+            "contents": "年収の壁(103万円→178万円)引き上げ(1.8兆円)",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                734,
+                266,
+                780,
+                290
+            ],
+            "contents": "実現",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                158,
+                308,
+                766,
+                340
+            ],
+            "contents": "環境性能割(自動車取得税)の恒久廃止(0.2兆円)\n実男",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                156,
+                364,
+                790,
+                404
+            ],
+            "contents": "法律改正及び、法律要件緩和への提言",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                159,
+                423,
+                732,
+                450
+            ],
+            "contents": "PFAS対策(活性炭除去施設整備の交付金適用拡大)\n実現",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                162,
+                465,
+                710,
+                492
+            ],
+            "contents": "メガソーラー規制(太陽光パネルの設置要件の厳格化)",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                160,
+                501,
+                665,
+                534
+            ],
+            "contents": "実現\n鳥獣対策(鳥獣保護法改正による迅速な対処)",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                722,
+                459,
+                788,
+                485
+            ],
+            "contents": "提言中",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                161,
+                541,
+                861,
+                574
+            ],
+            "contents": "自動運転(AI) やドローンへの規制緩和の働きかけ\n· (提言中",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                49,
+                604,
+                454,
+                647
+            ],
+            "contents": "1. もっと手取りを増やす",
+            "direction": "horizontal",
+            "order": 15,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                66,
+                658,
+                302,
+                681
+            ],
+            "contents": "もっと社会保障料を軽減",
+            "direction": "horizontal",
+            "order": 16,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                57,
+                684,
+                446,
+                734
+            ],
+            "contents": "·「社会保障料還付制度」を創設し、現役\n世代の社会保障負担を減免",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                57,
+                736,
+                446,
+                784
+            ],
+            "contents": "· 中小企業·小規模事業者の社会保険料\n事業主負担の軽減",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                53,
+                790,
+                175,
+                812
+            ],
+            "contents": "もっと減税",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                56,
+                814,
+                446,
+                865
+            ],
+            "contents": "·自動車関連税、所得税、消費税等の抜\n本的な見直し",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                50,
+                867,
+                216,
+                890
+            ],
+            "contents": "主な取組みとして",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                54,
+                893,
+                447,
+                916
+            ],
+            "contents": "·自動車関連税二重負担の解消 ·消費税",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                69,
+                920,
+                427,
+                944
+            ],
+            "contents": "一律5%に減税·再エネ賦課金の廃止",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                46,
+                992,
+                453,
+                1036
+            ],
+            "contents": "3. 古い政治からの脱却",
+            "direction": "horizontal",
+            "order": 24,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                51,
+                1046,
+                447,
+                1123
+            ],
+            "contents": "「政局より政策」、「対決より解決」の変\nわらぬ姿勢で、時代に合った「政策本\n位」の新しい政治にアップデート",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                55,
+                1126,
+                446,
+                1202
+            ],
+            "contents": "もっと古い政治を変えるため「企業団\n体献金規制強化法案」を成立させ、決\nして裏金を許さない",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                60,
+                1204,
+                446,
+                1254
+            ],
+            "contents": "若者が政治参加しやすい制度改革(イン\nターネット投票の導入)",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                106,
+                1297,
+                294,
+                1320
+            ],
+            "contents": "プロフィール(略歴)",
+            "direction": "horizontal",
+            "order": 28,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                83,
+                1328,
+                321,
+                1371
+            ],
+            "contents": "1982年10月11日生まれ\n各務原市在住",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                158,
+                1393,
+                245,
+                1414
+            ],
+            "contents": "趣味",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                30,
+                1422,
+                373,
+                1444
+            ],
+            "contents": "お祭り参加·スポーツ観戦(ラグビー、野球等)",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                94,
+                1465,
+                309,
+                1488
+            ],
+            "contents": "好きな言葉·座右の銘",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                115,
+                1496,
+                290,
+                1541
+            ],
+            "contents": "謙虚·感謝 ·素直\n初志貫徹、温故創新",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                399,
+                1293,
+                441,
+                1314
+            ],
+            "contents": "経歴",
+            "direction": "horizontal",
+            "order": 34,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                513,
+                603,
+                917,
+                696
+            ],
+            "contents": "2.こども·子育て世代に\n優しい社会の実現",
+            "direction": "horizontal",
+            "order": 35,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                520,
+                711,
+                914,
+                758
+            ],
+            "contents": "年少扶養控除の復活や、おむつ·ミル\nクの無料化の実現",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                524,
+                764,
+                913,
+                787
+            ],
+            "contents": "子育て·教育·障がい福祉·奨学金の",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                534,
+                790,
+                664,
+                813
+            ],
+            "contents": "所得制限撤廃",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                522,
+                815,
+                710,
+                918
+            ],
+            "contents": "給食代·教材費·修\n学旅行費を含む高\n校までの教育費完\n全無償化",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                398,
+                1316,
+                755,
+                1338
+            ],
+            "contents": "2005年 3月 明治大学政治経済学部 卒業",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                399,
+                1340,
+                685,
+                1362
+            ],
+            "contents": "2005年 4月 (株)NTTデータ 入社",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                398,
+                1365,
+                639,
+                1386
+            ],
+            "contents": "2023年 6月 国会議員秘書",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                398,
+                1389,
+                756,
+                1410
+            ],
+            "contents": "2024年10月 第50回衆議院議員選挙で初当選",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                398,
+                1420,
+                442,
+                1442
+            ],
+            "contents": "役職",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                398,
+                1444,
+                645,
+                1538
+            ],
+            "contents": "衆議院環境委員会理事\n国民民主党政務調査会副会長、\n経済調査会事務局長、\nエネルギー調査会事務局長",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                786,
+                1392,
+                838,
+                1407
+            ],
+            "contents": "公式HP",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                669,
+                1527,
+                843,
+                1541
+            ],
+            "contents": "Democratic Party For the People",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                876,
+                1393,
+                940,
+                1407
+            ],
+            "contents": "Instagram",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                899,
+                1517,
+                920,
+                1536
+            ],
+            "contents": "X",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                957,
+                364,
+                1219,
+                1541
+            ],
+            "contents": "国民民主党公認\nせんだきる",
+            "direction": "vertical",
+            "order": 54,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Democratic Party For the People",
+            "det_score": 0.8220678840358594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    671,
+                    1528
+                ],
+                [
+                    841,
+                    1528
+                ],
+                [
+                    841,
+                    1540
+                ],
+                [
+                    671,
+                    1540
+                ]
+            ],
+            "rec_score": 0.14325357973575592
+        },
+        {
+            "content": "初志貫徹、温故創新",
+            "det_score": 0.8979433320780439,
+            "direction": "horizontal",
+            "points": [
+                [
+                    114,
+                    1520
+                ],
+                [
+                    289,
+                    1520
+                ],
+                [
+                    289,
+                    1541
+                ],
+                [
+                    114,
+                    1541
+                ]
+            ],
+            "rec_score": 0.7264508008956909
+        },
+        {
+            "content": "エネルギー調査会事務局長",
+            "det_score": 0.8678768077309097,
+            "direction": "horizontal",
+            "points": [
+                [
+                    400,
+                    1517
+                ],
+                [
+                    632,
+                    1517
+                ],
+                [
+                    632,
+                    1538
+                ],
+                [
+                    400,
+                    1538
+                ]
+            ],
+            "rec_score": 0.9998434782028198
+        },
+        {
+            "content": "X",
+            "det_score": 0.7620083490500644,
+            "direction": "horizontal",
+            "points": [
+                [
+                    899,
+                    1517
+                ],
+                [
+                    920,
+                    1517
+                ],
+                [
+                    920,
+                    1536
+                ],
+                [
+                    899,
+                    1536
+                ]
+            ],
+            "rec_score": 0.8846340775489807
+        },
+        {
+            "content": "謙虚·感謝 ·素直",
+            "det_score": 0.8208529949452907,
+            "direction": "horizontal",
+            "points": [
+                [
+                    123,
+                    1496
+                ],
+                [
+                    280,
+                    1496
+                ],
+                [
+                    280,
+                    1517
+                ],
+                [
+                    123,
+                    1517
+                ]
+            ],
+            "rec_score": 0.9873639941215515
+        },
+        {
+            "content": "経済調査会事務局長、",
+            "det_score": 0.8561315621473599,
+            "direction": "horizontal",
+            "points": [
+                [
+                    399,
+                    1493
+                ],
+                [
+                    581,
+                    1493
+                ],
+                [
+                    581,
+                    1514
+                ],
+                [
+                    399,
+                    1514
+                ]
+            ],
+            "rec_score": 0.9991627335548401
+        },
+        {
+            "content": "民主党 み ん",
+            "det_score": 0.7803813533571285,
+            "direction": "horizontal",
+            "points": [
+                [
+                    666,
+                    1476
+                ],
+                [
+                    843,
+                    1473
+                ],
+                [
+                    844,
+                    1516
+                ],
+                [
+                    666,
+                    1519
+                ]
+            ],
+            "rec_score": 0.5080354809761047
+        },
+        {
+            "content": "国民民主党政務調査会副会長、",
+            "det_score": 0.8811716321923883,
+            "direction": "horizontal",
+            "points": [
+                [
+                    399,
+                    1468
+                ],
+                [
+                    645,
+                    1468
+                ],
+                [
+                    645,
+                    1490
+                ],
+                [
+                    399,
+                    1490
+                ]
+            ],
+            "rec_score": 0.9990964531898499
+        },
+        {
+            "content": "好きな言葉·座右の銘",
+            "det_score": 0.8222541328616929,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    1465
+                ],
+                [
+                    308,
+                    1465
+                ],
+                [
+                    308,
+                    1487
+                ],
+                [
+                    94,
+                    1487
+                ]
+            ],
+            "rec_score": 0.9866474270820618
+        },
+        {
+            "content": "衆議院環境委員会理事",
+            "det_score": 0.890415068663342,
+            "direction": "horizontal",
+            "points": [
+                [
+                    399,
+                    1445
+                ],
+                [
+                    592,
+                    1445
+                ],
+                [
+                    592,
+                    1466
+                ],
+                [
+                    399,
+                    1466
+                ]
+            ],
+            "rec_score": 0.9988428354263306
+        },
+        {
+            "content": "国民 亡く",
+            "det_score": 0.7993240301163642,
+            "direction": "horizontal",
+            "points": [
+                [
+                    668,
+                    1436
+                ],
+                [
+                    840,
+                    1433
+                ],
+                [
+                    841,
+                    1483
+                ],
+                [
+                    669,
+                    1486
+                ]
+            ],
+            "rec_score": 0.26799067854881287
+        },
+        {
+            "content": "お祭り参加·スポーツ観戦(ラグビー、野球等)",
+            "det_score": 0.8541375196029355,
+            "direction": "horizontal",
+            "points": [
+                [
+                    31,
+                    1422
+                ],
+                [
+                    373,
+                    1422
+                ],
+                [
+                    373,
+                    1443
+                ],
+                [
+                    31,
+                    1443
+                ]
+            ],
+            "rec_score": 0.9993559122085571
+        },
+        {
+            "content": "役職",
+            "det_score": 0.8496800811163018,
+            "direction": "horizontal",
+            "points": [
+                [
+                    395,
+                    1416
+                ],
+                [
+                    445,
+                    1416
+                ],
+                [
+                    445,
+                    1446
+                ],
+                [
+                    395,
+                    1446
+                ]
+            ],
+            "rec_score": 0.9998155832290649
+        },
+        {
+            "content": "Instagram",
+            "det_score": 0.8164334104470143,
+            "direction": "horizontal",
+            "points": [
+                [
+                    875,
+                    1393
+                ],
+                [
+                    943,
+                    1393
+                ],
+                [
+                    943,
+                    1408
+                ],
+                [
+                    875,
+                    1408
+                ]
+            ],
+            "rec_score": 0.9777639508247375
+        },
+        {
+            "content": "趣味",
+            "det_score": 0.8198064155727026,
+            "direction": "horizontal",
+            "points": [
+                [
+                    157,
+                    1390
+                ],
+                [
+                    248,
+                    1390
+                ],
+                [
+                    248,
+                    1415
+                ],
+                [
+                    157,
+                    1415
+                ]
+            ],
+            "rec_score": 0.9968975186347961
+        },
+        {
+            "content": "公式HP",
+            "det_score": 0.8446574967679561,
+            "direction": "horizontal",
+            "points": [
+                [
+                    786,
+                    1390
+                ],
+                [
+                    839,
+                    1390
+                ],
+                [
+                    839,
+                    1409
+                ],
+                [
+                    786,
+                    1409
+                ]
+            ],
+            "rec_score": 0.9971645474433899
+        },
+        {
+            "content": "2024年10月 第50回衆議院議員選挙で初当選",
+            "det_score": 0.8284274395419415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    400,
+                    1390
+                ],
+                [
+                    756,
+                    1390
+                ],
+                [
+                    756,
+                    1408
+                ],
+                [
+                    400,
+                    1408
+                ]
+            ],
+            "rec_score": 0.9959482550621033
+        },
+        {
+            "content": "2023年 6月 国会議員秘書",
+            "det_score": 0.8380709983618656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    398,
+                    1363
+                ],
+                [
+                    640,
+                    1363
+                ],
+                [
+                    640,
+                    1387
+                ],
+                [
+                    398,
+                    1387
+                ]
+            ],
+            "rec_score": 0.9995082020759583
+        },
+        {
+            "content": "各務原市在住",
+            "det_score": 0.9146189736380319,
+            "direction": "horizontal",
+            "points": [
+                [
+                    150,
+                    1351
+                ],
+                [
+                    253,
+                    1351
+                ],
+                [
+                    253,
+                    1373
+                ],
+                [
+                    150,
+                    1373
+                ]
+            ],
+            "rec_score": 0.9985378384590149
+        },
+        {
+            "content": "2005年 4月 (株)NTTデータ 入社",
+            "det_score": 0.8011946019051194,
+            "direction": "horizontal",
+            "points": [
+                [
+                    399,
+                    1341
+                ],
+                [
+                    687,
+                    1341
+                ],
+                [
+                    687,
+                    1362
+                ],
+                [
+                    399,
+                    1362
+                ]
+            ],
+            "rec_score": 0.9930200576782227
+        },
+        {
+            "content": "1982年10月11日生まれ",
+            "det_score": 0.8270004728993217,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1328
+                ],
+                [
+                    319,
+                    1328
+                ],
+                [
+                    319,
+                    1349
+                ],
+                [
+                    83,
+                    1349
+                ]
+            ],
+            "rec_score": 0.9519668221473694
+        },
+        {
+            "content": "2005年 3月 明治大学政治経済学部 卒業",
+            "det_score": 0.8469404285888859,
+            "direction": "horizontal",
+            "points": [
+                [
+                    398,
+                    1316
+                ],
+                [
+                    755,
+                    1316
+                ],
+                [
+                    755,
+                    1337
+                ],
+                [
+                    398,
+                    1337
+                ]
+            ],
+            "rec_score": 0.9991803765296936
+        },
+        {
+            "content": "プロフィール(略歴)",
+            "det_score": 0.8674555298153169,
+            "direction": "horizontal",
+            "points": [
+                [
+                    108,
+                    1297
+                ],
+                [
+                    293,
+                    1297
+                ],
+                [
+                    293,
+                    1318
+                ],
+                [
+                    108,
+                    1318
+                ]
+            ],
+            "rec_score": 0.9964674711227417
+        },
+        {
+            "content": "経歴",
+            "det_score": 0.8774413146059629,
+            "direction": "horizontal",
+            "points": [
+                [
+                    395,
+                    1290
+                ],
+                [
+                    443,
+                    1290
+                ],
+                [
+                    443,
+                    1317
+                ],
+                [
+                    395,
+                    1317
+                ]
+            ],
+            "rec_score": 0.9997631311416626
+        },
+        {
+            "content": "ターネット投票の導入)",
+            "det_score": 0.8709201291405412,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1232
+                ],
+                [
+                    272,
+                    1232
+                ],
+                [
+                    272,
+                    1253
+                ],
+                [
+                    70,
+                    1253
+                ]
+            ],
+            "rec_score": 0.8932764530181885
+        },
+        {
+            "content": "若者が政治参加しやすい制度改革(イン",
+            "det_score": 0.8688002236275805,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1207
+                ],
+                [
+                    445,
+                    1207
+                ],
+                [
+                    445,
+                    1225
+                ],
+                [
+                    70,
+                    1225
+                ]
+            ],
+            "rec_score": 0.9994469881057739
+        },
+        {
+            "content": "政策判断をつらぬく",
+            "det_score": 0.8550007827253194,
+            "direction": "horizontal",
+            "points": [
+                [
+                    536,
+                    1204
+                ],
+                [
+                    722,
+                    1204
+                ],
+                [
+                    722,
+                    1226
+                ],
+                [
+                    536,
+                    1226
+                ]
+            ],
+            "rec_score": 0.9998477697372437
+        },
+        {
+            "content": "国民の利益を最優先にした",
+            "det_score": 0.8193802241997561,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    1178
+                ],
+                [
+                    787,
+                    1178
+                ],
+                [
+                    787,
+                    1199
+                ],
+                [
+                    535,
+                    1199
+                ]
+            ],
+            "rec_score": 0.9991635680198669
+        },
+        {
+            "content": "して裏金を許さない",
+            "det_score": 0.8648753945078861,
+            "direction": "horizontal",
+            "points": [
+                [
+                    71,
+                    1177
+                ],
+                [
+                    259,
+                    1177
+                ],
+                [
+                    259,
+                    1201
+                ],
+                [
+                    71,
+                    1201
+                ]
+            ],
+            "rec_score": 0.996377170085907
+        },
+        {
+            "content": "国民民主党公認",
+            "det_score": 0.8465474838419105,
+            "direction": "vertical",
+            "points": [
+                [
+                    1161,
+                    1157
+                ],
+                [
+                    1220,
+                    1156
+                ],
+                [
+                    1221,
+                    1539
+                ],
+                [
+                    1163,
+                    1539
+                ]
+            ],
+            "rec_score": 0.9995101690292358
+        },
+        {
+            "content": "体献金規制強化法案」を成立させ、決",
+            "det_score": 0.8705247516660866,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1152
+                ],
+                [
+                    445,
+                    1152
+                ],
+                [
+                    445,
+                    1173
+                ],
+                [
+                    70,
+                    1173
+                ]
+            ],
+            "rec_score": 0.9972929954528809
+        },
+        {
+            "content": "判断をつらぬく",
+            "det_score": 0.8522150170444069,
+            "direction": "horizontal",
+            "points": [
+                [
+                    534,
+                    1150
+                ],
+                [
+                    682,
+                    1150
+                ],
+                [
+                    682,
+                    1174
+                ],
+                [
+                    534,
+                    1174
+                ]
+            ],
+            "rec_score": 0.9995431303977966
+        },
+        {
+            "content": "されない、是々非々の政策",
+            "det_score": 0.8448744791868544,
+            "direction": "horizontal",
+            "points": [
+                [
+                    538,
+                    1126
+                ],
+                [
+                    787,
+                    1126
+                ],
+                [
+                    787,
+                    1147
+                ],
+                [
+                    538,
+                    1147
+                ]
+            ],
+            "rec_score": 0.950091540813446
+        },
+        {
+            "content": "もっと古い政治を変えるため「企業団",
+            "det_score": 0.8584028012976789,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1126
+                ],
+                [
+                    445,
+                    1126
+                ],
+                [
+                    445,
+                    1147
+                ],
+                [
+                    70,
+                    1147
+                ]
+            ],
+            "rec_score": 0.9968107342720032
+        },
+        {
+            "content": "和志貫樹",
+            "det_score": 0.8669302714589613,
+            "direction": "vertical",
+            "points": [
+                [
+                    886,
+                    1112
+                ],
+                [
+                    926,
+                    1112
+                ],
+                [
+                    926,
+                    1258
+                ],
+                [
+                    886,
+                    1258
+                ]
+            ],
+            "rec_score": 0.13938573002815247
+        },
+        {
+            "content": "しがらみや既得権益に左右",
+            "det_score": 0.8834794992671429,
+            "direction": "horizontal",
+            "points": [
+                [
+                    537,
+                    1100
+                ],
+                [
+                    787,
+                    1100
+                ],
+                [
+                    787,
+                    1121
+                ],
+                [
+                    537,
+                    1121
+                ]
+            ],
+            "rec_score": 0.9991045594215393
+        },
+        {
+            "content": "位」の新しい政治にアップデート",
+            "det_score": 0.8545172579812935,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1100
+                ],
+                [
+                    382,
+                    1100
+                ],
+                [
+                    382,
+                    1121
+                ],
+                [
+                    70,
+                    1121
+                ]
+            ],
+            "rec_score": 0.9993943572044373
+        },
+        {
+            "content": "第三者による政治資金監視の強化",
+            "det_score": 0.8611722002725233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    536,
+                    1075
+                ],
+                [
+                    849,
+                    1075
+                ],
+                [
+                    849,
+                    1093
+                ],
+                [
+                    536,
+                    1093
+                ]
+            ],
+            "rec_score": 0.9982805848121643
+        },
+        {
+            "content": "わらぬ姿勢で、時代に合った「政策本",
+            "det_score": 0.8382071568722955,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1074
+                ],
+                [
+                    446,
+                    1074
+                ],
+                [
+                    446,
+                    1095
+                ],
+                [
+                    70,
+                    1095
+                ]
+            ],
+            "rec_score": 0.996340811252594
+        },
+        {
+            "content": "「政局より政策」、「対決より解決」の変",
+            "det_score": 0.8412692868785274,
+            "direction": "horizontal",
+            "points": [
+                [
+                    54,
+                    1049
+                ],
+                [
+                    445,
+                    1049
+                ],
+                [
+                    445,
+                    1067
+                ],
+                [
+                    54,
+                    1067
+                ]
+            ],
+            "rec_score": 0.9850748181343079
+        },
+        {
+            "content": "献金上限規制や政治資金の透明化の断行",
+            "det_score": 0.8569492825448514,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    1047
+                ],
+                [
+                    909,
+                    1047
+                ],
+                [
+                    909,
+                    1068
+                ],
+                [
+                    535,
+                    1068
+                ]
+            ],
+            "rec_score": 0.9928293824195862
+        },
+        {
+            "content": "3. 古い政治からの脱却",
+            "det_score": 0.8774186348514681,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    994
+                ],
+                [
+                    451,
+                    994
+                ],
+                [
+                    451,
+                    1034
+                ],
+                [
+                    49,
+                    1034
+                ]
+            ],
+            "rec_score": 0.998417854309082
+        },
+        {
+            "content": "4. 正直な政治をつらぬく",
+            "det_score": 0.8977945699731212,
+            "direction": "horizontal",
+            "points": [
+                [
+                    515,
+                    992
+                ],
+                [
+                    916,
+                    994
+                ],
+                [
+                    916,
+                    1034
+                ],
+                [
+                    515,
+                    1032
+                ]
+            ],
+            "rec_score": 0.9809350371360779
+        },
+        {
+            "content": "一律5%に減税·再エネ賦課金の廃止",
+            "det_score": 0.8472184034138791,
+            "direction": "horizontal",
+            "points": [
+                [
+                    69,
+                    920
+                ],
+                [
+                    427,
+                    920
+                ],
+                [
+                    427,
+                    942
+                ],
+                [
+                    69,
+                    942
+                ]
+            ],
+            "rec_score": 0.9472902417182922
+        },
+        {
+            "content": "全無償化",
+            "det_score": 0.90131024352588,
+            "direction": "horizontal",
+            "points": [
+                [
+                    533,
+                    892
+                ],
+                [
+                    625,
+                    892
+                ],
+                [
+                    625,
+                    920
+                ],
+                [
+                    533,
+                    920
+                ]
+            ],
+            "rec_score": 0.9939450025558472
+        },
+        {
+            "content": "·自動車関連税二重負担の解消 ·消費税",
+            "det_score": 0.8268507762802505,
+            "direction": "horizontal",
+            "points": [
+                [
+                    55,
+                    893
+                ],
+                [
+                    448,
+                    893
+                ],
+                [
+                    448,
+                    917
+                ],
+                [
+                    55,
+                    917
+                ]
+            ],
+            "rec_score": 0.9942076802253723
+        },
+        {
+            "content": "校までの教育費完",
+            "det_score": 0.8810770041869518,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    868
+                ],
+                [
+                    710,
+                    868
+                ],
+                [
+                    710,
+                    892
+                ],
+                [
+                    535,
+                    892
+                ]
+            ],
+            "rec_score": 0.9950791597366333
+        },
+        {
+            "content": "主な取組みとして",
+            "det_score": 0.8597846799556104,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    866
+                ],
+                [
+                    217,
+                    866
+                ],
+                [
+                    217,
+                    890
+                ],
+                [
+                    49,
+                    890
+                ]
+            ],
+            "rec_score": 0.999974250793457
+        },
+        {
+            "content": "学旅行費を含む高",
+            "det_score": 0.8839684529901022,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    841
+                ],
+                [
+                    709,
+                    841
+                ],
+                [
+                    709,
+                    865
+                ],
+                [
+                    535,
+                    865
+                ]
+            ],
+            "rec_score": 0.999786376953125
+        },
+        {
+            "content": "本的な見直し",
+            "det_score": 0.8384726231678938,
+            "direction": "horizontal",
+            "points": [
+                [
+                    68,
+                    840
+                ],
+                [
+                    196,
+                    840
+                ],
+                [
+                    196,
+                    865
+                ],
+                [
+                    68,
+                    865
+                ]
+            ],
+            "rec_score": 0.9999802112579346
+        },
+        {
+            "content": "給食代·教材費·修",
+            "det_score": 0.8600050058793014,
+            "direction": "horizontal",
+            "points": [
+                [
+                    534,
+                    816
+                ],
+                [
+                    710,
+                    816
+                ],
+                [
+                    710,
+                    840
+                ],
+                [
+                    534,
+                    840
+                ]
+            ],
+            "rec_score": 0.998320460319519
+        },
+        {
+            "content": "·自動車関連税、所得税、消費税等の抜",
+            "det_score": 0.8119190858645556,
+            "direction": "horizontal",
+            "points": [
+                [
+                    58,
+                    816
+                ],
+                [
+                    446,
+                    816
+                ],
+                [
+                    446,
+                    837
+                ],
+                [
+                    58,
+                    837
+                ]
+            ],
+            "rec_score": 0.9754018187522888
+        },
+        {
+            "content": "所得制限撤廃",
+            "det_score": 0.8619375489763138,
+            "direction": "horizontal",
+            "points": [
+                [
+                    535,
+                    789
+                ],
+                [
+                    664,
+                    789
+                ],
+                [
+                    664,
+                    814
+                ],
+                [
+                    535,
+                    814
+                ]
+            ],
+            "rec_score": 0.9942153096199036
+        },
+        {
+            "content": "もっと減税",
+            "det_score": 0.8759785264659327,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    787
+                ],
+                [
+                    177,
+                    787
+                ],
+                [
+                    177,
+                    812
+                ],
+                [
+                    67,
+                    812
+                ]
+            ],
+            "rec_score": 0.9986928701400757
+        },
+        {
+            "content": "子育て·教育·障がい福祉·奨学金の",
+            "det_score": 0.8436038762885807,
+            "direction": "horizontal",
+            "points": [
+                [
+                    532,
+                    765
+                ],
+                [
+                    911,
+                    765
+                ],
+                [
+                    911,
+                    786
+                ],
+                [
+                    532,
+                    786
+                ]
+            ],
+            "rec_score": 0.9995717406272888
+        },
+        {
+            "content": "事業主負担の軽減",
+            "det_score": 0.8705358402383746,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    763
+                ],
+                [
+                    239,
+                    763
+                ],
+                [
+                    239,
+                    784
+                ],
+                [
+                    70,
+                    784
+                ]
+            ],
+            "rec_score": 0.9999387264251709
+        },
+        {
+            "content": "クの無料化の実現",
+            "det_score": 0.8769702836370268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    537,
+                    737
+                ],
+                [
+                    706,
+                    737
+                ],
+                [
+                    706,
+                    761
+                ],
+                [
+                    537,
+                    761
+                ]
+            ],
+            "rec_score": 0.9999105930328369
+        },
+        {
+            "content": "· 中小企業·小規模事業者の社会保険料",
+            "det_score": 0.8577067439993147,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    739
+                ],
+                [
+                    445,
+                    739
+                ],
+                [
+                    445,
+                    757
+                ],
+                [
+                    59,
+                    757
+                ]
+            ],
+            "rec_score": 0.9345079064369202
+        },
+        {
+            "content": "年少扶養控除の復活や、おむつ·ミル",
+            "det_score": 0.8408162628734078,
+            "direction": "horizontal",
+            "points": [
+                [
+                    533,
+                    712
+                ],
+                [
+                    912,
+                    712
+                ],
+                [
+                    912,
+                    733
+                ],
+                [
+                    533,
+                    733
+                ]
+            ],
+            "rec_score": 0.995448648929596
+        },
+        {
+            "content": "世代の社会保障負担を減免",
+            "det_score": 0.8310796763699714,
+            "direction": "horizontal",
+            "points": [
+                [
+                    71,
+                    711
+                ],
+                [
+                    320,
+                    711
+                ],
+                [
+                    320,
+                    732
+                ],
+                [
+                    71,
+                    732
+                ]
+            ],
+            "rec_score": 0.9867536425590515
+        },
+        {
+            "content": "·「社会保障料還付制度」を創設し、現役",
+            "det_score": 0.8472525397325582,
+            "direction": "horizontal",
+            "points": [
+                [
+                    57,
+                    685
+                ],
+                [
+                    446,
+                    685
+                ],
+                [
+                    446,
+                    706
+                ],
+                [
+                    57,
+                    706
+                ]
+            ],
+            "rec_score": 0.978767454624176
+        },
+        {
+            "content": "優しい社会の実現",
+            "det_score": 0.8881447279696751,
+            "direction": "horizontal",
+            "points": [
+                [
+                    563,
+                    654
+                ],
+                [
+                    885,
+                    654
+                ],
+                [
+                    885,
+                    692
+                ],
+                [
+                    563,
+                    692
+                ]
+            ],
+            "rec_score": 0.9987730979919434
+        },
+        {
+            "content": "もっと社会保障料を軽減",
+            "det_score": 0.8176948544377871,
+            "direction": "horizontal",
+            "points": [
+                [
+                    69,
+                    658
+                ],
+                [
+                    301,
+                    658
+                ],
+                [
+                    301,
+                    680
+                ],
+                [
+                    69,
+                    680
+                ]
+            ],
+            "rec_score": 0.9976887106895447
+        },
+        {
+            "content": "2.こども·子育て世代に",
+            "det_score": 0.885956019117131,
+            "direction": "horizontal",
+            "points": [
+                [
+                    514,
+                    605
+                ],
+                [
+                    916,
+                    605
+                ],
+                [
+                    916,
+                    644
+                ],
+                [
+                    514,
+                    644
+                ]
+            ],
+            "rec_score": 0.9980082511901855
+        },
+        {
+            "content": "1. もっと手取りを増やす",
+            "det_score": 0.8877118212772971,
+            "direction": "horizontal",
+            "points": [
+                [
+                    50,
+                    605
+                ],
+                [
+                    453,
+                    605
+                ],
+                [
+                    453,
+                    644
+                ],
+                [
+                    50,
+                    644
+                ]
+            ],
+            "rec_score": 0.9963710904121399
+        },
+        {
+            "content": "自動運転(AI) やドローンへの規制緩和の働きかけ",
+            "det_score": 0.8489833309360153,
+            "direction": "horizontal",
+            "points": [
+                [
+                    164,
+                    544
+                ],
+                [
+                    782,
+                    544
+                ],
+                [
+                    782,
+                    571
+                ],
+                [
+                    164,
+                    571
+                ]
+            ],
+            "rec_score": 0.797540545463562
+        },
+        {
+            "content": "· (提言中",
+            "det_score": 0.7799297818875593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    773,
+                    538
+                ],
+                [
+                    864,
+                    538
+                ],
+                [
+                    864,
+                    569
+                ],
+                [
+                    773,
+                    569
+                ]
+            ],
+            "rec_score": 0.8239113092422485
+        },
+        {
+            "content": "鳥獣対策(鳥獣保護法改正による迅速な対処)",
+            "det_score": 0.8415740029990638,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    505
+                ],
+                [
+                    605,
+                    505
+                ],
+                [
+                    605,
+                    532
+                ],
+                [
+                    162,
+                    532
+                ]
+            ],
+            "rec_score": 0.93068528175354
+        },
+        {
+            "content": "実現",
+            "det_score": 0.8343479701754999,
+            "direction": "horizontal",
+            "points": [
+                [
+                    612,
+                    498
+                ],
+                [
+                    669,
+                    498
+                ],
+                [
+                    669,
+                    528
+                ],
+                [
+                    612,
+                    528
+                ]
+            ],
+            "rec_score": 0.9986167550086975
+        },
+        {
+            "content": "メガソーラー規制(太陽光パネルの設置要件の厳格化)",
+            "det_score": 0.840133914452968,
+            "direction": "horizontal",
+            "points": [
+                [
+                    163,
+                    463
+                ],
+                [
+                    712,
+                    465
+                ],
+                [
+                    712,
+                    492
+                ],
+                [
+                    163,
+                    490
+                ]
+            ],
+            "rec_score": 0.9436577558517456
+        },
+        {
+            "content": "提言中",
+            "det_score": 0.8520731002895419,
+            "direction": "horizontal",
+            "points": [
+                [
+                    720,
+                    458
+                ],
+                [
+                    795,
+                    458
+                ],
+                [
+                    795,
+                    487
+                ],
+                [
+                    720,
+                    487
+                ]
+            ],
+            "rec_score": 0.9634395837783813
+        },
+        {
+            "content": "PFAS対策(活性炭除去施設整備の交付金適用拡大)",
+            "det_score": 0.8226417840879685,
+            "direction": "horizontal",
+            "points": [
+                [
+                    161,
+                    422
+                ],
+                [
+                    672,
+                    424
+                ],
+                [
+                    672,
+                    451
+                ],
+                [
+                    161,
+                    449
+                ]
+            ],
+            "rec_score": 0.9985816478729248
+        },
+        {
+            "content": "実現",
+            "det_score": 0.8111971785822188,
+            "direction": "horizontal",
+            "points": [
+                [
+                    680,
+                    417
+                ],
+                [
+                    737,
+                    417
+                ],
+                [
+                    737,
+                    447
+                ],
+                [
+                    680,
+                    447
+                ]
+            ],
+            "rec_score": 0.9391542077064514
+        },
+        {
+            "content": "せんだきる",
+            "det_score": 0.6658475014694087,
+            "direction": "vertical",
+            "points": [
+                [
+                    849,
+                    279
+                ],
+                [
+                    1221,
+                    267
+                ],
+                [
+                    1221,
+                    1606
+                ],
+                [
+                    883,
+                    1606
+                ]
+            ],
+            "rec_score": 0.015918444842100143
+        },
+        {
+            "content": "実現",
+            "det_score": 0.8576063468483568,
+            "direction": "horizontal",
+            "points": [
+                [
+                    52,
+                    394
+                ],
+                [
+                    120,
+                    394
+                ],
+                [
+                    120,
+                    432
+                ],
+                [
+                    52,
+                    432
+                ]
+            ],
+            "rec_score": 0.9997245669364929
+        },
+        {
+            "content": "あきひろの",
+            "det_score": 0.8701751612895112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    36,
+                    373
+                ],
+                [
+                    140,
+                    373
+                ],
+                [
+                    140,
+                    398
+                ],
+                [
+                    36,
+                    398
+                ]
+            ],
+            "rec_score": 0.9983523488044739
+        },
+        {
+            "content": "法律改正及び、法律要件緩和への提言",
+            "det_score": 0.8875618460614655,
+            "direction": "horizontal",
+            "points": [
+                [
+                    158,
+                    366
+                ],
+                [
+                    788,
+                    366
+                ],
+                [
+                    788,
+                    403
+                ],
+                [
+                    158,
+                    403
+                ]
+            ],
+            "rec_score": 0.9987512230873108
+        },
+        {
+            "content": "せんだ",
+            "det_score": 0.8515620273277626,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    341
+                ],
+                [
+                    130,
+                    341
+                ],
+                [
+                    130,
+                    373
+                ],
+                [
+                    44,
+                    373
+                ]
+            ],
+            "rec_score": 0.9992499351501465
+        },
+        {
+            "content": "環境性能割(自動車取得税)の恒久廃止(0.2兆円)",
+            "det_score": 0.855704273241529,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    310
+                ],
+                [
+                    705,
+                    310
+                ],
+                [
+                    705,
+                    337
+                ],
+                [
+                    162,
+                    337
+                ]
+            ],
+            "rec_score": 0.9817467927932739
+        },
+        {
+            "content": "実男",
+            "det_score": 0.6747751546834854,
+            "direction": "horizontal",
+            "points": [
+                [
+                    686,
+                    303
+                ],
+                [
+                    770,
+                    300
+                ],
+                [
+                    772,
+                    335
+                ],
+                [
+                    688,
+                    338
+                ]
+            ],
+            "rec_score": 0.014947358518838882
+        },
+        {
+            "content": "年収の壁(103万円→178万円)引き上げ(1.8兆円)",
+            "det_score": 0.8546909536294889,
+            "direction": "horizontal",
+            "points": [
+                [
+                    161,
+                    270
+                ],
+                [
+                    717,
+                    270
+                ],
+                [
+                    717,
+                    297
+                ],
+                [
+                    161,
+                    297
+                ]
+            ],
+            "rec_score": 0.9920487999916077
+        },
+        {
+            "content": "実現",
+            "det_score": 0.8041587134961872,
+            "direction": "horizontal",
+            "points": [
+                [
+                    728,
+                    262
+                ],
+                [
+                    785,
+                    262
+                ],
+                [
+                    785,
+                    295
+                ],
+                [
+                    728,
+                    295
+                ]
+            ],
+            "rec_score": 0.9987910985946655
+        },
+        {
+            "content": "ガソリン暫定税率の廃止(1.5兆円) 実現",
+            "det_score": 0.8352213806981968,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    225
+                ],
+                [
+                    640,
+                    220
+                ],
+                [
+                    641,
+                    257
+                ],
+                [
+                    160,
+                    262
+                ]
+            ],
+            "rec_score": 0.908288836479187
+        },
+        {
+            "content": "実現",
+            "det_score": 0.8780989310833124,
+            "direction": "horizontal",
+            "points": [
+                [
+                    53,
+                    201
+                ],
+                [
+                    120,
+                    201
+                ],
+                [
+                    120,
+                    237
+                ],
+                [
+                    53,
+                    237
+                ]
+            ],
+            "rec_score": 0.9996904730796814
+        },
+        {
+            "content": "民主党の",
+            "det_score": 0.8940814763120135,
+            "direction": "horizontal",
+            "points": [
+                [
+                    38,
+                    177
+                ],
+                [
+                    136,
+                    177
+                ],
+                [
+                    136,
+                    205
+                ],
+                [
+                    38,
+                    205
+                ]
+            ],
+            "rec_score": 0.9999170303344727
+        },
+        {
+            "content": "3.5兆円の減税実現",
+            "det_score": 0.887084947867144,
+            "direction": "horizontal",
+            "points": [
+                [
+                    161,
+                    172
+                ],
+                [
+                    504,
+                    172
+                ],
+                [
+                    504,
+                    208
+                ],
+                [
+                    161,
+                    208
+                ]
+            ],
+            "rec_score": 0.9984365105628967
+        },
+        {
+            "content": "国民",
+            "det_score": 0.869287944940493,
+            "direction": "horizontal",
+            "points": [
+                [
+                    54,
+                    144
+                ],
+                [
+                    120,
+                    144
+                ],
+                [
+                    120,
+                    181
+                ],
+                [
+                    54,
+                    181
+                ]
+            ],
+            "rec_score": 0.9998985528945923
+        },
+        {
+            "content": "「実感」できる社会の実現",
+            "det_score": 0.887807525612949,
+            "direction": "horizontal",
+            "points": [
+                [
+                    225,
+                    67
+                ],
+                [
+                    942,
+                    67
+                ],
+                [
+                    942,
+                    156
+                ],
+                [
+                    225,
+                    156
+                ]
+            ],
+            "rec_score": 0.9998562335968018
+        },
+        {
+            "content": "政治で生活が変化したと",
+            "det_score": 0.9017763749757605,
+            "direction": "horizontal",
+            "points": [
+                [
+                    30,
+                    6
+                ],
+                [
+                    692,
+                    6
+                ],
+                [
+                    692,
+                    70
+                ],
+                [
+                    30,
+                    70
+                ]
+            ],
+            "rec_score": 0.999442994594574
+        }
+    ]
+}

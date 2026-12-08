@@ -1,0 +1,2538 @@
+{
+    "figures": [
+        {
+            "box": [
+                715,
+                790,
+                914,
+                1169
+            ],
+            "direction": "horizontal",
+            "order": 14,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                60,
+                1190,
+                213,
+                1368
+            ],
+            "direction": "horizontal",
+            "order": 25,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2695,
+                117,
+                3005,
+                536
+            ],
+            "direction": "horizontal",
+            "order": 53,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2673,
+                680,
+                3040,
+                1351
+            ],
+            "direction": "vertical",
+            "order": 54,
+            "paragraphs": [
+                {
+                    "box": [
+                        2982,
+                        681,
+                        3042,
+                        954
+                    ],
+                    "contents": "自民党公認",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2677,
+                        682,
+                        3030,
+                        1346
+                    ],
+                    "contents": "じ\n自民党公認\n木村次郎\n前衆議院議員(二期)",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                246,
+                114,
+                1612,
+                271
+            ],
+            "contents": "希望ある日本へ",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                58,
+                319,
+                374,
+                361
+            ],
+            "contents": "◆プロフィール◆",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                61,
+                374,
+                148,
+                400
+            ],
+            "contents": "<経歴>",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                65,
+                408,
+                569,
+                435
+            ],
+            "contents": "·1967(昭和42)年12月16日藤崎町に生まれる",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                67,
+                442,
+                839,
+                469
+            ],
+            "contents": "· 藤崎町立藤崎小学校、藤崎中学校卒業\n·中央大学法学部法律学科卒業",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                68,
+                476,
+                875,
+                502
+            ],
+            "contents": "· 青森県立弘前高等学校卒業\n· 元青森県職員、行政書士、防災士",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                68,
+                510,
+                768,
+                536
+            ],
+            "contents": "·青森県カヌー協会会長\n· 青森県空手道連盟顧問",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                56,
+                562,
+                818,
+                657
+            ],
+            "contents": "家族:妻と二人の子ども\n尊敬する人/白洲次郎\n好きな言葉/風雪人を磨く\n好きな食べ物/けの汁·納豆·りんご\n趣味/筋トレ·ジョギング·映画鑑賞·落語",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                78,
+                709,
+                136,
+                1179
+            ],
+            "contents": "比例代表も自民党へ",
+            "direction": "vertical",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                148,
+                713,
+                254,
+                744
+            ],
+            "contents": "<内閣>",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                165,
+                755,
+                652,
+                785
+            ],
+            "contents": "· 元防衛大臣政務官〈兼〉内閣府大臣政務官",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                165,
+                794,
+                441,
+                824
+            ],
+            "contents": "· 元国土交通大臣政務官",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                852,
+                332,
+                880
+            ],
+            "contents": "<所属委員会>",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                690,
+                706,
+                911,
+                735
+            ],
+            "contents": "共に、創る 未来へ",
+            "direction": "horizontal",
+            "order": 13,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                158,
+                892,
+                736,
+                922
+            ],
+            "contents": "· 議院運営委員会\n· 農林水産委員会",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                932,
+                759,
+                962
+            ],
+            "contents": "· 原子力問題調査特別委員会\n·総務委員会 ほか",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                158,
+                990,
+                278,
+                1018
+            ],
+            "contents": "<自民党>",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                162,
+                1029,
+                598,
+                1059
+            ],
+            "contents": "· 鳥獣被害対策特別委員会事務局次長",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                160,
+                1069,
+                649,
+                1099
+            ],
+            "contents": "·商工·中小企業関係団体委員会副委員長",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                157,
+                1109,
+                624,
+                1138
+            ],
+            "contents": "· 人口急減地域対策議員連盟事務局次長",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                156,
+                1148,
+                518,
+                1178
+            ],
+            "contents": "· 地域金融議員連盟事務局次長",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                335,
+                1352,
+                416,
+                1370
+            ],
+            "contents": "Facebook",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                531,
+                1337,
+                650,
+                1373
+            ],
+            "contents": "@JIRO.KIMURA.2024\ninstagram",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                709,
+                1150,
+                761,
+                1176
+            ],
+            "contents": "ほか",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                770,
+                1354,
+                838,
+                1372
+            ],
+            "contents": "youtube",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1068,
+                315,
+                1588,
+                382
+            ],
+            "contents": "未来を担う人を創る",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                964,
+                402,
+                1699,
+                438
+            ],
+            "contents": "●妊娠期から高等教育期における切れ目のない支援",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                964,
+                443,
+                1775,
+                516
+            ],
+            "contents": "●構造的な賃上げや若年世代の待遇改善、世代を超えた\n再就職等の支援",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                522,
+                1188,
+                556
+            ],
+            "contents": "●私学への支援",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                561,
+                1571,
+                596
+            ],
+            "contents": "●基礎科学の向上とサイエンス人材の育成",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                989,
+                625,
+                1727,
+                697
+            ],
+            "contents": "2 希望に満ちたふるさとを創る",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                963,
+                716,
+                1585,
+                752
+            ],
+            "contents": "●中小企業のDX化·事業承継などへの支援",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                965,
+                756,
+                1586,
+                792
+            ],
+            "contents": "●「青森りんご総合戦略| 実現に向けた支援",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                797,
+                1474,
+                831
+            ],
+            "contents": "●米価格と需給の安定化対策の推進",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                968,
+                836,
+                1769,
+                871
+            ],
+            "contents": "●農林水産業の担い手育成と所得向上に向けた生産性向上",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                968,
+                876,
+                1348,
+                910
+            ],
+            "contents": "●農業農村基盤整備の推進",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                967,
+                914,
+                1772,
+                950
+            ],
+            "contents": "●地域公共交通の維持·確保と、観光産業の高付加価値化",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                993,
+                982,
+                1644,
+                1050
+            ],
+            "contents": "3:\n安全·安心な国を創る",
+            "direction": "horizontal",
+            "order": 39,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                965,
+                1070,
+                1778,
+                1105
+            ],
+            "contents": "●基礎年金受給額の底上げ·全世代型社会保障制度の構築",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                1109,
+                1777,
+                1144
+            ],
+            "contents": "●障害福祉サービスの確保、障害者の就労·生活支援の推進",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                967,
+                1148,
+                1763,
+                1184
+            ],
+            "contents": "●国土強靭化の推進·憲法における緊急事態条項の創設",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                1188,
+                1730,
+                1224
+            ],
+            "contents": "●防衛力の強化·自衛隊の憲法明記と隊員の処遇改善",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                966,
+                1228,
+                1411,
+                1263
+            ],
+            "contents": "●第二青函トンネル構想の推進",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                1044,
+                1294,
+                1692,
+                1373
+            ],
+            "contents": "~未来への架け橋~",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                1858,
+                197,
+                1896,
+                1254
+            ],
+            "contents": "皆様からの温かいご支援を賜りますよう、心からお願い申し上げます。",
+            "direction": "vertical",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                2092,
+                84,
+                2343,
+                149
+            ],
+            "contents": "私の決意",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                1933,
+                164,
+                2124,
+                1329
+            ],
+            "contents": "災害に屈しない国土づくりを進めて参ります。\n安心して生み育てられる環境整備と教育の充実、また、持続可能な「全世\n代型社会保障制度」を構築し、皆さまが安らぎのある暮らしをしていけるよう、\n「未来への架け橋」として全身全霊を注いで参ります。",
+            "direction": "vertical",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                1900,
+                263,
+                1950,
+                603
+            ],
+            "contents": "希望める日本八",
+            "direction": "vertical",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                2147,
+                167,
+                2343,
+                1331
+            ],
+            "contents": "現下の物価高や、農林水産業における生産性·所得向上に向けた支援や、\n中小企業の経営安定化などへの対策を進めるとともに、それらを支える地域\n金融機関の取組みを後押しして参ります。\n「この国を守り抜く」 毅然とした力強い外交の展開、安全保障体制の強化、",
+            "direction": "vertical",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                2348,
+                167,
+                2383,
+                517
+            ],
+            "contents": "に推し進めて参ります。",
+            "direction": "vertical",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                2390,
+                172,
+                2582,
+                1330
+            ],
+            "contents": "これまでの歩みのほとんどを、生まれ育った津軽で過ごしてきました。\n二十六年余に及んだ県庁職員時代、県内四十市町村をくまなく回り、県民や\n市町村職員の皆様とふれあってきたことは、かけがえのない大きな財産です。\n「地方こそ、国の礎」 生\n待ったなしの人口減少·少子高齢化対策を、果敢",
+            "direction": "vertical",
+            "order": 52,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "youtube",
+            "det_score": 0.811221772580282,
+            "direction": "horizontal",
+            "points": [
+                [
+                    767,
+                    1350
+                ],
+                [
+                    842,
+                    1350
+                ],
+                [
+                    842,
+                    1375
+                ],
+                [
+                    767,
+                    1375
+                ]
+            ],
+            "rec_score": 0.9908432960510254
+        },
+        {
+            "content": "instagram",
+            "det_score": 0.8988433203707307,
+            "direction": "horizontal",
+            "points": [
+                [
+                    546,
+                    1350
+                ],
+                [
+                    635,
+                    1350
+                ],
+                [
+                    635,
+                    1375
+                ],
+                [
+                    546,
+                    1375
+                ]
+            ],
+            "rec_score": 0.533983051776886
+        },
+        {
+            "content": "Facebook",
+            "det_score": 0.8585831950974945,
+            "direction": "horizontal",
+            "points": [
+                [
+                    333,
+                    1348
+                ],
+                [
+                    420,
+                    1348
+                ],
+                [
+                    420,
+                    1373
+                ],
+                [
+                    333,
+                    1373
+                ]
+            ],
+            "rec_score": 0.9991433024406433
+        },
+        {
+            "content": "@JIRO.KIMURA.2024",
+            "det_score": 0.7725432577176332,
+            "direction": "horizontal",
+            "points": [
+                [
+                    530,
+                    1336
+                ],
+                [
+                    651,
+                    1336
+                ],
+                [
+                    651,
+                    1354
+                ],
+                [
+                    530,
+                    1354
+                ]
+            ],
+            "rec_score": 0.950767457485199
+        },
+        {
+            "content": "~未来への架け橋~",
+            "det_score": 0.9014061719215103,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1049,
+                    1295
+                ],
+                [
+                    1685,
+                    1295
+                ],
+                [
+                    1685,
+                    1369
+                ],
+                [
+                    1049,
+                    1369
+                ]
+            ],
+            "rec_score": 0.9937707185745239
+        },
+        {
+            "content": "●第二青函トンネル構想の推進",
+            "det_score": 0.9012159744743258,
+            "direction": "horizontal",
+            "points": [
+                [
+                    962,
+                    1227
+                ],
+                [
+                    1409,
+                    1227
+                ],
+                [
+                    1409,
+                    1264
+                ],
+                [
+                    962,
+                    1264
+                ]
+            ],
+            "rec_score": 0.8502841591835022
+        },
+        {
+            "content": "●防衛力の強化·自衛隊の憲法明記と隊員の処遇改善",
+            "det_score": 0.8521624065051645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    1190
+                ],
+                [
+                    1727,
+                    1190
+                ],
+                [
+                    1727,
+                    1221
+                ],
+                [
+                    964,
+                    1221
+                ]
+            ],
+            "rec_score": 0.9886975884437561
+        },
+        {
+            "content": "●国土強靭化の推進·憲法における緊急事態条項の創設",
+            "det_score": 0.8370882942545198,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    1151
+                ],
+                [
+                    1758,
+                    1151
+                ],
+                [
+                    1758,
+                    1181
+                ],
+                [
+                    964,
+                    1181
+                ]
+            ],
+            "rec_score": 0.9728578329086304
+        },
+        {
+            "content": "· 地域金融議員連盟事務局次長",
+            "det_score": 0.8365894498276537,
+            "direction": "horizontal",
+            "points": [
+                [
+                    154,
+                    1151
+                ],
+                [
+                    514,
+                    1151
+                ],
+                [
+                    514,
+                    1175
+                ],
+                [
+                    154,
+                    1175
+                ]
+            ],
+            "rec_score": 0.992810845375061
+        },
+        {
+            "content": "ほか",
+            "det_score": 0.865096916237639,
+            "direction": "horizontal",
+            "points": [
+                [
+                    706,
+                    1146
+                ],
+                [
+                    765,
+                    1146
+                ],
+                [
+                    765,
+                    1179
+                ],
+                [
+                    706,
+                    1179
+                ]
+            ],
+            "rec_score": 0.9990741014480591
+        },
+        {
+            "content": "●障害福祉サービスの確保、障害者の就労·生活支援の推進",
+            "det_score": 0.8931989211245736,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    1111
+                ],
+                [
+                    1774,
+                    1111
+                ],
+                [
+                    1774,
+                    1142
+                ],
+                [
+                    964,
+                    1142
+                ]
+            ],
+            "rec_score": 0.9894004464149475
+        },
+        {
+            "content": "· 人口急減地域対策議員連盟事務局次長",
+            "det_score": 0.9275209041324458,
+            "direction": "horizontal",
+            "points": [
+                [
+                    158,
+                    1109
+                ],
+                [
+                    619,
+                    1109
+                ],
+                [
+                    619,
+                    1134
+                ],
+                [
+                    158,
+                    1134
+                ]
+            ],
+            "rec_score": 0.9652974605560303
+        },
+        {
+            "content": "●基礎年金受給額の底上げ·全世代型社会保障制度の構築",
+            "det_score": 0.8533590465742255,
+            "direction": "horizontal",
+            "points": [
+                [
+                    960,
+                    1068
+                ],
+                [
+                    1776,
+                    1066
+                ],
+                [
+                    1776,
+                    1103
+                ],
+                [
+                    960,
+                    1105
+                ]
+            ],
+            "rec_score": 0.9941176772117615
+        },
+        {
+            "content": "じ",
+            "det_score": 0.5098264683218835,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2965,
+                    1064
+                ],
+                [
+                    3014,
+                    1064
+                ],
+                [
+                    3014,
+                    1132
+                ],
+                [
+                    2965,
+                    1132
+                ]
+            ],
+            "rec_score": 0.9787046909332275
+        },
+        {
+            "content": "·商工·中小企業関係団体委員会副委員長",
+            "det_score": 0.9234904978110129,
+            "direction": "horizontal",
+            "points": [
+                [
+                    158,
+                    1070
+                ],
+                [
+                    645,
+                    1070
+                ],
+                [
+                    645,
+                    1095
+                ],
+                [
+                    158,
+                    1095
+                ]
+            ],
+            "rec_score": 0.9034837484359741
+        },
+        {
+            "content": "· 鳥獣被害対策特別委員会事務局次長",
+            "det_score": 0.819930695945311,
+            "direction": "horizontal",
+            "points": [
+                [
+                    156,
+                    1031
+                ],
+                [
+                    593,
+                    1031
+                ],
+                [
+                    593,
+                    1056
+                ],
+                [
+                    156,
+                    1056
+                ]
+            ],
+            "rec_score": 0.9076523780822754
+        },
+        {
+            "content": "安全·安心な国を創る",
+            "det_score": 0.8499253164186622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1063,
+                    980
+                ],
+                [
+                    1644,
+                    980
+                ],
+                [
+                    1644,
+                    1050
+                ],
+                [
+                    1063,
+                    1050
+                ]
+            ],
+            "rec_score": 0.9926325082778931
+        },
+        {
+            "content": "3:",
+            "det_score": 0.5362702290812501,
+            "direction": "horizontal",
+            "points": [
+                [
+                    980,
+                    976
+                ],
+                [
+                    1088,
+                    976
+                ],
+                [
+                    1088,
+                    1056
+                ],
+                [
+                    980,
+                    1056
+                ]
+            ],
+            "rec_score": 0.477286696434021
+        },
+        {
+            "content": "<自民党>",
+            "det_score": 0.7810516658848917,
+            "direction": "horizontal",
+            "points": [
+                [
+                    152,
+                    986
+                ],
+                [
+                    282,
+                    986
+                ],
+                [
+                    282,
+                    1019
+                ],
+                [
+                    152,
+                    1019
+                ]
+            ],
+            "rec_score": 0.9936151504516602
+        },
+        {
+            "content": "·総務委員会 ほか",
+            "det_score": 0.8255177688545885,
+            "direction": "horizontal",
+            "points": [
+                [
+                    530,
+                    930
+                ],
+                [
+                    761,
+                    930
+                ],
+                [
+                    761,
+                    961
+                ],
+                [
+                    530,
+                    961
+                ]
+            ],
+            "rec_score": 0.996273934841156
+        },
+        {
+            "content": "· 原子力問題調査特別委員会",
+            "det_score": 0.8242179038747691,
+            "direction": "horizontal",
+            "points": [
+                [
+                    154,
+                    930
+                ],
+                [
+                    491,
+                    930
+                ],
+                [
+                    491,
+                    961
+                ],
+                [
+                    154,
+                    961
+                ]
+            ],
+            "rec_score": 0.993538498878479
+        },
+        {
+            "content": "●地域公共交通の維持·確保と、観光産業の高付加価値化",
+            "det_score": 0.7976323245723937,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    916
+                ],
+                [
+                    1768,
+                    916
+                ],
+                [
+                    1768,
+                    947
+                ],
+                [
+                    964,
+                    947
+                ]
+            ],
+            "rec_score": 0.9827019572257996
+        },
+        {
+            "content": "· 農林水産委員会",
+            "det_score": 0.7912104867077131,
+            "direction": "horizontal",
+            "points": [
+                [
+                    532,
+                    891
+                ],
+                [
+                    737,
+                    891
+                ],
+                [
+                    737,
+                    922
+                ],
+                [
+                    532,
+                    922
+                ]
+            ],
+            "rec_score": 0.9853514432907104
+        },
+        {
+            "content": "· 議院運営委員会",
+            "det_score": 0.8163398433059825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    156,
+                    891
+                ],
+                [
+                    361,
+                    891
+                ],
+                [
+                    361,
+                    922
+                ],
+                [
+                    156,
+                    922
+                ]
+            ],
+            "rec_score": 0.9919566512107849
+        },
+        {
+            "content": "●農業農村基盤整備の推進",
+            "det_score": 0.8329841011975103,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    877
+                ],
+                [
+                    1342,
+                    877
+                ],
+                [
+                    1342,
+                    908
+                ],
+                [
+                    964,
+                    908
+                ]
+            ],
+            "rec_score": 0.6464779376983643
+        },
+        {
+            "content": "前衆議院議員(二期)",
+            "det_score": 0.8373399481177329,
+            "direction": "vertical",
+            "points": [
+                [
+                    2683,
+                    852
+                ],
+                [
+                    2742,
+                    852
+                ],
+                [
+                    2742,
+                    1334
+                ],
+                [
+                    2683,
+                    1334
+                ]
+            ],
+            "rec_score": 0.9058231711387634
+        },
+        {
+            "content": "<所属委員会>",
+            "det_score": 0.8224197474414695,
+            "direction": "horizontal",
+            "points": [
+                [
+                    150,
+                    846
+                ],
+                [
+                    337,
+                    846
+                ],
+                [
+                    337,
+                    883
+                ],
+                [
+                    150,
+                    883
+                ]
+            ],
+            "rec_score": 0.9987974762916565
+        },
+        {
+            "content": "●農林水産業の担い手育成と所得向上に向けた生産性向上",
+            "det_score": 0.9025333523898427,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    838
+                ],
+                [
+                    1766,
+                    838
+                ],
+                [
+                    1766,
+                    869
+                ],
+                [
+                    964,
+                    869
+                ]
+            ],
+            "rec_score": 0.9896761775016785
+        },
+        {
+            "content": "●米価格と需給の安定化対策の推進",
+            "det_score": 0.8991565808571113,
+            "direction": "horizontal",
+            "points": [
+                [
+                    962,
+                    797
+                ],
+                [
+                    1470,
+                    794
+                ],
+                [
+                    1471,
+                    827
+                ],
+                [
+                    962,
+                    830
+                ]
+            ],
+            "rec_score": 0.9967679977416992
+        },
+        {
+            "content": "· 元国土交通大臣政務官",
+            "det_score": 0.8961177315224301,
+            "direction": "horizontal",
+            "points": [
+                [
+                    164,
+                    797
+                ],
+                [
+                    438,
+                    797
+                ],
+                [
+                    438,
+                    821
+                ],
+                [
+                    164,
+                    821
+                ]
+            ],
+            "rec_score": 0.9907135963439941
+        },
+        {
+            "content": "●「青森りんご総合戦略| 実現に向けた支援",
+            "det_score": 0.879814444040287,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    757
+                ],
+                [
+                    1581,
+                    757
+                ],
+                [
+                    1581,
+                    788
+                ],
+                [
+                    964,
+                    788
+                ]
+            ],
+            "rec_score": 0.9127578735351562
+        },
+        {
+            "content": "· 元防衛大臣政務官〈兼〉内閣府大臣政務官",
+            "det_score": 0.8136008533593905,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    755
+                ],
+                [
+                    647,
+                    755
+                ],
+                [
+                    647,
+                    780
+                ],
+                [
+                    160,
+                    780
+                ]
+            ],
+            "rec_score": 0.7157324552536011
+        },
+        {
+            "content": "木村次郎",
+            "det_score": 0.8549873644383824,
+            "direction": "vertical",
+            "points": [
+                [
+                    2734,
+                    663
+                ],
+                [
+                    2973,
+                    663
+                ],
+                [
+                    2973,
+                    1360
+                ],
+                [
+                    2734,
+                    1360
+                ]
+            ],
+            "rec_score": 0.9966850280761719
+        },
+        {
+            "content": "●中小企業のDX化·事業承継などへの支援",
+            "det_score": 0.8927897613908449,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    718
+                ],
+                [
+                    1581,
+                    718
+                ],
+                [
+                    1581,
+                    749
+                ],
+                [
+                    964,
+                    749
+                ]
+            ],
+            "rec_score": 0.9960006475448608
+        },
+        {
+            "content": "比例代表も自民党へ",
+            "det_score": 0.8047286910752494,
+            "direction": "vertical",
+            "points": [
+                [
+                    79,
+                    704
+                ],
+                [
+                    138,
+                    704
+                ],
+                [
+                    134,
+                    1182
+                ],
+                [
+                    75,
+                    1181
+                ]
+            ],
+            "rec_score": 0.9986754059791565
+        },
+        {
+            "content": "<内閣>",
+            "det_score": 0.8306022055054966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    150,
+                    710
+                ],
+                [
+                    254,
+                    710
+                ],
+                [
+                    254,
+                    743
+                ],
+                [
+                    150,
+                    743
+                ]
+            ],
+            "rec_score": 0.9956081509590149
+        },
+        {
+            "content": "共に、創る 未来へ",
+            "det_score": 0.8822887909693131,
+            "direction": "horizontal",
+            "points": [
+                [
+                    690,
+                    704
+                ],
+                [
+                    913,
+                    704
+                ],
+                [
+                    913,
+                    735
+                ],
+                [
+                    690,
+                    735
+                ]
+            ],
+            "rec_score": 0.9970028400421143
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8380494487455308,
+            "direction": "vertical",
+            "points": [
+                [
+                    2977,
+                    675
+                ],
+                [
+                    3044,
+                    675
+                ],
+                [
+                    3044,
+                    957
+                ],
+                [
+                    2977,
+                    957
+                ]
+            ],
+            "rec_score": 0.999607264995575
+        },
+        {
+            "content": "2 希望に満ちたふるさとを創る",
+            "det_score": 0.8203438691393733,
+            "direction": "horizontal",
+            "points": [
+                [
+                    982,
+                    626
+                ],
+                [
+                    1723,
+                    624
+                ],
+                [
+                    1723,
+                    694
+                ],
+                [
+                    982,
+                    696
+                ]
+            ],
+            "rec_score": 0.9921855330467224
+        },
+        {
+            "content": "趣味/筋トレ·ジョギング·映画鑑賞·落語",
+            "det_score": 0.7872194224302972,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    630
+                ],
+                [
+                    530,
+                    630
+                ],
+                [
+                    530,
+                    655
+                ],
+                [
+                    59,
+                    655
+                ]
+            ],
+            "rec_score": 0.9995728731155396
+        },
+        {
+            "content": "好きな食べ物/けの汁·納豆·りんご",
+            "det_score": 0.9020225066399458,
+            "direction": "horizontal",
+            "points": [
+                [
+                    412,
+                    597
+                ],
+                [
+                    814,
+                    597
+                ],
+                [
+                    814,
+                    622
+                ],
+                [
+                    412,
+                    622
+                ]
+            ],
+            "rec_score": 0.9994496703147888
+        },
+        {
+            "content": "好きな言葉/風雪人を磨く",
+            "det_score": 0.8338060296318005,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    597
+                ],
+                [
+                    339,
+                    597
+                ],
+                [
+                    339,
+                    622
+                ],
+                [
+                    59,
+                    622
+                ]
+            ],
+            "rec_score": 0.998932957649231
+        },
+        {
+            "content": "待ったなしの人口減少·少子高齢化対策を、果敢",
+            "det_score": 0.8404266010698687,
+            "direction": "vertical",
+            "points": [
+                [
+                    2395,
+                    564
+                ],
+                [
+                    2431,
+                    564
+                ],
+                [
+                    2431,
+                    1326
+                ],
+                [
+                    2395,
+                    1326
+                ]
+            ],
+            "rec_score": 0.9267906546592712
+        },
+        {
+            "content": "●基礎科学の向上とサイエンス人材の育成",
+            "det_score": 0.900713435484199,
+            "direction": "horizontal",
+            "points": [
+                [
+                    964,
+                    562
+                ],
+                [
+                    1565,
+                    562
+                ],
+                [
+                    1565,
+                    593
+                ],
+                [
+                    964,
+                    593
+                ]
+            ],
+            "rec_score": 0.9810361266136169
+        },
+        {
+            "content": "尊敬する人/白洲次郎",
+            "det_score": 0.8521230978107899,
+            "direction": "horizontal",
+            "points": [
+                [
+                    410,
+                    560
+                ],
+                [
+                    651,
+                    560
+                ],
+                [
+                    651,
+                    591
+                ],
+                [
+                    410,
+                    591
+                ]
+            ],
+            "rec_score": 0.9922510981559753
+        },
+        {
+            "content": "家族:妻と二人の子ども",
+            "det_score": 0.8429361540463662,
+            "direction": "horizontal",
+            "points": [
+                [
+                    57,
+                    560
+                ],
+                [
+                    319,
+                    560
+                ],
+                [
+                    319,
+                    591
+                ],
+                [
+                    57,
+                    591
+                ]
+            ],
+            "rec_score": 0.9952386617660522
+        },
+        {
+            "content": "●私学への支援",
+            "det_score": 0.8913184824231235,
+            "direction": "horizontal",
+            "points": [
+                [
+                    960,
+                    521
+                ],
+                [
+                    1187,
+                    521
+                ],
+                [
+                    1187,
+                    558
+                ],
+                [
+                    960,
+                    558
+                ]
+            ],
+            "rec_score": 0.9986501336097717
+        },
+        {
+            "content": "· 青森県空手道連盟顧問",
+            "det_score": 0.8510516438829272,
+            "direction": "horizontal",
+            "points": [
+                [
+                    514,
+                    508
+                ],
+                [
+                    767,
+                    508
+                ],
+                [
+                    767,
+                    533
+                ],
+                [
+                    514,
+                    533
+                ]
+            ],
+            "rec_score": 0.9907207489013672
+        },
+        {
+            "content": "·青森県カヌー協会会長",
+            "det_score": 0.8842827388599738,
+            "direction": "horizontal",
+            "points": [
+                [
+                    63,
+                    506
+                ],
+                [
+                    317,
+                    506
+                ],
+                [
+                    317,
+                    537
+                ],
+                [
+                    63,
+                    537
+                ]
+            ],
+            "rec_score": 0.9801107048988342
+        },
+        {
+            "content": "再就職等の支援",
+            "det_score": 0.912966925593168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    990,
+                    480
+                ],
+                [
+                    1220,
+                    480
+                ],
+                [
+                    1220,
+                    517
+                ],
+                [
+                    990,
+                    517
+                ]
+            ],
+            "rec_score": 0.9999583959579468
+        },
+        {
+            "content": "· 元青森県職員、行政書士、防災士",
+            "det_score": 0.8025879343201602,
+            "direction": "horizontal",
+            "points": [
+                [
+                    516,
+                    475
+                ],
+                [
+                    873,
+                    475
+                ],
+                [
+                    873,
+                    500
+                ],
+                [
+                    516,
+                    500
+                ]
+            ],
+            "rec_score": 0.9568909406661987
+        },
+        {
+            "content": "· 青森県立弘前高等学校卒業",
+            "det_score": 0.8107441150786019,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    475
+                ],
+                [
+                    365,
+                    475
+                ],
+                [
+                    365,
+                    500
+                ],
+                [
+                    67,
+                    500
+                ]
+            ],
+            "rec_score": 0.9974727034568787
+        },
+        {
+            "content": "●構造的な賃上げや若年世代の待遇改善、世代を超えた",
+            "det_score": 0.9011039299651787,
+            "direction": "horizontal",
+            "points": [
+                [
+                    962,
+                    443
+                ],
+                [
+                    1772,
+                    440
+                ],
+                [
+                    1772,
+                    473
+                ],
+                [
+                    962,
+                    475
+                ]
+            ],
+            "rec_score": 0.9944148659706116
+        },
+        {
+            "content": "·中央大学法学部法律学科卒業",
+            "det_score": 0.7723137493383018,
+            "direction": "horizontal",
+            "points": [
+                [
+                    497,
+                    443
+                ],
+                [
+                    836,
+                    443
+                ],
+                [
+                    836,
+                    467
+                ],
+                [
+                    497,
+                    467
+                ]
+            ],
+            "rec_score": 0.9981306791305542
+        },
+        {
+            "content": "· 藤崎町立藤崎小学校、藤崎中学校卒業",
+            "det_score": 0.7480293199891158,
+            "direction": "horizontal",
+            "points": [
+                [
+                    69,
+                    443
+                ],
+                [
+                    485,
+                    443
+                ],
+                [
+                    485,
+                    467
+                ],
+                [
+                    69,
+                    467
+                ]
+            ],
+            "rec_score": 0.9899245500564575
+        },
+        {
+            "content": "·1967(昭和42)年12月16日藤崎町に生まれる",
+            "det_score": 0.9062821156504358,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    410
+                ],
+                [
+                    568,
+                    410
+                ],
+                [
+                    568,
+                    434
+                ],
+                [
+                    67,
+                    434
+                ]
+            ],
+            "rec_score": 0.992924690246582
+        },
+        {
+            "content": "●妊娠期から高等教育期における切れ目のない支援",
+            "det_score": 0.8332834505048909,
+            "direction": "horizontal",
+            "points": [
+                [
+                    960,
+                    401
+                ],
+                [
+                    1697,
+                    399
+                ],
+                [
+                    1697,
+                    436
+                ],
+                [
+                    960,
+                    438
+                ]
+            ],
+            "rec_score": 0.994914710521698
+        },
+        {
+            "content": "<経歴>",
+            "det_score": 0.8589527509862283,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    370
+                ],
+                [
+                    156,
+                    370
+                ],
+                [
+                    156,
+                    403
+                ],
+                [
+                    59,
+                    403
+                ]
+            ],
+            "rec_score": 0.9825698137283325
+        },
+        {
+            "content": "未来を担う人を創る",
+            "det_score": 0.8670731822945296,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1064,
+                    313
+                ],
+                [
+                    1587,
+                    313
+                ],
+                [
+                    1587,
+                    381
+                ],
+                [
+                    1064,
+                    381
+                ]
+            ],
+            "rec_score": 0.9992362260818481
+        },
+        {
+            "content": "◆プロフィール◆",
+            "det_score": 0.8096222940940087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    61,
+                    319
+                ],
+                [
+                    371,
+                    319
+                ],
+                [
+                    371,
+                    356
+                ],
+                [
+                    61,
+                    356
+                ]
+            ],
+            "rec_score": 0.8840717077255249
+        },
+        {
+            "content": "希望める日本八",
+            "det_score": 0.879519261963745,
+            "direction": "vertical",
+            "points": [
+                [
+                    1900,
+                    263
+                ],
+                [
+                    1950,
+                    263
+                ],
+                [
+                    1950,
+                    603
+                ],
+                [
+                    1900,
+                    603
+                ]
+            ],
+            "rec_score": 0.297630250453949
+        },
+        {
+            "content": "「地方こそ、国の礎」 生",
+            "det_score": 0.7664572659641604,
+            "direction": "vertical",
+            "points": [
+                [
+                    2389,
+                    200
+                ],
+                [
+                    2436,
+                    200
+                ],
+                [
+                    2439,
+                    588
+                ],
+                [
+                    2391,
+                    589
+                ]
+            ],
+            "rec_score": 0.25205162167549133
+        },
+        {
+            "content": "「この国を守り抜く」 毅然とした力強い外交の展開、安全保障体制の強化、",
+            "det_score": 0.8155464565924341,
+            "direction": "vertical",
+            "points": [
+                [
+                    2149,
+                    202
+                ],
+                [
+                    2190,
+                    202
+                ],
+                [
+                    2190,
+                    1326
+                ],
+                [
+                    2149,
+                    1326
+                ]
+            ],
+            "rec_score": 0.9812589287757874
+        },
+        {
+            "content": "二十六年余に及んだ県庁職員時代、県内四十市町村をくまなく回り、県民や",
+            "det_score": 0.8104854093278355,
+            "direction": "vertical",
+            "points": [
+                [
+                    2494,
+                    202
+                ],
+                [
+                    2529,
+                    202
+                ],
+                [
+                    2529,
+                    1330
+                ],
+                [
+                    2494,
+                    1330
+                ]
+            ],
+            "rec_score": 0.9677886962890625
+        },
+        {
+            "content": "これまでの歩みのほとんどを、生まれ育った津軽で過ごしてきました。",
+            "det_score": 0.8052512253244238,
+            "direction": "vertical",
+            "points": [
+                [
+                    2545,
+                    200
+                ],
+                [
+                    2580,
+                    200
+                ],
+                [
+                    2580,
+                    1251
+                ],
+                [
+                    2545,
+                    1251
+                ]
+            ],
+            "rec_score": 0.9992053508758545
+        },
+        {
+            "content": "現下の物価高や、農林水産業における生産性·所得向上に向けた支援や、",
+            "det_score": 0.8265252983800455,
+            "direction": "vertical",
+            "points": [
+                [
+                    2298,
+                    200
+                ],
+                [
+                    2334,
+                    200
+                ],
+                [
+                    2334,
+                    1323
+                ],
+                [
+                    2298,
+                    1323
+                ]
+            ],
+            "rec_score": 0.9975606799125671
+        },
+        {
+            "content": "安心して生み育てられる環境整備と教育の充実、また、持続可能な「全世",
+            "det_score": 0.8567985590749528,
+            "direction": "vertical",
+            "points": [
+                [
+                    2054,
+                    200
+                ],
+                [
+                    2090,
+                    200
+                ],
+                [
+                    2090,
+                    1330
+                ],
+                [
+                    2054,
+                    1330
+                ]
+            ],
+            "rec_score": 0.9992328882217407
+        },
+        {
+            "content": "皆様からの温かいご支援を賜りますよう、心からお願い申し上げます。",
+            "det_score": 0.8185602180953704,
+            "direction": "vertical",
+            "points": [
+                [
+                    1859,
+                    200
+                ],
+                [
+                    1894,
+                    200
+                ],
+                [
+                    1894,
+                    1253
+                ],
+                [
+                    1859,
+                    1253
+                ]
+            ],
+            "rec_score": 0.999481201171875
+        },
+        {
+            "content": "「未来への架け橋」として全身全霊を注いで参ります。",
+            "det_score": 0.8350455389608371,
+            "direction": "vertical",
+            "points": [
+                [
+                    1953,
+                    169
+                ],
+                [
+                    1991,
+                    169
+                ],
+                [
+                    1993,
+                    969
+                ],
+                [
+                    1956,
+                    969
+                ]
+            ],
+            "rec_score": 0.9955335855484009
+        },
+        {
+            "content": "市町村職員の皆様とふれあってきたことは、かけがえのない大きな財産です。",
+            "det_score": 0.8661012743481578,
+            "direction": "vertical",
+            "points": [
+                [
+                    2444,
+                    169
+                ],
+                [
+                    2480,
+                    169
+                ],
+                [
+                    2480,
+                    1299
+                ],
+                [
+                    2444,
+                    1299
+                ]
+            ],
+            "rec_score": 0.996965229511261
+        },
+        {
+            "content": "に推し進めて参ります。",
+            "det_score": 0.8071293235395514,
+            "direction": "vertical",
+            "points": [
+                [
+                    2348,
+                    167
+                ],
+                [
+                    2383,
+                    167
+                ],
+                [
+                    2383,
+                    517
+                ],
+                [
+                    2348,
+                    517
+                ]
+            ],
+            "rec_score": 0.9998347759246826
+        },
+        {
+            "content": "中小企業の経営安定化などへの対策を進めるとともに、それらを支える地域",
+            "det_score": 0.810171360265042,
+            "direction": "vertical",
+            "points": [
+                [
+                    2247,
+                    163
+                ],
+                [
+                    2289,
+                    163
+                ],
+                [
+                    2287,
+                    1334
+                ],
+                [
+                    2245,
+                    1334
+                ]
+            ],
+            "rec_score": 0.995384693145752
+        },
+        {
+            "content": "代型社会保障制度」を構築し、皆さまが安らぎのある暮らしをしていけるよう、",
+            "det_score": 0.817607689784437,
+            "direction": "vertical",
+            "points": [
+                [
+                    2005,
+                    167
+                ],
+                [
+                    2040,
+                    167
+                ],
+                [
+                    2040,
+                    1326
+                ],
+                [
+                    2005,
+                    1326
+                ]
+            ],
+            "rec_score": 0.9301512837409973
+        },
+        {
+            "content": "金融機関の取組みを後押しして参ります。",
+            "det_score": 0.8367877154361082,
+            "direction": "vertical",
+            "points": [
+                [
+                    2198,
+                    163
+                ],
+                [
+                    2239,
+                    163
+                ],
+                [
+                    2239,
+                    788
+                ],
+                [
+                    2198,
+                    788
+                ]
+            ],
+            "rec_score": 0.9985982179641724
+        },
+        {
+            "content": "災害に屈しない国土づくりを進めて参ります。",
+            "det_score": 0.8172294090254698,
+            "direction": "vertical",
+            "points": [
+                [
+                    2099,
+                    161
+                ],
+                [
+                    2141,
+                    160
+                ],
+                [
+                    2143,
+                    852
+                ],
+                [
+                    2101,
+                    852
+                ]
+            ],
+            "rec_score": 0.9346874952316284
+        },
+        {
+            "content": "希望ある日本へ",
+            "det_score": 0.8840835783781718,
+            "direction": "horizontal",
+            "points": [
+                [
+                    252,
+                    109
+                ],
+                [
+                    1614,
+                    109
+                ],
+                [
+                    1614,
+                    272
+                ],
+                [
+                    252,
+                    272
+                ]
+            ],
+            "rec_score": 0.9553413391113281
+        },
+        {
+            "content": "私の決意",
+            "det_score": 0.901135612149159,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2090,
+                    78
+                ],
+                [
+                    2346,
+                    78
+                ],
+                [
+                    2346,
+                    154
+                ],
+                [
+                    2090,
+                    154
+                ]
+            ],
+            "rec_score": 0.9996213316917419
+        }
+    ]
+}

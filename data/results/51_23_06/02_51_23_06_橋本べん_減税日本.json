@@ -1,0 +1,3377 @@
+{
+    "figures": [
+        {
+            "box": [
+                544,
+                522,
+                805,
+                764
+            ],
+            "direction": "horizontal",
+            "order": 9,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2136,
+                22,
+                2385,
+                288
+            ],
+            "direction": "horizontal",
+            "order": 30,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                21,
+                31,
+                2091,
+                223
+            ],
+            "contents": "デヤの減稿な実績を日本 !!!!!!!",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                159,
+                270,
+                422,
+                302
+            ],
+            "contents": "橋本べん プロフィール",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                32,
+                314,
+                261,
+                363
+            ],
+            "contents": "■生年月日\n1953年8月21日(満72歳)",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                30,
+                373,
+                481,
+                451
+            ],
+            "contents": "■経歴\n元衆議院議員/税理士/早稲田大学院 博士中退\nウェールズ大学院講師/日興証券アナリスト",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                6,
+                471,
+                547,
+                751
+            ],
+            "contents": "ナゴヤで疲れた\n減税を日本でも!!!",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                691,
+                236,
+                737,
+                515
+            ],
+            "contents": "引き続き応援したってちょ!",
+            "direction": "vertical",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                665,
+                237,
+                701,
+                371
+            ],
+            "contents": "たのんます !!",
+            "direction": "vertical",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                601,
+                241,
+                678,
+                528
+            ],
+            "contents": "推せん人総理をねらう琴アゲイン!",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                729,
+                240,
+                773,
+                475
+            ],
+            "contents": "絶対やり遂げてみせるで",
+            "direction": "vertical",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                844,
+                358,
+                876,
+                640
+            ],
+            "contents": "歴史的建造物を復元 !",
+            "direction": "vertical",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                883,
+                356,
+                920,
+                668
+            ],
+            "contents": "憲法に文化保護を明記し",
+            "direction": "vertical",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                970,
+                356,
+                1008,
+                530
+            ],
+            "contents": "専守防衛明記",
+            "direction": "vertical",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1011,
+                356,
+                1047,
+                689
+            ],
+            "contents": "日本国憲法第9条の改正と",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1102,
+                358,
+                1134,
+                576
+            ],
+            "contents": "脱CO2再検討 !!",
+            "direction": "vertical",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                1141,
+                358,
+                1173,
+                718
+            ],
+            "contents": "火力発電の技術革新大促進と",
+            "direction": "vertical",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                1233,
+                359,
+                1260,
+                652
+            ],
+            "contents": "ワンコイン500円に !",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1271,
+                358,
+                1303,
+                556
+            ],
+            "contents": "高速道路定額制",
+            "direction": "vertical",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1358,
+                358,
+                1391,
+                523
+            ],
+            "contents": "技術立国へ !!",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1401,
+                358,
+                1433,
+                634
+            ],
+            "contents": "官民合同の資金運用で",
+            "direction": "vertical",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1497,
+                246,
+                1550,
+                276
+            ],
+            "contents": "福祉",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1487,
+                359,
+                1520,
+                608
+            ],
+            "contents": "国民の福祉を充実 !!",
+            "direction": "vertical",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1526,
+                356,
+                1562,
+                620
+            ],
+            "contents": "減税で税収を増やし、",
+            "direction": "vertical",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1619,
+                359,
+                1646,
+                606
+            ],
+            "contents": "子どもの命を守る !",
+            "direction": "vertical",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1649,
+                351,
+                1697,
+                746
+            ],
+            "contents": "1人の子どもも死なせない日本",
+            "direction": "vertical",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1745,
+                359,
+                1773,
+                634
+            ],
+            "contents": "政治の家業化を廃止 !!",
+            "direction": "vertical",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1785,
+                358,
+                1817,
+                746
+            ],
+            "contents": "地方議員の市民並み給与を実現",
+            "direction": "vertical",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1872,
+                358,
+                1904,
+                683
+            ],
+            "contents": "食料品、生活費、酒類ゼロへ",
+            "direction": "vertical",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1915,
+                358,
+                1947,
+                702
+            ],
+            "contents": "消費税恒久減税10%→5%",
+            "direction": "vertical",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1984,
+                245,
+                2431,
+                766
+            ],
+            "contents": "(2)\n913年安曇野\n橋本べん\nし\nは\n減税日本公認",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                828,
+                245,
+                1965,
+                763
+            ],
+            "cells": [
+                {
+                    "box": [
+                        828,
+                        247,
+                        879,
+                        276
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        247,
+                        938,
+                        276
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "文化",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        246,
+                        1074,
+                        277
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "外交·安保",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        247,
+                        1196,
+                        276
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "環境エネルギー",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        247,
+                        1336,
+                        276
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "交通インフラ",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        247,
+                        1452,
+                        276
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "産業",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        247,
+                        1524,
+                        276
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        247,
+                        1592,
+                        276
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        247,
+                        1711,
+                        276
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "教育子ども",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        247,
+                        1848,
+                        276
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "地方自治",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1844,
+                        246,
+                        1965,
+                        276
+                    ],
+                    "col": 11,
+                    "col_span": 2,
+                    "contents": "消費税減税",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        277,
+                        938,
+                        351
+                    ],
+                    "col": 1,
+                    "col_span": 2,
+                    "contents": "9",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        938,
+                        276,
+                        1077,
+                        351
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "8",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1075,
+                        276,
+                        1197,
+                        351
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "7",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        276,
+                        1337,
+                        352
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "6",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1336,
+                        277,
+                        1453,
+                        352
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "5",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1452,
+                        277,
+                        1591,
+                        351
+                    ],
+                    "col": 7,
+                    "col_span": 2,
+                    "contents": "4",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1589,
+                        276,
+                        1712,
+                        351
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "3",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1712,
+                        276,
+                        1848,
+                        351
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "2",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1847,
+                        276,
+                        1964,
+                        351
+                    ],
+                    "col": 11,
+                    "col_span": 2,
+                    "contents": "1",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        351,
+                        879,
+                        386
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        351,
+                        938,
+                        386
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        351,
+                        1078,
+                        386
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        351,
+                        1196,
+                        386
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        351,
+                        1336,
+                        386
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        351,
+                        1452,
+                        386
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        351,
+                        1524,
+                        386
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        351,
+                        1592,
+                        386
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        351,
+                        1711,
+                        386
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        351,
+                        1848,
+                        386
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        351,
+                        1907,
+                        386
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        351,
+                        1965,
+                        386
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        386,
+                        879,
+                        413
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        386,
+                        938,
+                        413
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        386,
+                        1078,
+                        413
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        386,
+                        1196,
+                        413
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        386,
+                        1336,
+                        413
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        386,
+                        1452,
+                        413
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        386,
+                        1524,
+                        413
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        386,
+                        1592,
+                        413
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        386,
+                        1711,
+                        413
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        386,
+                        1848,
+                        413
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        386,
+                        1907,
+                        413
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        386,
+                        1965,
+                        413
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        414,
+                        879,
+                        440
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        414,
+                        938,
+                        440
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        414,
+                        1078,
+                        440
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        414,
+                        1196,
+                        440
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        414,
+                        1336,
+                        440
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        414,
+                        1452,
+                        440
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        414,
+                        1524,
+                        440
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        414,
+                        1592,
+                        440
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        414,
+                        1711,
+                        440
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        414,
+                        1848,
+                        440
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        414,
+                        1907,
+                        440
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        414,
+                        1965,
+                        440
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        440,
+                        879,
+                        468
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        440,
+                        938,
+                        468
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        440,
+                        1078,
+                        468
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        440,
+                        1196,
+                        468
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        440,
+                        1336,
+                        468
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        440,
+                        1452,
+                        468
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        440,
+                        1524,
+                        468
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        440,
+                        1592,
+                        468
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        440,
+                        1711,
+                        468
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        440,
+                        1848,
+                        468
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        440,
+                        1907,
+                        468
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        440,
+                        1965,
+                        468
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        468,
+                        879,
+                        494
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        468,
+                        938,
+                        494
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        468,
+                        1078,
+                        494
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        468,
+                        1196,
+                        494
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        468,
+                        1336,
+                        494
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        468,
+                        1452,
+                        494
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        468,
+                        1524,
+                        494
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        468,
+                        1592,
+                        494
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        468,
+                        1711,
+                        494
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        468,
+                        1848,
+                        494
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        468,
+                        1907,
+                        494
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        468,
+                        1964,
+                        494
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        495,
+                        879,
+                        522
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        495,
+                        938,
+                        522
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        495,
+                        1078,
+                        522
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        495,
+                        1196,
+                        522
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        495,
+                        1336,
+                        522
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        495,
+                        1452,
+                        522
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        495,
+                        1524,
+                        522
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        495,
+                        1592,
+                        522
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        495,
+                        1711,
+                        522
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        495,
+                        1848,
+                        522
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        495,
+                        1907,
+                        522
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        495,
+                        1964,
+                        522
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        523,
+                        879,
+                        549
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        523,
+                        938,
+                        549
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        523,
+                        1078,
+                        549
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        523,
+                        1196,
+                        549
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        523,
+                        1336,
+                        549
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        523,
+                        1452,
+                        549
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        523,
+                        1524,
+                        549
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        523,
+                        1592,
+                        549
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        523,
+                        1711,
+                        549
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        523,
+                        1848,
+                        549
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        523,
+                        1907,
+                        549
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        523,
+                        1964,
+                        549
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        550,
+                        879,
+                        577
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        550,
+                        938,
+                        577
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        550,
+                        1078,
+                        577
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        550,
+                        1196,
+                        577
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        550,
+                        1336,
+                        577
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        550,
+                        1452,
+                        577
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        550,
+                        1524,
+                        577
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        550,
+                        1592,
+                        577
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        550,
+                        1711,
+                        577
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        550,
+                        1848,
+                        577
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        550,
+                        1907,
+                        577
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        550,
+                        1964,
+                        577
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        828,
+                        578,
+                        879,
+                        761
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        878,
+                        578,
+                        938,
+                        761
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        939,
+                        578,
+                        1078,
+                        761
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1078,
+                        578,
+                        1196,
+                        761
+                    ],
+                    "col": 4,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1197,
+                        578,
+                        1336,
+                        761
+                    ],
+                    "col": 5,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1337,
+                        578,
+                        1452,
+                        761
+                    ],
+                    "col": 6,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1454,
+                        578,
+                        1524,
+                        761
+                    ],
+                    "col": 7,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1523,
+                        578,
+                        1592,
+                        761
+                    ],
+                    "col": 8,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1592,
+                        578,
+                        1711,
+                        761
+                    ],
+                    "col": 9,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1711,
+                        578,
+                        1848,
+                        761
+                    ],
+                    "col": 10,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1849,
+                        578,
+                        1907,
+                        761
+                    ],
+                    "col": 11,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        1908,
+                        578,
+                        1965,
+                        761
+                    ],
+                    "col": 12,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 12,
+            "n_row": 11,
+            "order": 10
+        }
+    ],
+    "words": [
+        {
+            "content": "減税日本公認",
+            "det_score": 0.8787516412875307,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2127,
+                    718
+                ],
+                [
+                    2420,
+                    718
+                ],
+                [
+                    2420,
+                    761
+                ],
+                [
+                    2127,
+                    761
+                ]
+            ],
+            "rec_score": 0.994453489780426
+        },
+        {
+            "content": "減税を日本でも!!!",
+            "det_score": 0.882428685764039,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3,
+                    619
+                ],
+                [
+                    528,
+                    599
+                ],
+                [
+                    533,
+                    732
+                ],
+                [
+                    8,
+                    752
+                ]
+            ],
+            "rec_score": 0.22799748182296753
+        },
+        {
+            "content": "ナゴヤで疲れた",
+            "det_score": 0.8875225759949221,
+            "direction": "horizontal",
+            "points": [
+                [
+                    12,
+                    475
+                ],
+                [
+                    543,
+                    458
+                ],
+                [
+                    548,
+                    591
+                ],
+                [
+                    17,
+                    608
+                ]
+            ],
+            "rec_score": 0.7198408246040344
+        },
+        {
+            "content": "ウェールズ大学院講師/日興証券アナリスト",
+            "det_score": 0.8046162547893289,
+            "direction": "horizontal",
+            "points": [
+                [
+                    32,
+                    428
+                ],
+                [
+                    404,
+                    428
+                ],
+                [
+                    404,
+                    451
+                ],
+                [
+                    32,
+                    451
+                ]
+            ],
+            "rec_score": 0.9992232322692871
+        },
+        {
+            "content": "元衆議院議員/税理士/早稲田大学院 博士中退",
+            "det_score": 0.842484050234046,
+            "direction": "horizontal",
+            "points": [
+                [
+                    32,
+                    402
+                ],
+                [
+                    473,
+                    402
+                ],
+                [
+                    473,
+                    421
+                ],
+                [
+                    32,
+                    421
+                ]
+            ],
+            "rec_score": 0.9898949265480042
+        },
+        {
+            "content": "し",
+            "det_score": 0.5504412850052673,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2399,
+                    395
+                ],
+                [
+                    2431,
+                    398
+                ],
+                [
+                    2427,
+                    455
+                ],
+                [
+                    2395,
+                    453
+                ]
+            ],
+            "rec_score": 0.2489354908466339
+        },
+        {
+            "content": "■経歴",
+            "det_score": 0.8099125537756231,
+            "direction": "horizontal",
+            "points": [
+                [
+                    29,
+                    370
+                ],
+                [
+                    101,
+                    370
+                ],
+                [
+                    101,
+                    399
+                ],
+                [
+                    29,
+                    399
+                ]
+            ],
+            "rec_score": 0.9969632625579834
+        },
+        {
+            "content": "国民の福祉を充実 !!",
+            "det_score": 0.8204309120972599,
+            "direction": "vertical",
+            "points": [
+                [
+                    1487,
+                    359
+                ],
+                [
+                    1520,
+                    359
+                ],
+                [
+                    1520,
+                    608
+                ],
+                [
+                    1487,
+                    608
+                ]
+            ],
+            "rec_score": 0.7523851990699768
+        },
+        {
+            "content": "消費税恒久減税10%→5%",
+            "det_score": 0.8244324433350086,
+            "direction": "vertical",
+            "points": [
+                [
+                    1915,
+                    358
+                ],
+                [
+                    1947,
+                    358
+                ],
+                [
+                    1947,
+                    702
+                ],
+                [
+                    1915,
+                    702
+                ]
+            ],
+            "rec_score": 0.8591940999031067
+        },
+        {
+            "content": "食料品、生活費、酒類ゼロへ",
+            "det_score": 0.8098036334566449,
+            "direction": "vertical",
+            "points": [
+                [
+                    1872,
+                    358
+                ],
+                [
+                    1904,
+                    358
+                ],
+                [
+                    1904,
+                    683
+                ],
+                [
+                    1872,
+                    683
+                ]
+            ],
+            "rec_score": 0.9907904863357544
+        },
+        {
+            "content": "地方議員の市民並み給与を実現",
+            "det_score": 0.8310047764517594,
+            "direction": "vertical",
+            "points": [
+                [
+                    1785,
+                    358
+                ],
+                [
+                    1817,
+                    358
+                ],
+                [
+                    1817,
+                    746
+                ],
+                [
+                    1785,
+                    746
+                ]
+            ],
+            "rec_score": 0.9993826150894165
+        },
+        {
+            "content": "政治の家業化を廃止 !!",
+            "det_score": 0.8548563860754343,
+            "direction": "vertical",
+            "points": [
+                [
+                    1745,
+                    359
+                ],
+                [
+                    1773,
+                    359
+                ],
+                [
+                    1773,
+                    634
+                ],
+                [
+                    1745,
+                    634
+                ]
+            ],
+            "rec_score": 0.39886465668678284
+        },
+        {
+            "content": "子どもの命を守る !",
+            "det_score": 0.8667356359258768,
+            "direction": "vertical",
+            "points": [
+                [
+                    1619,
+                    359
+                ],
+                [
+                    1646,
+                    359
+                ],
+                [
+                    1646,
+                    606
+                ],
+                [
+                    1619,
+                    606
+                ]
+            ],
+            "rec_score": 0.42580726742744446
+        },
+        {
+            "content": "減税で税収を増やし、",
+            "det_score": 0.8387249039128573,
+            "direction": "vertical",
+            "points": [
+                [
+                    1526,
+                    356
+                ],
+                [
+                    1562,
+                    356
+                ],
+                [
+                    1562,
+                    620
+                ],
+                [
+                    1526,
+                    620
+                ]
+            ],
+            "rec_score": 0.9958346486091614
+        },
+        {
+            "content": "官民合同の資金運用で",
+            "det_score": 0.8740924574678322,
+            "direction": "vertical",
+            "points": [
+                [
+                    1401,
+                    358
+                ],
+                [
+                    1433,
+                    358
+                ],
+                [
+                    1433,
+                    634
+                ],
+                [
+                    1401,
+                    634
+                ]
+            ],
+            "rec_score": 0.9940872192382812
+        },
+        {
+            "content": "技術立国へ !!",
+            "det_score": 0.8544841366519413,
+            "direction": "vertical",
+            "points": [
+                [
+                    1358,
+                    358
+                ],
+                [
+                    1391,
+                    358
+                ],
+                [
+                    1391,
+                    523
+                ],
+                [
+                    1358,
+                    523
+                ]
+            ],
+            "rec_score": 0.5339348912239075
+        },
+        {
+            "content": "高速道路定額制",
+            "det_score": 0.843841133948969,
+            "direction": "vertical",
+            "points": [
+                [
+                    1271,
+                    358
+                ],
+                [
+                    1303,
+                    358
+                ],
+                [
+                    1303,
+                    556
+                ],
+                [
+                    1271,
+                    556
+                ]
+            ],
+            "rec_score": 0.999651312828064
+        },
+        {
+            "content": "ワンコイン500円に !",
+            "det_score": 0.8480783384308425,
+            "direction": "vertical",
+            "points": [
+                [
+                    1233,
+                    359
+                ],
+                [
+                    1260,
+                    359
+                ],
+                [
+                    1260,
+                    652
+                ],
+                [
+                    1233,
+                    652
+                ]
+            ],
+            "rec_score": 0.318701833486557
+        },
+        {
+            "content": "火力発電の技術革新大促進と",
+            "det_score": 0.8532272988211986,
+            "direction": "vertical",
+            "points": [
+                [
+                    1141,
+                    358
+                ],
+                [
+                    1173,
+                    358
+                ],
+                [
+                    1173,
+                    718
+                ],
+                [
+                    1141,
+                    718
+                ]
+            ],
+            "rec_score": 0.9995433688163757
+        },
+        {
+            "content": "脱CO2再検討 !!",
+            "det_score": 0.8437888371798159,
+            "direction": "vertical",
+            "points": [
+                [
+                    1102,
+                    358
+                ],
+                [
+                    1134,
+                    358
+                ],
+                [
+                    1134,
+                    576
+                ],
+                [
+                    1102,
+                    576
+                ]
+            ],
+            "rec_score": 0.5672173500061035
+        },
+        {
+            "content": "日本国憲法第9条の改正と",
+            "det_score": 0.8636054152148515,
+            "direction": "vertical",
+            "points": [
+                [
+                    1011,
+                    356
+                ],
+                [
+                    1045,
+                    356
+                ],
+                [
+                    1047,
+                    689
+                ],
+                [
+                    1013,
+                    689
+                ]
+            ],
+            "rec_score": 0.999779462814331
+        },
+        {
+            "content": "専守防衛明記",
+            "det_score": 0.8563940119831759,
+            "direction": "vertical",
+            "points": [
+                [
+                    970,
+                    356
+                ],
+                [
+                    1008,
+                    356
+                ],
+                [
+                    1008,
+                    530
+                ],
+                [
+                    970,
+                    530
+                ]
+            ],
+            "rec_score": 0.9820606112480164
+        },
+        {
+            "content": "憲法に文化保護を明記し",
+            "det_score": 0.8447520666905032,
+            "direction": "vertical",
+            "points": [
+                [
+                    883,
+                    356
+                ],
+                [
+                    920,
+                    356
+                ],
+                [
+                    920,
+                    668
+                ],
+                [
+                    883,
+                    668
+                ]
+            ],
+            "rec_score": 0.9949228167533875
+        },
+        {
+            "content": "歴史的建造物を復元 !",
+            "det_score": 0.8552657696044343,
+            "direction": "vertical",
+            "points": [
+                [
+                    844,
+                    358
+                ],
+                [
+                    876,
+                    358
+                ],
+                [
+                    876,
+                    640
+                ],
+                [
+                    844,
+                    640
+                ]
+            ],
+            "rec_score": 0.370168536901474
+        },
+        {
+            "content": "1人の子どもも死なせない日本",
+            "det_score": 0.8023616164320647,
+            "direction": "vertical",
+            "points": [
+                [
+                    1649,
+                    352
+                ],
+                [
+                    1690,
+                    351
+                ],
+                [
+                    1697,
+                    746
+                ],
+                [
+                    1656,
+                    746
+                ]
+            ],
+            "rec_score": 0.9991256594657898
+        },
+        {
+            "content": "は",
+            "det_score": 0.6250438427747186,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2401,
+                    358
+                ],
+                [
+                    2429,
+                    358
+                ],
+                [
+                    2429,
+                    399
+                ],
+                [
+                    2401,
+                    399
+                ]
+            ],
+            "rec_score": 0.9950478076934814
+        },
+        {
+            "content": "1953年8月21日(満72歳)",
+            "det_score": 0.914045402766965,
+            "direction": "horizontal",
+            "points": [
+                [
+                    34,
+                    342
+                ],
+                [
+                    259,
+                    342
+                ],
+                [
+                    259,
+                    361
+                ],
+                [
+                    34,
+                    361
+                ]
+            ],
+            "rec_score": 0.9907135367393494
+        },
+        {
+            "content": "(2)",
+            "det_score": 0.6102932549792452,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    219
+                ],
+                [
+                    2441,
+                    216
+                ],
+                [
+                    2441,
+                    771
+                ],
+                [
+                    2018,
+                    775
+                ]
+            ],
+            "rec_score": 0.14496992528438568
+        },
+        {
+            "content": "■生年月日",
+            "det_score": 0.823299377686099,
+            "direction": "horizontal",
+            "points": [
+                [
+                    29,
+                    310
+                ],
+                [
+                    137,
+                    310
+                ],
+                [
+                    137,
+                    339
+                ],
+                [
+                    29,
+                    339
+                ]
+            ],
+            "rec_score": 0.9990591406822205
+        },
+        {
+            "content": "2",
+            "det_score": 0.8180692675255112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1759,
+                    292
+                ],
+                [
+                    1802,
+                    292
+                ],
+                [
+                    1802,
+                    353
+                ],
+                [
+                    1759,
+                    353
+                ]
+            ],
+            "rec_score": 0.9997919797897339
+        },
+        {
+            "content": "3",
+            "det_score": 0.784501154551801,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1631,
+                    292
+                ],
+                [
+                    1674,
+                    292
+                ],
+                [
+                    1674,
+                    355
+                ],
+                [
+                    1631,
+                    355
+                ]
+            ],
+            "rec_score": 0.9990755319595337
+        },
+        {
+            "content": "6",
+            "det_score": 0.7623261189323732,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1246,
+                    292
+                ],
+                [
+                    1288,
+                    292
+                ],
+                [
+                    1288,
+                    355
+                ],
+                [
+                    1246,
+                    355
+                ]
+            ],
+            "rec_score": 0.9908277988433838
+        },
+        {
+            "content": "8",
+            "det_score": 0.8376765234784765,
+            "direction": "horizontal",
+            "points": [
+                [
+                    989,
+                    292
+                ],
+                [
+                    1030,
+                    292
+                ],
+                [
+                    1030,
+                    353
+                ],
+                [
+                    989,
+                    353
+                ]
+            ],
+            "rec_score": 0.9982950091362
+        },
+        {
+            "content": "4",
+            "det_score": 0.7819159556475896,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1503,
+                    290
+                ],
+                [
+                    1545,
+                    290
+                ],
+                [
+                    1545,
+                    355
+                ],
+                [
+                    1503,
+                    355
+                ]
+            ],
+            "rec_score": 0.9992673397064209
+        },
+        {
+            "content": "5",
+            "det_score": 0.8100306440183448,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1375,
+                    290
+                ],
+                [
+                    1416,
+                    290
+                ],
+                [
+                    1416,
+                    352
+                ],
+                [
+                    1375,
+                    352
+                ]
+            ],
+            "rec_score": 0.9972543716430664
+        },
+        {
+            "content": "9",
+            "det_score": 0.8144324514008052,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    290
+                ],
+                [
+                    900,
+                    290
+                ],
+                [
+                    900,
+                    353
+                ],
+                [
+                    859,
+                    353
+                ]
+            ],
+            "rec_score": 0.8517791032791138
+        },
+        {
+            "content": "1",
+            "det_score": 0.700824587381616,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1890,
+                    290
+                ],
+                [
+                    1927,
+                    290
+                ],
+                [
+                    1927,
+                    353
+                ],
+                [
+                    1890,
+                    353
+                ]
+            ],
+            "rec_score": 0.9999250173568726
+        },
+        {
+            "content": "7",
+            "det_score": 0.7212121710480456,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1118,
+                    290
+                ],
+                [
+                    1155,
+                    290
+                ],
+                [
+                    1155,
+                    353
+                ],
+                [
+                    1118,
+                    353
+                ]
+            ],
+            "rec_score": 0.9968544244766235
+        },
+        {
+            "content": "橋本べん プロフィール",
+            "det_score": 0.8542408378536466,
+            "direction": "horizontal",
+            "points": [
+                [
+                    162,
+                    272
+                ],
+                [
+                    418,
+                    272
+                ],
+                [
+                    418,
+                    299
+                ],
+                [
+                    162,
+                    299
+                ]
+            ],
+            "rec_score": 0.8544718623161316
+        },
+        {
+            "content": "913年安曇野",
+            "det_score": 0.8517271812579571,
+            "direction": "vertical",
+            "points": [
+                [
+                    1985,
+                    237
+                ],
+                [
+                    2075,
+                    236
+                ],
+                [
+                    2080,
+                    767
+                ],
+                [
+                    1990,
+                    768
+                ]
+            ],
+            "rec_score": 0.042778532952070236
+        },
+        {
+            "content": "消費税減税",
+            "det_score": 0.8437056613570832,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1852,
+                    249
+                ],
+                [
+                    1963,
+                    249
+                ],
+                [
+                    1963,
+                    273
+                ],
+                [
+                    1852,
+                    273
+                ]
+            ],
+            "rec_score": 0.9996678233146667
+        },
+        {
+            "content": "地方自治",
+            "det_score": 0.8526485105845291,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1736,
+                    249
+                ],
+                [
+                    1823,
+                    249
+                ],
+                [
+                    1823,
+                    273
+                ],
+                [
+                    1736,
+                    273
+                ]
+            ],
+            "rec_score": 0.9999436140060425
+        },
+        {
+            "content": "教育子ども",
+            "det_score": 0.7970662707609407,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1602,
+                    249
+                ],
+                [
+                    1701,
+                    249
+                ],
+                [
+                    1701,
+                    273
+                ],
+                [
+                    1602,
+                    273
+                ]
+            ],
+            "rec_score": 0.9998886585235596
+        },
+        {
+            "content": "産業",
+            "det_score": 0.8649694627186038,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1370,
+                    249
+                ],
+                [
+                    1419,
+                    249
+                ],
+                [
+                    1419,
+                    275
+                ],
+                [
+                    1370,
+                    275
+                ]
+            ],
+            "rec_score": 0.9994586706161499
+        },
+        {
+            "content": "交通インフラ",
+            "det_score": 0.8545395237683593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1210,
+                    249
+                ],
+                [
+                    1323,
+                    249
+                ],
+                [
+                    1323,
+                    273
+                ],
+                [
+                    1210,
+                    273
+                ]
+            ],
+            "rec_score": 0.9995537996292114
+        },
+        {
+            "content": "環境エネルギー",
+            "det_score": 0.8500065683580404,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1082,
+                    247
+                ],
+                [
+                    1190,
+                    247
+                ],
+                [
+                    1190,
+                    270
+                ],
+                [
+                    1082,
+                    270
+                ]
+            ],
+            "rec_score": 0.9988628029823303
+        },
+        {
+            "content": "外交·安保",
+            "det_score": 0.8391159300443827,
+            "direction": "horizontal",
+            "points": [
+                [
+                    961,
+                    249
+                ],
+                [
+                    1054,
+                    249
+                ],
+                [
+                    1054,
+                    273
+                ],
+                [
+                    961,
+                    273
+                ]
+            ],
+            "rec_score": 0.9983648657798767
+        },
+        {
+            "content": "文化",
+            "det_score": 0.8537694292075663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    856,
+                    249
+                ],
+                [
+                    905,
+                    249
+                ],
+                [
+                    905,
+                    275
+                ],
+                [
+                    856,
+                    275
+                ]
+            ],
+            "rec_score": 0.9996752738952637
+        },
+        {
+            "content": "福祉",
+            "det_score": 0.8692099150550159,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1497,
+                    246
+                ],
+                [
+                    1550,
+                    246
+                ],
+                [
+                    1550,
+                    276
+                ],
+                [
+                    1497,
+                    276
+                ]
+            ],
+            "rec_score": 0.9987067580223083
+        },
+        {
+            "content": "橋本べん",
+            "det_score": 0.8010187447684293,
+            "direction": "vertical",
+            "points": [
+                [
+                    2072,
+                    241
+                ],
+                [
+                    2105,
+                    241
+                ],
+                [
+                    2105,
+                    355
+                ],
+                [
+                    2072,
+                    355
+                ]
+            ],
+            "rec_score": 0.9353394508361816
+        },
+        {
+            "content": "絶対やり遂げてみせるで",
+            "det_score": 0.8150196485794508,
+            "direction": "vertical",
+            "points": [
+                [
+                    744,
+                    240
+                ],
+                [
+                    773,
+                    242
+                ],
+                [
+                    758,
+                    475
+                ],
+                [
+                    729,
+                    473
+                ]
+            ],
+            "rec_score": 0.9996991157531738
+        },
+        {
+            "content": "推せん人総理をねらう琴アゲイン!",
+            "det_score": 0.7227234498410907,
+            "direction": "horizontal",
+            "points": [
+                [
+                    634,
+                    231
+                ],
+                [
+                    688,
+                    531
+                ],
+                [
+                    645,
+                    538
+                ],
+                [
+                    591,
+                    239
+                ]
+            ],
+            "rec_score": 0.05568814277648926
+        },
+        {
+            "content": "引き続き応援したってちょ!",
+            "det_score": 0.8003236887929569,
+            "direction": "vertical",
+            "points": [
+                [
+                    705,
+                    236
+                ],
+                [
+                    737,
+                    238
+                ],
+                [
+                    723,
+                    515
+                ],
+                [
+                    691,
+                    513
+                ]
+            ],
+            "rec_score": 0.9957470893859863
+        },
+        {
+            "content": "たのんます !!",
+            "det_score": 0.820415232276571,
+            "direction": "vertical",
+            "points": [
+                [
+                    672,
+                    237
+                ],
+                [
+                    701,
+                    239
+                ],
+                [
+                    694,
+                    371
+                ],
+                [
+                    665,
+                    369
+                ]
+            ],
+            "rec_score": 0.6262118816375732
+        },
+        {
+            "content": "デヤの減稿な実績を日本 !!!!!!!",
+            "det_score": 0.886055195278528,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    2125,
+                    0
+                ],
+                [
+                    2125,
+                    253
+                ],
+                [
+                    0,
+                    253
+                ]
+            ],
+            "rec_score": 0.0001919778878800571
+        }
+    ]
+}

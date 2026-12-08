@@ -1,0 +1,1122 @@
+{
+    "figures": [
+        {
+            "box": [
+                46,
+                45,
+                317,
+                183
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        60,
+                        59,
+                        300,
+                        168
+                    ],
+                    "contents": "国民とく\n民主党 し\nみん",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1019,
+                572,
+                1179,
+                766
+            ],
+            "direction": "horizontal",
+            "order": 7,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2141,
+                25,
+                2391,
+                290
+            ],
+            "direction": "horizontal",
+            "order": 14,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2118,
+                309,
+                2400,
+                706
+            ],
+            "direction": "horizontal",
+            "order": 15,
+            "paragraphs": [
+                {
+                    "box": [
+                        2121,
+                        320,
+                        2372,
+                        702
+                    ],
+                    "contents": "とおる\n福田\nふ\nた\nく",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                78,
+                213,
+                224,
+                508
+            ],
+            "direction": "horizontal",
+            "order": 18,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                19,
+                639,
+                394,
+                764
+            ],
+            "direction": "horizontal",
+            "order": 20,
+            "paragraphs": [
+                {
+                    "box": [
+                        15,
+                        637,
+                        392,
+                        764
+                    ],
+                    "contents": "未来\nに挑む",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                502,
+                24,
+                1938,
+                98
+            ],
+            "contents": "「人に優しい医療改革」で命と豊かさを守る",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                408,
+                150,
+                1969,
+                275
+            ],
+            "contents": "1価値の大きい医療と価値の小さい医療を科学的根拠に\n基づいて見分け、価値の大きい医療に集中投資を行う",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                411,
+                290,
+                1970,
+                354
+            ],
+            "contents": "2現役世代の負担を抑制しながら、世界一の日本の医療を守る",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                412,
+                369,
+                1970,
+                432
+            ],
+            "contents": "3医療者の負担軽減と生産性向上につながる規制改革を行う",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                493,
+                474,
+                1959,
+                547
+            ],
+            "contents": "43歳·救命救急医·MBA(経営学修士)",
+            "direction": "horizontal",
+            "order": 5,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                417,
+                573,
+                984,
+                762
+            ],
+            "contents": "1998年3月私立滝中学校 卒業\n2001年3月私立滝高等学校 卒業\n2007年3月国立三重大学医学部医学科卒業\n2007年4月八事日赤病院初期臨床研修医\n2017年4月同院 救急科医長\n2024年10月 衆議院議員選挙 小選挙区当選",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                1196,
+                605,
+                1338,
+                666
+            ],
+            "contents": "福田とおる\nHP&SNS",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                1380,
+                708,
+                1468,
+                732
+            ],
+            "contents": "公式HP",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1560,
+                710,
+                1585,
+                730
+            ],
+            "contents": "×",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1670,
+                709,
+                1769,
+                731
+            ],
+            "contents": "YouTube",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1813,
+                710,
+                1921,
+                734
+            ],
+            "contents": "Instagram",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1959,
+                708,
+                2067,
+                731
+            ],
+            "contents": "Facebook",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                2193,
+                716,
+                2352,
+                765
+            ],
+            "contents": "(43歳)",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                2380,
+                311,
+                2421,
+                508
+            ],
+            "contents": "国民民主党",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                16,
+                534,
+                291,
+                636
+            ],
+            "contents": "命を守る",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                80,
+                213,
+                294,
+                505
+            ],
+            "contents": "政策\n福田とおるの",
+            "direction": "vertical",
+            "order": 21,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "2024年10月 衆議院議員選挙 小選挙区当選",
+            "det_score": 0.8740708826377487,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    737
+                ],
+                [
+                    983,
+                    737
+                ],
+                [
+                    983,
+                    760
+                ],
+                [
+                    425,
+                    760
+                ]
+            ],
+            "rec_score": 0.9920449256896973
+        },
+        {
+            "content": "(43歳)",
+            "det_score": 0.8976948232866064,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2187,
+                    711
+                ],
+                [
+                    2357,
+                    711
+                ],
+                [
+                    2357,
+                    770
+                ],
+                [
+                    2187,
+                    770
+                ]
+            ],
+            "rec_score": 0.999980092048645
+        },
+        {
+            "content": "Instagram",
+            "det_score": 0.8639950237114623,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1811,
+                    710
+                ],
+                [
+                    1921,
+                    710
+                ],
+                [
+                    1921,
+                    734
+                ],
+                [
+                    1811,
+                    734
+                ]
+            ],
+            "rec_score": 0.9997369050979614
+        },
+        {
+            "content": "Facebook",
+            "det_score": 0.9209267895254825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1961,
+                    708
+                ],
+                [
+                    2066,
+                    708
+                ],
+                [
+                    2066,
+                    731
+                ],
+                [
+                    1961,
+                    731
+                ]
+            ],
+            "rec_score": 0.999691367149353
+        },
+        {
+            "content": "YouTube",
+            "det_score": 0.9241992660994346,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1667,
+                    708
+                ],
+                [
+                    1768,
+                    708
+                ],
+                [
+                    1768,
+                    731
+                ],
+                [
+                    1667,
+                    731
+                ]
+            ],
+            "rec_score": 0.9994745850563049
+        },
+        {
+            "content": "公式HP",
+            "det_score": 0.8907733704185201,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1379,
+                    707
+                ],
+                [
+                    1470,
+                    707
+                ],
+                [
+                    1470,
+                    731
+                ],
+                [
+                    1379,
+                    731
+                ]
+            ],
+            "rec_score": 0.9994426965713501
+        },
+        {
+            "content": "×",
+            "det_score": 0.8128857992092768,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1560,
+                    707
+                ],
+                [
+                    1583,
+                    707
+                ],
+                [
+                    1583,
+                    734
+                ],
+                [
+                    1560,
+                    734
+                ]
+            ],
+            "rec_score": 0.5386305451393127
+        },
+        {
+            "content": "2017年4月同院 救急科医長",
+            "det_score": 0.8759314760846912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    705
+                ],
+                [
+                    777,
+                    705
+                ],
+                [
+                    777,
+                    728
+                ],
+                [
+                    425,
+                    728
+                ]
+            ],
+            "rec_score": 0.9957718253135681
+        },
+        {
+            "content": "に挑む",
+            "det_score": 0.7855627457700184,
+            "direction": "horizontal",
+            "points": [
+                [
+                    236,
+                    680
+                ],
+                [
+                    384,
+                    659
+                ],
+                [
+                    393,
+                    723
+                ],
+                [
+                    244,
+                    744
+                ]
+            ],
+            "rec_score": 0.9990842342376709
+        },
+        {
+            "content": "2007年4月八事日赤病院初期臨床研修医",
+            "det_score": 0.9035388924371144,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    673
+                ],
+                [
+                    936,
+                    673
+                ],
+                [
+                    936,
+                    696
+                ],
+                [
+                    425,
+                    696
+                ]
+            ],
+            "rec_score": 0.9961696863174438
+        },
+        {
+            "content": "未来",
+            "det_score": 0.8759423923443689,
+            "direction": "horizontal",
+            "points": [
+                [
+                    11,
+                    643
+                ],
+                [
+                    256,
+                    620
+                ],
+                [
+                    268,
+                    752
+                ],
+                [
+                    24,
+                    775
+                ]
+            ],
+            "rec_score": 0.9843407869338989
+        },
+        {
+            "content": "2007年3月国立三重大学医学部医学科卒業",
+            "det_score": 0.9118513235031334,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    641
+                ],
+                [
+                    964,
+                    641
+                ],
+                [
+                    964,
+                    664
+                ],
+                [
+                    425,
+                    664
+                ]
+            ],
+            "rec_score": 0.9990435242652893
+        },
+        {
+            "content": "HP&SNS",
+            "det_score": 0.835051206802469,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1198,
+                    635
+                ],
+                [
+                    1335,
+                    635
+                ],
+                [
+                    1335,
+                    668
+                ],
+                [
+                    1198,
+                    668
+                ]
+            ],
+            "rec_score": 0.9556450247764587
+        },
+        {
+            "content": "2001年3月私立滝高等学校 卒業",
+            "det_score": 0.9391102339629527,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    609
+                ],
+                [
+                    832,
+                    609
+                ],
+                [
+                    832,
+                    632
+                ],
+                [
+                    425,
+                    632
+                ]
+            ],
+            "rec_score": 0.7825672626495361
+        },
+        {
+            "content": "福田とおる",
+            "det_score": 0.8759550467386085,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1194,
+                    603
+                ],
+                [
+                    1340,
+                    603
+                ],
+                [
+                    1340,
+                    636
+                ],
+                [
+                    1194,
+                    636
+                ]
+            ],
+            "rec_score": 0.9990141987800598
+        },
+        {
+            "content": "1998年3月私立滝中学校 卒業",
+            "det_score": 0.8683568399172333,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    573
+                ],
+                [
+                    806,
+                    573
+                ],
+                [
+                    806,
+                    601
+                ],
+                [
+                    425,
+                    601
+                ]
+            ],
+            "rec_score": 0.9850193858146667
+        },
+        {
+            "content": "命を守る",
+            "det_score": 0.749871742869635,
+            "direction": "horizontal",
+            "points": [
+                [
+                    0,
+                    526
+                ],
+                [
+                    295,
+                    526
+                ],
+                [
+                    295,
+                    644
+                ],
+                [
+                    0,
+                    644
+                ]
+            ],
+            "rec_score": 0.2606629431247711
+        },
+        {
+            "content": "た",
+            "det_score": 0.5790905243247971,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2338,
+                    501
+                ],
+                [
+                    2372,
+                    501
+                ],
+                [
+                    2372,
+                    543
+                ],
+                [
+                    2338,
+                    543
+                ]
+            ],
+            "rec_score": 0.9695605039596558
+        },
+        {
+            "content": "43歳·救命救急医·MBA(経営学修士)",
+            "det_score": 0.8938933602720308,
+            "direction": "horizontal",
+            "points": [
+                [
+                    497,
+                    477
+                ],
+                [
+                    1951,
+                    477
+                ],
+                [
+                    1951,
+                    541
+                ],
+                [
+                    497,
+                    541
+                ]
+            ],
+            "rec_score": 0.9645007848739624
+        },
+        {
+            "content": "く",
+            "det_score": 0.5042235156811705,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2343,
+                    443
+                ],
+                [
+                    2367,
+                    443
+                ],
+                [
+                    2367,
+                    491
+                ],
+                [
+                    2343,
+                    491
+                ]
+            ],
+            "rec_score": 0.759672999382019
+        },
+        {
+            "content": "とおる",
+            "det_score": 0.7550449489776846,
+            "direction": "vertical",
+            "points": [
+                [
+                    2112,
+                    400
+                ],
+                [
+                    2230,
+                    400
+                ],
+                [
+                    2230,
+                    705
+                ],
+                [
+                    2112,
+                    705
+                ]
+            ],
+            "rec_score": 0.9990524053573608
+        },
+        {
+            "content": "3医療者の負担軽減と生産性向上につながる規制改革を行う",
+            "det_score": 0.8912882986360369,
+            "direction": "horizontal",
+            "points": [
+                [
+                    418,
+                    373
+                ],
+                [
+                    1968,
+                    374
+                ],
+                [
+                    1968,
+                    429
+                ],
+                [
+                    417,
+                    428
+                ]
+            ],
+            "rec_score": 0.976105809211731
+        },
+        {
+            "content": "ふ",
+            "det_score": 0.6099828088283539,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2340,
+                    366
+                ],
+                [
+                    2374,
+                    366
+                ],
+                [
+                    2374,
+                    406
+                ],
+                [
+                    2340,
+                    406
+                ]
+            ],
+            "rec_score": 0.5437572598457336
+        },
+        {
+            "content": "福田",
+            "det_score": 0.7694727968438942,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2198,
+                    306
+                ],
+                [
+                    2362,
+                    308
+                ],
+                [
+                    2358,
+                    606
+                ],
+                [
+                    2194,
+                    604
+                ]
+            ],
+            "rec_score": 0.9932241439819336
+        },
+        {
+            "content": "国民民主党",
+            "det_score": 0.8716501367171253,
+            "direction": "vertical",
+            "points": [
+                [
+                    2380,
+                    308
+                ],
+                [
+                    2424,
+                    309
+                ],
+                [
+                    2421,
+                    509
+                ],
+                [
+                    2376,
+                    508
+                ]
+            ],
+            "rec_score": 0.9998853206634521
+        },
+        {
+            "content": "2現役世代の負担を抑制しながら、世界一の日本の医療を守る",
+            "det_score": 0.8896431872932724,
+            "direction": "horizontal",
+            "points": [
+                [
+                    416,
+                    291
+                ],
+                [
+                    1970,
+                    296
+                ],
+                [
+                    1970,
+                    353
+                ],
+                [
+                    416,
+                    348
+                ]
+            ],
+            "rec_score": 0.9779488444328308
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8102091160073452,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    209
+                ],
+                [
+                    231,
+                    209
+                ],
+                [
+                    231,
+                    509
+                ],
+                [
+                    67,
+                    509
+                ]
+            ],
+            "rec_score": 0.9907377362251282
+        },
+        {
+            "content": "基づいて見分け、価値の大きい医療に集中投資を行う",
+            "det_score": 0.8771546594535878,
+            "direction": "horizontal",
+            "points": [
+                [
+                    473,
+                    216
+                ],
+                [
+                    1690,
+                    222
+                ],
+                [
+                    1690,
+                    273
+                ],
+                [
+                    472,
+                    267
+                ]
+            ],
+            "rec_score": 0.9976071715354919
+        },
+        {
+            "content": "福田とおるの",
+            "det_score": 0.8556573676046965,
+            "direction": "vertical",
+            "points": [
+                [
+                    237,
+                    209
+                ],
+                [
+                    294,
+                    209
+                ],
+                [
+                    294,
+                    494
+                ],
+                [
+                    237,
+                    494
+                ]
+            ],
+            "rec_score": 0.9090868830680847
+        },
+        {
+            "content": "1価値の大きい医療と価値の小さい医療を科学的根拠に",
+            "det_score": 0.8850078405065332,
+            "direction": "horizontal",
+            "points": [
+                [
+                    419,
+                    155
+                ],
+                [
+                    1964,
+                    155
+                ],
+                [
+                    1964,
+                    205
+                ],
+                [
+                    419,
+                    205
+                ]
+            ],
+            "rec_score": 0.95068359375
+        },
+        {
+            "content": "民主党 し",
+            "det_score": 0.7608041601190783,
+            "direction": "horizontal",
+            "points": [
+                [
+                    55,
+                    118
+                ],
+                [
+                    217,
+                    118
+                ],
+                [
+                    217,
+                    172
+                ],
+                [
+                    55,
+                    172
+                ]
+            ],
+            "rec_score": 0.17122747004032135
+        },
+        {
+            "content": "みん",
+            "det_score": 0.819863703511189,
+            "direction": "horizontal",
+            "points": [
+                [
+                    188,
+                    117
+                ],
+                [
+                    298,
+                    117
+                ],
+                [
+                    298,
+                    167
+                ],
+                [
+                    188,
+                    167
+                ]
+            ],
+            "rec_score": 0.9997895359992981
+        },
+        {
+            "content": "国民とく",
+            "det_score": 0.6772293201385982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    53,
+                    54
+                ],
+                [
+                    302,
+                    50
+                ],
+                [
+                    303,
+                    122
+                ],
+                [
+                    54,
+                    126
+                ]
+            ],
+            "rec_score": 0.3188076317310333
+        },
+        {
+            "content": "「人に優しい医療改革」で命と豊かさを守る",
+            "det_score": 0.8960052890017981,
+            "direction": "horizontal",
+            "points": [
+                [
+                    506,
+                    23
+                ],
+                [
+                    1935,
+                    26
+                ],
+                [
+                    1935,
+                    95
+                ],
+                [
+                    506,
+                    92
+                ]
+            ],
+            "rec_score": 0.9993535280227661
+        }
+    ]
+}

@@ -1,0 +1,2577 @@
+{
+    "figures": [
+        {
+            "box": [
+                1709,
+                638,
+                2204,
+                1379
+            ],
+            "direction": "horizontal",
+            "order": 20,
+            "paragraphs": [
+                {
+                    "box": [
+                        1753,
+                        689,
+                        1856,
+                        804
+                    ],
+                    "contents": "3.5\n兆円",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1917,
+                        810,
+                        2014,
+                        928
+                    ],
+                    "contents": "7.8\n兆円",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1721,
+                        1224,
+                        2037,
+                        1382
+                    ],
+                    "contents": "増え続ける\n大企業減税\n法人税率引き下げと優遇税制の効果\n(23年度は推計)",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2071,
+                        899,
+                        2180,
+                        1016
+                    ],
+                    "contents": "11.1\n兆円",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3074,
+                331,
+                3272,
+                532
+            ],
+            "direction": "horizontal",
+            "order": 23,
+            "paragraphs": [
+                {
+                    "box": [
+                        3084,
+                        340,
+                        3260,
+                        520
+                    ],
+                    "contents": "含む\n提案",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3878,
+                84,
+                4360,
+                1389
+            ],
+            "direction": "vertical",
+            "order": 37,
+            "paragraphs": [
+                {
+                    "box": [
+                        4273,
+                        613,
+                        4351,
+                        1288
+                    ],
+                    "contents": "日本共産党 元参議院議員",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3959,
+                        566,
+                        4315,
+                        1397
+                    ],
+                    "contents": "たけだ",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3874,
+                        1088,
+                        4265,
+                        1388
+                    ],
+                    "contents": "良介",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                108,
+                88,
+                3867,
+                328
+            ],
+            "contents": "自民党政治から\n暮らし·平和·人権を守る政治、",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                96,
+                382,
+                793,
+                529
+            ],
+            "contents": "敵基地攻撃のための\n防衛費拡大より平和外交を",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                97,
+                591,
+                855,
+                738
+            ],
+            "contents": "トランプ政権による\n国際法違反の横暴許さない",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                98,
+                801,
+                677,
+                1022
+            ],
+            "contents": "高市首相は\n「法の支配」言うなら\nアメリカにも抗議を",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                90,
+                1074,
+                799,
+                1385
+            ],
+            "contents": "比例代表は\n日本共産党\nとお書きください",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                923,
+                377,
+                2284,
+                537
+            ],
+            "contents": "【スマホ】\n1アメリカいいなりの 2大企業や大金持ちの\n軍拡ストップ ;\n減税·優遇やめる",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                896,
+                576,
+                1237,
+                730
+            ],
+            "contents": "政府予算における\n教育費と\n軍事費の推移",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                1267,
+                584,
+                1502,
+                698
+            ],
+            "contents": "20兆円;\n以上!",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                915,
+                750,
+                1379,
+                840
+            ],
+            "contents": "米トランプ政権が「軍事費を\nGDP比3.5%に」と要求",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                890,
+                1033,
+                1136,
+                1183
+            ],
+            "contents": "教育費\n(文教費)\n4.64兆円",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                984,
+                1259,
+                1102,
+                1291
+            ],
+            "contents": "4.16兆円",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1046,
+                1297,
+                1118,
+                1328
+            ],
+            "contents": "2000",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1371,
+                945,
+                1588,
+                1190
+            ],
+            "contents": "11兆円\n2025年度\n軍事費\n(防衛関係費)",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1371,
+                1213,
+                1540,
+                1273
+            ],
+            "contents": "4.1兆円",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1316,
+                1297,
+                1393,
+                1327
+            ],
+            "contents": "2025",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1474,
+                1298,
+                1532,
+                1329
+            ],
+            "contents": "年度",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                1276,
+                1364,
+                1608,
+                1388
+            ],
+            "contents": "日本共産党ホームページの資料をもとに作成",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                1156,
+                1297,
+                1234,
+                1328
+            ],
+            "contents": "2010",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                933,
+                1298,
+                1003,
+                1327
+            ],
+            "contents": "1990",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1736,
+                574,
+                2253,
+                630
+            ],
+            "contents": "2013 2018 2023年",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                2364,
+                423,
+                2503,
+                1329
+            ],
+            "contents": "3兆円の家計応援",
+            "direction": "vertical",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2565,
+                383,
+                3029,
+                524
+            ],
+            "contents": "▶消費税廃止めざし\nすぐに5%に減税",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                2560,
+                550,
+                3170,
+                692
+            ],
+            "contents": "▶学費半額·入学金ゼロ\nなど教育の無償化",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                2559,
+                716,
+                3228,
+                858
+            ],
+            "contents": "▶中小零細企業への\n助成で最賃1500円以上",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                2561,
+                884,
+                3158,
+                1025
+            ],
+            "contents": "▶政治の責任で医療介護\nなどケア労働の賃上げ",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                2558,
+                1049,
+                3077,
+                1192
+            ],
+            "contents": "▶物価高に合わせて\n年金を引き上げ",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                2560,
+                1216,
+                3175,
+                1359
+            ],
+            "contents": "▶ジェンダー平等すすめ\n人権を尊重する政治に",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                3326,
+                318,
+                3849,
+                541
+            ],
+            "contents": "連絡会推薦\n長野4区市民連合",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                3335,
+                590,
+                3836,
+                1024
+            ],
+            "contents": "「暮らしが大変」「戦争\nへの不安」など....長野4区\nの皆さんの声を聞いてき\nました。そんな願いを実\n現するには高市政権と正\n面から対決する政策と姿\n勢が必要ではないでしょ\nうか?その願いを皆さん\nの一票に託して下さい",
+            "direction": "vertical",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                3396,
+                1246,
+                3558,
+                1282
+            ],
+            "contents": "YouTube",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                3462,
+                1316,
+                3515,
+                1384
+            ],
+            "contents": "X",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                3602,
+                1180,
+                3658,
+                1233
+            ],
+            "contents": "回",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                3546,
+                1316,
+                3620,
+                1381
+            ],
+            "contents": "bocel",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                3627,
+                1230,
+                3738,
+                1294
+            ],
+            "contents": "LINE",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                3640,
+                1316,
+                3717,
+                1381
+            ],
+            "contents": "JESTERTET",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "日本共産党ホームページの資料をもとに作成",
+            "det_score": 0.6718067094817289,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1274,
+                    1357
+                ],
+                [
+                    1607,
+                    1357
+                ],
+                [
+                    1607,
+                    1392
+                ],
+                [
+                    1274,
+                    1392
+                ]
+            ],
+            "rec_score": 0.9996728897094727
+        },
+        {
+            "content": "(23年度は推計)",
+            "det_score": 0.7464093951373127,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1723,
+                    1357
+                ],
+                [
+                    1864,
+                    1357
+                ],
+                [
+                    1864,
+                    1384
+                ],
+                [
+                    1723,
+                    1384
+                ]
+            ],
+            "rec_score": 0.9986093640327454
+        },
+        {
+            "content": "法人税率引き下げと優遇税制の効果",
+            "det_score": 0.7554480157453906,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1720,
+                    1328
+                ],
+                [
+                    2033,
+                    1328
+                ],
+                [
+                    2033,
+                    1363
+                ],
+                [
+                    1720,
+                    1363
+                ]
+            ],
+            "rec_score": 0.9990244507789612
+        },
+        {
+            "content": "とお書きください",
+            "det_score": 0.8764935123610359,
+            "direction": "horizontal",
+            "points": [
+                [
+                    91,
+                    1313
+                ],
+                [
+                    684,
+                    1313
+                ],
+                [
+                    684,
+                    1384
+                ],
+                [
+                    91,
+                    1384
+                ]
+            ],
+            "rec_score": 0.9997552037239075
+        },
+        {
+            "content": "JESTERTET",
+            "det_score": 0.5164873999529991,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3640,
+                    1316
+                ],
+                [
+                    3717,
+                    1316
+                ],
+                [
+                    3717,
+                    1381
+                ],
+                [
+                    3640,
+                    1381
+                ]
+            ],
+            "rec_score": 6.597891479032114e-05
+        },
+        {
+            "content": "bocel",
+            "det_score": 0.5684474592472052,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3546,
+                    1316
+                ],
+                [
+                    3620,
+                    1316
+                ],
+                [
+                    3620,
+                    1381
+                ],
+                [
+                    3546,
+                    1381
+                ]
+            ],
+            "rec_score": 0.05471499636769295
+        },
+        {
+            "content": "X",
+            "det_score": 0.5063174938403286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3462,
+                    1316
+                ],
+                [
+                    3515,
+                    1316
+                ],
+                [
+                    3515,
+                    1384
+                ],
+                [
+                    3462,
+                    1384
+                ]
+            ],
+            "rec_score": 0.6257323622703552
+        },
+        {
+            "content": "人権を尊重する政治に",
+            "det_score": 0.8525484761591872,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2598,
+                    1293
+                ],
+                [
+                    3172,
+                    1293
+                ],
+                [
+                    3172,
+                    1354
+                ],
+                [
+                    2598,
+                    1354
+                ]
+            ],
+            "rec_score": 0.9993276000022888
+        },
+        {
+            "content": "年度",
+            "det_score": 0.8687696130287769,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1468,
+                    1293
+                ],
+                [
+                    1532,
+                    1293
+                ],
+                [
+                    1532,
+                    1334
+                ],
+                [
+                    1468,
+                    1334
+                ]
+            ],
+            "rec_score": 0.9998748302459717
+        },
+        {
+            "content": "2025",
+            "det_score": 0.8680443319063338,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1316,
+                    1293
+                ],
+                [
+                    1393,
+                    1293
+                ],
+                [
+                    1393,
+                    1331
+                ],
+                [
+                    1316,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9996563196182251
+        },
+        {
+            "content": "2010",
+            "det_score": 0.8556586962306139,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1155,
+                    1293
+                ],
+                [
+                    1235,
+                    1293
+                ],
+                [
+                    1235,
+                    1331
+                ],
+                [
+                    1155,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9999425411224365
+        },
+        {
+            "content": "2000",
+            "det_score": 0.7639643181975072,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1042,
+                    1293
+                ],
+                [
+                    1122,
+                    1293
+                ],
+                [
+                    1122,
+                    1331
+                ],
+                [
+                    1042,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9986631274223328
+        },
+        {
+            "content": "1990",
+            "det_score": 0.7596711773296883,
+            "direction": "horizontal",
+            "points": [
+                [
+                    928,
+                    1293
+                ],
+                [
+                    1006,
+                    1293
+                ],
+                [
+                    1006,
+                    1331
+                ],
+                [
+                    928,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9997492432594299
+        },
+        {
+            "content": "大企業減税",
+            "det_score": 0.8512191780943572,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1720,
+                    1275
+                ],
+                [
+                    1961,
+                    1275
+                ],
+                [
+                    1961,
+                    1328
+                ],
+                [
+                    1720,
+                    1328
+                ]
+            ],
+            "rec_score": 0.9998036623001099
+        },
+        {
+            "content": "4.16兆円",
+            "det_score": 0.7598909845143134,
+            "direction": "horizontal",
+            "points": [
+                [
+                    981,
+                    1255
+                ],
+                [
+                    1105,
+                    1255
+                ],
+                [
+                    1105,
+                    1293
+                ],
+                [
+                    981,
+                    1293
+                ]
+            ],
+            "rec_score": 0.9993636608123779
+        },
+        {
+            "content": "YouTube",
+            "det_score": 0.917998046523198,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3393,
+                    1240
+                ],
+                [
+                    3559,
+                    1240
+                ],
+                [
+                    3559,
+                    1287
+                ],
+                [
+                    3393,
+                    1287
+                ]
+            ],
+            "rec_score": 0.9991787075996399
+        },
+        {
+            "content": "LINE",
+            "det_score": 0.8604892201442769,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3627,
+                    1239
+                ],
+                [
+                    3734,
+                    1230
+                ],
+                [
+                    3738,
+                    1286
+                ],
+                [
+                    3631,
+                    1294
+                ]
+            ],
+            "rec_score": 0.9995202422142029
+        },
+        {
+            "content": "増え続ける",
+            "det_score": 0.8874835687108559,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1720,
+                    1223
+                ],
+                [
+                    1950,
+                    1223
+                ],
+                [
+                    1950,
+                    1278
+                ],
+                [
+                    1720,
+                    1278
+                ]
+            ],
+            "rec_score": 0.9995266795158386
+        },
+        {
+            "content": "▶ジェンダー平等すすめ",
+            "det_score": 0.8286035229510899,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2557,
+                    1217
+                ],
+                [
+                    3163,
+                    1217
+                ],
+                [
+                    3163,
+                    1278
+                ],
+                [
+                    2557,
+                    1278
+                ]
+            ],
+            "rec_score": 0.9576368927955627
+        },
+        {
+            "content": "4.1兆円",
+            "det_score": 0.8316314794628573,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1359,
+                    1198
+                ],
+                [
+                    1544,
+                    1206
+                ],
+                [
+                    1541,
+                    1282
+                ],
+                [
+                    1356,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9991044402122498
+        },
+        {
+            "content": "日本共産党",
+            "det_score": 0.9128416780774281,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    1152
+                ],
+                [
+                    795,
+                    1152
+                ],
+                [
+                    795,
+                    1307
+                ],
+                [
+                    94,
+                    1307
+                ]
+            ],
+            "rec_score": 0.9989441633224487
+        },
+        {
+            "content": "回",
+            "det_score": 0.5617119081078037,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3602,
+                    1186
+                ],
+                [
+                    3653,
+                    1180
+                ],
+                [
+                    3658,
+                    1226
+                ],
+                [
+                    3608,
+                    1233
+                ]
+            ],
+            "rec_score": 0.25236237049102783
+        },
+        {
+            "content": "(防衛関係費)",
+            "det_score": 0.8301768137349023,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1393,
+                    1147
+                ],
+                [
+                    1587,
+                    1147
+                ],
+                [
+                    1587,
+                    1193
+                ],
+                [
+                    1393,
+                    1193
+                ]
+            ],
+            "rec_score": 0.9992090463638306
+        },
+        {
+            "content": "4.64兆円",
+            "det_score": 0.7988471697699203,
+            "direction": "horizontal",
+            "points": [
+                [
+                    881,
+                    1141
+                ],
+                [
+                    1017,
+                    1141
+                ],
+                [
+                    1017,
+                    1188
+                ],
+                [
+                    881,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9620092511177063
+        },
+        {
+            "content": "良介",
+            "det_score": 0.6163872240283842,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3863,
+                    1100
+                ],
+                [
+                    4052,
+                    1087
+                ],
+                [
+                    4070,
+                    1377
+                ],
+                [
+                    3881,
+                    1390
+                ]
+            ],
+            "rec_score": 0.9275586009025574
+        },
+        {
+            "content": "年金を引き上げ",
+            "det_score": 0.8465983366504274,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2590,
+                    1120
+                ],
+                [
+                    3022,
+                    1120
+                ],
+                [
+                    3022,
+                    1190
+                ],
+                [
+                    2590,
+                    1190
+                ]
+            ],
+            "rec_score": 0.9992878437042236
+        },
+        {
+            "content": "(文教費)",
+            "det_score": 0.8331502781022252,
+            "direction": "horizontal",
+            "points": [
+                [
+                    970,
+                    1100
+                ],
+                [
+                    1100,
+                    1100
+                ],
+                [
+                    1100,
+                    1147
+                ],
+                [
+                    970,
+                    1147
+                ]
+            ],
+            "rec_score": 0.9967069029808044
+        },
+        {
+            "content": "軍事費",
+            "det_score": 0.8832259797645325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1382,
+                    1071
+                ],
+                [
+                    1593,
+                    1071
+                ],
+                [
+                    1593,
+                    1155
+                ],
+                [
+                    1382,
+                    1155
+                ]
+            ],
+            "rec_score": 0.9988754987716675
+        },
+        {
+            "content": "比例代表は",
+            "det_score": 0.8756148542586764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    86,
+                    1071
+                ],
+                [
+                    427,
+                    1071
+                ],
+                [
+                    427,
+                    1152
+                ],
+                [
+                    86,
+                    1152
+                ]
+            ],
+            "rec_score": 0.9992830157279968
+        },
+        {
+            "content": "▶物価高に合わせて",
+            "det_score": 0.8803346450784272,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2554,
+                    1047
+                ],
+                [
+                    3075,
+                    1047
+                ],
+                [
+                    3075,
+                    1117
+                ],
+                [
+                    2554,
+                    1117
+                ]
+            ],
+            "rec_score": 0.9637232422828674
+        },
+        {
+            "content": "教育費",
+            "det_score": 0.8744030945125906,
+            "direction": "horizontal",
+            "points": [
+                [
+                    928,
+                    1024
+                ],
+                [
+                    1141,
+                    1024
+                ],
+                [
+                    1141,
+                    1109
+                ],
+                [
+                    928,
+                    1109
+                ]
+            ],
+            "rec_score": 0.9997466206550598
+        },
+        {
+            "content": "11兆円",
+            "det_score": 0.8363863070631966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1385,
+                    976
+                ],
+                [
+                    1561,
+                    984
+                ],
+                [
+                    1557,
+                    1069
+                ],
+                [
+                    1381,
+                    1061
+                ]
+            ],
+            "rec_score": 0.9995849132537842
+        },
+        {
+            "content": "などケア労働の賃上げ",
+            "det_score": 0.8641781664296944,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2590,
+                    957
+                ],
+                [
+                    3152,
+                    953
+                ],
+                [
+                    3152,
+                    1018
+                ],
+                [
+                    2590,
+                    1021
+                ]
+            ],
+            "rec_score": 0.9865689873695374
+        },
+        {
+            "content": "兆円",
+            "det_score": 0.8240015378347026,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2072,
+                    954
+                ],
+                [
+                    2177,
+                    954
+                ],
+                [
+                    2177,
+                    1024
+                ],
+                [
+                    2072,
+                    1024
+                ]
+            ],
+            "rec_score": 0.999895453453064
+        },
+        {
+            "content": "アメリカにも抗議を",
+            "det_score": 0.8752228914298743,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    951
+                ],
+                [
+                    659,
+                    951
+                ],
+                [
+                    659,
+                    1021
+                ],
+                [
+                    94,
+                    1021
+                ]
+            ],
+            "rec_score": 0.999125063419342
+        },
+        {
+            "content": "2025年度",
+            "det_score": 0.8390333387747552,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1399,
+                    942
+                ],
+                [
+                    1554,
+                    942
+                ],
+                [
+                    1554,
+                    989
+                ],
+                [
+                    1399,
+                    989
+                ]
+            ],
+            "rec_score": 0.9998971223831177
+        },
+        {
+            "content": "11.1",
+            "det_score": 0.7807901115640334,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2061,
+                    886
+                ],
+                [
+                    2186,
+                    886
+                ],
+                [
+                    2186,
+                    968
+                ],
+                [
+                    2061,
+                    968
+                ]
+            ],
+            "rec_score": 0.9999746084213257
+        },
+        {
+            "content": "▶政治の責任で医療介護",
+            "det_score": 0.8442079689301236,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2557,
+                    883
+                ],
+                [
+                    3133,
+                    880
+                ],
+                [
+                    3133,
+                    945
+                ],
+                [
+                    2557,
+                    948
+                ]
+            ],
+            "rec_score": 0.9898747801780701
+        },
+        {
+            "content": "「法の支配」言うなら",
+            "det_score": 0.882824550683992,
+            "direction": "horizontal",
+            "points": [
+                [
+                    108,
+                    875
+                ],
+                [
+                    679,
+                    875
+                ],
+                [
+                    679,
+                    945
+                ],
+                [
+                    108,
+                    945
+                ]
+            ],
+            "rec_score": 0.995377779006958
+        },
+        {
+            "content": "兆円",
+            "det_score": 0.8405092683060345,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1912,
+                    858
+                ],
+                [
+                    2018,
+                    868
+                ],
+                [
+                    2013,
+                    938
+                ],
+                [
+                    1907,
+                    929
+                ]
+            ],
+            "rec_score": 0.9999451637268066
+        },
+        {
+            "content": "7.8",
+            "det_score": 0.8525841433675059,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1906,
+                    796
+                ],
+                [
+                    2025,
+                    796
+                ],
+                [
+                    2025,
+                    886
+                ],
+                [
+                    1906,
+                    886
+                ]
+            ],
+            "rec_score": 0.9997329115867615
+        },
+        {
+            "content": "高市首相は",
+            "det_score": 0.8753542038298977,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    796
+                ],
+                [
+                    402,
+                    796
+                ],
+                [
+                    402,
+                    869
+                ],
+                [
+                    89,
+                    869
+                ]
+            ],
+            "rec_score": 0.9975481033325195
+        },
+        {
+            "content": "助成で最賃1500円以上",
+            "det_score": 0.8908678827409497,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2595,
+                    799
+                ],
+                [
+                    3224,
+                    799
+                ],
+                [
+                    3224,
+                    851
+                ],
+                [
+                    2595,
+                    851
+                ]
+            ],
+            "rec_score": 0.9938579201698303
+        },
+        {
+            "content": "GDP比3.5%に」と要求",
+            "det_score": 0.8839059311626933,
+            "direction": "horizontal",
+            "points": [
+                [
+                    917,
+                    796
+                ],
+                [
+                    1299,
+                    796
+                ],
+                [
+                    1299,
+                    839
+                ],
+                [
+                    917,
+                    839
+                ]
+            ],
+            "rec_score": 0.9991095066070557
+        },
+        {
+            "content": "兆円",
+            "det_score": 0.7991069007173989,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1748,
+                    743
+                ],
+                [
+                    1856,
+                    743
+                ],
+                [
+                    1856,
+                    813
+                ],
+                [
+                    1748,
+                    813
+                ]
+            ],
+            "rec_score": 0.9999310970306396
+        },
+        {
+            "content": "米トランプ政権が「軍事費を",
+            "det_score": 0.8488781897448251,
+            "direction": "horizontal",
+            "points": [
+                [
+                    914,
+                    749
+                ],
+                [
+                    1377,
+                    749
+                ],
+                [
+                    1377,
+                    793
+                ],
+                [
+                    914,
+                    793
+                ]
+            ],
+            "rec_score": 0.9979264736175537
+        },
+        {
+            "content": "▶中小零細企業への",
+            "det_score": 0.8748901451055777,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2554,
+                    714
+                ],
+                [
+                    3055,
+                    714
+                ],
+                [
+                    3055,
+                    784
+                ],
+                [
+                    2554,
+                    784
+                ]
+            ],
+            "rec_score": 0.9455774426460266
+        },
+        {
+            "content": "3.5",
+            "det_score": 0.8097760114545203,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1742,
+                    676
+                ],
+                [
+                    1864,
+                    676
+                ],
+                [
+                    1864,
+                    758
+                ],
+                [
+                    1742,
+                    758
+                ]
+            ],
+            "rec_score": 0.9999866485595703
+        },
+        {
+            "content": "軍事費の推移",
+            "det_score": 0.8226614026821775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    897,
+                    679
+                ],
+                [
+                    1161,
+                    679
+                ],
+                [
+                    1161,
+                    731
+                ],
+                [
+                    897,
+                    731
+                ]
+            ],
+            "rec_score": 0.9991804361343384
+        },
+        {
+            "content": "国際法違反の横暴許さない",
+            "det_score": 0.878107855661719,
+            "direction": "horizontal",
+            "points": [
+                [
+                    102,
+                    673
+                ],
+                [
+                    850,
+                    673
+                ],
+                [
+                    850,
+                    734
+                ],
+                [
+                    102,
+                    734
+                ]
+            ],
+            "rec_score": 0.4914320707321167
+        },
+        {
+            "content": "たけだ",
+            "det_score": 0.8107574254216312,
+            "direction": "vertical",
+            "points": [
+                [
+                    3993,
+                    566
+                ],
+                [
+                    4315,
+                    581
+                ],
+                [
+                    4281,
+                    1397
+                ],
+                [
+                    3959,
+                    1382
+                ]
+            ],
+            "rec_score": 0.0634617805480957
+        },
+        {
+            "content": "など教育の無償化",
+            "det_score": 0.8591174715279207,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2587,
+                    623
+                ],
+                [
+                    3058,
+                    623
+                ],
+                [
+                    3058,
+                    693
+                ],
+                [
+                    2587,
+                    693
+                ]
+            ],
+            "rec_score": 0.9992588758468628
+        },
+        {
+            "content": "日本共産党 元参議院議員",
+            "det_score": 0.7863521786297069,
+            "direction": "vertical",
+            "points": [
+                [
+                    4280,
+                    620
+                ],
+                [
+                    4346,
+                    620
+                ],
+                [
+                    4346,
+                    1296
+                ],
+                [
+                    4280,
+                    1296
+                ]
+            ],
+            "rec_score": 0.773235559463501
+        },
+        {
+            "content": "「暮らしが大変」「戦争",
+            "det_score": 0.8403385282951729,
+            "direction": "vertical",
+            "points": [
+                [
+                    3781,
+                    623
+                ],
+                [
+                    3834,
+                    623
+                ],
+                [
+                    3831,
+                    1021
+                ],
+                [
+                    3778,
+                    1021
+                ]
+            ],
+            "rec_score": 0.999596893787384
+        },
+        {
+            "content": "以上!",
+            "det_score": 0.7163262310314853,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1338,
+                    608
+                ],
+                [
+                    1518,
+                    608
+                ],
+                [
+                    1518,
+                    717
+                ],
+                [
+                    1338,
+                    717
+                ]
+            ],
+            "rec_score": 0.7028241157531738
+        },
+        {
+            "content": "教育費と",
+            "det_score": 0.9010222367840827,
+            "direction": "horizontal",
+            "points": [
+                [
+                    895,
+                    620
+                ],
+                [
+                    1075,
+                    620
+                ],
+                [
+                    1075,
+                    684
+                ],
+                [
+                    895,
+                    684
+                ]
+            ],
+            "rec_score": 0.9998996257781982
+        },
+        {
+            "content": "トランプ政権による",
+            "det_score": 0.8767339044521258,
+            "direction": "horizontal",
+            "points": [
+                [
+                    97,
+                    591
+                ],
+                [
+                    648,
+                    591
+                ],
+                [
+                    648,
+                    661
+                ],
+                [
+                    97,
+                    661
+                ]
+            ],
+            "rec_score": 0.9995619654655457
+        },
+        {
+            "content": "への不安」など....長野4区",
+            "det_score": 0.8267414737086897,
+            "direction": "vertical",
+            "points": [
+                [
+                    3726,
+                    591
+                ],
+                [
+                    3776,
+                    591
+                ],
+                [
+                    3776,
+                    1021
+                ],
+                [
+                    3726,
+                    1021
+                ]
+            ],
+            "rec_score": 0.6783429980278015
+        },
+        {
+            "content": "の皆さんの声を聞いてき",
+            "det_score": 0.86524990422262,
+            "direction": "vertical",
+            "points": [
+                [
+                    3670,
+                    588
+                ],
+                [
+                    3720,
+                    588
+                ],
+                [
+                    3720,
+                    1021
+                ],
+                [
+                    3670,
+                    1021
+                ]
+            ],
+            "rec_score": 0.9990917444229126
+        },
+        {
+            "content": "ました。そんな願いを実",
+            "det_score": 0.8228019877532382,
+            "direction": "vertical",
+            "points": [
+                [
+                    3615,
+                    588
+                ],
+                [
+                    3665,
+                    588
+                ],
+                [
+                    3665,
+                    1021
+                ],
+                [
+                    3615,
+                    1021
+                ]
+            ],
+            "rec_score": 0.9997884035110474
+        },
+        {
+            "content": "現するには高市政権と正",
+            "det_score": 0.8069101370190486,
+            "direction": "vertical",
+            "points": [
+                [
+                    3557,
+                    585
+                ],
+                [
+                    3609,
+                    585
+                ],
+                [
+                    3606,
+                    1024
+                ],
+                [
+                    3554,
+                    1024
+                ]
+            ],
+            "rec_score": 0.9987412095069885
+        },
+        {
+            "content": "面から対決する政策と姿",
+            "det_score": 0.8371486087232383,
+            "direction": "vertical",
+            "points": [
+                [
+                    3501,
+                    588
+                ],
+                [
+                    3551,
+                    588
+                ],
+                [
+                    3551,
+                    1021
+                ],
+                [
+                    3501,
+                    1021
+                ]
+            ],
+            "rec_score": 0.9711896181106567
+        },
+        {
+            "content": "勢が必要ではないでしょ",
+            "det_score": 0.8389312797941072,
+            "direction": "vertical",
+            "points": [
+                [
+                    3443,
+                    585
+                ],
+                [
+                    3493,
+                    585
+                ],
+                [
+                    3496,
+                    1024
+                ],
+                [
+                    3446,
+                    1024
+                ]
+            ],
+            "rec_score": 0.9993779063224792
+        },
+        {
+            "content": "うか?その願いを皆さん",
+            "det_score": 0.826050616302827,
+            "direction": "vertical",
+            "points": [
+                [
+                    3393,
+                    591
+                ],
+                [
+                    3435,
+                    591
+                ],
+                [
+                    3435,
+                    1021
+                ],
+                [
+                    3393,
+                    1021
+                ]
+            ],
+            "rec_score": 0.999026358127594
+        },
+        {
+            "content": "の一票に託して下さい",
+            "det_score": 0.8153178014326841,
+            "direction": "vertical",
+            "points": [
+                [
+                    3332,
+                    588
+                ],
+                [
+                    3382,
+                    588
+                ],
+                [
+                    3382,
+                    948
+                ],
+                [
+                    3332,
+                    948
+                ]
+            ],
+            "rec_score": 0.7585424184799194
+        },
+        {
+            "content": "20兆円;",
+            "det_score": 0.7837472983293136,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1259,
+                    573
+                ],
+                [
+                    1513,
+                    580
+                ],
+                [
+                    1511,
+                    662
+                ],
+                [
+                    1257,
+                    654
+                ]
+            ],
+            "rec_score": 0.2869756519794464
+        },
+        {
+            "content": "2013 2018 2023年",
+            "det_score": 0.8583686855929984,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1737,
+                    570
+                ],
+                [
+                    2252,
+                    570
+                ],
+                [
+                    2252,
+                    632
+                ],
+                [
+                    1737,
+                    632
+                ]
+            ],
+            "rec_score": 0.9691699147224426
+        },
+        {
+            "content": "政府予算における",
+            "det_score": 0.8203692817363609,
+            "direction": "horizontal",
+            "points": [
+                [
+                    897,
+                    573
+                ],
+                [
+                    1238,
+                    573
+                ],
+                [
+                    1238,
+                    626
+                ],
+                [
+                    897,
+                    626
+                ]
+            ],
+            "rec_score": 0.9999309778213501
+        },
+        {
+            "content": "▶学費半額·入学金ゼロ",
+            "det_score": 0.8344991219540437,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2551,
+                    547
+                ],
+                [
+                    3166,
+                    544
+                ],
+                [
+                    3166,
+                    614
+                ],
+                [
+                    2551,
+                    617
+                ]
+            ],
+            "rec_score": 0.9321080446243286
+        },
+        {
+            "content": "防衛費拡大より平和外交を",
+            "det_score": 0.867726638077656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    100,
+                    462
+                ],
+                [
+                    789,
+                    462
+                ],
+                [
+                    789,
+                    524
+                ],
+                [
+                    100,
+                    524
+                ]
+            ],
+            "rec_score": 0.37827521562576294
+        },
+        {
+            "content": "すぐに5%に減税",
+            "det_score": 0.8449238689664083,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2587,
+                    457
+                ],
+                [
+                    3027,
+                    450
+                ],
+                [
+                    3028,
+                    520
+                ],
+                [
+                    2588,
+                    527
+                ]
+            ],
+            "rec_score": 0.9977273941040039
+        },
+        {
+            "content": "減税·優遇やめる",
+            "det_score": 0.8815754088195594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1651,
+                    445
+                ],
+                [
+                    2280,
+                    445
+                ],
+                [
+                    2280,
+                    532
+                ],
+                [
+                    1651,
+                    532
+                ]
+            ],
+            "rec_score": 0.9904903173446655
+        },
+        {
+            "content": "軍拡ストップ ;",
+            "det_score": 0.811335072313704,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1089,
+                    445
+                ],
+                [
+                    1687,
+                    445
+                ],
+                [
+                    1687,
+                    532
+                ],
+                [
+                    1089,
+                    532
+                ]
+            ],
+            "rec_score": 0.6753209829330444
+        },
+        {
+            "content": "3兆円の家計応援",
+            "det_score": 0.8518263518587866,
+            "direction": "vertical",
+            "points": [
+                [
+                    2335,
+                    389
+                ],
+                [
+                    2532,
+                    389
+                ],
+                [
+                    2532,
+                    1354
+                ],
+                [
+                    2335,
+                    1354
+                ]
+            ],
+            "rec_score": 0.8860830664634705
+        },
+        {
+            "content": "提案",
+            "det_score": 0.8251978044613472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3078,
+                    415
+                ],
+                [
+                    3266,
+                    401
+                ],
+                [
+                    3274,
+                    518
+                ],
+                [
+                    3085,
+                    532
+                ]
+            ],
+            "rec_score": 0.9618617296218872
+        },
+        {
+            "content": "連絡会推薦",
+            "det_score": 0.8357125625376944,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3324,
+                    461
+                ],
+                [
+                    3665,
+                    406
+                ],
+                [
+                    3677,
+                    487
+                ],
+                [
+                    3336,
+                    542
+                ]
+            ],
+            "rec_score": 0.9993389248847961
+        },
+        {
+            "content": "▶消費税廃止めざし",
+            "det_score": 0.8672838284382745,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2551,
+                    380
+                ],
+                [
+                    3033,
+                    380
+                ],
+                [
+                    3033,
+                    450
+                ],
+                [
+                    2551,
+                    450
+                ]
+            ],
+            "rec_score": 0.9909788370132446
+        },
+        {
+            "content": "敵基地攻撃のための",
+            "det_score": 0.9096290972339701,
+            "direction": "horizontal",
+            "points": [
+                [
+                    97,
+                    380
+                ],
+                [
+                    679,
+                    383
+                ],
+                [
+                    678,
+                    448
+                ],
+                [
+                    97,
+                    444
+                ]
+            ],
+            "rec_score": 0.8776298761367798
+        },
+        {
+            "content": "1アメリカいいなりの 2大企業や大金持ちの",
+            "det_score": 0.8269366869435761,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1030,
+                    380
+                ],
+                [
+                    2161,
+                    380
+                ],
+                [
+                    2161,
+                    433
+                ],
+                [
+                    1030,
+                    433
+                ]
+            ],
+            "rec_score": 0.926037073135376
+        },
+        {
+            "content": "【スマホ】",
+            "det_score": 0.6781062661695756,
+            "direction": "horizontal",
+            "points": [
+                [
+                    895,
+                    357
+                ],
+                [
+                    1008,
+                    357
+                ],
+                [
+                    1008,
+                    559
+                ],
+                [
+                    895,
+                    559
+                ]
+            ],
+            "rec_score": 0.17869575321674347
+        },
+        {
+            "content": "含む",
+            "det_score": 0.8016452037463464,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3070,
+                    339
+                ],
+                [
+                    3256,
+                    326
+                ],
+                [
+                    3262,
+                    434
+                ],
+                [
+                    3077,
+                    447
+                ]
+            ],
+            "rec_score": 0.5747509598731995
+        },
+        {
+            "content": "長野4区市民連合",
+            "det_score": 0.8293040298478572,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3330,
+                    385
+                ],
+                [
+                    3842,
+                    303
+                ],
+                [
+                    3855,
+                    393
+                ],
+                [
+                    3343,
+                    475
+                ]
+            ],
+            "rec_score": 0.9993122220039368
+        },
+        {
+            "content": "自民党政治から",
+            "det_score": 0.8051109936252919,
+            "direction": "horizontal",
+            "points": [
+                [
+                    97,
+                    114
+                ],
+                [
+                    1224,
+                    114
+                ],
+                [
+                    1224,
+                    339
+                ],
+                [
+                    97,
+                    339
+                ]
+            ],
+            "rec_score": 0.07240718603134155
+        },
+        {
+            "content": "暮らし·平和·人権を守る政治、",
+            "det_score": 0.9006846503676189,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1102,
+                    79
+                ],
+                [
+                    3867,
+                    79
+                ],
+                [
+                    3867,
+                    328
+                ],
+                [
+                    1102,
+                    328
+                ]
+            ],
+            "rec_score": 0.5043743252754211
+        }
+    ]
+}

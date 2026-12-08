@@ -1,0 +1,2408 @@
+{
+    "figures": [
+        {
+            "box": [
+                22,
+                11,
+                680,
+                767
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        407,
+                        23,
+                        573,
+                        140
+                    ],
+                    "contents": "敦義夫\n約束",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        385,
+                        164,
+                        679,
+                        290
+                    ],
+                    "contents": "まき\nよし\nお\n牧義夫",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": "section_headings"
+                },
+                {
+                    "box": [
+                        395,
+                        325,
+                        418,
+                        434
+                    ],
+                    "contents": "プロフィール",
+                    "direction": "vertical",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        431,
+                        324,
+                        677,
+                        357
+                    ],
+                    "contents": "元厚生労働副大臣",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": "section_headings"
+                },
+                {
+                    "box": [
+                        425,
+                        367,
+                        675,
+                        490
+                    ],
+                    "contents": "昭和33年名古屋市生まれ\n陽明小·汐路中·\n昭和高校(28回)卒業\n上智大学文学部中退",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        354,
+                        587,
+                        668,
+                        744
+                    ],
+                    "contents": "· 防衛市広報紙記者\n● 鳩山邦夫衆議院議員秘書を経て\n2000年衆議院議員初当選(現在8期)\n● 衆議院環境委員長,厚生労働委員長\n拉致問題特別委員長など歴任",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1249,
+                287,
+                1507,
+                484
+            ],
+            "direction": "horizontal",
+            "order": 8,
+            "paragraphs": [
+                {
+                    "box": [
+                        1263,
+                        314,
+                        1353,
+                        330
+                    ],
+                    "contents": "現在の消費税",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1316,
+                        374,
+                        1339,
+                        443
+                    ],
+                    "contents": "定率減税",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1260,
+                        459,
+                        1342,
+                        477
+                    ],
+                    "contents": "10% 8%",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1352,
+                        376,
+                        1378,
+                        415
+                    ],
+                    "contents": ">",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1379,
+                        311,
+                        1485,
+                        329
+                    ],
+                    "contents": "抜本的税制改革",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1379,
+                        325,
+                        1440,
+                        390
+                    ],
+                    "contents": "(1)",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1438,
+                        372,
+                        1461,
+                        444
+                    ],
+                    "contents": "定率減税",
+                    "direction": "vertical",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1391,
+                        459,
+                        1474,
+                        477
+                    ],
+                    "contents": "5%\n廃止",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1247,
+                545,
+                1598,
+                746
+            ],
+            "direction": "horizontal",
+            "order": 11,
+            "paragraphs": [
+                {
+                    "box": [
+                        1256,
+                        577,
+                        1302,
+                        609
+                    ],
+                    "contents": "現在の\n消費税",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1269,
+                        637,
+                        1292,
+                        689
+                    ],
+                    "contents": "食料品",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1260,
+                        713,
+                        1293,
+                        731
+                    ],
+                    "contents": "8%",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1338,
+                        575,
+                        1396,
+                        609
+                    ],
+                    "contents": "抜本的\n税制改革",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1355,
+                        627,
+                        1379,
+                        698
+                    ],
+                    "contents": "定率減税",
+                    "direction": "vertical",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1341,
+                        713,
+                        1390,
+                        731
+                    ],
+                    "contents": "ゼロ%",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1304,
+                        631,
+                        1330,
+                        667
+                    ],
+                    "contents": ">",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1477,
+                        564,
+                        1531,
+                        594
+                    ],
+                    "contents": "財源-",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1425,
+                        606,
+                        1577,
+                        723
+                    ],
+                    "contents": "大企業/富裕層の\n法人税·所得税·\n金融所得課税の\n見直しで捻出",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1648,
+                641,
+                2082,
+                757
+            ],
+            "direction": "horizontal",
+            "order": 17,
+            "paragraphs": [
+                {
+                    "box": [
+                        1767,
+                        655,
+                        1972,
+                        748
+                    ],
+                    "contents": "詳しい政策は\nこちらから\nmakiyoshio.jp",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2141,
+                25,
+                2387,
+                289
+            ],
+            "direction": "horizontal",
+            "order": 18,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                624,
+                22,
+                1546,
+                139
+            ],
+            "contents": "いのちを守る政治。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                710,
+                182,
+                1204,
+                277
+            ],
+            "contents": "歪んだ税制を見直す\n「税金一揆!」",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                718,
+                289,
+                1156,
+                357
+            ],
+            "contents": "自民党利権政治がもたらした\n不公平税制の抜本的見直し",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                719,
+                372,
+                1205,
+                461
+            ],
+            "contents": "大企業、超富裕層への超優遇税制を見直せば、優に\n減税分の財源と今後益々増大する社会保障費の財源\nを捻出することができます。",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                719,
+                477,
+                1204,
+                673
+            ],
+            "contents": "消費税を当分の間5%に引き下げ、同時に軽減税率\n8%とインボイス制度を廃止し、物価を確実に引き下\nげ、消費を拡大、景気を浮揚させ経済を成長させます。\n8%の食料品の消費税を0%にするには、4兆円の\n財源が必要です。しかしあの「定額減税」に必要な財\n源も4兆円だったのです。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                719,
+                689,
+                1205,
+                746
+            ],
+            "contents": "物価高対策として食料品の消費税ゼロが実現で\nきたんです。",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                1236,
+                174,
+                1546,
+                284
+            ],
+            "contents": "消費税55%減税\nインボイスは廃止!",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                1529,
+                352,
+                1586,
+                455
+            ],
+            "contents": "湘南拡大\n経済成長",
+            "direction": "vertical",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1237,
+                501,
+                1577,
+                547
+            ],
+            "contents": "食料品税率 2回に!!",
+            "direction": "horizontal",
+            "order": 10,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1592,
+                17,
+                2106,
+                150
+            ],
+            "contents": "暮らしの安心を\n政策の真ん中へ",
+            "direction": "horizontal",
+            "order": 12,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1644,
+                170,
+                2065,
+                242
+            ],
+            "contents": "真の少子化対策\n––産みたいをあきらめない社会へ–",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1645,
+                254,
+                2040,
+                335
+            ],
+            "contents": "食糧安全保障の確立と\n日本の主権回復",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1645,
+                347,
+                2014,
+                428
+            ],
+            "contents": "高等教育無償化\n給付型奨学金の拡充",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                1641,
+                443,
+                2071,
+                634
+            ],
+            "contents": "国民の命を守る·災害対策\n紙の健康保険証の復活\nエネルギーと環境対策\n政治への信頼を取り戻す",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                2129,
+                309,
+                2418,
+                771
+            ],
+            "contents": "中道改革連合公認\n牧義夫",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "きたんです。",
+            "det_score": 0.918974808503672,
+            "direction": "horizontal",
+            "points": [
+                [
+                    720,
+                    722
+                ],
+                [
+                    833,
+                    722
+                ],
+                [
+                    833,
+                    746
+                ],
+                [
+                    720,
+                    746
+                ]
+            ],
+            "rec_score": 0.9996612668037415
+        },
+        {
+            "content": "拉致問題特別委員長など歴任",
+            "det_score": 0.8362480648638226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    366,
+                    719
+                ],
+                [
+                    621,
+                    719
+                ],
+                [
+                    621,
+                    742
+                ],
+                [
+                    366,
+                    742
+                ]
+            ],
+            "rec_score": 0.9986342787742615
+        },
+        {
+            "content": "makiyoshio.jp",
+            "det_score": 0.8536467555002853,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1765,
+                    713
+                ],
+                [
+                    1977,
+                    713
+                ],
+                [
+                    1977,
+                    750
+                ],
+                [
+                    1765,
+                    750
+                ]
+            ],
+            "rec_score": 0.9991410374641418
+        },
+        {
+            "content": "ゼロ%",
+            "det_score": 0.6312301528487502,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1338,
+                    710
+                ],
+                [
+                    1396,
+                    710
+                ],
+                [
+                    1396,
+                    735
+                ],
+                [
+                    1338,
+                    735
+                ]
+            ],
+            "rec_score": 0.9917994737625122
+        },
+        {
+            "content": "8%",
+            "det_score": 0.8180371962774259,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1260,
+                    712
+                ],
+                [
+                    1294,
+                    712
+                ],
+                [
+                    1294,
+                    733
+                ],
+                [
+                    1260,
+                    733
+                ]
+            ],
+            "rec_score": 0.9999549388885498
+        },
+        {
+            "content": "見直しで捻出",
+            "det_score": 0.8285039216591071,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1440,
+                    698
+                ],
+                [
+                    1565,
+                    698
+                ],
+                [
+                    1565,
+                    725
+                ],
+                [
+                    1440,
+                    725
+                ]
+            ],
+            "rec_score": 0.9994089603424072
+        },
+        {
+            "content": "物価高対策として食料品の消費税ゼロが実現で",
+            "det_score": 0.8389991332944495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    745,
+                    691
+                ],
+                [
+                    1202,
+                    691
+                ],
+                [
+                    1202,
+                    710
+                ],
+                [
+                    745,
+                    710
+                ]
+            ],
+            "rec_score": 0.9939496517181396
+        },
+        {
+            "content": "● 衆議院環境委員長,厚生労働委員長",
+            "det_score": 0.8203288216814684,
+            "direction": "horizontal",
+            "points": [
+                [
+                    348,
+                    687
+                ],
+                [
+                    668,
+                    687
+                ],
+                [
+                    668,
+                    710
+                ],
+                [
+                    348,
+                    710
+                ]
+            ],
+            "rec_score": 0.34828659892082214
+        },
+        {
+            "content": "こちらから",
+            "det_score": 0.8445737025223646,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1764,
+                    676
+                ],
+                [
+                    1904,
+                    679
+                ],
+                [
+                    1903,
+                    718
+                ],
+                [
+                    1763,
+                    714
+                ]
+            ],
+            "rec_score": 0.9999243021011353
+        },
+        {
+            "content": "金融所得課税の",
+            "det_score": 0.8833951728546438,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1428,
+                    668
+                ],
+                [
+                    1576,
+                    668
+                ],
+                [
+                    1576,
+                    691
+                ],
+                [
+                    1428,
+                    691
+                ]
+            ],
+            "rec_score": 0.9997820854187012
+        },
+        {
+            "content": "詳しい政策は",
+            "det_score": 0.8855861083707876,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1767,
+                    653
+                ],
+                [
+                    1938,
+                    653
+                ],
+                [
+                    1938,
+                    685
+                ],
+                [
+                    1767,
+                    685
+                ]
+            ],
+            "rec_score": 0.9995752573013306
+        },
+        {
+            "content": "2000年衆議院議員初当選(現在8期)",
+            "det_score": 0.8614020854790019,
+            "direction": "horizontal",
+            "points": [
+                [
+                    366,
+                    653
+                ],
+                [
+                    673,
+                    653
+                ],
+                [
+                    673,
+                    676
+                ],
+                [
+                    366,
+                    676
+                ]
+            ],
+            "rec_score": 0.9985732436180115
+        },
+        {
+            "content": "源も4兆円だったのです。",
+            "det_score": 0.9410240322601197,
+            "direction": "horizontal",
+            "points": [
+                [
+                    719,
+                    650
+                ],
+                [
+                    950,
+                    650
+                ],
+                [
+                    950,
+                    673
+                ],
+                [
+                    719,
+                    673
+                ]
+            ],
+            "rec_score": 0.9997232556343079
+        },
+        {
+            "content": "法人税·所得税·",
+            "det_score": 0.859286541841468,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1426,
+                    634
+                ],
+                [
+                    1576,
+                    634
+                ],
+                [
+                    1576,
+                    662
+                ],
+                [
+                    1426,
+                    662
+                ]
+            ],
+            "rec_score": 0.9646698236465454
+        },
+        {
+            "content": "食料品",
+            "det_score": 0.768135470568493,
+            "direction": "vertical",
+            "points": [
+                [
+                    1268,
+                    634
+                ],
+                [
+                    1292,
+                    634
+                ],
+                [
+                    1292,
+                    691
+                ],
+                [
+                    1268,
+                    691
+                ]
+            ],
+            "rec_score": 0.9991552233695984
+        },
+        {
+            "content": ">",
+            "det_score": 0.5660761251397755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1304,
+                    631
+                ],
+                [
+                    1330,
+                    631
+                ],
+                [
+                    1330,
+                    667
+                ],
+                [
+                    1304,
+                    667
+                ]
+            ],
+            "rec_score": 0.9739736914634705
+        },
+        {
+            "content": "定率減税",
+            "det_score": 0.7708457076467599,
+            "direction": "vertical",
+            "points": [
+                [
+                    1352,
+                    620
+                ],
+                [
+                    1381,
+                    620
+                ],
+                [
+                    1381,
+                    702
+                ],
+                [
+                    1352,
+                    702
+                ]
+            ],
+            "rec_score": 0.997029185295105
+        },
+        {
+            "content": "● 鳩山邦夫衆議院議員秘書を経て",
+            "det_score": 0.8185430458537626,
+            "direction": "horizontal",
+            "points": [
+                [
+                    352,
+                    620
+                ],
+                [
+                    641,
+                    620
+                ],
+                [
+                    641,
+                    644
+                ],
+                [
+                    352,
+                    644
+                ]
+            ],
+            "rec_score": 0.5661785006523132
+        },
+        {
+            "content": "財源が必要です。しかしあの「定額減税」に必要な財",
+            "det_score": 0.8311381123255832,
+            "direction": "horizontal",
+            "points": [
+                [
+                    720,
+                    619
+                ],
+                [
+                    1201,
+                    619
+                ],
+                [
+                    1201,
+                    637
+                ],
+                [
+                    720,
+                    637
+                ]
+            ],
+            "rec_score": 0.9898975491523743
+        },
+        {
+            "content": "大企業/富裕層の",
+            "det_score": 0.8591204383990518,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1423,
+                    605
+                ],
+                [
+                    1581,
+                    605
+                ],
+                [
+                    1581,
+                    628
+                ],
+                [
+                    1423,
+                    628
+                ]
+            ],
+            "rec_score": 0.9979104399681091
+        },
+        {
+            "content": "政治への信頼を取り戻す",
+            "det_score": 0.8578201590179403,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1686,
+                    597
+                ],
+                [
+                    2061,
+                    597
+                ],
+                [
+                    2061,
+                    630
+                ],
+                [
+                    1686,
+                    630
+                ]
+            ],
+            "rec_score": 0.9995315074920654
+        },
+        {
+            "content": "消費税",
+            "det_score": 0.7709944714895552,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1254,
+                    591
+                ],
+                [
+                    1303,
+                    591
+                ],
+                [
+                    1303,
+                    611
+                ],
+                [
+                    1254,
+                    611
+                ]
+            ],
+            "rec_score": 0.9998140931129456
+        },
+        {
+            "content": "税制改革",
+            "det_score": 0.8524997424572072,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1331,
+                    584
+                ],
+                [
+                    1403,
+                    588
+                ],
+                [
+                    1401,
+                    613
+                ],
+                [
+                    1330,
+                    609
+                ]
+            ],
+            "rec_score": 0.9900068044662476
+        },
+        {
+            "content": "· 防衛市広報紙記者",
+            "det_score": 0.8475252520878735,
+            "direction": "horizontal",
+            "points": [
+                [
+                    349,
+                    585
+                ],
+                [
+                    528,
+                    585
+                ],
+                [
+                    528,
+                    613
+                ],
+                [
+                    349,
+                    613
+                ]
+            ],
+            "rec_score": 0.5960062146186829
+        },
+        {
+            "content": "8%の食料品の消費税を0%にするには、4兆円の",
+            "det_score": 0.9100293446955057,
+            "direction": "horizontal",
+            "points": [
+                [
+                    743,
+                    583
+                ],
+                [
+                    1202,
+                    583
+                ],
+                [
+                    1202,
+                    606
+                ],
+                [
+                    743,
+                    606
+                ]
+            ],
+            "rec_score": 0.9992542862892151
+        },
+        {
+            "content": "現在の",
+            "det_score": 0.8400324349636799,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1253,
+                    572
+                ],
+                [
+                    1303,
+                    572
+                ],
+                [
+                    1303,
+                    597
+                ],
+                [
+                    1253,
+                    597
+                ]
+            ],
+            "rec_score": 0.9997220635414124
+        },
+        {
+            "content": "抜本的",
+            "det_score": 0.8619646750251698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1339,
+                    572
+                ],
+                [
+                    1391,
+                    572
+                ],
+                [
+                    1391,
+                    592
+                ],
+                [
+                    1339,
+                    592
+                ]
+            ],
+            "rec_score": 0.9805999398231506
+        },
+        {
+            "content": "財源-",
+            "det_score": 0.8211483805465843,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1471,
+                    558
+                ],
+                [
+                    1536,
+                    558
+                ],
+                [
+                    1536,
+                    600
+                ],
+                [
+                    1471,
+                    600
+                ]
+            ],
+            "rec_score": 0.7151448726654053
+        },
+        {
+            "content": "エネルギーと環境対策",
+            "det_score": 0.8662103933664264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    538
+                ],
+                [
+                    2032,
+                    538
+                ],
+                [
+                    2032,
+                    575
+                ],
+                [
+                    1687,
+                    575
+                ]
+            ],
+            "rec_score": 0.9998373985290527
+        },
+        {
+            "content": "げ、消費を拡大、景気を浮揚させ経済を成長させます。",
+            "det_score": 0.8604799358693472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    722,
+                    543
+                ],
+                [
+                    1199,
+                    543
+                ],
+                [
+                    1199,
+                    566
+                ],
+                [
+                    722,
+                    566
+                ]
+            ],
+            "rec_score": 0.9593278765678406
+        },
+        {
+            "content": "8%とインボイス制度を廃止し、物価を確実に引き下",
+            "det_score": 0.8435034824909764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    720,
+                    510
+                ],
+                [
+                    1202,
+                    510
+                ],
+                [
+                    1202,
+                    534
+                ],
+                [
+                    720,
+                    534
+                ]
+            ],
+            "rec_score": 0.999621570110321
+        },
+        {
+            "content": "食料品税率 2回に!!",
+            "det_score": 0.8300861410549504,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1234,
+                    503
+                ],
+                [
+                    1561,
+                    501
+                ],
+                [
+                    1561,
+                    544
+                ],
+                [
+                    1234,
+                    546
+                ]
+            ],
+            "rec_score": 0.016362490132451057
+        },
+        {
+            "content": "紙の健康保険証の復活",
+            "det_score": 0.9091969656638137,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1692,
+                    484
+                ],
+                [
+                    2049,
+                    484
+                ],
+                [
+                    2049,
+                    521
+                ],
+                [
+                    1692,
+                    521
+                ]
+            ],
+            "rec_score": 0.9976906776428223
+        },
+        {
+            "content": "消費税を当分の間5%に引き下げ、同時に軽減税率",
+            "det_score": 0.8596122728442464,
+            "direction": "horizontal",
+            "points": [
+                [
+                    741,
+                    480
+                ],
+                [
+                    1201,
+                    480
+                ],
+                [
+                    1201,
+                    498
+                ],
+                [
+                    741,
+                    498
+                ]
+            ],
+            "rec_score": 0.9416506886482239
+        },
+        {
+            "content": "上智大学文学部中退",
+            "det_score": 0.8468883422157384,
+            "direction": "horizontal",
+            "points": [
+                [
+                    433,
+                    463
+                ],
+                [
+                    650,
+                    463
+                ],
+                [
+                    650,
+                    490
+                ],
+                [
+                    433,
+                    490
+                ]
+            ],
+            "rec_score": 0.999322235584259
+        },
+        {
+            "content": "5%",
+            "det_score": 0.6299668396823108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1391,
+                    458
+                ],
+                [
+                    1439,
+                    458
+                ],
+                [
+                    1439,
+                    478
+                ],
+                [
+                    1391,
+                    478
+                ]
+            ],
+            "rec_score": 0.5428003668785095
+        },
+        {
+            "content": "10% 8%",
+            "det_score": 0.806211687706329,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1260,
+                    458
+                ],
+                [
+                    1343,
+                    458
+                ],
+                [
+                    1343,
+                    480
+                ],
+                [
+                    1260,
+                    480
+                ]
+            ],
+            "rec_score": 0.9999103546142578
+        },
+        {
+            "content": "国民の命を守る·災害対策",
+            "det_score": 0.8434495160532882,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1693,
+                    447
+                ],
+                [
+                    2069,
+                    447
+                ],
+                [
+                    2069,
+                    480
+                ],
+                [
+                    1693,
+                    480
+                ]
+            ],
+            "rec_score": 0.9979075789451599
+        },
+        {
+            "content": "廃止",
+            "det_score": 0.5529633572568065,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1428,
+                    449
+                ],
+                [
+                    1477,
+                    449
+                ],
+                [
+                    1477,
+                    481
+                ],
+                [
+                    1428,
+                    481
+                ]
+            ],
+            "rec_score": 0.9989408850669861
+        },
+        {
+            "content": "を捻出することができます。",
+            "det_score": 0.8987817131075315,
+            "direction": "horizontal",
+            "points": [
+                [
+                    720,
+                    438
+                ],
+                [
+                    969,
+                    438
+                ],
+                [
+                    969,
+                    461
+                ],
+                [
+                    720,
+                    461
+                ]
+            ],
+            "rec_score": 0.9983291625976562
+        },
+        {
+            "content": "昭和高校(28回)卒業",
+            "det_score": 0.9033805615957754,
+            "direction": "horizontal",
+            "points": [
+                [
+                    430,
+                    427
+                ],
+                [
+                    641,
+                    425
+                ],
+                [
+                    641,
+                    458
+                ],
+                [
+                    430,
+                    460
+                ]
+            ],
+            "rec_score": 0.9997304677963257
+        },
+        {
+            "content": "減税分の財源と今後益々増大する社会保障費の財源",
+            "det_score": 0.8437498065264927,
+            "direction": "horizontal",
+            "points": [
+                [
+                    720,
+                    407
+                ],
+                [
+                    1202,
+                    407
+                ],
+                [
+                    1202,
+                    425
+                ],
+                [
+                    720,
+                    425
+                ]
+            ],
+            "rec_score": 0.8020299077033997
+        },
+        {
+            "content": "陽明小·汐路中·",
+            "det_score": 0.8648281062339638,
+            "direction": "horizontal",
+            "points": [
+                [
+                    430,
+                    396
+                ],
+                [
+                    622,
+                    396
+                ],
+                [
+                    622,
+                    424
+                ],
+                [
+                    430,
+                    424
+                ]
+            ],
+            "rec_score": 0.98383629322052
+        },
+        {
+            "content": "給付型奨学金の拡充",
+            "det_score": 0.8810747864386158,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    390
+                ],
+                [
+                    2011,
+                    390
+                ],
+                [
+                    2011,
+                    427
+                ],
+                [
+                    1690,
+                    427
+                ]
+            ],
+            "rec_score": 0.9987536668777466
+        },
+        {
+            "content": ">",
+            "det_score": 0.5377630451321602,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1352,
+                    376
+                ],
+                [
+                    1378,
+                    376
+                ],
+                [
+                    1378,
+                    415
+                ],
+                [
+                    1352,
+                    415
+                ]
+            ],
+            "rec_score": 0.9776638746261597
+        },
+        {
+            "content": "大企業、超富裕層への超優遇税制を見直せば、優に",
+            "det_score": 0.8702103497118365,
+            "direction": "horizontal",
+            "points": [
+                [
+                    741,
+                    374
+                ],
+                [
+                    1201,
+                    374
+                ],
+                [
+                    1201,
+                    393
+                ],
+                [
+                    741,
+                    393
+                ]
+            ],
+            "rec_score": 0.9703236222267151
+        },
+        {
+            "content": "定率減税",
+            "det_score": 0.755679230673246,
+            "direction": "vertical",
+            "points": [
+                [
+                    1440,
+                    370
+                ],
+                [
+                    1460,
+                    370
+                ],
+                [
+                    1460,
+                    449
+                ],
+                [
+                    1440,
+                    449
+                ]
+            ],
+            "rec_score": 0.9932559728622437
+        },
+        {
+            "content": "定率減税",
+            "det_score": 0.7808677233988419,
+            "direction": "vertical",
+            "points": [
+                [
+                    1317,
+                    368
+                ],
+                [
+                    1341,
+                    368
+                ],
+                [
+                    1341,
+                    446
+                ],
+                [
+                    1317,
+                    446
+                ]
+            ],
+            "rec_score": 0.9995647668838501
+        },
+        {
+            "content": "昭和33年名古屋市生まれ",
+            "det_score": 0.8478804902339171,
+            "direction": "horizontal",
+            "points": [
+                [
+                    430,
+                    367
+                ],
+                [
+                    677,
+                    367
+                ],
+                [
+                    677,
+                    390
+                ],
+                [
+                    430,
+                    390
+                ]
+            ],
+            "rec_score": 0.9967517256736755
+        },
+        {
+            "content": "高等教育無償化",
+            "det_score": 0.8862092814656178,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    350
+                ],
+                [
+                    1941,
+                    350
+                ],
+                [
+                    1941,
+                    388
+                ],
+                [
+                    1690,
+                    388
+                ]
+            ],
+            "rec_score": 0.9998719692230225
+        },
+        {
+            "content": "経済成長",
+            "det_score": 0.783491502758585,
+            "direction": "vertical",
+            "points": [
+                [
+                    1524,
+                    346
+                ],
+                [
+                    1562,
+                    346
+                ],
+                [
+                    1562,
+                    459
+                ],
+                [
+                    1524,
+                    459
+                ]
+            ],
+            "rec_score": 0.9999744892120361
+        },
+        {
+            "content": "湘南拡大",
+            "det_score": 0.7744848848969648,
+            "direction": "vertical",
+            "points": [
+                [
+                    1539,
+                    340
+                ],
+                [
+                    1594,
+                    340
+                ],
+                [
+                    1594,
+                    464
+                ],
+                [
+                    1539,
+                    464
+                ]
+            ],
+            "rec_score": 0.12452229112386703
+        },
+        {
+            "content": "牧義夫",
+            "det_score": 0.8336115889383998,
+            "direction": "vertical",
+            "points": [
+                [
+                    2108,
+                    282
+                ],
+                [
+                    2336,
+                    282
+                ],
+                [
+                    2336,
+                    790
+                ],
+                [
+                    2108,
+                    790
+                ]
+            ],
+            "rec_score": 0.5515857338905334
+        },
+        {
+            "content": "(1)",
+            "det_score": 0.5251526438397139,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1385,
+                    325
+                ],
+                [
+                    1440,
+                    331
+                ],
+                [
+                    1434,
+                    390
+                ],
+                [
+                    1379,
+                    384
+                ]
+            ],
+            "rec_score": 0.09170041233301163
+        },
+        {
+            "content": "不公平税制の抜本的見直し",
+            "det_score": 0.8980836243398728,
+            "direction": "horizontal",
+            "points": [
+                [
+                    827,
+                    326
+                ],
+                [
+                    1158,
+                    326
+                ],
+                [
+                    1158,
+                    354
+                ],
+                [
+                    827,
+                    354
+                ]
+            ],
+            "rec_score": 0.9982659220695496
+        },
+        {
+            "content": "元厚生労働副大臣",
+            "det_score": 0.9118527276298175,
+            "direction": "horizontal",
+            "points": [
+                [
+                    430,
+                    326
+                ],
+                [
+                    674,
+                    326
+                ],
+                [
+                    674,
+                    354
+                ],
+                [
+                    430,
+                    354
+                ]
+            ],
+            "rec_score": 0.9973911643028259
+        },
+        {
+            "content": "中道改革連合公認",
+            "det_score": 0.8691642516698407,
+            "direction": "vertical",
+            "points": [
+                [
+                    2346,
+                    311
+                ],
+                [
+                    2417,
+                    311
+                ],
+                [
+                    2417,
+                    773
+                ],
+                [
+                    2346,
+                    773
+                ]
+            ],
+            "rec_score": 0.9971407055854797
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.7668958893500569,
+            "direction": "vertical",
+            "points": [
+                [
+                    391,
+                    323
+                ],
+                [
+                    420,
+                    323
+                ],
+                [
+                    420,
+                    442
+                ],
+                [
+                    391,
+                    442
+                ]
+            ],
+            "rec_score": 0.9119284152984619
+        },
+        {
+            "content": "現在の消費税",
+            "det_score": 0.8184482733790691,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1263,
+                    312
+                ],
+                [
+                    1353,
+                    312
+                ],
+                [
+                    1353,
+                    331
+                ],
+                [
+                    1263,
+                    331
+                ]
+            ],
+            "rec_score": 0.999872088432312
+        },
+        {
+            "content": "抜本的税制改革",
+            "det_score": 0.8158608223546506,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1375,
+                    308
+                ],
+                [
+                    1487,
+                    308
+                ],
+                [
+                    1487,
+                    331
+                ],
+                [
+                    1375,
+                    331
+                ]
+            ],
+            "rec_score": 0.9672830700874329
+        },
+        {
+            "content": "日本の主権回復",
+            "det_score": 0.8923949479379987,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1688,
+                    294
+                ],
+                [
+                    1935,
+                    297
+                ],
+                [
+                    1934,
+                    336
+                ],
+                [
+                    1687,
+                    332
+                ]
+            ],
+            "rec_score": 0.9995156526565552
+        },
+        {
+            "content": "自民党利権政治がもたらした",
+            "det_score": 0.8591997630332476,
+            "direction": "horizontal",
+            "points": [
+                [
+                    719,
+                    291
+                ],
+                [
+                    1073,
+                    291
+                ],
+                [
+                    1073,
+                    319
+                ],
+                [
+                    719,
+                    319
+                ]
+            ],
+            "rec_score": 0.9985036253929138
+        },
+        {
+            "content": "食糧安全保障の確立と",
+            "det_score": 0.8859845315815114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1689,
+                    258
+                ],
+                [
+                    2037,
+                    258
+                ],
+                [
+                    2037,
+                    295
+                ],
+                [
+                    1689,
+                    295
+                ]
+            ],
+            "rec_score": 0.9984917640686035
+        },
+        {
+            "content": "インボイスは廃止!",
+            "det_score": 0.8748520288485379,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1239,
+                    238
+                ],
+                [
+                    1491,
+                    238
+                ],
+                [
+                    1491,
+                    282
+                ],
+                [
+                    1239,
+                    282
+                ]
+            ],
+            "rec_score": 0.5137380361557007
+        },
+        {
+            "content": "「税金一揆!」",
+            "det_score": 0.9120675472186203,
+            "direction": "horizontal",
+            "points": [
+                [
+                    969,
+                    232
+                ],
+                [
+                    1202,
+                    232
+                ],
+                [
+                    1202,
+                    275
+                ],
+                [
+                    969,
+                    275
+                ]
+            ],
+            "rec_score": 0.7288358211517334
+        },
+        {
+            "content": "––産みたいをあきらめない社会へ–",
+            "det_score": 0.8845181973714168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1684,
+                    217
+                ],
+                [
+                    2066,
+                    217
+                ],
+                [
+                    2066,
+                    240
+                ],
+                [
+                    1684,
+                    240
+                ]
+            ],
+            "rec_score": 0.470521479845047
+        },
+        {
+            "content": "牧義夫",
+            "det_score": 0.9206075743075185,
+            "direction": "horizontal",
+            "points": [
+                [
+                    381,
+                    189
+                ],
+                [
+                    683,
+                    189
+                ],
+                [
+                    683,
+                    295
+                ],
+                [
+                    381,
+                    295
+                ]
+            ],
+            "rec_score": 0.9954731464385986
+        },
+        {
+            "content": "歪んだ税制を見直す",
+            "det_score": 0.8897442489282275,
+            "direction": "horizontal",
+            "points": [
+                [
+                    758,
+                    186
+                ],
+                [
+                    1123,
+                    186
+                ],
+                [
+                    1123,
+                    227
+                ],
+                [
+                    758,
+                    227
+                ]
+            ],
+            "rec_score": 0.9981513619422913
+        },
+        {
+            "content": "消費税55%減税",
+            "det_score": 0.8450496746070306,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1231,
+                    172
+                ],
+                [
+                    1546,
+                    168
+                ],
+                [
+                    1547,
+                    236
+                ],
+                [
+                    1232,
+                    240
+                ]
+            ],
+            "rec_score": 0.49587225914001465
+        },
+        {
+            "content": "真の少子化対策",
+            "det_score": 0.8732474153164689,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1681,
+                    173
+                ],
+                [
+                    1939,
+                    173
+                ],
+                [
+                    1939,
+                    210
+                ],
+                [
+                    1681,
+                    210
+                ]
+            ],
+            "rec_score": 0.9986640810966492
+        },
+        {
+            "content": "よし",
+            "det_score": 0.8038756946972268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    508,
+                    164
+                ],
+                [
+                    560,
+                    164
+                ],
+                [
+                    560,
+                    190
+                ],
+                [
+                    508,
+                    190
+                ]
+            ],
+            "rec_score": 0.9931274652481079
+        },
+        {
+            "content": "まき",
+            "det_score": 0.8005232751516286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    406,
+                    164
+                ],
+                [
+                    459,
+                    164
+                ],
+                [
+                    459,
+                    190
+                ],
+                [
+                    406,
+                    190
+                ]
+            ],
+            "rec_score": 0.9666243195533752
+        },
+        {
+            "content": "お",
+            "det_score": 0.77578236752159,
+            "direction": "horizontal",
+            "points": [
+                [
+                    619,
+                    161
+                ],
+                [
+                    648,
+                    161
+                ],
+                [
+                    648,
+                    192
+                ],
+                [
+                    619,
+                    192
+                ]
+            ],
+            "rec_score": 0.9946237206459045
+        },
+        {
+            "content": "政策の真ん中へ",
+            "det_score": 0.8990217467955269,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1660,
+                    87
+                ],
+                [
+                    2096,
+                    87
+                ],
+                [
+                    2096,
+                    144
+                ],
+                [
+                    1660,
+                    144
+                ]
+            ],
+            "rec_score": 0.9502866268157959
+        },
+        {
+            "content": "約束",
+            "det_score": 0.8790285498782029,
+            "direction": "horizontal",
+            "points": [
+                [
+                    419,
+                    75
+                ],
+                [
+                    551,
+                    70
+                ],
+                [
+                    553,
+                    142
+                ],
+                [
+                    421,
+                    146
+                ]
+            ],
+            "rec_score": 0.41837278008461
+        },
+        {
+            "content": "いのちを守る政治。",
+            "det_score": 0.8741729310566565,
+            "direction": "horizontal",
+            "points": [
+                [
+                    610,
+                    17
+                ],
+                [
+                    1553,
+                    14
+                ],
+                [
+                    1553,
+                    141
+                ],
+                [
+                    611,
+                    144
+                ]
+            ],
+            "rec_score": 0.8189332485198975
+        },
+        {
+            "content": "敦義夫",
+            "det_score": 0.886620838008821,
+            "direction": "horizontal",
+            "points": [
+                [
+                    401,
+                    19
+                ],
+                [
+                    572,
+                    19
+                ],
+                [
+                    572,
+                    88
+                ],
+                [
+                    401,
+                    88
+                ]
+            ],
+            "rec_score": 0.4356927275657654
+        },
+        {
+            "content": "暮らしの安心を",
+            "det_score": 0.8953943504577311,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1596,
+                    19
+                ],
+                [
+                    2026,
+                    19
+                ],
+                [
+                    2026,
+                    80
+                ],
+                [
+                    1596,
+                    80
+                ]
+            ],
+            "rec_score": 0.9999556541442871
+        }
+    ]
+}

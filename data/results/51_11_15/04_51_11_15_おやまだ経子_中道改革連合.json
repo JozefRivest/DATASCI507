@@ -1,0 +1,2288 @@
+{
+    "figures": [
+        {
+            "box": [
+                46,
+                24,
+                939,
+                406
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        42,
+                        53,
+                        914,
+                        393
+                    ],
+                    "contents": "未来への責任",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                68,
+                883,
+                907,
+                1097
+            ],
+            "direction": "horizontal",
+            "order": 14,
+            "paragraphs": [
+                {
+                    "box": [
+                        80,
+                        970,
+                        396,
+                        1007
+                    ],
+                    "contents": "https://tsuneko.jp",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        403,
+                        1051,
+                        856,
+                        1085
+                    ],
+                    "contents": "公式サイト\n各種SNS\nLINE",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                56,
+                1114,
+                911,
+                1370
+            ],
+            "direction": "horizontal",
+            "order": 15,
+            "paragraphs": [
+                {
+                    "box": [
+                        57,
+                        1114,
+                        910,
+                        1368
+                    ],
+                    "contents": "比例代表は\n中道改革連合へ",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                972,
+                653,
+                1116,
+                812
+            ],
+            "direction": "horizontal",
+            "order": 24,
+            "paragraphs": [
+                {
+                    "box": [
+                        989,
+                        656,
+                        1099,
+                        805
+                    ],
+                    "contents": "2",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2442,
+                213,
+                2597,
+                370
+            ],
+            "direction": "horizontal",
+            "order": 33,
+            "paragraphs": [
+                {
+                    "box": [
+                        2462,
+                        216,
+                        2577,
+                        365
+                    ],
+                    "contents": "4",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2444,
+                1063,
+                2598,
+                1222
+            ],
+            "direction": "horizontal",
+            "order": 42,
+            "paragraphs": [
+                {
+                    "box": [
+                        2442,
+                        1053,
+                        2581,
+                        1225
+                    ],
+                    "contents": "6",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                4041,
+                56,
+                4365,
+                509
+            ],
+            "direction": "horizontal",
+            "order": 47,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3961,
+                570,
+                4437,
+                1336
+            ],
+            "direction": "horizontal",
+            "order": 48,
+            "paragraphs": [
+                {
+                    "box": [
+                        3967,
+                        570,
+                        4432,
+                        1334
+                    ],
+                    "contents": "君美\n○中道改革連合公園\n経子",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                2228,
+                85,
+                2584,
+                178
+            ],
+            "contents": "重点政策",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "page_header"
+        },
+        {
+            "box": [
+                66,
+                415,
+                378,
+                472
+            ],
+            "contents": "プロフィール",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                84,
+                483,
+                601,
+                516
+            ],
+            "contents": "出 身\n地:山口県熊毛郡平生町",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                70,
+                503,
+                675,
+                566
+            ],
+            "contents": "生年月日:47歳(1978年5月29日)",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                81,
+                549,
+                923,
+                612
+            ],
+            "contents": "職 歴:バスガイド、資格取得支援予備校非常勤講師、\nタレント",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                80,
+                616,
+                685,
+                681
+            ],
+            "contents": "保 有 資 格 : 行政書士、宅地建物取引士、\n介護職員初任者研修",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                81,
+                684,
+                487,
+                715
+            ],
+            "contents": "族:長男(24歳)",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                236,
+                718,
+                539,
+                748
+            ],
+            "contents": "味: 筋トレ、名所巡り",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                79,
+                713,
+                155,
+                751
+            ],
+            "contents": "趣",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                82,
+                750,
+                728,
+                782
+            ],
+            "contents": "特\n「技:ものまね「漫画タッチの浅倉南」",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                79,
+                775,
+                132,
+                817
+            ],
+            "contents": "好",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                236,
+                784,
+                491,
+                814
+            ],
+            "contents": "物:ゆで卵·餃子",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                79,
+                816,
+                574,
+                850
+            ],
+            "contents": "好きな言葉:人間万事塞翁が馬",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                3,
+                1404,
+                615,
+                1436
+            ],
+            "contents": "コンがあります",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                993,
+                208,
+                1092,
+                364
+            ],
+            "contents": "(1)",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1159,
+                233,
+                1295,
+                268
+            ],
+            "contents": "生活·経済",
+            "direction": "horizontal",
+            "order": 18,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1136,
+                287,
+                2026,
+                354
+            ],
+            "contents": "生活を守り安心して暮らせる国を",
+            "direction": "horizontal",
+            "order": 19,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1023,
+                375,
+                2216,
+                426
+            ],
+            "contents": "●インボイス制度の廃止、応能負担の原則に基づいた税制を",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1023,
+                436,
+                2321,
+                487
+            ],
+            "contents": "●公平な税制と国分配、正社員雇用の促進で格差の少ない社会へ",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1023,
+                497,
+                2367,
+                548
+            ],
+            "contents": "●高額療養費の自己負担引き上げの見送り·社会保険料の負担軽減",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1022,
+                558,
+                2227,
+                610
+            ],
+            "contents": "●物価高に負けない「暮らしの実現」へ家庭·事業者への支援",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1154,
+                676,
+                1330,
+                714
+            ],
+            "contents": "子育て·教育",
+            "direction": "horizontal",
+            "order": 25,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1131,
+                732,
+                2346,
+                799
+            ],
+            "contents": "未来を担う子どもたちが健やかに育つ環境を",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1025,
+                824,
+                2094,
+                875
+            ],
+            "contents": "●児童扶養手当の加算、低所得世帯へのサポート強化",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1021,
+                886,
+                2196,
+                937
+            ],
+            "contents": "●大学生、専門学生への奨学金制度の大幅拡充や負担軽減",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                997,
+                1010,
+                2281,
+                1147
+            ],
+            "contents": "3\n人と人がつながり孤立しない優しい社会を\n介護·福祉",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1023,
+                1161,
+                2394,
+                1213
+            ],
+            "contents": "●引きこもり·若者の孤立·ヤングケアラーへの支援の見直しと再構築",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1024,
+                1222,
+                1924,
+                1274
+            ],
+            "contents": "●介護士及び保育士の待遇改善·賃金底上げ",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1022,
+                1283,
+                2337,
+                1336
+            ],
+            "contents": "●障がい者の賃金アップと雇用の拡大、福祉·自立支援制度の強化",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2629,
+                231,
+                2777,
+                273
+            ],
+            "contents": "防災·復興",
+            "direction": "horizontal",
+            "order": 34,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2614,
+                291,
+                3748,
+                359
+            ],
+            "contents": "誰一人取り残さない防災に強い地域づくり",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2498,
+                380,
+                3631,
+                492
+            ],
+            "contents": "●高齢者·障がい者も参画する、首都圏直下地震に備えた\n行政と一体の防災および『インクルーシブ防災」を推進",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                2499,
+                502,
+                3819,
+                554
+            ],
+            "contents": "●国際基準から25年遅れ、人道的視点の避難所「スフィア基準」の導入",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2472,
+                629,
+                3485,
+                758
+            ],
+            "contents": "5\n地域·埼玉\n都市型の持続可能性と安全保障",
+            "direction": "horizontal",
+            "order": 38,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2496,
+                774,
+                3587,
+                825
+            ],
+            "contents": "●老朽化が進む地域の重要インフラ強靭化工事の加速",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2499,
+                835,
+                3825,
+                887
+            ],
+            "contents": "●日本文化を尊重し、対立を起こさない他文化共生を考慮したルールづくり",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2499,
+                897,
+                3567,
+                1008
+            ],
+            "contents": "●単身·高齢者·ひとり親が住み続けられる住宅支援と\n地域の受け皿づくり",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2668,
+                1088,
+                2737,
+                1121
+            ],
+            "contents": "政治",
+            "direction": "horizontal",
+            "order": 43,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2613,
+                1139,
+                3647,
+                1207
+            ],
+            "contents": "反好的な少女を行いクリーンなお汗を",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                2500,
+                1242,
+                3483,
+                1291
+            ],
+            "contents": "●軍備増強でなく平和的外交による国の安全保障",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                2499,
+                1302,
+                3629,
+                1353
+            ],
+            "contents": "●企業·団体からの寄付の禁止、収支報告書のデジタル化",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                2510,
+                1403,
+                4490,
+                1435
+            ],
+            "contents": "この報※公報に\n候補支払い担出せ",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "候補支払い担出せ",
+            "det_score": 0.6036017222688833,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2906,
+                    1404
+                ],
+                [
+                    3314,
+                    1404
+                ],
+                [
+                    3314,
+                    1437
+                ],
+                [
+                    2906,
+                    1437
+                ]
+            ],
+            "rec_score": 0.0183485746383667
+        },
+        {
+            "content": "コンがあります",
+            "det_score": 0.5131435589388359,
+            "direction": "horizontal",
+            "points": [
+                [
+                    281,
+                    1398
+                ],
+                [
+                    616,
+                    1401
+                ],
+                [
+                    615,
+                    1437
+                ],
+                [
+                    281,
+                    1437
+                ]
+            ],
+            "rec_score": 0.2558321952819824
+        },
+        {
+            "content": "この報※公報に",
+            "det_score": 0.6896993137068219,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2504,
+                    1401
+                ],
+                [
+                    2861,
+                    1395
+                ],
+                [
+                    2862,
+                    1437
+                ],
+                [
+                    2505,
+                    1437
+                ]
+            ],
+            "rec_score": 0.025888564065098763
+        },
+        {
+            "content": "●企業·団体からの寄付の禁止、収支報告書のデジタル化",
+            "det_score": 0.8458976444846051,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2504,
+                    1305
+                ],
+                [
+                    3620,
+                    1305
+                ],
+                [
+                    3620,
+                    1350
+                ],
+                [
+                    2504,
+                    1350
+                ]
+            ],
+            "rec_score": 0.9825268387794495
+        },
+        {
+            "content": "●障がい者の賃金アップと雇用の拡大、福祉·自立支援制度の強化",
+            "det_score": 0.8938554027663453,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1031,
+                    1290
+                ],
+                [
+                    2330,
+                    1290
+                ],
+                [
+                    2330,
+                    1326
+                ],
+                [
+                    1031,
+                    1326
+                ]
+            ],
+            "rec_score": 0.9528000354766846
+        },
+        {
+            "content": "中道改革連合へ",
+            "det_score": 0.8735205741236202,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    1243
+                ],
+                [
+                    902,
+                    1236
+                ],
+                [
+                    902,
+                    1356
+                ],
+                [
+                    60,
+                    1362
+                ]
+            ],
+            "rec_score": 0.9942472577095032
+        },
+        {
+            "content": "●軍備増強でなく平和的外交による国の安全保障",
+            "det_score": 0.8586662043491434,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2504,
+                    1242
+                ],
+                [
+                    3477,
+                    1242
+                ],
+                [
+                    3477,
+                    1287
+                ],
+                [
+                    2504,
+                    1287
+                ]
+            ],
+            "rec_score": 0.9236489534378052
+        },
+        {
+            "content": "経子",
+            "det_score": 0.5929065792533263,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4077,
+                    1210
+                ],
+                [
+                    4422,
+                    1203
+                ],
+                [
+                    4425,
+                    1325
+                ],
+                [
+                    4080,
+                    1333
+                ]
+            ],
+            "rec_score": 0.20588655769824982
+        },
+        {
+            "content": "●介護士及び保育士の待遇改善·賃金底上げ",
+            "det_score": 0.7870968733507624,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1029,
+                    1224
+                ],
+                [
+                    1917,
+                    1224
+                ],
+                [
+                    1917,
+                    1269
+                ],
+                [
+                    1029,
+                    1269
+                ]
+            ],
+            "rec_score": 0.9846339225769043
+        },
+        {
+            "content": "●引きこもり·若者の孤立·ヤングケアラーへの支援の見直しと再構築",
+            "det_score": 0.8781490146674609,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1029,
+                    1162
+                ],
+                [
+                    2389,
+                    1162
+                ],
+                [
+                    2389,
+                    1206
+                ],
+                [
+                    1029,
+                    1206
+                ]
+            ],
+            "rec_score": 0.9907624125480652
+        },
+        {
+            "content": "反好的な少女を行いクリーンなお汗を",
+            "det_score": 0.9062983756335009,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2625,
+                    1150
+                ],
+                [
+                    3634,
+                    1150
+                ],
+                [
+                    3634,
+                    1195
+                ],
+                [
+                    2625,
+                    1195
+                ]
+            ],
+            "rec_score": 0.008026042021811008
+        },
+        {
+            "content": "比例代表は",
+            "det_score": 0.8961831291072558,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    1117
+                ],
+                [
+                    663,
+                    1117
+                ],
+                [
+                    663,
+                    1245
+                ],
+                [
+                    59,
+                    1245
+                ]
+            ],
+            "rec_score": 0.9996272921562195
+        },
+        {
+            "content": "6",
+            "det_score": 0.6853408001235918,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2442,
+                    1067
+                ],
+                [
+                    2565,
+                    1053
+                ],
+                [
+                    2581,
+                    1212
+                ],
+                [
+                    2457,
+                    1225
+                ]
+            ],
+            "rec_score": 0.7606419324874878
+        },
+        {
+            "content": "人と人がつながり孤立しない優しい社会を",
+            "det_score": 0.8658980577001496,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1150,
+                    1078
+                ],
+                [
+                    2271,
+                    1078
+                ],
+                [
+                    2271,
+                    1132
+                ],
+                [
+                    1150,
+                    1132
+                ]
+            ],
+            "rec_score": 0.9955555200576782
+        },
+        {
+            "content": "政治",
+            "det_score": 0.7945404591304915,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2662,
+                    1078
+                ],
+                [
+                    2740,
+                    1078
+                ],
+                [
+                    2740,
+                    1129
+                ],
+                [
+                    2662,
+                    1129
+                ]
+            ],
+            "rec_score": 0.9998921155929565
+        },
+        {
+            "content": "各種SNS",
+            "det_score": 0.8374080285429955,
+            "direction": "horizontal",
+            "points": [
+                [
+                    585,
+                    1048
+                ],
+                [
+                    708,
+                    1048
+                ],
+                [
+                    708,
+                    1087
+                ],
+                [
+                    585,
+                    1087
+                ]
+            ],
+            "rec_score": 0.9996625185012817
+        },
+        {
+            "content": "公式サイト",
+            "det_score": 0.855831991596873,
+            "direction": "horizontal",
+            "points": [
+                [
+                    402,
+                    1045
+                ],
+                [
+                    559,
+                    1045
+                ],
+                [
+                    559,
+                    1090
+                ],
+                [
+                    402,
+                    1090
+                ]
+            ],
+            "rec_score": 0.9994106292724609
+        },
+        {
+            "content": "LINE",
+            "det_score": 0.8080531123912696,
+            "direction": "horizontal",
+            "points": [
+                [
+                    781,
+                    1045
+                ],
+                [
+                    857,
+                    1045
+                ],
+                [
+                    857,
+                    1090
+                ],
+                [
+                    781,
+                    1090
+                ]
+            ],
+            "rec_score": 0.9989519119262695
+        },
+        {
+            "content": "3",
+            "det_score": 0.8384378319332885,
+            "direction": "horizontal",
+            "points": [
+                [
+                    989,
+                    997
+                ],
+                [
+                    1099,
+                    997
+                ],
+                [
+                    1099,
+                    1147
+                ],
+                [
+                    989,
+                    1147
+                ]
+            ],
+            "rec_score": 0.9752194285392761
+        },
+        {
+            "content": "介護·福祉",
+            "det_score": 0.8485761537125825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1150,
+                    1012
+                ],
+                [
+                    1304,
+                    1012
+                ],
+                [
+                    1304,
+                    1060
+                ],
+                [
+                    1150,
+                    1060
+                ]
+            ],
+            "rec_score": 0.9900731444358826
+        },
+        {
+            "content": "https://tsuneko.jp",
+            "det_score": 0.8048291411711554,
+            "direction": "horizontal",
+            "points": [
+                [
+                    76,
+                    964
+                ],
+                [
+                    393,
+                    964
+                ],
+                [
+                    393,
+                    1009
+                ],
+                [
+                    76,
+                    1009
+                ]
+            ],
+            "rec_score": 0.9993469715118408
+        },
+        {
+            "content": "地域の受け皿づくり",
+            "det_score": 0.9023314414939411,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2541,
+                    952
+                ],
+                [
+                    2934,
+                    952
+                ],
+                [
+                    2934,
+                    1006
+                ],
+                [
+                    2541,
+                    1006
+                ]
+            ],
+            "rec_score": 0.9821419715881348
+        },
+        {
+            "content": "●単身·高齢者·ひとり親が住み続けられる住宅支援と",
+            "det_score": 0.8485862436074079,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2504,
+                    898
+                ],
+                [
+                    3561,
+                    898
+                ],
+                [
+                    3561,
+                    943
+                ],
+                [
+                    2504,
+                    943
+                ]
+            ],
+            "rec_score": 0.9982754588127136
+        },
+        {
+            "content": "●大学生、専門学生への奨学金制度の大幅拡充や負担軽減",
+            "det_score": 0.8837993204372354,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1031,
+                    892
+                ],
+                [
+                    2189,
+                    892
+                ],
+                [
+                    2189,
+                    928
+                ],
+                [
+                    1031,
+                    928
+                ]
+            ],
+            "rec_score": 0.80897057056427
+        },
+        {
+            "content": "●日本文化を尊重し、対立を起こさない他文化共生を考慮したルールづくり",
+            "det_score": 0.8730979992757383,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2504,
+                    838
+                ],
+                [
+                    3820,
+                    838
+                ],
+                [
+                    3820,
+                    883
+                ],
+                [
+                    2504,
+                    883
+                ]
+            ],
+            "rec_score": 0.9944750070571899
+        },
+        {
+            "content": "●児童扶養手当の加算、低所得世帯へのサポート強化",
+            "det_score": 0.7648621292015828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1029,
+                    826
+                ],
+                [
+                    2088,
+                    826
+                ],
+                [
+                    2088,
+                    871
+                ],
+                [
+                    1029,
+                    871
+                ]
+            ],
+            "rec_score": 0.9836737513542175
+        },
+        {
+            "content": "好きな言葉:人間万事塞翁が馬",
+            "det_score": 0.7370649284161861,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    814
+                ],
+                [
+                    571,
+                    814
+                ],
+                [
+                    571,
+                    850
+                ],
+                [
+                    79,
+                    850
+                ]
+            ],
+            "rec_score": 0.8610573410987854
+        },
+        {
+            "content": "●老朽化が進む地域の重要インフラ強靭化工事の加速",
+            "det_score": 0.8730546703106207,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2504,
+                    775
+                ],
+                [
+                    3581,
+                    775
+                ],
+                [
+                    3581,
+                    820
+                ],
+                [
+                    2504,
+                    820
+                ]
+            ],
+            "rec_score": 0.9558246731758118
+        },
+        {
+            "content": "好",
+            "det_score": 0.52305824641998,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    775
+                ],
+                [
+                    132,
+                    775
+                ],
+                [
+                    132,
+                    817
+                ],
+                [
+                    79,
+                    817
+                ]
+            ],
+            "rec_score": 0.97693932056427
+        },
+        {
+            "content": "物:ゆで卵·餃子",
+            "det_score": 0.7345327274440087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    225,
+                    766
+                ],
+                [
+                    500,
+                    766
+                ],
+                [
+                    500,
+                    820
+                ],
+                [
+                    225,
+                    820
+                ]
+            ],
+            "rec_score": 0.9327706098556519
+        },
+        {
+            "content": "「技:ものまね「漫画タッチの浅倉南」",
+            "det_score": 0.7555095461759975,
+            "direction": "horizontal",
+            "points": [
+                [
+                    188,
+                    742
+                ],
+                [
+                    736,
+                    742
+                ],
+                [
+                    736,
+                    787
+                ],
+                [
+                    188,
+                    787
+                ]
+            ],
+            "rec_score": 0.9361472129821777
+        },
+        {
+            "content": "特",
+            "det_score": 0.5607307435003752,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    745
+                ],
+                [
+                    155,
+                    745
+                ],
+                [
+                    155,
+                    784
+                ],
+                [
+                    79,
+                    784
+                ]
+            ],
+            "rec_score": 0.7075228691101074
+        },
+        {
+            "content": "未来を担う子どもたちが健やかに育つ環境を",
+            "det_score": 0.8528787826480798,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1147,
+                    736
+                ],
+                [
+                    2338,
+                    736
+                ],
+                [
+                    2338,
+                    790
+                ],
+                [
+                    1147,
+                    790
+                ]
+            ],
+            "rec_score": 0.8886144161224365
+        },
+        {
+            "content": "味: 筋トレ、名所巡り",
+            "det_score": 0.7127781383265024,
+            "direction": "horizontal",
+            "points": [
+                [
+                    200,
+                    710
+                ],
+                [
+                    542,
+                    710
+                ],
+                [
+                    542,
+                    754
+                ],
+                [
+                    200,
+                    754
+                ]
+            ],
+            "rec_score": 0.9843112230300903
+        },
+        {
+            "content": "趣",
+            "det_score": 0.5692748415470124,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    713
+                ],
+                [
+                    155,
+                    713
+                ],
+                [
+                    155,
+                    751
+                ],
+                [
+                    79,
+                    751
+                ]
+            ],
+            "rec_score": 0.9497472047805786
+        },
+        {
+            "content": "都市型の持続可能性と安全保障",
+            "det_score": 0.8383785140771851,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2617,
+                    695
+                ],
+                [
+                    3477,
+                    695
+                ],
+                [
+                    3477,
+                    748
+                ],
+                [
+                    2617,
+                    748
+                ]
+            ],
+            "rec_score": 0.9974471926689148
+        },
+        {
+            "content": "族:長男(24歳)",
+            "det_score": 0.6943066533961337,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    677
+                ],
+                [
+                    489,
+                    677
+                ],
+                [
+                    489,
+                    721
+                ],
+                [
+                    155,
+                    721
+                ]
+            ],
+            "rec_score": 0.9967988729476929
+        },
+        {
+            "content": "2",
+            "det_score": 0.8656089071256811,
+            "direction": "horizontal",
+            "points": [
+                [
+                    989,
+                    656
+                ],
+                [
+                    1099,
+                    656
+                ],
+                [
+                    1099,
+                    805
+                ],
+                [
+                    989,
+                    805
+                ]
+            ],
+            "rec_score": 0.9934496879577637
+        },
+        {
+            "content": "子育て·教育",
+            "det_score": 0.8135633682719915,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1150,
+                    671
+                ],
+                [
+                    1335,
+                    671
+                ],
+                [
+                    1335,
+                    716
+                ],
+                [
+                    1150,
+                    716
+                ]
+            ],
+            "rec_score": 0.8712595105171204
+        },
+        {
+            "content": "介護職員初任者研修",
+            "det_score": 0.8250272781993594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    320,
+                    653
+                ],
+                [
+                    601,
+                    653
+                ],
+                [
+                    601,
+                    680
+                ],
+                [
+                    320,
+                    680
+                ]
+            ],
+            "rec_score": 0.9998490810394287
+        },
+        {
+            "content": "君美",
+            "det_score": 0.8026459907792832,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4026,
+                    510
+                ],
+                [
+                    4482,
+                    516
+                ],
+                [
+                    4473,
+                    1316
+                ],
+                [
+                    4018,
+                    1310
+                ]
+            ],
+            "rec_score": 0.04209541156888008
+        },
+        {
+            "content": "地域·埼玉",
+            "det_score": 0.876673538331951,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2625,
+                    629
+                ],
+                [
+                    2780,
+                    629
+                ],
+                [
+                    2780,
+                    677
+                ],
+                [
+                    2625,
+                    677
+                ]
+            ],
+            "rec_score": 0.9203507304191589
+        },
+        {
+            "content": "5",
+            "det_score": 0.8569513870991958,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2462,
+                    611
+                ],
+                [
+                    2575,
+                    611
+                ],
+                [
+                    2575,
+                    760
+                ],
+                [
+                    2462,
+                    760
+                ]
+            ],
+            "rec_score": 0.8078087568283081
+        },
+        {
+            "content": "保 有 資 格 : 行政書士、宅地建物取引士、",
+            "det_score": 0.7706994628188786,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    614
+                ],
+                [
+                    694,
+                    614
+                ],
+                [
+                    694,
+                    650
+                ],
+                [
+                    79,
+                    650
+                ]
+            ],
+            "rec_score": 0.9785622358322144
+        },
+        {
+            "content": "○中道改革連合公園",
+            "det_score": 0.8021918925144108,
+            "direction": "vertical",
+            "points": [
+                [
+                    3971,
+                    569
+                ],
+                [
+                    4064,
+                    569
+                ],
+                [
+                    4064,
+                    1335
+                ],
+                [
+                    3971,
+                    1335
+                ]
+            ],
+            "rec_score": 0.9332733750343323
+        },
+        {
+            "content": "タレント",
+            "det_score": 0.7717457179911436,
+            "direction": "horizontal",
+            "points": [
+                [
+                    318,
+                    581
+                ],
+                [
+                    436,
+                    581
+                ],
+                [
+                    436,
+                    617
+                ],
+                [
+                    318,
+                    617
+                ]
+            ],
+            "rec_score": 0.9997445940971375
+        },
+        {
+            "content": "●物価高に負けない「暮らしの実現」へ家庭·事業者への支援",
+            "det_score": 0.8847357833626875,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1029,
+                    560
+                ],
+                [
+                    2220,
+                    560
+                ],
+                [
+                    2220,
+                    605
+                ],
+                [
+                    1029,
+                    605
+                ]
+            ],
+            "rec_score": 0.98463374376297
+        },
+        {
+            "content": "職 歴:バスガイド、資格取得支援予備校非常勤講師、",
+            "det_score": 0.7435322078542972,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    539
+                ],
+                [
+                    930,
+                    539
+                ],
+                [
+                    930,
+                    593
+                ],
+                [
+                    73,
+                    593
+                ]
+            ],
+            "rec_score": 0.9567049145698547
+        },
+        {
+            "content": "生年月日:47歳(1978年5月29日)",
+            "det_score": 0.7356503740924458,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    503
+                ],
+                [
+                    675,
+                    503
+                ],
+                [
+                    675,
+                    566
+                ],
+                [
+                    70,
+                    566
+                ]
+            ],
+            "rec_score": 0.38302719593048096
+        },
+        {
+            "content": "●国際基準から25年遅れ、人道的視点の避難所「スフィア基準」の導入",
+            "det_score": 0.8791013397341758,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2507,
+                    509
+                ],
+                [
+                    3808,
+                    509
+                ],
+                [
+                    3808,
+                    545
+                ],
+                [
+                    2507,
+                    545
+                ]
+            ],
+            "rec_score": 0.9012601971626282
+        },
+        {
+            "content": "●高額療養費の自己負担引き上げの見送り·社会保険料の負担軽減",
+            "det_score": 0.8843860351476546,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1029,
+                    500
+                ],
+                [
+                    2364,
+                    500
+                ],
+                [
+                    2364,
+                    545
+                ],
+                [
+                    1029,
+                    545
+                ]
+            ],
+            "rec_score": 0.997380256652832
+        },
+        {
+            "content": "地:山口県熊毛郡平生町",
+            "det_score": 0.7294047614677848,
+            "direction": "horizontal",
+            "points": [
+                [
+                    180,
+                    479
+                ],
+                [
+                    604,
+                    479
+                ],
+                [
+                    604,
+                    515
+                ],
+                [
+                    180,
+                    515
+                ]
+            ],
+            "rec_score": 0.5268630385398865
+        },
+        {
+            "content": "出 身",
+            "det_score": 0.698564893760524,
+            "direction": "horizontal",
+            "points": [
+                [
+                    76,
+                    479
+                ],
+                [
+                    197,
+                    479
+                ],
+                [
+                    197,
+                    518
+                ],
+                [
+                    76,
+                    518
+                ]
+            ],
+            "rec_score": 0.9993427395820618
+        },
+        {
+            "content": "行政と一体の防災および『インクルーシブ防災」を推進",
+            "det_score": 0.8430975985196784,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2546,
+                    443
+                ],
+                [
+                    3603,
+                    443
+                ],
+                [
+                    3603,
+                    488
+                ],
+                [
+                    2546,
+                    488
+                ]
+            ],
+            "rec_score": 0.4999765157699585
+        },
+        {
+            "content": "●公平な税制と国分配、正社員雇用の促進で格差の少ない社会へ",
+            "det_score": 0.884564936499855,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1031,
+                    443
+                ],
+                [
+                    2313,
+                    443
+                ],
+                [
+                    2313,
+                    479
+                ],
+                [
+                    1031,
+                    479
+                ]
+            ],
+            "rec_score": 0.5243974924087524
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8543951270520949,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    416
+                ],
+                [
+                    377,
+                    416
+                ],
+                [
+                    377,
+                    470
+                ],
+                [
+                    70,
+                    470
+                ]
+            ],
+            "rec_score": 0.9998193979263306
+        },
+        {
+            "content": "●高齢者·障がい者も参画する、首都圏直下地震に備えた",
+            "det_score": 0.876362210513688,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2507,
+                    386
+                ],
+                [
+                    3626,
+                    386
+                ],
+                [
+                    3626,
+                    422
+                ],
+                [
+                    2507,
+                    422
+                ]
+            ],
+            "rec_score": 0.9475754499435425
+        },
+        {
+            "content": "●インボイス制度の廃止、応能負担の原則に基づいた税制を",
+            "det_score": 0.7730936613239225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1029,
+                    377
+                ],
+                [
+                    2209,
+                    377
+                ],
+                [
+                    2209,
+                    422
+                ],
+                [
+                    1029,
+                    422
+                ]
+            ],
+            "rec_score": 0.9900066256523132
+        },
+        {
+            "content": "誰一人取り残さない防災に強い地域づくり",
+            "det_score": 0.7998420213139177,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2617,
+                    296
+                ],
+                [
+                    3741,
+                    296
+                ],
+                [
+                    3741,
+                    350
+                ],
+                [
+                    2617,
+                    350
+                ]
+            ],
+            "rec_score": 0.9661373496055603
+        },
+        {
+            "content": "生活を守り安心して暮らせる国を",
+            "det_score": 0.9000453412452477,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1141,
+                    287
+                ],
+                [
+                    2021,
+                    287
+                ],
+                [
+                    2021,
+                    350
+                ],
+                [
+                    1141,
+                    350
+                ]
+            ],
+            "rec_score": 0.9996052980422974
+        },
+        {
+            "content": "4",
+            "det_score": 0.7763725405795163,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2462,
+                    216
+                ],
+                [
+                    2577,
+                    216
+                ],
+                [
+                    2577,
+                    365
+                ],
+                [
+                    2462,
+                    365
+                ]
+            ],
+            "rec_score": 0.9590089321136475
+        },
+        {
+            "content": "防災·復興",
+            "det_score": 0.8869968534432925,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2622,
+                    228
+                ],
+                [
+                    2780,
+                    228
+                ],
+                [
+                    2780,
+                    275
+                ],
+                [
+                    2622,
+                    275
+                ]
+            ],
+            "rec_score": 0.9793573021888733
+        },
+        {
+            "content": "生活·経済",
+            "det_score": 0.79647225522995,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1152,
+                    231
+                ],
+                [
+                    1299,
+                    231
+                ],
+                [
+                    1299,
+                    269
+                ],
+                [
+                    1152,
+                    269
+                ]
+            ],
+            "rec_score": 0.8455713987350464
+        },
+        {
+            "content": "(1)",
+            "det_score": 0.7910517128602181,
+            "direction": "horizontal",
+            "points": [
+                [
+                    993,
+                    214
+                ],
+                [
+                    1083,
+                    208
+                ],
+                [
+                    1092,
+                    358
+                ],
+                [
+                    1002,
+                    364
+                ]
+            ],
+            "rec_score": 0.7597895264625549
+        },
+        {
+            "content": "重点政策",
+            "det_score": 0.8938001521816656,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2226,
+                    84
+                ],
+                [
+                    2586,
+                    84
+                ],
+                [
+                    2586,
+                    177
+                ],
+                [
+                    2226,
+                    177
+                ]
+            ],
+            "rec_score": 0.934268057346344
+        },
+        {
+            "content": "未来への責任",
+            "det_score": 0.8130901024853285,
+            "direction": "horizontal",
+            "points": [
+                [
+                    15,
+                    171
+                ],
+                [
+                    905,
+                    15
+                ],
+                [
+                    941,
+                    248
+                ],
+                [
+                    51,
+                    404
+                ]
+            ],
+            "rec_score": 0.9756157994270325
+        }
+    ]
+}

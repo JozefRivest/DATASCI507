@@ -1,0 +1,3331 @@
+{
+    "figures": [
+        {
+            "box": [
+                45,
+                35,
+                454,
+                244
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        61,
+                        52,
+                        436,
+                        225
+                    ],
+                    "contents": "国民 EK\n民主党 みん",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3620,
+                429,
+                3794,
+                765
+            ],
+            "direction": "horizontal",
+            "order": 42,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2788,
+                1037,
+                3695,
+                1331
+            ],
+            "direction": "horizontal",
+            "order": 46,
+            "paragraphs": [
+                {
+                    "box": [
+                        2814,
+                        1247,
+                        2974,
+                        1291
+                    ],
+                    "contents": "C Youlube",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3089,
+                        1250,
+                        3126,
+                        1288
+                    ],
+                    "contents": "◎",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3307,
+                        1249,
+                        3350,
+                        1291
+                    ],
+                    "contents": "X",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2819,
+                        1292,
+                        3425,
+                        1326
+                    ],
+                    "contents": "@鳩山紀一郎\n@hatoyama_kii\n@Hatoyama_Kii",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3575,
+                        1071,
+                        3612,
+                        1106
+                    ],
+                    "contents": "O",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3466,
+                        1266,
+                        3612,
+                        1307
+                    ],
+                    "contents": "公式HP",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3903,
+                54,
+                4345,
+                528
+            ],
+            "direction": "horizontal",
+            "order": 49,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3858,
+                564,
+                4411,
+                1329
+            ],
+            "direction": "horizontal",
+            "order": 50,
+            "paragraphs": [
+                {
+                    "box": [
+                        3875,
+                        568,
+                        4201,
+                        1160
+                    ],
+                    "contents": "鳩山",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4207,
+                        612,
+                        4291,
+                        1262
+                    ],
+                    "contents": "はとやま きいちろう",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3860,
+                        1192,
+                        4256,
+                        1321
+                    ],
+                    "contents": "紀一郎",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4318,
+                        571,
+                        4407,
+                        979
+                    ],
+                    "contents": "国民民主党",
+                    "direction": "vertical",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4294,
+                        1193,
+                        4426,
+                        1357
+                    ],
+                    "contents": "4歳",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                57,
+                253,
+                443,
+                282
+            ],
+            "contents": "Democratic Party For the People",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                482,
+                67,
+                1024,
+                251
+            ],
+            "contents": "鳩山紀一郎\n経歴と応援の声",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                68,
+                304,
+                1030,
+                501
+            ],
+            "contents": "1976年生まれ。東京大学工学部卒業、東京大学大\n学院にて博士(工学)の学位取得。交通工学、都市工\n学などを専門とし、東京大学講師、長岡技術科学大学\n特任准教授などを歴任。",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                66,
+                512,
+                1027,
+                710
+            ],
+            "contents": "2024年10月の第50回衆議院議員総選挙にて初当\n選(東京2区、比例東京ブロック)、衆議院国土交通委\n員会理事、東日本大震災復興·防災·災害対策に関す\nる特別委員会委員などを務める。",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                67,
+                720,
+                1027,
+                869
+            ],
+            "contents": "現在、国民民主党国会対策副委員長、「避難所と避難\n生活の抜本的環境改善」を実現する招党派議員連盟\nの発起人代表·事務局長。家族は妻と子ども3人。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                70,
+                898,
+                1039,
+                977
+            ],
+            "contents": "私たちも鳩山紀一郎さんを応援しています",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                167,
+                999,
+                224,
+                1208
+            ],
+            "contents": "連合東京",
+            "direction": "vertical",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                266,
+                993,
+                336,
+                1265
+            ],
+            "contents": "玉木雄一郎",
+            "direction": "vertical",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                238,
+                1002,
+                280,
+                1216
+            ],
+            "contents": "国民民主党代表",
+            "direction": "vertical",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                504,
+                999,
+                581,
+                1202
+            ],
+            "contents": "牛田まゆ\n参議院議員",
+            "direction": "vertical",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                629,
+                993,
+                691,
+                1308
+            ],
+            "contents": "奥村よしひろ",
+            "direction": "vertical",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                599,
+                999,
+                638,
+                1155
+            ],
+            "contents": "参議院議員",
+            "direction": "vertical",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                917,
+                998,
+                1039,
+                1208
+            ],
+            "contents": "中山義活\n元首相補佐官\n元衆議院議員",
+            "direction": "vertical",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                76,
+                999,
+                136,
+                1105
+            ],
+            "contents": "連合",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                338,
+                990,
+                398,
+                1251
+            ],
+            "contents": "国民民主党幹事長",
+            "direction": "vertical",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                408,
+                990,
+                478,
+                1259
+            ],
+            "contents": "榛葉賀津也",
+            "direction": "vertical",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                380,
+                1002,
+                417,
+                1152
+            ],
+            "contents": "参議院議員",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                710,
+                1001,
+                803,
+                1309
+            ],
+            "contents": "わたなべ恵子\n中央区議会議員",
+            "direction": "vertical",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                848,
+                993,
+                909,
+                1259
+            ],
+            "contents": "大貫はなこ",
+            "direction": "vertical",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                811,
+                999,
+                859,
+                1221
+            ],
+            "contents": "台東区議会議員",
+            "direction": "vertical",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1083,
+                33,
+                1758,
+                149
+            ],
+            "contents": "すべての子どもが、\n元気に、安全に生きられる日本",
+            "direction": "horizontal",
+            "order": 21,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1096,
+                166,
+                1786,
+                254
+            ],
+            "contents": "●18歳までの医療費本人負担ゼロの実現\n(東京都では基本的に実施済)",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1107,
+                265,
+                1879,
+                353
+            ],
+            "contents": "●虐待·貧困·いじめ対策に対応する行政人材の\n規模と質の向上",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1101,
+                363,
+                1988,
+                407
+            ],
+            "contents": "●ヤングケアラーや不登校児·引きこもり児対策の強化",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1089,
+                461,
+                1915,
+                634
+            ],
+            "contents": "すべての子どもが、\n能力や意志に応じた質の高い教育を、\n無償で受けられる日本",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1110,
+                659,
+                1695,
+                944
+            ],
+            "contents": "●3歳から18歳までの\n義務教育化·充実化·完全無償化\n●課外教育費用(塾代)の\n家計負担「大幅減 施策の展開\n● 障害のある子どもたちへの\n切れ目のない教育支援体制の構築",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1090,
+                998,
+                1808,
+                1171
+            ],
+            "contents": "すべての若者が、\n仕事や税金で理不尽を感じずに、\n気持ちよく生きられる日本",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1106,
+                1195,
+                1883,
+                1340
+            ],
+            "contents": "●努力して価値を生み出している労働者が\n十分に報われるような税体系の見直し\n●「全国どこでも時給1.150円以上」の早期実現",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                2012,
+                32,
+                2845,
+                150
+            ],
+            "contents": "すべての若者が希望すれば、\n子どもを不安なく産み育てられる日本",
+            "direction": "horizontal",
+            "order": 29,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2017,
+                166,
+                2682,
+                254
+            ],
+            "contents": "●妊婦健診(超音波検査等)、不妊治療や\n産後ケアなどの無償化",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2023,
+                265,
+                2812,
+                353
+            ],
+            "contents": "●第1子からの保育料無償化·男性を含めた育児\n休業(賃金保障100%)の義務化",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1963,
+                464,
+                2903,
+                744
+            ],
+            "contents": "鳩山紀一郎は、\n「思いやり×合理性」で\n政策本位の政治を実現します。",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2019,
+                861,
+                2639,
+                977
+            ],
+            "contents": "すべての高齢者が、\n安心して楽しく暮らせる日本",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2016,
+                1000,
+                2598,
+                1043
+            ],
+            "contents": "●介護サービス·認知症対策の充実",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                2016,
+                1054,
+                2734,
+                1142
+            ],
+            "contents": "●介護休業の期間延長や時間単位取得など\n介護と仕事の両立支援の拡充",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2023,
+                1153,
+                2644,
+                1240
+            ],
+            "contents": "● 医療現場における職種間連携による\n質の高い医療の提供",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                2018,
+                1251,
+                2538,
+                1339
+            ],
+            "contents": "●低料金のデマンドタクシーや、\nライドシェアの普及支援",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2978,
+                32,
+                3800,
+                149
+            ],
+            "contents": "すべての国民が、戦略として合理的な\n安全保障体制によって守られる日本",
+            "direction": "horizontal",
+            "order": 38,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2985,
+                166,
+                3623,
+                254
+            ],
+            "contents": "●日米安全保障条約の改定を見据えた\n日米当事者間の議論",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2998,
+                265,
+                3766,
+                507
+            ],
+            "contents": "●核抑止力を高めるため、\n日米拡大抑止協議を閣僚級会合に引き上げ\n●昨今の国際情勢を踏まえた島嶼防衛のための\n自衛隊法·海上保安庁法改正\n●災害時の避難環境の抜本的改善",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2981,
+                583,
+                3480,
+                698
+            ],
+            "contents": "すべての国民が、\n政治に納得できる日本",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2990,
+                720,
+                3701,
+                808
+            ],
+            "contents": "●公文書改竄の厳罰化と、\n立法府における行政監視機能機関の設置",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                2987,
+                820,
+                3540,
+                907
+            ],
+            "contents": "● 憲法改正を目的化することなく、\n本当に必要な改正を行う",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                2989,
+                918,
+                3693,
+                1007
+            ],
+            "contents": "●政治活動の透明化、\n公正の担保による信頼される政治の実現",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                3643,
+                1040,
+                3740,
+                1336
+            ],
+            "contents": "情報発信中!",
+            "direction": "vertical",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                3708,
+                1044,
+                3789,
+                1252
+            ],
+            "contents": "SESP",
+            "direction": "vertical",
+            "order": 48,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "ライドシェアの普及支援",
+            "det_score": 0.9281016310871537,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2051,
+                    1296
+                ],
+                [
+                    2451,
+                    1296
+                ],
+                [
+                    2451,
+                    1340
+                ],
+                [
+                    2051,
+                    1340
+                ]
+            ],
+            "rec_score": 0.9993670582771301
+        },
+        {
+            "content": "●「全国どこでも時給1.150円以上」の早期実現",
+            "det_score": 0.8551031764117971,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1094,
+                    1299
+                ],
+                [
+                    1877,
+                    1299
+                ],
+                [
+                    1877,
+                    1334
+                ],
+                [
+                    1094,
+                    1334
+                ]
+            ],
+            "rec_score": 0.900899350643158
+        },
+        {
+            "content": "@Hatoyama_Kii",
+            "det_score": 0.751339857429266,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3228,
+                    1291
+                ],
+                [
+                    3421,
+                    1291
+                ],
+                [
+                    3421,
+                    1325
+                ],
+                [
+                    3228,
+                    1325
+                ]
+            ],
+            "rec_score": 0.7999036312103271
+        },
+        {
+            "content": "@hatoyama_kii",
+            "det_score": 0.8257684879034404,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3019,
+                    1291
+                ],
+                [
+                    3206,
+                    1291
+                ],
+                [
+                    3206,
+                    1325
+                ],
+                [
+                    3019,
+                    1325
+                ]
+            ],
+            "rec_score": 0.9193345904350281
+        },
+        {
+            "content": "@鳩山紀一郎",
+            "det_score": 0.824697112408253,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2817,
+                    1291
+                ],
+                [
+                    2971,
+                    1291
+                ],
+                [
+                    2971,
+                    1325
+                ],
+                [
+                    2817,
+                    1325
+                ]
+            ],
+            "rec_score": 0.9376115798950195
+        },
+        {
+            "content": "公式HP",
+            "det_score": 0.8454862005450439,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3463,
+                    1262
+                ],
+                [
+                    3614,
+                    1262
+                ],
+                [
+                    3614,
+                    1308
+                ],
+                [
+                    3463,
+                    1308
+                ]
+            ],
+            "rec_score": 0.9991499781608582
+        },
+        {
+            "content": "●低料金のデマンドタクシーや、",
+            "det_score": 0.7598431391472166,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    1250
+                ],
+                [
+                    2535,
+                    1250
+                ],
+                [
+                    2535,
+                    1294
+                ],
+                [
+                    2014,
+                    1294
+                ]
+            ],
+            "rec_score": 0.9983304142951965
+        },
+        {
+            "content": "C Youlube",
+            "det_score": 0.7765272916546798,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2814,
+                    1247
+                ],
+                [
+                    2974,
+                    1247
+                ],
+                [
+                    2974,
+                    1291
+                ],
+                [
+                    2814,
+                    1291
+                ]
+            ],
+            "rec_score": 0.3142794966697693
+        },
+        {
+            "content": "◎",
+            "det_score": 0.7961252041988902,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3083,
+                    1247
+                ],
+                [
+                    3130,
+                    1247
+                ],
+                [
+                    3130,
+                    1291
+                ],
+                [
+                    3083,
+                    1291
+                ]
+            ],
+            "rec_score": 0.3240680992603302
+        },
+        {
+            "content": "十分に報われるような税体系の見直し",
+            "det_score": 0.8083257198975551,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1130,
+                    1245
+                ],
+                [
+                    1751,
+                    1245
+                ],
+                [
+                    1751,
+                    1279
+                ],
+                [
+                    1130,
+                    1279
+                ]
+            ],
+            "rec_score": 0.9988353252410889
+        },
+        {
+            "content": "X",
+            "det_score": 0.7515070469109053,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3301,
+                    1239
+                ],
+                [
+                    3354,
+                    1239
+                ],
+                [
+                    3354,
+                    1296
+                ],
+                [
+                    3301,
+                    1296
+                ]
+            ],
+            "rec_score": 0.7135649919509888
+        },
+        {
+            "content": "4歳",
+            "det_score": 0.7580030036856041,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4294,
+                    1193
+                ],
+                [
+                    4426,
+                    1193
+                ],
+                [
+                    4426,
+                    1357
+                ],
+                [
+                    4294,
+                    1357
+                ]
+            ],
+            "rec_score": 0.785260021686554
+        },
+        {
+            "content": "紀一郎",
+            "det_score": 0.8333160795558694,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3855,
+                    1172
+                ],
+                [
+                    4233,
+                    1172
+                ],
+                [
+                    4233,
+                    1331
+                ],
+                [
+                    3855,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9947006106376648
+        },
+        {
+            "content": "質の高い医療の提供",
+            "det_score": 0.909453627810014,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2053,
+                    1201
+                ],
+                [
+                    2389,
+                    1201
+                ],
+                [
+                    2389,
+                    1236
+                ],
+                [
+                    2053,
+                    1236
+                ]
+            ],
+            "rec_score": 0.9998254776000977
+        },
+        {
+            "content": "●努力して価値を生み出している労働者が",
+            "det_score": 0.8286021949272542,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1091,
+                    1195
+                ],
+                [
+                    1785,
+                    1195
+                ],
+                [
+                    1785,
+                    1239
+                ],
+                [
+                    1091,
+                    1239
+                ]
+            ],
+            "rec_score": 0.9984586834907532
+        },
+        {
+            "content": "● 医療現場における職種間連携による",
+            "det_score": 0.8223064520410193,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    1155
+                ],
+                [
+                    2635,
+                    1155
+                ],
+                [
+                    2635,
+                    1190
+                ],
+                [
+                    2014,
+                    1190
+                ]
+            ],
+            "rec_score": 0.8468533158302307
+        },
+        {
+            "content": "気持ちよく生きられる日本",
+            "det_score": 0.8717099854551527,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1091,
+                    1115
+                ],
+                [
+                    1659,
+                    1115
+                ],
+                [
+                    1659,
+                    1167
+                ],
+                [
+                    1091,
+                    1167
+                ]
+            ],
+            "rec_score": 0.9998377561569214
+        },
+        {
+            "content": "介護と仕事の両立支援の拡充",
+            "det_score": 0.8502294104256316,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2051,
+                    1103
+                ],
+                [
+                    2540,
+                    1103
+                ],
+                [
+                    2540,
+                    1138
+                ],
+                [
+                    2051,
+                    1138
+                ]
+            ],
+            "rec_score": 0.9992745518684387
+        },
+        {
+            "content": "O",
+            "det_score": 0.5544219504968793,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3575,
+                    1071
+                ],
+                [
+                    3612,
+                    1071
+                ],
+                [
+                    3612,
+                    1106
+                ],
+                [
+                    3575,
+                    1106
+                ]
+            ],
+            "rec_score": 0.3700980544090271
+        },
+        {
+            "content": "仕事や税金で理不尽を感じずに、",
+            "det_score": 0.8347717503449114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1088,
+                    1054
+                ],
+                [
+                    1810,
+                    1054
+                ],
+                [
+                    1810,
+                    1106
+                ],
+                [
+                    1088,
+                    1106
+                ]
+            ],
+            "rec_score": 0.9889476299285889
+        },
+        {
+            "content": "SESP",
+            "det_score": 0.8033512134333046,
+            "direction": "vertical",
+            "points": [
+                [
+                    3719,
+                    1044
+                ],
+                [
+                    3789,
+                    1048
+                ],
+                [
+                    3778,
+                    1252
+                ],
+                [
+                    3708,
+                    1248
+                ]
+            ],
+            "rec_score": 0.04151546582579613
+        },
+        {
+            "content": "情報発信中!",
+            "det_score": 0.7959383556888519,
+            "direction": "vertical",
+            "points": [
+                [
+                    3670,
+                    1040
+                ],
+                [
+                    3740,
+                    1047
+                ],
+                [
+                    3713,
+                    1336
+                ],
+                [
+                    3643,
+                    1329
+                ]
+            ],
+            "rec_score": 0.9531429409980774
+        },
+        {
+            "content": "●介護休業の期間延長や時間単位取得など",
+            "det_score": 0.843496552438705,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    1054
+                ],
+                [
+                    2725,
+                    1054
+                ],
+                [
+                    2725,
+                    1089
+                ],
+                [
+                    2014,
+                    1089
+                ]
+            ],
+            "rec_score": 0.8902065753936768
+        },
+        {
+            "content": "すべての若者が、",
+            "det_score": 0.8464680605281432,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1088,
+                    999
+                ],
+                [
+                    1455,
+                    999
+                ],
+                [
+                    1455,
+                    1051
+                ],
+                [
+                    1088,
+                    1051
+                ]
+            ],
+            "rec_score": 0.998332679271698
+        },
+        {
+            "content": "わたなべ恵子",
+            "det_score": 0.8182754593416,
+            "direction": "vertical",
+            "points": [
+                [
+                    733,
+                    993
+                ],
+                [
+                    803,
+                    993
+                ],
+                [
+                    803,
+                    1311
+                ],
+                [
+                    733,
+                    1311
+                ]
+            ],
+            "rec_score": 0.9943438172340393
+        },
+        {
+            "content": "玉木雄一郎",
+            "det_score": 0.8287419478905607,
+            "direction": "vertical",
+            "points": [
+                [
+                    266,
+                    993
+                ],
+                [
+                    336,
+                    993
+                ],
+                [
+                    336,
+                    1265
+                ],
+                [
+                    266,
+                    1265
+                ]
+            ],
+            "rec_score": 0.6497551798820496
+        },
+        {
+            "content": "国民民主党代表",
+            "det_score": 0.7291334840348653,
+            "direction": "vertical",
+            "points": [
+                [
+                    238,
+                    1002
+                ],
+                [
+                    280,
+                    1002
+                ],
+                [
+                    280,
+                    1216
+                ],
+                [
+                    238,
+                    1216
+                ]
+            ],
+            "rec_score": 0.9998384714126587
+        },
+        {
+            "content": "連合東京",
+            "det_score": 0.8131523682659998,
+            "direction": "vertical",
+            "points": [
+                [
+                    154,
+                    990
+                ],
+                [
+                    232,
+                    990
+                ],
+                [
+                    232,
+                    1216
+                ],
+                [
+                    154,
+                    1216
+                ]
+            ],
+            "rec_score": 0.9993070960044861
+        },
+        {
+            "content": "●介護サービス·認知症対策の充実",
+            "det_score": 0.8307579491917674,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2017,
+                    999
+                ],
+                [
+                    2596,
+                    999
+                ],
+                [
+                    2596,
+                    1042
+                ],
+                [
+                    2017,
+                    1042
+                ]
+            ],
+            "rec_score": 0.9842667579650879
+        },
+        {
+            "content": "中山義活",
+            "det_score": 0.7814332459731536,
+            "direction": "vertical",
+            "points": [
+                [
+                    974,
+                    990
+                ],
+                [
+                    1043,
+                    990
+                ],
+                [
+                    1043,
+                    1213
+                ],
+                [
+                    974,
+                    1213
+                ]
+            ],
+            "rec_score": 0.9888351559638977
+        },
+        {
+            "content": "元首相補佐官",
+            "det_score": 0.7552373623665498,
+            "direction": "vertical",
+            "points": [
+                [
+                    946,
+                    999
+                ],
+                [
+                    990,
+                    999
+                ],
+                [
+                    990,
+                    1187
+                ],
+                [
+                    946,
+                    1187
+                ]
+            ],
+            "rec_score": 0.9929286241531372
+        },
+        {
+            "content": "元衆議院議員",
+            "det_score": 0.7531773595073077,
+            "direction": "vertical",
+            "points": [
+                [
+                    912,
+                    999
+                ],
+                [
+                    957,
+                    999
+                ],
+                [
+                    957,
+                    1187
+                ],
+                [
+                    912,
+                    1187
+                ]
+            ],
+            "rec_score": 0.9996566772460938
+        },
+        {
+            "content": "大貫はなこ",
+            "det_score": 0.8136504234879347,
+            "direction": "vertical",
+            "points": [
+                [
+                    848,
+                    993
+                ],
+                [
+                    909,
+                    993
+                ],
+                [
+                    909,
+                    1259
+                ],
+                [
+                    848,
+                    1259
+                ]
+            ],
+            "rec_score": 0.979281485080719
+        },
+        {
+            "content": "台東区議会議員",
+            "det_score": 0.7792278368379817,
+            "direction": "vertical",
+            "points": [
+                [
+                    811,
+                    999
+                ],
+                [
+                    859,
+                    999
+                ],
+                [
+                    859,
+                    1221
+                ],
+                [
+                    811,
+                    1221
+                ]
+            ],
+            "rec_score": 0.9993149042129517
+        },
+        {
+            "content": "奥村よしひろ",
+            "det_score": 0.8202431840415032,
+            "direction": "vertical",
+            "points": [
+                [
+                    629,
+                    993
+                ],
+                [
+                    691,
+                    993
+                ],
+                [
+                    691,
+                    1308
+                ],
+                [
+                    629,
+                    1308
+                ]
+            ],
+            "rec_score": 0.9978853464126587
+        },
+        {
+            "content": "榛葉賀津也",
+            "det_score": 0.8310037944520821,
+            "direction": "vertical",
+            "points": [
+                [
+                    408,
+                    990
+                ],
+                [
+                    478,
+                    990
+                ],
+                [
+                    478,
+                    1259
+                ],
+                [
+                    408,
+                    1259
+                ]
+            ],
+            "rec_score": 0.8056667447090149
+        },
+        {
+            "content": "参議院議員",
+            "det_score": 0.7067481008279753,
+            "direction": "vertical",
+            "points": [
+                [
+                    380,
+                    1002
+                ],
+                [
+                    417,
+                    1002
+                ],
+                [
+                    417,
+                    1152
+                ],
+                [
+                    380,
+                    1152
+                ]
+            ],
+            "rec_score": 0.999915361404419
+        },
+        {
+            "content": "連合",
+            "det_score": 0.7430401697569752,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    990
+                ],
+                [
+                    143,
+                    990
+                ],
+                [
+                    143,
+                    1117
+                ],
+                [
+                    67,
+                    1117
+                ]
+            ],
+            "rec_score": 0.959926426410675
+        },
+        {
+            "content": "中央区議会議員",
+            "det_score": 0.7609697617694196,
+            "direction": "vertical",
+            "points": [
+                [
+                    699,
+                    994
+                ],
+                [
+                    744,
+                    993
+                ],
+                [
+                    747,
+                    1212
+                ],
+                [
+                    702,
+                    1213
+                ]
+            ],
+            "rec_score": 0.999950647354126
+        },
+        {
+            "content": "参議院議員",
+            "det_score": 0.7558949577035727,
+            "direction": "vertical",
+            "points": [
+                [
+                    599,
+                    999
+                ],
+                [
+                    638,
+                    999
+                ],
+                [
+                    638,
+                    1155
+                ],
+                [
+                    599,
+                    1155
+                ]
+            ],
+            "rec_score": 0.9998505115509033
+        },
+        {
+            "content": "牛田まゆ",
+            "det_score": 0.8165450741286107,
+            "direction": "vertical",
+            "points": [
+                [
+                    518,
+                    988
+                ],
+                [
+                    587,
+                    988
+                ],
+                [
+                    587,
+                    1210
+                ],
+                [
+                    518,
+                    1210
+                ]
+            ],
+            "rec_score": 0.9955688118934631
+        },
+        {
+            "content": "参議院議員",
+            "det_score": 0.7478666669305633,
+            "direction": "vertical",
+            "points": [
+                [
+                    487,
+                    996
+                ],
+                [
+                    532,
+                    996
+                ],
+                [
+                    532,
+                    1155
+                ],
+                [
+                    487,
+                    1155
+                ]
+            ],
+            "rec_score": 0.9998799562454224
+        },
+        {
+            "content": "国民民主党幹事長",
+            "det_score": 0.7421600163235502,
+            "direction": "vertical",
+            "points": [
+                [
+                    345,
+                    990
+                ],
+                [
+                    398,
+                    991
+                ],
+                [
+                    391,
+                    1251
+                ],
+                [
+                    338,
+                    1249
+                ]
+            ],
+            "rec_score": 0.9986316561698914
+        },
+        {
+            "content": "公正の担保による信頼される政治の実現",
+            "det_score": 0.9223415629542553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3019,
+                    962
+                ],
+                [
+                    3690,
+                    962
+                ],
+                [
+                    3690,
+                    1005
+                ],
+                [
+                    3019,
+                    1005
+                ]
+            ],
+            "rec_score": 0.9997721910476685
+        },
+        {
+            "content": "安心して楽しく暮らせる日本",
+            "det_score": 0.8659906927524984,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2020,
+                    921
+                ],
+                [
+                    2635,
+                    921
+                ],
+                [
+                    2635,
+                    973
+                ],
+                [
+                    2020,
+                    973
+                ]
+            ],
+            "rec_score": 0.999971866607666
+        },
+        {
+            "content": "●政治活動の透明化、",
+            "det_score": 0.871510187431842,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    921
+                ],
+                [
+                    3335,
+                    921
+                ],
+                [
+                    3335,
+                    956
+                ],
+                [
+                    2982,
+                    956
+                ]
+            ],
+            "rec_score": 0.9791978001594543
+        },
+        {
+            "content": "私たちも鳩山紀一郎さんを応援しています",
+            "det_score": 0.8209315785374514,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    907
+                ],
+                [
+                    1041,
+                    907
+                ],
+                [
+                    1041,
+                    976
+                ],
+                [
+                    73,
+                    976
+                ]
+            ],
+            "rec_score": 0.9368506073951721
+        },
+        {
+            "content": "切れ目のない教育支援体制の構築",
+            "det_score": 0.8375451196989087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1127,
+                    901
+                ],
+                [
+                    1695,
+                    901
+                ],
+                [
+                    1695,
+                    944
+                ],
+                [
+                    1127,
+                    944
+                ]
+            ],
+            "rec_score": 0.9996638298034668
+        },
+        {
+            "content": "本当に必要な改正を行う",
+            "det_score": 0.7834887865508137,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3019,
+                    863
+                ],
+                [
+                    3430,
+                    863
+                ],
+                [
+                    3430,
+                    907
+                ],
+                [
+                    3019,
+                    907
+                ]
+            ],
+            "rec_score": 0.9999740123748779
+        },
+        {
+            "content": "すべての高齢者が、",
+            "det_score": 0.9227563009322934,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2017,
+                    858
+                ],
+                [
+                    2442,
+                    858
+                ],
+                [
+                    2442,
+                    918
+                ],
+                [
+                    2017,
+                    918
+                ]
+            ],
+            "rec_score": 0.999884843826294
+        },
+        {
+            "content": "● 障害のある子どもたちへの",
+            "det_score": 0.8743257419263317,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1094,
+                    858
+                ],
+                [
+                    1561,
+                    858
+                ],
+                [
+                    1561,
+                    892
+                ],
+                [
+                    1094,
+                    892
+                ]
+            ],
+            "rec_score": 0.8223250508308411
+        },
+        {
+            "content": "の発起人代表·事務局長。家族は妻と子ども3人。",
+            "det_score": 0.858266200742495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    823
+                ],
+                [
+                    943,
+                    823
+                ],
+                [
+                    943,
+                    866
+                ],
+                [
+                    70,
+                    866
+                ]
+            ],
+            "rec_score": 0.9974390268325806
+        },
+        {
+            "content": "● 憲法改正を目的化することなく、",
+            "det_score": 0.8742354566543445,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    820
+                ],
+                [
+                    3533,
+                    820
+                ],
+                [
+                    3533,
+                    855
+                ],
+                [
+                    2982,
+                    855
+                ]
+            ],
+            "rec_score": 0.31671419739723206
+        },
+        {
+            "content": "家計負担「大幅減 施策の展開",
+            "det_score": 0.8630349661212371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1130,
+                    803
+                ],
+                [
+                    1614,
+                    803
+                ],
+                [
+                    1614,
+                    837
+                ],
+                [
+                    1130,
+                    837
+                ]
+            ],
+            "rec_score": 0.3981732428073883
+        },
+        {
+            "content": "生活の抜本的環境改善」を実現する招党派議員連盟",
+            "det_score": 0.8343854060265506,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    768
+                ],
+                [
+                    1021,
+                    768
+                ],
+                [
+                    1021,
+                    811
+                ],
+                [
+                    70,
+                    811
+                ]
+            ],
+            "rec_score": 0.47282177209854126
+        },
+        {
+            "content": "立法府における行政監視機能機関の設置",
+            "det_score": 0.8266175319496383,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3019,
+                    765
+                ],
+                [
+                    3695,
+                    765
+                ],
+                [
+                    3695,
+                    808
+                ],
+                [
+                    3019,
+                    808
+                ]
+            ],
+            "rec_score": 0.9996760487556458
+        },
+        {
+            "content": "●課外教育費用(塾代)の",
+            "det_score": 0.8022065752430966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1094,
+                    757
+                ],
+                [
+                    1505,
+                    757
+                ],
+                [
+                    1505,
+                    800
+                ],
+                [
+                    1094,
+                    800
+                ]
+            ],
+            "rec_score": 0.8990422487258911
+        },
+        {
+            "content": "現在、国民民主党国会対策副委員長、「避難所と避難",
+            "det_score": 0.8159456479446009,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    722
+                ],
+                [
+                    1024,
+                    722
+                ],
+                [
+                    1024,
+                    765
+                ],
+                [
+                    70,
+                    765
+                ]
+            ],
+            "rec_score": 0.9945676326751709
+        },
+        {
+            "content": "●公文書改竄の厳罰化と、",
+            "det_score": 0.8611935019999658,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    719
+                ],
+                [
+                    3410,
+                    719
+                ],
+                [
+                    3410,
+                    762
+                ],
+                [
+                    2982,
+                    762
+                ]
+            ],
+            "rec_score": 0.9659281373023987
+        },
+        {
+            "content": "義務教育化·充実化·完全無償化",
+            "det_score": 0.8668483666293529,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1130,
+                    707
+                ],
+                [
+                    1656,
+                    707
+                ],
+                [
+                    1656,
+                    742
+                ],
+                [
+                    1130,
+                    742
+                ]
+            ],
+            "rec_score": 0.9947338104248047
+        },
+        {
+            "content": "政策本位の政治を実現します。",
+            "det_score": 0.8632507586378559,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1967,
+                    664
+                ],
+                [
+                    2907,
+                    667
+                ],
+                [
+                    2906,
+                    739
+                ],
+                [
+                    1967,
+                    736
+                ]
+            ],
+            "rec_score": 0.9998446702957153
+        },
+        {
+            "content": "る特別委員会委員などを務める。",
+            "det_score": 0.8142927008443297,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    664
+                ],
+                [
+                    655,
+                    664
+                ],
+                [
+                    655,
+                    707
+                ],
+                [
+                    70,
+                    707
+                ]
+            ],
+            "rec_score": 0.9999128580093384
+        },
+        {
+            "content": "●3歳から18歳までの",
+            "det_score": 0.7555003658922077,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1094,
+                    658
+                ],
+                [
+                    1463,
+                    658
+                ],
+                [
+                    1463,
+                    702
+                ],
+                [
+                    1094,
+                    702
+                ]
+            ],
+            "rec_score": 0.9790458083152771
+        },
+        {
+            "content": "政治に納得できる日本",
+            "det_score": 0.9270350408164701,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2979,
+                    647
+                ],
+                [
+                    3469,
+                    647
+                ],
+                [
+                    3469,
+                    690
+                ],
+                [
+                    2979,
+                    690
+                ]
+            ],
+            "rec_score": 0.9999707937240601
+        },
+        {
+            "content": "はとやま きいちろう",
+            "det_score": 0.7597936881385056,
+            "direction": "vertical",
+            "points": [
+                [
+                    4207,
+                    612
+                ],
+                [
+                    4291,
+                    612
+                ],
+                [
+                    4291,
+                    1262
+                ],
+                [
+                    4207,
+                    1262
+                ]
+            ],
+            "rec_score": 0.9699182510375977
+        },
+        {
+            "content": "鳩山",
+            "det_score": 0.8260758836304133,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3838,
+                    511
+                ],
+                [
+                    4252,
+                    511
+                ],
+                [
+                    4252,
+                    1242
+                ],
+                [
+                    3838,
+                    1242
+                ]
+            ],
+            "rec_score": 0.9937843084335327
+        },
+        {
+            "content": "員会理事、東日本大震災復興·防災·災害対策に関す",
+            "det_score": 0.8791569446883916,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    618
+                ],
+                [
+                    1018,
+                    618
+                ],
+                [
+                    1018,
+                    653
+                ],
+                [
+                    73,
+                    653
+                ]
+            ],
+            "rec_score": 0.9833745956420898
+        },
+        {
+            "content": "すべての国民が、",
+            "det_score": 0.8457639541664569,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    583
+                ],
+                [
+                    3349,
+                    583
+                ],
+                [
+                    3349,
+                    635
+                ],
+                [
+                    2982,
+                    635
+                ]
+            ],
+            "rec_score": 0.9997735023498535
+        },
+        {
+            "content": "国民民主党",
+            "det_score": 0.8815561137341781,
+            "direction": "vertical",
+            "points": [
+                [
+                    4317,
+                    566
+                ],
+                [
+                    4412,
+                    566
+                ],
+                [
+                    4412,
+                    982
+                ],
+                [
+                    4317,
+                    982
+                ]
+            ],
+            "rec_score": 0.999726414680481
+        },
+        {
+            "content": "無償で受けられる日本",
+            "det_score": 0.8897339003472874,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1088,
+                    578
+                ],
+                [
+                    1586,
+                    578
+                ],
+                [
+                    1586,
+                    629
+                ],
+                [
+                    1088,
+                    629
+                ]
+            ],
+            "rec_score": 0.9997069239616394
+        },
+        {
+            "content": "「思いやり×合理性」で",
+            "det_score": 0.8538649510051205,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1986,
+                    560
+                ],
+                [
+                    2887,
+                    563
+                ],
+                [
+                    2887,
+                    644
+                ],
+                [
+                    1986,
+                    641
+                ]
+            ],
+            "rec_score": 0.9880267977714539
+        },
+        {
+            "content": "選(東京2区、比例東京ブロック)、衆議院国土交通委",
+            "det_score": 0.8380473573898402,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    563
+                ],
+                [
+                    1021,
+                    563
+                ],
+                [
+                    1021,
+                    606
+                ],
+                [
+                    67,
+                    606
+                ]
+            ],
+            "rec_score": 0.9688868522644043
+        },
+        {
+            "content": "能力や意志に応じた質の高い教育を、",
+            "det_score": 0.8531941349913434,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1091,
+                    520
+                ],
+                [
+                    1911,
+                    520
+                ],
+                [
+                    1911,
+                    572
+                ],
+                [
+                    1091,
+                    572
+                ]
+            ],
+            "rec_score": 0.9992614984512329
+        },
+        {
+            "content": "2024年10月の第50回衆議院議員総選挙にて初当",
+            "det_score": 0.8377527145600852,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    514
+                ],
+                [
+                    1024,
+                    514
+                ],
+                [
+                    1024,
+                    557
+                ],
+                [
+                    70,
+                    557
+                ]
+            ],
+            "rec_score": 0.9994991421699524
+        },
+        {
+            "content": "鳩山紀一郎は、",
+            "det_score": 0.8845349465273629,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2193,
+                    462
+                ],
+                [
+                    2677,
+                    462
+                ],
+                [
+                    2677,
+                    540
+                ],
+                [
+                    2193,
+                    540
+                ]
+            ],
+            "rec_score": 0.9979958534240723
+        },
+        {
+            "content": "すべての子どもが、",
+            "det_score": 0.9200275500024695,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1091,
+                    462
+                ],
+                [
+                    1499,
+                    462
+                ],
+                [
+                    1499,
+                    514
+                ],
+                [
+                    1091,
+                    514
+                ]
+            ],
+            "rec_score": 0.9997525215148926
+        },
+        {
+            "content": "●災害時の避難環境の抜本的改善",
+            "det_score": 0.8381338321648368,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    462
+                ],
+                [
+                    3550,
+                    462
+                ],
+                [
+                    3550,
+                    505
+                ],
+                [
+                    2982,
+                    505
+                ]
+            ],
+            "rec_score": 0.9973130226135254
+        },
+        {
+            "content": "特任准教授などを歴任。",
+            "det_score": 0.8620969693479069,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    456
+                ],
+                [
+                    498,
+                    456
+                ],
+                [
+                    498,
+                    500
+                ],
+                [
+                    67,
+                    500
+                ]
+            ],
+            "rec_score": 0.999443769454956
+        },
+        {
+            "content": "自衛隊法·海上保安庁法改正",
+            "det_score": 0.8295162444282439,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3016,
+                    404
+                ],
+                [
+                    3494,
+                    404
+                ],
+                [
+                    3494,
+                    448
+                ],
+                [
+                    3016,
+                    448
+                ]
+            ],
+            "rec_score": 0.9959256052970886
+        },
+        {
+            "content": "学などを専門とし、東京大学講師、長岡技術科学大学",
+            "det_score": 0.8593377450921,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    404
+                ],
+                [
+                    1024,
+                    404
+                ],
+                [
+                    1024,
+                    448
+                ],
+                [
+                    67,
+                    448
+                ]
+            ],
+            "rec_score": 0.9994821548461914
+        },
+        {
+            "content": "●昨今の国際情勢を踏まえた島嶼防衛のための",
+            "det_score": 0.8146732775775843,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    367
+                ],
+                [
+                    3763,
+                    367
+                ],
+                [
+                    3763,
+                    401
+                ],
+                [
+                    2982,
+                    401
+                ]
+            ],
+            "rec_score": 0.5172972679138184
+        },
+        {
+            "content": "●ヤングケアラーや不登校児·引きこもり児対策の強化",
+            "det_score": 0.8182527942807061,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1094,
+                    364
+                ],
+                [
+                    1981,
+                    364
+                ],
+                [
+                    1981,
+                    398
+                ],
+                [
+                    1094,
+                    398
+                ]
+            ],
+            "rec_score": 0.6637144684791565
+        },
+        {
+            "content": "学院にて博士(工学)の学位取得。交通工学、都市工",
+            "det_score": 0.825936567735402,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    355
+                ],
+                [
+                    1024,
+                    355
+                ],
+                [
+                    1024,
+                    398
+                ],
+                [
+                    70,
+                    398
+                ]
+            ],
+            "rec_score": 0.9390732645988464
+        },
+        {
+            "content": "日米拡大抑止協議を閣僚級会合に引き上げ",
+            "det_score": 0.882473025161105,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3021,
+                    309
+                ],
+                [
+                    3735,
+                    309
+                ],
+                [
+                    3735,
+                    352
+                ],
+                [
+                    3021,
+                    352
+                ]
+            ],
+            "rec_score": 0.9851931929588318
+        },
+        {
+            "content": "休業(賃金保障100%)の義務化",
+            "det_score": 0.7820534941748496,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2048,
+                    309
+                ],
+                [
+                    2590,
+                    309
+                ],
+                [
+                    2590,
+                    352
+                ],
+                [
+                    2048,
+                    352
+                ]
+            ],
+            "rec_score": 0.9986765384674072
+        },
+        {
+            "content": "規模と質の向上",
+            "det_score": 0.8422011666346428,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1125,
+                    309
+                ],
+                [
+                    1393,
+                    309
+                ],
+                [
+                    1393,
+                    352
+                ],
+                [
+                    1125,
+                    352
+                ]
+            ],
+            "rec_score": 0.9999357461929321
+        },
+        {
+            "content": "1976年生まれ。東京大学工学部卒業、東京大学大",
+            "det_score": 0.8604783354900205,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    306
+                ],
+                [
+                    1027,
+                    306
+                ],
+                [
+                    1027,
+                    349
+                ],
+                [
+                    73,
+                    349
+                ]
+            ],
+            "rec_score": 0.9992719888687134
+        },
+        {
+            "content": "●核抑止力を高めるため、",
+            "det_score": 0.8691665414471715,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    269
+                ],
+                [
+                    3399,
+                    269
+                ],
+                [
+                    3399,
+                    303
+                ],
+                [
+                    2982,
+                    303
+                ]
+            ],
+            "rec_score": 0.9878795146942139
+        },
+        {
+            "content": "●第1子からの保育料無償化·男性を含めた育児",
+            "det_score": 0.8378882920981323,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2017,
+                    269
+                ],
+                [
+                    2806,
+                    269
+                ],
+                [
+                    2806,
+                    303
+                ],
+                [
+                    2017,
+                    303
+                ]
+            ],
+            "rec_score": 0.9340009093284607
+        },
+        {
+            "content": "●虐待·貧困·いじめ対策に対応する行政人材の",
+            "det_score": 0.8256566371856885,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1094,
+                    269
+                ],
+                [
+                    1872,
+                    269
+                ],
+                [
+                    1872,
+                    303
+                ],
+                [
+                    1094,
+                    303
+                ]
+            ],
+            "rec_score": 0.9317784905433655
+        },
+        {
+            "content": "Democratic Party For the People",
+            "det_score": 0.7504332454192757,
+            "direction": "horizontal",
+            "points": [
+                [
+                    59,
+                    254
+                ],
+                [
+                    439,
+                    254
+                ],
+                [
+                    439,
+                    280
+                ],
+                [
+                    59,
+                    280
+                ]
+            ],
+            "rec_score": 0.9992810487747192
+        },
+        {
+            "content": "日米当事者間の議論",
+            "det_score": 0.7904560788135443,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3016,
+                    208
+                ],
+                [
+                    3357,
+                    208
+                ],
+                [
+                    3357,
+                    251
+                ],
+                [
+                    3016,
+                    251
+                ]
+            ],
+            "rec_score": 0.9983955025672913
+        },
+        {
+            "content": "産後ケアなどの無償化",
+            "det_score": 0.7929494709610105,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2045,
+                    208
+                ],
+                [
+                    2420,
+                    208
+                ],
+                [
+                    2420,
+                    251
+                ],
+                [
+                    2045,
+                    251
+                ]
+            ],
+            "rec_score": 0.9999262094497681
+        },
+        {
+            "content": "(東京都では基本的に実施済)",
+            "det_score": 0.8164380970185594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1130,
+                    211
+                ],
+                [
+                    1617,
+                    211
+                ],
+                [
+                    1617,
+                    254
+                ],
+                [
+                    1130,
+                    254
+                ]
+            ],
+            "rec_score": 0.9987401366233826
+        },
+        {
+            "content": "経歴と応援の声",
+            "det_score": 0.8791969866363829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    582,
+                    188
+                ],
+                [
+                    923,
+                    188
+                ],
+                [
+                    923,
+                    248
+                ],
+                [
+                    582,
+                    248
+                ]
+            ],
+            "rec_score": 0.9998636245727539
+        },
+        {
+            "content": "●日米安全保障条約の改定を見据えた",
+            "det_score": 0.8237884671977871,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2985,
+                    170
+                ],
+                [
+                    3617,
+                    170
+                ],
+                [
+                    3617,
+                    205
+                ],
+                [
+                    2985,
+                    205
+                ]
+            ],
+            "rec_score": 0.9752652645111084
+        },
+        {
+            "content": "●18歳までの医療費本人負担ゼロの実現",
+            "det_score": 0.8228596142926123,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1097,
+                    170
+                ],
+                [
+                    1779,
+                    170
+                ],
+                [
+                    1779,
+                    205
+                ],
+                [
+                    1097,
+                    205
+                ]
+            ],
+            "rec_score": 0.9195745587348938
+        },
+        {
+            "content": "●妊婦健診(超音波検査等)、不妊治療や",
+            "det_score": 0.8201620671720115,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2017,
+                    165
+                ],
+                [
+                    2680,
+                    165
+                ],
+                [
+                    2680,
+                    208
+                ],
+                [
+                    2017,
+                    208
+                ]
+            ],
+            "rec_score": 0.9809780716896057
+        },
+        {
+            "content": "民主党 みん",
+            "det_score": 0.8263969481512224,
+            "direction": "horizontal",
+            "points": [
+                [
+                    45,
+                    130
+                ],
+                [
+                    448,
+                    130
+                ],
+                [
+                    448,
+                    237
+                ],
+                [
+                    45,
+                    237
+                ]
+            ],
+            "rec_score": 0.7383922338485718
+        },
+        {
+            "content": "安全保障体制によって守られる日本",
+            "det_score": 0.8502335299491139,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    98
+                ],
+                [
+                    3757,
+                    98
+                ],
+                [
+                    3757,
+                    141
+                ],
+                [
+                    2982,
+                    141
+                ]
+            ],
+            "rec_score": 0.9736179709434509
+        },
+        {
+            "content": "子どもを不安なく産み育てられる日本",
+            "det_score": 0.8453910816159728,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    92
+                ],
+                [
+                    2839,
+                    92
+                ],
+                [
+                    2839,
+                    144
+                ],
+                [
+                    2014,
+                    144
+                ]
+            ],
+            "rec_score": 0.9992696642875671
+        },
+        {
+            "content": "元気に、安全に生きられる日本",
+            "det_score": 0.8668699319192711,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1088,
+                    92
+                ],
+                [
+                    1754,
+                    92
+                ],
+                [
+                    1754,
+                    144
+                ],
+                [
+                    1088,
+                    144
+                ]
+            ],
+            "rec_score": 0.9999010562896729
+        },
+        {
+            "content": "鳩山紀一郎",
+            "det_score": 0.892066249384179,
+            "direction": "horizontal",
+            "points": [
+                [
+                    476,
+                    61
+                ],
+                [
+                    1024,
+                    61
+                ],
+                [
+                    1024,
+                    176
+                ],
+                [
+                    476,
+                    176
+                ]
+            ],
+            "rec_score": 0.9954628944396973
+        },
+        {
+            "content": "国民 EK",
+            "det_score": 0.7031358880513895,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    44
+                ],
+                [
+                    440,
+                    34
+                ],
+                [
+                    443,
+                    152
+                ],
+                [
+                    52,
+                    163
+                ]
+            ],
+            "rec_score": 0.2504454553127289
+        },
+        {
+            "content": "すべての国民が、戦略として合理的な",
+            "det_score": 0.8587578600306988,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2982,
+                    35
+                ],
+                [
+                    3796,
+                    35
+                ],
+                [
+                    3796,
+                    87
+                ],
+                [
+                    2982,
+                    87
+                ]
+            ],
+            "rec_score": 0.9984159469604492
+        },
+        {
+            "content": "すべての若者が希望すれば、",
+            "det_score": 0.8772611985540844,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    35
+                ],
+                [
+                    2635,
+                    35
+                ],
+                [
+                    2635,
+                    87
+                ],
+                [
+                    2014,
+                    87
+                ]
+            ],
+            "rec_score": 0.9989378452301025
+        },
+        {
+            "content": "すべての子どもが、",
+            "det_score": 0.9055050701188812,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1091,
+                    32
+                ],
+                [
+                    1494,
+                    32
+                ],
+                [
+                    1494,
+                    84
+                ],
+                [
+                    1091,
+                    84
+                ]
+            ],
+            "rec_score": 0.9957814812660217
+        }
+    ]
+}

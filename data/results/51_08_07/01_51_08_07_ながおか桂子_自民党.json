@@ -1,0 +1,2228 @@
+{
+    "figures": [
+        {
+            "box": [
+                197,
+                98,
+                1006,
+                1182
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        293,
+                        378,
+                        330,
+                        461
+                    ],
+                    "contents": "新製版社\nきるミッ!",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        764,
+                        113,
+                        804,
+                        288
+                    ],
+                    "contents": "そして感じの",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        685,
+                        348,
+                        886,
+                        481
+                    ],
+                    "contents": "(1)",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        669,
+                        524,
+                        710,
+                        615
+                    ],
+                    "contents": "検霊器",
+                    "direction": "vertical",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        732,
+                        438,
+                        841,
+                        473
+                    ],
+                    "contents": "なるし対所",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        747,
+                        456,
+                        839,
+                        491
+                    ],
+                    "contents": "ってしで",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        736,
+                        460,
+                        760,
+                        486
+                    ],
+                    "contents": "る",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        717,
+                        517,
+                        880,
+                        628
+                    ],
+                    "contents": "新たな",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        418,
+                        517,
+                        466,
+                        626
+                    ],
+                    "contents": "小さなさ",
+                    "direction": "vertical",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        397,
+                        521,
+                        438,
+                        626
+                    ],
+                    "contents": "ヒゲーム",
+                    "direction": "vertical",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        228,
+                        532,
+                        416,
+                        650
+                    ],
+                    "contents": "委員",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        245,
+                        535,
+                        358,
+                        586
+                    ],
+                    "contents": "デジタル,",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        233,
+                        579,
+                        431,
+                        702
+                    ],
+                    "contents": "ブラングレー",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        354,
+                        727,
+                        431,
+                        772
+                    ],
+                    "contents": "ビ3持",
+                    "direction": "horizontal",
+                    "order": 13,
+                    "role": null
+                },
+                {
+                    "box": [
+                        251,
+                        753,
+                        359,
+                        787
+                    ],
+                    "contents": "自だ質で私",
+                    "direction": "horizontal",
+                    "order": 14,
+                    "role": null
+                },
+                {
+                    "box": [
+                        359,
+                        750,
+                        429,
+                        794
+                    ],
+                    "contents": "ツの",
+                    "direction": "horizontal",
+                    "order": 15,
+                    "role": null
+                },
+                {
+                    "box": [
+                        248,
+                        807,
+                        362,
+                        844
+                    ],
+                    "contents": "ると言いか",
+                    "direction": "horizontal",
+                    "order": 16,
+                    "role": null
+                },
+                {
+                    "box": [
+                        281,
+                        890,
+                        399,
+                        1045
+                    ],
+                    "contents": "無",
+                    "direction": "horizontal",
+                    "order": 17,
+                    "role": null
+                },
+                {
+                    "box": [
+                        245,
+                        939,
+                        294,
+                        1105
+                    ],
+                    "contents": "神奈川県役のいく\n内容になりました!",
+                    "direction": "vertical",
+                    "order": 18,
+                    "role": null
+                },
+                {
+                    "box": [
+                        399,
+                        796,
+                        425,
+                        820
+                    ],
+                    "contents": "ANA",
+                    "direction": "horizontal",
+                    "order": 19,
+                    "role": null
+                },
+                {
+                    "box": [
+                        487,
+                        539,
+                        646,
+                        595
+                    ],
+                    "contents": "海賊版被害の",
+                    "direction": "horizontal",
+                    "order": 20,
+                    "role": null
+                },
+                {
+                    "box": [
+                        486,
+                        559,
+                        649,
+                        619
+                    ],
+                    "contents": "損害賠償額の",
+                    "direction": "horizontal",
+                    "order": 21,
+                    "role": null
+                },
+                {
+                    "box": [
+                        490,
+                        582,
+                        632,
+                        648
+                    ],
+                    "contents": "整理方法の",
+                    "direction": "horizontal",
+                    "order": 22,
+                    "role": null
+                },
+                {
+                    "box": [
+                        522,
+                        869,
+                        663,
+                        1146
+                    ],
+                    "contents": "(1)",
+                    "direction": "vertical",
+                    "order": 23,
+                    "role": null
+                },
+                {
+                    "box": [
+                        540,
+                        905,
+                        566,
+                        1045
+                    ],
+                    "contents": "可決成立した!",
+                    "direction": "vertical",
+                    "order": 24,
+                    "role": null
+                },
+                {
+                    "box": [
+                        893,
+                        366,
+                        933,
+                        459
+                    ],
+                    "contents": "三年前に",
+                    "direction": "vertical",
+                    "order": 25,
+                    "role": null
+                },
+                {
+                    "box": [
+                        896,
+                        511,
+                        972,
+                        606
+                    ],
+                    "contents": "西",
+                    "direction": "horizontal",
+                    "order": 26,
+                    "role": null
+                },
+                {
+                    "box": [
+                        872,
+                        524,
+                        913,
+                        619
+                    ],
+                    "contents": "南生雅",
+                    "direction": "vertical",
+                    "order": 27,
+                    "role": null
+                },
+                {
+                    "box": [
+                        713,
+                        701,
+                        1002,
+                        916
+                    ],
+                    "contents": "TORE",
+                    "direction": "horizontal",
+                    "order": 28,
+                    "role": null
+                },
+                {
+                    "box": [
+                        732,
+                        905,
+                        760,
+                        997
+                    ],
+                    "contents": "デジタル",
+                    "direction": "vertical",
+                    "order": 29,
+                    "role": null
+                },
+                {
+                    "box": [
+                        764,
+                        739,
+                        951,
+                        862
+                    ],
+                    "contents": "所存議私つ海得追全",
+                    "direction": "horizontal",
+                    "order": 30,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2978,
+                132,
+                3221,
+                456
+            ],
+            "direction": "horizontal",
+            "order": 16,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                329,
+                66,
+                882,
+                99
+            ],
+            "contents": "赤松健の国会にっき 文教科学委員会で初質問編",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "page_header"
+        },
+        {
+            "box": [
+                514,
+                1195,
+                1016,
+                1306
+            ],
+            "contents": "漫画家·自民党参院議員の赤松健さんが\n文科大臣当時の国会質疑をマンガ化!\n※ご本人の承諾を得て転載",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                1074,
+                93,
+                1673,
+                164
+            ],
+            "contents": "なにより人のつながり",
+            "direction": "horizontal",
+            "order": 3,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1068,
+                200,
+                1879,
+                455
+            ],
+            "contents": "私は、人と人のつながりを大切にしてまいりました。\n文部科学大臣退任後、\n衆議院文科委員会の筆頭理事として\n与野党の交渉役を務め、\n「党派を超えた合意形成」に努めてまいりました」",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                1068,
+                497,
+                1868,
+                698
+            ],
+            "contents": "「立場の違いを越えて信頼関係を築く」ことが\n政治を前に進める力になっていると考えています。\n地元の声に寄り添い、「命と生活を守る政治」を\nこれからも実践してまいります。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                1950,
+                94,
+                2623,
+                164
+            ],
+            "contents": "日本列島を、強く豊かに。",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                1945,
+                201,
+                2553,
+                401
+            ],
+            "contents": "ロシアによるウクライナ侵攻から\n不安定化する国際社会。\n世界各国は「この解散総選挙の行方」を\n注意深く見守っています。",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                1946,
+                444,
+                2610,
+                593
+            ],
+            "contents": "「安定政権を作る」ことこそ\n国際社会に毅然とした姿勢を見せ、\n「平和を守る」ことができる唯一の道です。",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                2240,
+                718,
+                2275,
+                750
+            ],
+            "contents": "と",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1073,
+                742,
+                2515,
+                879
+            ],
+            "contents": "今回の総選挙、政権与党「自民党」が「1議席でも多く獲る」ことが\n「高市外交」の後押しになる。",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1067,
+                912,
+                2413,
+                1056
+            ],
+            "contents": "地元のお母さんとして、皆様の声を国政へ。\n茨城7区の皆様",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                2443,
+                852,
+                2619,
+                1039
+            ],
+            "contents": "ながおか桂子\n公式ウェブサイト",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1082,
+                1073,
+                2606,
+                1225
+            ],
+            "contents": "選挙区はながおか桂子に",
+            "direction": "horizontal",
+            "order": 13,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1070,
+                1249,
+                2610,
+                1310
+            ],
+            "contents": "あなたの「一票」を託してください。何卒、よろしくお願いいたします。",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                2665,
+                107,
+                2828,
+                1287
+            ],
+            "contents": "命と生活を守る。",
+            "direction": "vertical",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                2906,
+                555,
+                3296,
+                1318
+            ],
+            "contents": "ながおか\n種子,\n自民党公認",
+            "direction": "vertical",
+            "order": 17,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "※ご本人の承諾を得て転載",
+            "det_score": 0.7917175273213424,
+            "direction": "horizontal",
+            "points": [
+                [
+                    678,
+                    1272
+                ],
+                [
+                    1015,
+                    1272
+                ],
+                [
+                    1015,
+                    1304
+                ],
+                [
+                    678,
+                    1304
+                ]
+            ],
+            "rec_score": 0.9984285831451416
+        },
+        {
+            "content": "あなたの「一票」を託してください。何卒、よろしくお願いいたします。",
+            "det_score": 0.8832492149981377,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1079,
+                    1252
+                ],
+                [
+                    2601,
+                    1254
+                ],
+                [
+                    2601,
+                    1302
+                ],
+                [
+                    1078,
+                    1300
+                ]
+            ],
+            "rec_score": 0.9688652157783508
+        },
+        {
+            "content": "文科大臣当時の国会質疑をマンガ化!",
+            "det_score": 0.864068971523114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    519,
+                    1235
+                ],
+                [
+                    1004,
+                    1235
+                ],
+                [
+                    1004,
+                    1261
+                ],
+                [
+                    519,
+                    1261
+                ]
+            ],
+            "rec_score": 0.9460543394088745
+        },
+        {
+            "content": "漫画家·自民党参院議員の赤松健さんが",
+            "det_score": 0.8426330748278915,
+            "direction": "horizontal",
+            "points": [
+                [
+                    516,
+                    1195
+                ],
+                [
+                    1013,
+                    1195
+                ],
+                [
+                    1013,
+                    1221
+                ],
+                [
+                    516,
+                    1221
+                ]
+            ],
+            "rec_score": 0.21624143421649933
+        },
+        {
+            "content": "選挙区はながおか桂子に",
+            "det_score": 0.8960146482070932,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1072,
+                    1069
+                ],
+                [
+                    2612,
+                    1069
+                ],
+                [
+                    2612,
+                    1228
+                ],
+                [
+                    1072,
+                    1228
+                ]
+            ],
+            "rec_score": 0.814864456653595
+        },
+        {
+            "content": "公式ウェブサイト",
+            "det_score": 0.8238508898633808,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2440,
+                    1008
+                ],
+                [
+                    2621,
+                    1008
+                ],
+                [
+                    2621,
+                    1040
+                ],
+                [
+                    2440,
+                    1040
+                ]
+            ],
+            "rec_score": 0.9617499709129333
+        },
+        {
+            "content": "茨城7区の皆様",
+            "det_score": 0.9154222628113422,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    999
+                ],
+                [
+                    1414,
+                    999
+                ],
+                [
+                    1414,
+                    1054
+                ],
+                [
+                    1074,
+                    1054
+                ]
+            ],
+            "rec_score": 0.999305784702301
+        },
+        {
+            "content": "ながおか桂子",
+            "det_score": 0.8727465326135809,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2458,
+                    977
+                ],
+                [
+                    2606,
+                    977
+                ],
+                [
+                    2606,
+                    1012
+                ],
+                [
+                    2458,
+                    1012
+                ]
+            ],
+            "rec_score": 0.9572696089744568
+        },
+        {
+            "content": "種子,",
+            "det_score": 0.5007887796466075,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2884,
+                    912
+                ],
+                [
+                    3125,
+                    908
+                ],
+                [
+                    3132,
+                    1330
+                ],
+                [
+                    2890,
+                    1334
+                ]
+            ],
+            "rec_score": 0.04218066856265068
+        },
+        {
+            "content": "神奈川県役のいく",
+            "det_score": 0.6733189987592727,
+            "direction": "vertical",
+            "points": [
+                [
+                    257,
+                    931
+                ],
+                [
+                    299,
+                    932
+                ],
+                [
+                    294,
+                    1109
+                ],
+                [
+                    252,
+                    1107
+                ]
+            ],
+            "rec_score": 0.06002947315573692
+        },
+        {
+            "content": "内容になりました!",
+            "det_score": 0.658015559147472,
+            "direction": "vertical",
+            "points": [
+                [
+                    244,
+                    936
+                ],
+                [
+                    277,
+                    936
+                ],
+                [
+                    277,
+                    1115
+                ],
+                [
+                    244,
+                    1115
+                ]
+            ],
+            "rec_score": 0.9685747623443604
+        },
+        {
+            "content": "地元のお母さんとして、皆様の声を国政へ。",
+            "det_score": 0.8832927843488647,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1076,
+                    918
+                ],
+                [
+                    2405,
+                    918
+                ],
+                [
+                    2405,
+                    984
+                ],
+                [
+                    1076,
+                    984
+                ]
+            ],
+            "rec_score": 0.9981158971786499
+        },
+        {
+            "content": "無",
+            "det_score": 0.6205505476606012,
+            "direction": "horizontal",
+            "points": [
+                [
+                    281,
+                    890
+                ],
+                [
+                    399,
+                    890
+                ],
+                [
+                    399,
+                    1045
+                ],
+                [
+                    281,
+                    1045
+                ]
+            ],
+            "rec_score": 0.12013843655586243
+        },
+        {
+            "content": "デジタル",
+            "det_score": 0.5829432983726462,
+            "direction": "vertical",
+            "points": [
+                [
+                    732,
+                    905
+                ],
+                [
+                    760,
+                    905
+                ],
+                [
+                    760,
+                    997
+                ],
+                [
+                    732,
+                    997
+                ]
+            ],
+            "rec_score": 0.9682308435440063
+        },
+        {
+            "content": "(1)",
+            "det_score": 0.5060435536386872,
+            "direction": "vertical",
+            "points": [
+                [
+                    522,
+                    872
+                ],
+                [
+                    657,
+                    869
+                ],
+                [
+                    663,
+                    1143
+                ],
+                [
+                    528,
+                    1146
+                ]
+            ],
+            "rec_score": 0.05977984890341759
+        },
+        {
+            "content": "可決成立した!",
+            "det_score": 0.5977146409081119,
+            "direction": "vertical",
+            "points": [
+                [
+                    540,
+                    905
+                ],
+                [
+                    566,
+                    905
+                ],
+                [
+                    566,
+                    1045
+                ],
+                [
+                    540,
+                    1045
+                ]
+            ],
+            "rec_score": 0.708057165145874
+        },
+        {
+            "content": "「高市外交」の後押しになる。",
+            "det_score": 0.8521171407699586,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1078,
+                    822
+                ],
+                [
+                    1710,
+                    822
+                ],
+                [
+                    1710,
+                    875
+                ],
+                [
+                    1078,
+                    875
+                ]
+            ],
+            "rec_score": 0.9956372976303101
+        },
+        {
+            "content": "ると言いか",
+            "det_score": 0.5865319309014718,
+            "direction": "horizontal",
+            "points": [
+                [
+                    248,
+                    809
+                ],
+                [
+                    361,
+                    807
+                ],
+                [
+                    362,
+                    842
+                ],
+                [
+                    249,
+                    844
+                ]
+            ],
+            "rec_score": 0.6141645312309265
+        },
+        {
+            "content": "ANA",
+            "det_score": 0.5239533969334194,
+            "direction": "horizontal",
+            "points": [
+                [
+                    399,
+                    796
+                ],
+                [
+                    425,
+                    796
+                ],
+                [
+                    425,
+                    820
+                ],
+                [
+                    399,
+                    820
+                ]
+            ],
+            "rec_score": 0.01153514999896288
+        },
+        {
+            "content": "今回の総選挙、政権与党「自民党」が「1議席でも多く獲る」ことが",
+            "det_score": 0.8308169980748341,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1078,
+                    748
+                ],
+                [
+                    2512,
+                    748
+                ],
+                [
+                    2512,
+                    794
+                ],
+                [
+                    1078,
+                    794
+                ]
+            ],
+            "rec_score": 0.6533116698265076
+        },
+        {
+            "content": "TORE",
+            "det_score": 0.5161632970045562,
+            "direction": "horizontal",
+            "points": [
+                [
+                    718,
+                    701
+                ],
+                [
+                    1002,
+                    708
+                ],
+                [
+                    996,
+                    916
+                ],
+                [
+                    713,
+                    908
+                ]
+            ],
+            "rec_score": 0.0022358729038387537
+        },
+        {
+            "content": "ツの",
+            "det_score": 0.5135903065854852,
+            "direction": "horizontal",
+            "points": [
+                [
+                    359,
+                    750
+                ],
+                [
+                    429,
+                    750
+                ],
+                [
+                    429,
+                    794
+                ],
+                [
+                    359,
+                    794
+                ]
+            ],
+            "rec_score": 0.02902143821120262
+        },
+        {
+            "content": "自だ質で私",
+            "det_score": 0.5570269164604109,
+            "direction": "horizontal",
+            "points": [
+                [
+                    251,
+                    753
+                ],
+                [
+                    359,
+                    753
+                ],
+                [
+                    359,
+                    787
+                ],
+                [
+                    251,
+                    787
+                ]
+            ],
+            "rec_score": 0.9197030663490295
+        },
+        {
+            "content": "所存議私つ海得追全",
+            "det_score": 0.6858991806855403,
+            "direction": "horizontal",
+            "points": [
+                [
+                    769,
+                    737
+                ],
+                [
+                    950,
+                    737
+                ],
+                [
+                    950,
+                    763
+                ],
+                [
+                    769,
+                    763
+                ]
+            ],
+            "rec_score": 0.08942201733589172
+        },
+        {
+            "content": "ビ3持",
+            "det_score": 0.5303941916536402,
+            "direction": "horizontal",
+            "points": [
+                [
+                    358,
+                    727
+                ],
+                [
+                    431,
+                    736
+                ],
+                [
+                    426,
+                    772
+                ],
+                [
+                    354,
+                    762
+                ]
+            ],
+            "rec_score": 0.15173526108264923
+        },
+        {
+            "content": "と",
+            "det_score": 0.6589323827816593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2240,
+                    718
+                ],
+                [
+                    2275,
+                    718
+                ],
+                [
+                    2275,
+                    750
+                ],
+                [
+                    2240,
+                    750
+                ]
+            ],
+            "rec_score": 0.8528902530670166
+        },
+        {
+            "content": "これからも実践してまいります。",
+            "det_score": 0.8515996669540469,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1076,
+                    654
+                ],
+                [
+                    1584,
+                    654
+                ],
+                [
+                    1584,
+                    694
+                ],
+                [
+                    1076,
+                    694
+                ]
+            ],
+            "rec_score": 0.9998468160629272
+        },
+        {
+            "content": "地元の声に寄り添い、「命と生活を守る政治」を",
+            "det_score": 0.8469534244166839,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1072,
+                    604
+                ],
+                [
+                    1795,
+                    604
+                ],
+                [
+                    1795,
+                    643
+                ],
+                [
+                    1072,
+                    643
+                ]
+            ],
+            "rec_score": 0.9989091157913208
+        },
+        {
+            "content": "ブラングレー",
+            "det_score": 0.5417157166668672,
+            "direction": "horizontal",
+            "points": [
+                [
+                    233,
+                    601
+                ],
+                [
+                    419,
+                    579
+                ],
+                [
+                    431,
+                    679
+                ],
+                [
+                    246,
+                    702
+                ]
+            ],
+            "rec_score": 0.0003786365850828588
+        },
+        {
+            "content": "整理方法の",
+            "det_score": 0.5947070043998134,
+            "direction": "horizontal",
+            "points": [
+                [
+                    490,
+                    602
+                ],
+                [
+                    625,
+                    582
+                ],
+                [
+                    632,
+                    628
+                ],
+                [
+                    497,
+                    648
+                ]
+            ],
+            "rec_score": 0.7821263670921326
+        },
+        {
+            "content": "ながおか",
+            "det_score": 0.7999461633278874,
+            "direction": "vertical",
+            "points": [
+                [
+                    3069,
+                    522
+                ],
+                [
+                    3315,
+                    526
+                ],
+                [
+                    3302,
+                    1334
+                ],
+                [
+                    3055,
+                    1330
+                ]
+            ],
+            "rec_score": 0.988365888595581
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8449714971220363,
+            "direction": "vertical",
+            "points": [
+                [
+                    2950,
+                    549
+                ],
+                [
+                    3040,
+                    551
+                ],
+                [
+                    3035,
+                    903
+                ],
+                [
+                    2945,
+                    902
+                ]
+            ],
+            "rec_score": 0.9996936321258545
+        },
+        {
+            "content": "損害賠償額の",
+            "det_score": 0.5809215359086153,
+            "direction": "horizontal",
+            "points": [
+                [
+                    486,
+                    577
+                ],
+                [
+                    644,
+                    559
+                ],
+                [
+                    649,
+                    601
+                ],
+                [
+                    491,
+                    619
+                ]
+            ],
+            "rec_score": 0.9831311702728271
+        },
+        {
+            "content": "委員",
+            "det_score": 0.5041838431215219,
+            "direction": "horizontal",
+            "points": [
+                [
+                    228,
+                    545
+                ],
+                [
+                    409,
+                    532
+                ],
+                [
+                    416,
+                    637
+                ],
+                [
+                    235,
+                    650
+                ]
+            ],
+            "rec_score": 0.1885792315006256
+        },
+        {
+            "content": "「平和を守る」ことができる唯一の道です。",
+            "det_score": 0.8332273182489431,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1952,
+                    554
+                ],
+                [
+                    2601,
+                    554
+                ],
+                [
+                    2601,
+                    587
+                ],
+                [
+                    1952,
+                    587
+                ]
+            ],
+            "rec_score": 0.9606459736824036
+        },
+        {
+            "content": "政治を前に進める力になっていると考えています。",
+            "det_score": 0.825855482540939,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    554
+                ],
+                [
+                    1867,
+                    554
+                ],
+                [
+                    1867,
+                    587
+                ],
+                [
+                    1074,
+                    587
+                ]
+            ],
+            "rec_score": 0.9996939301490784
+        },
+        {
+            "content": "海賊版被害の",
+            "det_score": 0.6218453383498801,
+            "direction": "horizontal",
+            "points": [
+                [
+                    487,
+                    555
+                ],
+                [
+                    642,
+                    539
+                ],
+                [
+                    646,
+                    579
+                ],
+                [
+                    491,
+                    595
+                ]
+            ],
+            "rec_score": 0.9904699325561523
+        },
+        {
+            "content": "新たな",
+            "det_score": 0.518671902620958,
+            "direction": "horizontal",
+            "points": [
+                [
+                    717,
+                    530
+                ],
+                [
+                    871,
+                    517
+                ],
+                [
+                    880,
+                    615
+                ],
+                [
+                    725,
+                    628
+                ]
+            ],
+            "rec_score": 0.08743439614772797
+        },
+        {
+            "content": "デジタル,",
+            "det_score": 0.5931391547686657,
+            "direction": "horizontal",
+            "points": [
+                [
+                    245,
+                    544
+                ],
+                [
+                    355,
+                    535
+                ],
+                [
+                    358,
+                    577
+                ],
+                [
+                    248,
+                    586
+                ]
+            ],
+            "rec_score": 0.7179017066955566
+        },
+        {
+            "content": "南生雅",
+            "det_score": 0.5392320409610674,
+            "direction": "vertical",
+            "points": [
+                [
+                    872,
+                    524
+                ],
+                [
+                    913,
+                    524
+                ],
+                [
+                    913,
+                    619
+                ],
+                [
+                    872,
+                    619
+                ]
+            ],
+            "rec_score": 0.009615638293325901
+        },
+        {
+            "content": "検霊器",
+            "det_score": 0.5680030738840455,
+            "direction": "vertical",
+            "points": [
+                [
+                    669,
+                    524
+                ],
+                [
+                    710,
+                    524
+                ],
+                [
+                    710,
+                    615
+                ],
+                [
+                    669,
+                    615
+                ]
+            ],
+            "rec_score": 0.07700900733470917
+        },
+        {
+            "content": "西",
+            "det_score": 0.5025102444566213,
+            "direction": "horizontal",
+            "points": [
+                [
+                    896,
+                    516
+                ],
+                [
+                    966,
+                    511
+                ],
+                [
+                    972,
+                    601
+                ],
+                [
+                    903,
+                    606
+                ]
+            ],
+            "rec_score": 0.01281067542731762
+        },
+        {
+            "content": "ヒゲーム",
+            "det_score": 0.5264603152441291,
+            "direction": "vertical",
+            "points": [
+                [
+                    397,
+                    521
+                ],
+                [
+                    438,
+                    521
+                ],
+                [
+                    438,
+                    626
+                ],
+                [
+                    397,
+                    626
+                ]
+            ],
+            "rec_score": 0.5205079317092896
+        },
+        {
+            "content": "小さなさ",
+            "det_score": 0.620556803863673,
+            "direction": "vertical",
+            "points": [
+                [
+                    418,
+                    517
+                ],
+                [
+                    466,
+                    517
+                ],
+                [
+                    466,
+                    626
+                ],
+                [
+                    418,
+                    626
+                ]
+            ],
+            "rec_score": 0.03793831542134285
+        },
+        {
+            "content": "国際社会に毅然とした姿勢を見せ、",
+            "det_score": 0.8386683480154004,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1952,
+                    502
+                ],
+                [
+                    2492,
+                    502
+                ],
+                [
+                    2492,
+                    534
+                ],
+                [
+                    1952,
+                    534
+                ]
+            ],
+            "rec_score": 0.9388862252235413
+        },
+        {
+            "content": "「立場の違いを越えて信頼関係を築く」ことが",
+            "det_score": 0.8668886392881672,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    502
+                ],
+                [
+                    1780,
+                    502
+                ],
+                [
+                    1780,
+                    534
+                ],
+                [
+                    1074,
+                    534
+                ]
+            ],
+            "rec_score": 0.9213466644287109
+        },
+        {
+            "content": "ってしで",
+            "det_score": 0.5530358633607816,
+            "direction": "horizontal",
+            "points": [
+                [
+                    747,
+                    456
+                ],
+                [
+                    839,
+                    456
+                ],
+                [
+                    839,
+                    491
+                ],
+                [
+                    747,
+                    491
+                ]
+            ],
+            "rec_score": 0.5786129832267761
+        },
+        {
+            "content": "る",
+            "det_score": 0.5493111343997897,
+            "direction": "horizontal",
+            "points": [
+                [
+                    736,
+                    460
+                ],
+                [
+                    760,
+                    460
+                ],
+                [
+                    760,
+                    486
+                ],
+                [
+                    736,
+                    486
+                ]
+            ],
+            "rec_score": 0.7841538190841675
+        },
+        {
+            "content": "「安定政権を作る」ことこそ",
+            "det_score": 0.7949544765812764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1950,
+                    445
+                ],
+                [
+                    2375,
+                    445
+                ],
+                [
+                    2375,
+                    484
+                ],
+                [
+                    1950,
+                    484
+                ]
+            ],
+            "rec_score": 0.9968898296356201
+        },
+        {
+            "content": "なるし対所",
+            "det_score": 0.6010107705567745,
+            "direction": "horizontal",
+            "points": [
+                [
+                    732,
+                    438
+                ],
+                [
+                    841,
+                    438
+                ],
+                [
+                    841,
+                    473
+                ],
+                [
+                    732,
+                    473
+                ]
+            ],
+            "rec_score": 0.9408518075942993
+        },
+        {
+            "content": "「党派を超えた合意形成」に努めてまいりました」",
+            "det_score": 0.7953312880409188,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    417
+                ],
+                [
+                    1832,
+                    417
+                ],
+                [
+                    1832,
+                    449
+                ],
+                [
+                    1074,
+                    449
+                ]
+            ],
+            "rec_score": 0.6615232229232788
+        },
+        {
+            "content": "(1)",
+            "det_score": 0.5949619951384977,
+            "direction": "horizontal",
+            "points": [
+                [
+                    685,
+                    355
+                ],
+                [
+                    881,
+                    348
+                ],
+                [
+                    886,
+                    474
+                ],
+                [
+                    689,
+                    481
+                ]
+            ],
+            "rec_score": 0.05934583395719528
+        },
+        {
+            "content": "新製版社",
+            "det_score": 0.7304783867281159,
+            "direction": "vertical",
+            "points": [
+                [
+                    295,
+                    373
+                ],
+                [
+                    330,
+                    370
+                ],
+                [
+                    339,
+                    462
+                ],
+                [
+                    304,
+                    466
+                ]
+            ],
+            "rec_score": 0.03408477455377579
+        },
+        {
+            "content": "きるミッ!",
+            "det_score": 0.6676018277689212,
+            "direction": "vertical",
+            "points": [
+                [
+                    280,
+                    372
+                ],
+                [
+                    316,
+                    370
+                ],
+                [
+                    321,
+                    481
+                ],
+                [
+                    286,
+                    483
+                ]
+            ],
+            "rec_score": 0.0836193785071373
+        },
+        {
+            "content": "三年前に",
+            "det_score": 0.5994187985857328,
+            "direction": "vertical",
+            "points": [
+                [
+                    893,
+                    368
+                ],
+                [
+                    927,
+                    366
+                ],
+                [
+                    933,
+                    457
+                ],
+                [
+                    898,
+                    459
+                ]
+            ],
+            "rec_score": 0.6048187613487244
+        },
+        {
+            "content": "注意深く見守っています。",
+            "det_score": 0.8479527365014279,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1948,
+                    360
+                ],
+                [
+                    2355,
+                    360
+                ],
+                [
+                    2355,
+                    399
+                ],
+                [
+                    1948,
+                    399
+                ]
+            ],
+            "rec_score": 0.9998863935470581
+        },
+        {
+            "content": "与野党の交渉役を務め、",
+            "det_score": 0.8369620352315126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    360
+                ],
+                [
+                    1440,
+                    360
+                ],
+                [
+                    1440,
+                    399
+                ],
+                [
+                    1074,
+                    399
+                ]
+            ],
+            "rec_score": 0.9992047548294067
+        },
+        {
+            "content": "世界各国は「この解散総選挙の行方」を",
+            "det_score": 0.8405614966738828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1952,
+                    310
+                ],
+                [
+                    2547,
+                    310
+                ],
+                [
+                    2547,
+                    342
+                ],
+                [
+                    1952,
+                    342
+                ]
+            ],
+            "rec_score": 0.7844659090042114
+        },
+        {
+            "content": "衆議院文科委員会の筆頭理事として",
+            "det_score": 0.85277451098807,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    310
+                ],
+                [
+                    1634,
+                    310
+                ],
+                [
+                    1634,
+                    342
+                ],
+                [
+                    1074,
+                    342
+                ]
+            ],
+            "rec_score": 0.9796228408813477
+        },
+        {
+            "content": "不安定化する国際社会。",
+            "det_score": 0.9137411191981502,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1952,
+                    257
+                ],
+                [
+                    2320,
+                    257
+                ],
+                [
+                    2320,
+                    290
+                ],
+                [
+                    1952,
+                    290
+                ]
+            ],
+            "rec_score": 0.9742541313171387
+        },
+        {
+            "content": "文部科学大臣退任後、",
+            "det_score": 0.9215480732438693,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1076,
+                    257
+                ],
+                [
+                    1403,
+                    257
+                ],
+                [
+                    1403,
+                    290
+                ],
+                [
+                    1076,
+                    290
+                ]
+            ],
+            "rec_score": 0.9657681584358215
+        },
+        {
+            "content": "ロシアによるウクライナ侵攻から",
+            "det_score": 0.87059946418827,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1954,
+                    205
+                ],
+                [
+                    2475,
+                    205
+                ],
+                [
+                    2475,
+                    238
+                ],
+                [
+                    1954,
+                    238
+                ]
+            ],
+            "rec_score": 0.9915639758110046
+        },
+        {
+            "content": "私は、人と人のつながりを大切にしてまいりました。",
+            "det_score": 0.9007610261907196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    201
+                ],
+                [
+                    1882,
+                    203
+                ],
+                [
+                    1882,
+                    238
+                ],
+                [
+                    1074,
+                    236
+                ]
+            ],
+            "rec_score": 0.9996339082717896
+        },
+        {
+            "content": "命と生活を守る。",
+            "det_score": 0.8432748151934457,
+            "direction": "vertical",
+            "points": [
+                [
+                    2644,
+                    86
+                ],
+                [
+                    2838,
+                    84
+                ],
+                [
+                    2850,
+                    1297
+                ],
+                [
+                    2657,
+                    1298
+                ]
+            ],
+            "rec_score": 0.9995365142822266
+        },
+        {
+            "content": "そして感じの",
+            "det_score": 0.560657294072322,
+            "direction": "vertical",
+            "points": [
+                [
+                    769,
+                    113
+                ],
+                [
+                    804,
+                    114
+                ],
+                [
+                    799,
+                    288
+                ],
+                [
+                    764,
+                    287
+                ]
+            ],
+            "rec_score": 0.5684118866920471
+        },
+        {
+            "content": "日本列島を、強く豊かに。",
+            "det_score": 0.8784133781461813,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1954,
+                    96
+                ],
+                [
+                    2617,
+                    98
+                ],
+                [
+                    2617,
+                    159
+                ],
+                [
+                    1954,
+                    157
+                ]
+            ],
+            "rec_score": 0.9971151351928711
+        },
+        {
+            "content": "なにより人のつながり",
+            "det_score": 0.8629750469127181,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1078,
+                    98
+                ],
+                [
+                    1667,
+                    98
+                ],
+                [
+                    1667,
+                    157
+                ],
+                [
+                    1078,
+                    157
+                ]
+            ],
+            "rec_score": 0.9996423721313477
+        },
+        {
+            "content": "赤松健の国会にっき 文教科学委員会で初質問編",
+            "det_score": 0.829024694681485,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    65
+                ],
+                [
+                    880,
+                    65
+                ],
+                [
+                    880,
+                    98
+                ],
+                [
+                    329,
+                    98
+                ]
+            ],
+            "rec_score": 0.2828274071216583
+        }
+    ]
+}

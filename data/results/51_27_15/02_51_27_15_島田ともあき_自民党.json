@@ -1,0 +1,3416 @@
+{
+    "figures": [
+        {
+            "box": [
+                1016,
+                871,
+                1868,
+                969
+            ],
+            "direction": "horizontal",
+            "order": 38,
+            "paragraphs": [
+                {
+                    "box": [
+                        1040,
+                        867,
+                        1143,
+                        981
+                    ],
+                    "contents": "河",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1018,
+                        870,
+                        1053,
+                        973
+                    ],
+                    "contents": "全力疾走]",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1140,
+                        878,
+                        1238,
+                        934
+                    ],
+                    "contents": "南町",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1172,
+                        938,
+                        1295,
+                        966
+                    ],
+                    "contents": "をもっと!",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1350,
+                        878,
+                        1806,
+                        963
+                    ],
+                    "contents": "フルーツの一大産地として\n「道の駅」の活性化",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1023,
+                1151,
+                1410,
+                1246
+            ],
+            "direction": "horizontal",
+            "order": 40,
+            "paragraphs": [
+                {
+                    "box": [
+                        1018,
+                        1148,
+                        1053,
+                        1251
+                    ],
+                    "contents": "全力疾走",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1102,
+                        1156,
+                        1323,
+                        1206
+                    ],
+                    "contents": "二早赤阪村",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1165,
+                        1215,
+                        1292,
+                        1244
+                    ],
+                    "contents": "をもっと!",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3267,
+                400,
+                3683,
+                970
+            ],
+            "direction": "horizontal",
+            "order": 50,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                96,
+                16,
+                3736,
+                312
+            ],
+            "contents": "市長経験を活かして、未来へ全力疾走!\n働いて、働いて、働いて、働いて、働いて、働いります。",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                24,
+                300,
+                150,
+                420
+            ],
+            "contents": "堺",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                16,
+                309,
+                49,
+                411
+            ],
+            "contents": "全力疾走",
+            "direction": "vertical",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                136,
+                322,
+                316,
+                367
+            ],
+            "contents": "市美原区",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                160,
+                378,
+                290,
+                407
+            ],
+            "contents": "をもっと!",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                423,
+                319,
+                832,
+                404
+            ],
+            "contents": "都市計画道路の整備と\n多数ある狭除道路の拡幅",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                44,
+                417,
+                868,
+                564
+            ],
+            "contents": "堺市美原区は急速に都市化が進みましたが、幹線道路の\n渋滞や狭除道路の多さが課題です。余部地区を通る都市\n計画道路「大阪河内長野線」の整備と、多数ある狭除道路\nの拡幅を推進します。",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                16,
+                586,
+                49,
+                689
+            ],
+            "contents": "全力疾走",
+            "direction": "vertical",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                44,
+                592,
+                142,
+                698
+            ],
+            "contents": "宣",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                141,
+                602,
+                276,
+                647
+            ],
+            "contents": "田林市",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                160,
+                656,
+                297,
+                687
+            ],
+            "contents": "をもっと!",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                422,
+                598,
+                865,
+                681
+            ],
+            "contents": "寺内町の歴史ある街並みを\n活かして観光振興",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                43,
+                695,
+                867,
+                845
+            ],
+            "contents": "寺内町は、大阪府内で唯一、国の重要伝統的建造物群\n保存地区に選定されている地域です。駅からも近い\n利便性を活かし、訪日外国人観光客を中心に、観光\n振興を推進します。",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                27,
+                867,
+                142,
+                978
+            ],
+            "contents": "河",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                18,
+                873,
+                56,
+                965
+            ],
+            "contents": "全力疾走",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                135,
+                869,
+                322,
+                929
+            ],
+            "contents": "内長野市",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                160,
+                934,
+                288,
+                964
+            ],
+            "contents": "をもっと!",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                423,
+                874,
+                855,
+                959
+            ],
+            "contents": "都市計画道路の整備と\n堺アクセス道路の早期実現",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                44,
+                974,
+                867,
+                1121
+            ],
+            "contents": "河内長野市と堺·大阪市内を結ぶ幹線道路が課題です。\n消防署横を通る都市計画道路「大阪河内長野線」の延伸\nと、その道路の途中から堺方面につながる道路の早期実\n現を推進します。",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                33,
+                1145,
+                155,
+                1262
+            ],
+            "contents": "松",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                14,
+                1151,
+                49,
+                1253
+            ],
+            "contents": "全力疾走",
+            "direction": "vertical",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                140,
+                1164,
+                232,
+                1206
+            ],
+            "contents": "原市",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                160,
+                1217,
+                291,
+                1246
+            ],
+            "contents": "をもっと!",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                424,
+                1159,
+                886,
+                1244
+            ],
+            "contents": "都市計画道路の整備と\n大和川における親水空間の拡張",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                44,
+                1259,
+                864,
+                1407
+            ],
+            "contents": "松原市は交通の要緩地のため、道路の渋滞が課題です。\n大規模商業施設の近くを通る都市計画道路「大阪河内\n長野線」の整備や府道「堺大和高田線」の拡幅と、大和川\n沿いに遊歩道を含めた親水空間の拡張を推進します。",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                906,
+                306,
+                1013,
+                1398
+            ],
+            "contents": "8つの地域で全力疾走!",
+            "direction": "vertical",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1037,
+                300,
+                1160,
+                420
+            ],
+            "contents": "大",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1018,
+                311,
+                1053,
+                414
+            ],
+            "contents": "全力疾走",
+            "direction": "vertical",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1140,
+                314,
+                1328,
+                375
+            ],
+            "contents": "阪狭山市",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1163,
+                378,
+                1296,
+                407
+            ],
+            "contents": "をもっと!",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1365,
+                317,
+                1842,
+                403
+            ],
+            "contents": "規制緩和により史跡「狭山池」\nに常設店舗を設置",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1044,
+                415,
+                1873,
+                565
+            ],
+            "contents": "近隣市町村からも多くの人が憩いの場として利用する\n狭山池は、史跡のため、様々な規制の対象となってい\nます。規制緩和により常設店舗を設置し、にぎわい創出を\n推進します。",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1425,
+                598,
+                1872,
+                681
+            ],
+            "contents": "聖徳太子ゆかりの地や竹内街道\nを活かして観光振興",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1023,
+                581,
+                1168,
+                703
+            ],
+            "contents": "2017年4月",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1018,
+                589,
+                1053,
+                689
+            ],
+            "contents": "全力疾走",
+            "direction": "vertical",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1124,
+                598,
+                1238,
+                653
+            ],
+            "contents": "-子町",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1162,
+                657,
+                1295,
+                686
+            ],
+            "contents": "をもっと!",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                1047,
+                695,
+                1871,
+                845
+            ],
+            "contents": "太子町には、多くの人に愛される聖徳太子の御廟所があり\nます。聖徳太子ゆかりの地を巡り、また、日本最古の官道\nである竹内街道沿いの歴史文化遺産を楽しむ観光振興を\n推進します。",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                1044,
+                974,
+                1869,
+                1122
+            ],
+            "contents": "河南町は、いちじくや苺をはじめ、大阪府におけるフルー\nツの一大産地です。南河内産のフルーツのブランド化を\n図るとともに、その販売を通して「道の駅」の活性化を\n推進します。",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                1422,
+                1154,
+                1844,
+                1239
+            ],
+            "contents": "楠木正成ゆかりの地や農泊を\n活かして観光振興",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                1049,
+                1252,
+                1871,
+                1402
+            ],
+            "contents": "千早赤阪村は、多くの人に愛される楠木正成誕生の地\nです。楠木正成ゆかりの地を巡り、また、農泊により\n地域資源を活かした食事や体験等を楽しむ観光振興を\n推進します。",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                1920,
+                315,
+                3277,
+                402
+            ],
+            "contents": "大阪南部高速道路の実現を推進します!",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                1928,
+                415,
+                3263,
+                456
+            ],
+            "contents": "(元大阪南部高速道路事業化促進協議会会長 任期:2016年8月3日~2023年5月27日)",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                1958,
+                479,
+                2581,
+                538
+            ],
+            "contents": "しまだともあきプロフィール",
+            "direction": "horizontal",
+            "order": 45,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1953,
+                565,
+                2720,
+                731
+            ],
+            "contents": "1969年生まれ。河内長野市出身。\n大阪星光学院中高校、京都大学(工)、\n東京大学大学院(理)、",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                1949,
+                737,
+                2923,
+                1198
+            ],
+            "contents": "シンガポール国立大学(MBA).\nフランスINSEAD(経営学博士)卒業。\n島田智明\n民間企業に勤務した後、神戸大学経営学\n研究科准教授を経て、「経営学の考え方を\n地方自治体の運営に」という思いのもと、\n第6代河内長野市長に就任(2期8年)。\n2024年10月、衆議院議員総選挙に初当選\n高市内閣において外務大臣政務官に任命される",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                2855,
+                854,
+                2964,
+                883
+            ],
+            "contents": "島田智明",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                3115,
+                854,
+                3205,
+                881
+            ],
+            "contents": "Q検索",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                3216,
+                995,
+                3719,
+                1127
+            ],
+            "contents": "2時間50分57秒\nマラソンの自己ベストは",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                3222,
+                1150,
+                3716,
+                1202
+            ],
+            "contents": "(板橋Cityマラソン2023)",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                1979,
+                1211,
+                3725,
+                1281
+            ],
+            "contents": "島田は裏金問題·旧統一教会問題とは全く関わりがありません!",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                1968,
+                1302,
+                3729,
+                1392
+            ],
+            "contents": "島田はこれからもクリーンな政治を貫き通します!",
+            "direction": "horizontal",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                4094,
+                134,
+                4327,
+                807
+            ],
+            "contents": "自民党公認\n@\nだ\n(",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        },
+        {
+            "box": [
+                3770,
+                239,
+                4105,
+                1326
+            ],
+            "contents": "自由ともあぎ",
+            "direction": "vertical",
+            "order": 56,
+            "role": null
+        },
+        {
+            "box": [
+                3796,
+                1313,
+                4280,
+                1384
+            ],
+            "contents": "南河内を元気に!",
+            "direction": "horizontal",
+            "order": 57,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "沿いに遊歩道を含めた親水空間の拡張を推進します。",
+            "det_score": 0.8419384525481305,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    1373
+                ],
+                [
+                    817,
+                    1373
+                ],
+                [
+                    817,
+                    1406
+                ],
+                [
+                    46,
+                    1406
+                ]
+            ],
+            "rec_score": 0.9974727630615234
+        },
+        {
+            "content": "推進します。",
+            "det_score": 0.8688138296068337,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    1365
+                ],
+                [
+                    1228,
+                    1365
+                ],
+                [
+                    1228,
+                    1406
+                ],
+                [
+                    1045,
+                    1406
+                ]
+            ],
+            "rec_score": 0.9999545812606812
+        },
+        {
+            "content": "長野線」の整備や府道「堺大和高田線」の拡幅と、大和川",
+            "det_score": 0.8043084454206733,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    1334
+                ],
+                [
+                    863,
+                    1334
+                ],
+                [
+                    863,
+                    1367
+                ],
+                [
+                    49,
+                    1367
+                ]
+            ],
+            "rec_score": 0.7948766946792603
+        },
+        {
+            "content": "地域資源を活かした食事や体験等を楽しむ観光振興を",
+            "det_score": 0.740824663739281,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1051,
+                    1329
+                ],
+                [
+                    1867,
+                    1329
+                ],
+                [
+                    1867,
+                    1362
+                ],
+                [
+                    1051,
+                    1362
+                ]
+            ],
+            "rec_score": 0.9984964728355408
+        },
+        {
+            "content": "南河内を元気に!",
+            "det_score": 0.871401286797805,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3800,
+                    1315
+                ],
+                [
+                    4279,
+                    1315
+                ],
+                [
+                    4279,
+                    1381
+                ],
+                [
+                    3800,
+                    1381
+                ]
+            ],
+            "rec_score": 0.9818481802940369
+        },
+        {
+            "content": "島田はこれからもクリーンな政治を貫き通します!",
+            "det_score": 0.9037928649169972,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1976,
+                    1309
+                ],
+                [
+                    3721,
+                    1309
+                ],
+                [
+                    3721,
+                    1384
+                ],
+                [
+                    1976,
+                    1384
+                ]
+            ],
+            "rec_score": 0.9879154562950134
+        },
+        {
+            "content": "大規模商業施設の近くを通る都市計画道路「大阪河内",
+            "det_score": 0.864019914405352,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    1298
+                ],
+                [
+                    863,
+                    1298
+                ],
+                [
+                    863,
+                    1331
+                ],
+                [
+                    46,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9907578229904175
+        },
+        {
+            "content": "です。楠木正成ゆかりの地を巡り、また、農泊により",
+            "det_score": 0.841205314343855,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1053,
+                    1290
+                ],
+                [
+                    1864,
+                    1290
+                ],
+                [
+                    1864,
+                    1323
+                ],
+                [
+                    1053,
+                    1323
+                ]
+            ],
+            "rec_score": 0.9827935695648193
+        },
+        {
+            "content": "松原市は交通の要緩地のため、道路の渋滞が課題です。",
+            "det_score": 0.7747807533258484,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    1259
+                ],
+                [
+                    852,
+                    1259
+                ],
+                [
+                    852,
+                    1292
+                ],
+                [
+                    49,
+                    1292
+                ]
+            ],
+            "rec_score": 0.9665790796279907
+        },
+        {
+            "content": "千早赤阪村は、多くの人に愛される楠木正成誕生の地",
+            "det_score": 0.8941665984454371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1056,
+                    1256
+                ],
+                [
+                    1867,
+                    1256
+                ],
+                [
+                    1867,
+                    1281
+                ],
+                [
+                    1056,
+                    1281
+                ]
+            ],
+            "rec_score": 0.695337176322937
+        },
+        {
+            "content": "島田は裏金問題·旧統一教会問題とは全く関わりがありません!",
+            "det_score": 0.865549025024332,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1979,
+                    1212
+                ],
+                [
+                    3718,
+                    1215
+                ],
+                [
+                    3718,
+                    1276
+                ],
+                [
+                    1979,
+                    1273
+                ]
+            ],
+            "rec_score": 0.6939244866371155
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7955754974834349,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    1209
+                ],
+                [
+                    316,
+                    1209
+                ],
+                [
+                    316,
+                    1251
+                ],
+                [
+                    155,
+                    1251
+                ]
+            ],
+            "rec_score": 0.9100577235221863
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7884483889835637,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1160,
+                    1206
+                ],
+                [
+                    1312,
+                    1206
+                ],
+                [
+                    1312,
+                    1248
+                ],
+                [
+                    1160,
+                    1248
+                ]
+            ],
+            "rec_score": 0.9837672710418701
+        },
+        {
+            "content": "大和川における親水空間の拡張",
+            "det_score": 0.822721617235784,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    1206
+                ],
+                [
+                    879,
+                    1206
+                ],
+                [
+                    879,
+                    1240
+                ],
+                [
+                    425,
+                    1240
+                ]
+            ],
+            "rec_score": 0.9871467351913452
+        },
+        {
+            "content": "活かして観光振興",
+            "det_score": 0.8281482301740778,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1426,
+                    1198
+                ],
+                [
+                    1682,
+                    1198
+                ],
+                [
+                    1682,
+                    1240
+                ],
+                [
+                    1426,
+                    1240
+                ]
+            ],
+            "rec_score": 0.9997899532318115
+        },
+        {
+            "content": "原市",
+            "det_score": 0.8171737873062644,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    1162
+                ],
+                [
+                    231,
+                    1162
+                ],
+                [
+                    231,
+                    1209
+                ],
+                [
+                    136,
+                    1209
+                ]
+            ],
+            "rec_score": 0.9999772310256958
+        },
+        {
+            "content": "松",
+            "det_score": 0.7298102261241203,
+            "direction": "horizontal",
+            "points": [
+                [
+                    33,
+                    1145
+                ],
+                [
+                    155,
+                    1145
+                ],
+                [
+                    155,
+                    1262
+                ],
+                [
+                    33,
+                    1262
+                ]
+            ],
+            "rec_score": 0.09476112574338913
+        },
+        {
+            "content": "二早赤阪村",
+            "det_score": 0.7504323636642611,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1102,
+                    1156
+                ],
+                [
+                    1323,
+                    1156
+                ],
+                [
+                    1323,
+                    1206
+                ],
+                [
+                    1102,
+                    1206
+                ]
+            ],
+            "rec_score": 0.6731417775154114
+        },
+        {
+            "content": "都市計画道路の整備と",
+            "det_score": 0.8834467075275486,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    1162
+                ],
+                [
+                    751,
+                    1162
+                ],
+                [
+                    751,
+                    1195
+                ],
+                [
+                    425,
+                    1195
+                ]
+            ],
+            "rec_score": 0.9994350075721741
+        },
+        {
+            "content": "楠木正成ゆかりの地や農泊を",
+            "det_score": 0.8631066988860623,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1429,
+                    1156
+                ],
+                [
+                    1837,
+                    1156
+                ],
+                [
+                    1837,
+                    1190
+                ],
+                [
+                    1429,
+                    1190
+                ]
+            ],
+            "rec_score": 0.9268513321876526
+        },
+        {
+            "content": "(板橋Cityマラソン2023)",
+            "det_score": 0.9154896590629281,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3223,
+                    1148
+                ],
+                [
+                    3715,
+                    1148
+                ],
+                [
+                    3715,
+                    1198
+                ],
+                [
+                    3223,
+                    1198
+                ]
+            ],
+            "rec_score": 0.9930616617202759
+        },
+        {
+            "content": "高市内閣において外務大臣政務官に任命される",
+            "det_score": 0.8404299304353324,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1960,
+                    1151
+                ],
+                [
+                    2926,
+                    1151
+                ],
+                [
+                    2926,
+                    1192
+                ],
+                [
+                    1960,
+                    1192
+                ]
+            ],
+            "rec_score": 0.9727334380149841
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.6897951664554106,
+            "direction": "vertical",
+            "points": [
+                [
+                    14,
+                    1151
+                ],
+                [
+                    49,
+                    1151
+                ],
+                [
+                    49,
+                    1253
+                ],
+                [
+                    14,
+                    1253
+                ]
+            ],
+            "rec_score": 0.5649168491363525
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.5908786608299739,
+            "direction": "vertical",
+            "points": [
+                [
+                    1018,
+                    1148
+                ],
+                [
+                    1053,
+                    1148
+                ],
+                [
+                    1053,
+                    1251
+                ],
+                [
+                    1018,
+                    1251
+                ]
+            ],
+            "rec_score": 0.30632105469703674
+        },
+        {
+            "content": "2024年10月、衆議院議員総選挙に初当選",
+            "det_score": 0.8266210692659113,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1957,
+                    1092
+                ],
+                [
+                    2806,
+                    1092
+                ],
+                [
+                    2806,
+                    1134
+                ],
+                [
+                    1957,
+                    1134
+                ]
+            ],
+            "rec_score": 0.9477936029434204
+        },
+        {
+            "content": "推進します。",
+            "det_score": 0.8853351542343246,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    1087
+                ],
+                [
+                    1222,
+                    1087
+                ],
+                [
+                    1222,
+                    1120
+                ],
+                [
+                    1045,
+                    1120
+                ]
+            ],
+            "rec_score": 0.9998748302459717
+        },
+        {
+            "content": "現を推進します。",
+            "det_score": 0.8221688213604915,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    1087
+                ],
+                [
+                    280,
+                    1087
+                ],
+                [
+                    280,
+                    1120
+                ],
+                [
+                    44,
+                    1120
+                ]
+            ],
+            "rec_score": 0.998931348323822
+        },
+        {
+            "content": "2時間50分57秒",
+            "det_score": 0.8742989176394124,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3217,
+                    1051
+                ],
+                [
+                    3718,
+                    1051
+                ],
+                [
+                    3718,
+                    1126
+                ],
+                [
+                    3217,
+                    1126
+                ]
+            ],
+            "rec_score": 0.9997613430023193
+        },
+        {
+            "content": "図るとともに、その販売を通して「道の駅」の活性化を",
+            "det_score": 0.8782350453036897,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    1045
+                ],
+                [
+                    1867,
+                    1045
+                ],
+                [
+                    1867,
+                    1087
+                ],
+                [
+                    1045,
+                    1087
+                ]
+            ],
+            "rec_score": 0.9994779229164124
+        },
+        {
+            "content": "と、その道路の途中から堺方面につながる道路の早期実",
+            "det_score": 0.8530159305971606,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    1045
+                ],
+                [
+                    863,
+                    1045
+                ],
+                [
+                    863,
+                    1078
+                ],
+                [
+                    46,
+                    1078
+                ]
+            ],
+            "rec_score": 0.5223509073257446
+        },
+        {
+            "content": "第6代河内長野市長に就任(2期8年)。",
+            "det_score": 0.8910379628444154,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1952,
+                    1028
+                ],
+                [
+                    2763,
+                    1031
+                ],
+                [
+                    2763,
+                    1081
+                ],
+                [
+                    1952,
+                    1078
+                ]
+            ],
+            "rec_score": 0.9857299327850342
+        },
+        {
+            "content": "ツの一大産地です。南河内産のフルーツのブランド化を",
+            "det_score": 0.7672678034755525,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1048,
+                    1012
+                ],
+                [
+                    1864,
+                    1012
+                ],
+                [
+                    1864,
+                    1045
+                ],
+                [
+                    1048,
+                    1045
+                ]
+            ],
+            "rec_score": 0.9863818883895874
+        },
+        {
+            "content": "消防署横を通る都市計画道路「大阪河内長野線」の延伸",
+            "det_score": 0.7557146895000834,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    1012
+                ],
+                [
+                    863,
+                    1012
+                ],
+                [
+                    863,
+                    1045
+                ],
+                [
+                    49,
+                    1045
+                ]
+            ],
+            "rec_score": 0.7023961544036865
+        },
+        {
+            "content": "マラソンの自己ベストは",
+            "det_score": 0.818425235323881,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3220,
+                    992
+                ],
+                [
+                    3707,
+                    992
+                ],
+                [
+                    3707,
+                    1042
+                ],
+                [
+                    3220,
+                    1042
+                ]
+            ],
+            "rec_score": 0.9986940026283264
+        },
+        {
+            "content": "地方自治体の運営に」という思いのもと、",
+            "det_score": 0.8525349818544038,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1954,
+                    973
+                ],
+                [
+                    2722,
+                    973
+                ],
+                [
+                    2722,
+                    1023
+                ],
+                [
+                    1954,
+                    1023
+                ]
+            ],
+            "rec_score": 0.9986370801925659
+        },
+        {
+            "content": "河南町は、いちじくや苺をはじめ、大阪府におけるフルー",
+            "det_score": 0.8524544600369799,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    970
+                ],
+                [
+                    1870,
+                    967
+                ],
+                [
+                    1870,
+                    1009
+                ],
+                [
+                    1045,
+                    1012
+                ]
+            ],
+            "rec_score": 0.9631420373916626
+        },
+        {
+            "content": "河内長野市と堺·大阪市内を結ぶ幹線道路が課題です。",
+            "det_score": 0.8724143425107518,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    973
+                ],
+                [
+                    849,
+                    973
+                ],
+                [
+                    849,
+                    1006
+                ],
+                [
+                    46,
+                    1006
+                ]
+            ],
+            "rec_score": 0.9890841245651245
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7867958497639014,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1162,
+                    934
+                ],
+                [
+                    1309,
+                    934
+                ],
+                [
+                    1309,
+                    967
+                ],
+                [
+                    1162,
+                    967
+                ]
+            ],
+            "rec_score": 0.9957500100135803
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7523643022087076,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    926
+                ],
+                [
+                    308,
+                    926
+                ],
+                [
+                    308,
+                    967
+                ],
+                [
+                    155,
+                    967
+                ]
+            ],
+            "rec_score": 0.998631477355957
+        },
+        {
+            "content": "「道の駅」の活性化",
+            "det_score": 0.8196409696409869,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1434,
+                    917
+                ],
+                [
+                    1696,
+                    917
+                ],
+                [
+                    1696,
+                    959
+                ],
+                [
+                    1434,
+                    959
+                ]
+            ],
+            "rec_score": 0.9990761876106262
+        },
+        {
+            "content": "研究科准教授を経て、「経営学の考え方を",
+            "det_score": 0.8435248654686509,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1960,
+                    917
+                ],
+                [
+                    2779,
+                    917
+                ],
+                [
+                    2779,
+                    959
+                ],
+                [
+                    1960,
+                    959
+                ]
+            ],
+            "rec_score": 0.9897292256355286
+        },
+        {
+            "content": "堺アクセス道路の早期実現",
+            "det_score": 0.8276901359172992,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    917
+                ],
+                [
+                    855,
+                    917
+                ],
+                [
+                    855,
+                    959
+                ],
+                [
+                    425,
+                    959
+                ]
+            ],
+            "rec_score": 0.9995275139808655
+        },
+        {
+            "content": "南町",
+            "det_score": 0.7646181831250385,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1140,
+                    878
+                ],
+                [
+                    1238,
+                    878
+                ],
+                [
+                    1238,
+                    934
+                ],
+                [
+                    1140,
+                    934
+                ]
+            ],
+            "rec_score": 0.9999974966049194
+        },
+        {
+            "content": "河",
+            "det_score": 0.5562606130165663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1040,
+                    867
+                ],
+                [
+                    1143,
+                    867
+                ],
+                [
+                    1143,
+                    981
+                ],
+                [
+                    1040,
+                    981
+                ]
+            ],
+            "rec_score": 0.9243441224098206
+        },
+        {
+            "content": "河",
+            "det_score": 0.5990097589614823,
+            "direction": "horizontal",
+            "points": [
+                [
+                    27,
+                    867
+                ],
+                [
+                    142,
+                    867
+                ],
+                [
+                    142,
+                    978
+                ],
+                [
+                    27,
+                    978
+                ]
+            ],
+            "rec_score": 0.9452641010284424
+        },
+        {
+            "content": "内長野市",
+            "det_score": 0.7960376758178075,
+            "direction": "horizontal",
+            "points": [
+                [
+                    135,
+                    876
+                ],
+                [
+                    320,
+                    869
+                ],
+                [
+                    322,
+                    922
+                ],
+                [
+                    137,
+                    929
+                ]
+            ],
+            "rec_score": 0.9993504881858826
+        },
+        {
+            "content": "フルーツの一大産地として",
+            "det_score": 0.8564525422036006,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1426,
+                    873
+                ],
+                [
+                    1802,
+                    873
+                ],
+                [
+                    1802,
+                    914
+                ],
+                [
+                    1426,
+                    914
+                ]
+            ],
+            "rec_score": 0.9540945887565613
+        },
+        {
+            "content": "都市計画道路の整備と",
+            "det_score": 0.8732501498763523,
+            "direction": "horizontal",
+            "points": [
+                [
+                    427,
+                    875
+                ],
+                [
+                    789,
+                    875
+                ],
+                [
+                    789,
+                    909
+                ],
+                [
+                    427,
+                    909
+                ]
+            ],
+            "rec_score": 0.99920254945755
+        },
+        {
+            "content": "全力疾走]",
+            "det_score": 0.5748537101127483,
+            "direction": "vertical",
+            "points": [
+                [
+                    1018,
+                    870
+                ],
+                [
+                    1053,
+                    870
+                ],
+                [
+                    1053,
+                    973
+                ],
+                [
+                    1018,
+                    973
+                ]
+            ],
+            "rec_score": 0.485249400138855
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.7206891210508996,
+            "direction": "vertical",
+            "points": [
+                [
+                    16,
+                    864
+                ],
+                [
+                    49,
+                    864
+                ],
+                [
+                    49,
+                    967
+                ],
+                [
+                    16,
+                    967
+                ]
+            ],
+            "rec_score": 0.9972387552261353
+        },
+        {
+            "content": "民間企業に勤務した後、神戸大学経営学",
+            "det_score": 0.9310092710078081,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1960,
+                    859
+                ],
+                [
+                    2776,
+                    859
+                ],
+                [
+                    2776,
+                    900
+                ],
+                [
+                    1960,
+                    900
+                ]
+            ],
+            "rec_score": 0.9967492818832397
+        },
+        {
+            "content": "島田智明",
+            "det_score": 0.8944720371247649,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2844,
+                    845
+                ],
+                [
+                    2967,
+                    845
+                ],
+                [
+                    2967,
+                    889
+                ],
+                [
+                    2844,
+                    889
+                ]
+            ],
+            "rec_score": 0.9976669549942017
+        },
+        {
+            "content": "Q検索",
+            "det_score": 0.7871512546654671,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3111,
+                    842
+                ],
+                [
+                    3209,
+                    842
+                ],
+                [
+                    3209,
+                    887
+                ],
+                [
+                    3111,
+                    887
+                ]
+            ],
+            "rec_score": 0.6431034803390503
+        },
+        {
+            "content": "振興を推進します。",
+            "det_score": 0.8226610213819177,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    809
+                ],
+                [
+                    335,
+                    809
+                ],
+                [
+                    335,
+                    842
+                ],
+                [
+                    44,
+                    842
+                ]
+            ],
+            "rec_score": 0.9997556805610657
+        },
+        {
+            "content": "推進します。",
+            "det_score": 0.8782483893211441,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    803
+                ],
+                [
+                    1230,
+                    803
+                ],
+                [
+                    1230,
+                    848
+                ],
+                [
+                    1045,
+                    848
+                ]
+            ],
+            "rec_score": 0.9999732971191406
+        },
+        {
+            "content": "フランスINSEAD(経営学博士)卒業。",
+            "det_score": 0.8703942448004831,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1957,
+                    798
+                ],
+                [
+                    2684,
+                    798
+                ],
+                [
+                    2684,
+                    848
+                ],
+                [
+                    1957,
+                    848
+                ]
+            ],
+            "rec_score": 0.8589403033256531
+        },
+        {
+            "content": "である竹内街道沿いの歴史文化遺産を楽しむ観光振興を",
+            "det_score": 0.8539620039306537,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1051,
+                    773
+                ],
+                [
+                    1867,
+                    773
+                ],
+                [
+                    1867,
+                    806
+                ],
+                [
+                    1051,
+                    806
+                ]
+            ],
+            "rec_score": 0.9967431426048279
+        },
+        {
+            "content": "利便性を活かし、訪日外国人観光客を中心に、観光",
+            "det_score": 0.8362198491082635,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    767
+                ],
+                [
+                    863,
+                    767
+                ],
+                [
+                    863,
+                    800
+                ],
+                [
+                    46,
+                    800
+                ]
+            ],
+            "rec_score": 0.9695859551429749
+        },
+        {
+            "content": "シンガポール国立大学(MBA).",
+            "det_score": 0.8800582060305943,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1954,
+                    739
+                ],
+                [
+                    2578,
+                    739
+                ],
+                [
+                    2578,
+                    781
+                ],
+                [
+                    1954,
+                    781
+                ]
+            ],
+            "rec_score": 0.7532906532287598
+        },
+        {
+            "content": "ます。聖徳太子ゆかりの地を巡り、また、日本最古の官道",
+            "det_score": 0.8436047398031115,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1051,
+                    734
+                ],
+                [
+                    1867,
+                    734
+                ],
+                [
+                    1867,
+                    767
+                ],
+                [
+                    1051,
+                    767
+                ]
+            ],
+            "rec_score": 0.569200336933136
+        },
+        {
+            "content": "保存地区に選定されている地域です。駅からも近い",
+            "det_score": 0.8444166671331614,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    734
+                ],
+                [
+                    863,
+                    734
+                ],
+                [
+                    863,
+                    767
+                ],
+                [
+                    49,
+                    767
+                ]
+            ],
+            "rec_score": 0.9967265129089355
+        },
+        {
+            "content": "だ",
+            "det_score": 0.5687751057277243,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4094,
+                    692
+                ],
+                [
+                    4164,
+                    692
+                ],
+                [
+                    4164,
+                    773
+                ],
+                [
+                    4094,
+                    773
+                ]
+            ],
+            "rec_score": 0.9841073751449585
+        },
+        {
+            "content": "太子町には、多くの人に愛される聖徳太子の御廟所があり",
+            "det_score": 0.7541076425576474,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1048,
+                    692
+                ],
+                [
+                    1867,
+                    692
+                ],
+                [
+                    1867,
+                    734
+                ],
+                [
+                    1048,
+                    734
+                ]
+            ],
+            "rec_score": 0.9076166152954102
+        },
+        {
+            "content": "寺内町は、大阪府内で唯一、国の重要伝統的建造物群",
+            "det_score": 0.7591115009889268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    695
+                ],
+                [
+                    866,
+                    695
+                ],
+                [
+                    866,
+                    728
+                ],
+                [
+                    46,
+                    728
+                ]
+            ],
+            "rec_score": 0.9959076642990112
+        },
+        {
+            "content": "東京大学大学院(理)、",
+            "det_score": 0.829238573765036,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1954,
+                    681
+                ],
+                [
+                    2390,
+                    681
+                ],
+                [
+                    2390,
+                    731
+                ],
+                [
+                    1954,
+                    731
+                ]
+            ],
+            "rec_score": 0.9784010648727417
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7997748661447655,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1162,
+                    653
+                ],
+                [
+                    1312,
+                    653
+                ],
+                [
+                    1312,
+                    686
+                ],
+                [
+                    1162,
+                    686
+                ]
+            ],
+            "rec_score": 0.9957273602485657
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.8194199058759425,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    650
+                ],
+                [
+                    308,
+                    650
+                ],
+                [
+                    308,
+                    692
+                ],
+                [
+                    155,
+                    692
+                ]
+            ],
+            "rec_score": 0.954481303691864
+        },
+        {
+            "content": "を活かして観光振興",
+            "det_score": 0.9018100544202086,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1432,
+                    639
+                ],
+                [
+                    1712,
+                    639
+                ],
+                [
+                    1712,
+                    681
+                ],
+                [
+                    1432,
+                    681
+                ]
+            ],
+            "rec_score": 0.9999455213546753
+        },
+        {
+            "content": "活かして観光振興",
+            "det_score": 0.9090220640790923,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    639
+                ],
+                [
+                    713,
+                    639
+                ],
+                [
+                    713,
+                    681
+                ],
+                [
+                    425,
+                    681
+                ]
+            ],
+            "rec_score": 0.9999390840530396
+        },
+        {
+            "content": "大阪星光学院中高校、京都大学(工)、",
+            "det_score": 0.9405789402249443,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1952,
+                    623
+                ],
+                [
+                    2711,
+                    620
+                ],
+                [
+                    2711,
+                    670
+                ],
+                [
+                    1952,
+                    673
+                ]
+            ],
+            "rec_score": 0.7797339558601379
+        },
+        {
+            "content": "宣",
+            "det_score": 0.6250217490616035,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    592
+                ],
+                [
+                    142,
+                    592
+                ],
+                [
+                    142,
+                    698
+                ],
+                [
+                    44,
+                    698
+                ]
+            ],
+            "rec_score": 0.4813508689403534
+        },
+        {
+            "content": "-子町",
+            "det_score": 0.7196313191205264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1124,
+                    598
+                ],
+                [
+                    1238,
+                    598
+                ],
+                [
+                    1238,
+                    653
+                ],
+                [
+                    1124,
+                    653
+                ]
+            ],
+            "rec_score": 0.7897403240203857
+        },
+        {
+            "content": "2017年4月",
+            "det_score": 0.6657762011681698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1023,
+                    581
+                ],
+                [
+                    1168,
+                    581
+                ],
+                [
+                    1168,
+                    703
+                ],
+                [
+                    1023,
+                    703
+                ]
+            ],
+            "rec_score": 0.01354624330997467
+        },
+        {
+            "content": "田林市",
+            "det_score": 0.845166691224583,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    598
+                ],
+                [
+                    280,
+                    598
+                ],
+                [
+                    280,
+                    650
+                ],
+                [
+                    136,
+                    650
+                ]
+            ],
+            "rec_score": 0.9999152421951294
+        },
+        {
+            "content": "聖徳太子ゆかりの地や竹内街道",
+            "det_score": 0.7584553162090196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1429,
+                    595
+                ],
+                [
+                    1875,
+                    595
+                ],
+                [
+                    1875,
+                    636
+                ],
+                [
+                    1429,
+                    636
+                ]
+            ],
+            "rec_score": 0.9977527260780334
+        },
+        {
+            "content": "寺内町の歴史ある街並みを",
+            "det_score": 0.842174464279641,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    595
+                ],
+                [
+                    863,
+                    595
+                ],
+                [
+                    863,
+                    636
+                ],
+                [
+                    425,
+                    636
+                ]
+            ],
+            "rec_score": 0.9993276000022888
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.5174602253929429,
+            "direction": "vertical",
+            "points": [
+                [
+                    1018,
+                    589
+                ],
+                [
+                    1053,
+                    589
+                ],
+                [
+                    1053,
+                    689
+                ],
+                [
+                    1018,
+                    689
+                ]
+            ],
+            "rec_score": 0.9907101988792419
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.7225239395487065,
+            "direction": "vertical",
+            "points": [
+                [
+                    16,
+                    586
+                ],
+                [
+                    49,
+                    586
+                ],
+                [
+                    49,
+                    689
+                ],
+                [
+                    16,
+                    689
+                ]
+            ],
+            "rec_score": 0.9972959756851196
+        },
+        {
+            "content": "1969年生まれ。河内長野市出身。",
+            "det_score": 0.8802051711523116,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1960,
+                    567
+                ],
+                [
+                    2621,
+                    567
+                ],
+                [
+                    2621,
+                    609
+                ],
+                [
+                    1960,
+                    609
+                ]
+            ],
+            "rec_score": 0.566145122051239
+        },
+        {
+            "content": "(",
+            "det_score": 0.7096664308546445,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4099,
+                    539
+                ],
+                [
+                    4159,
+                    539
+                ],
+                [
+                    4159,
+                    617
+                ],
+                [
+                    4099,
+                    617
+                ]
+            ],
+            "rec_score": 0.1391119509935379
+        },
+        {
+            "content": "推進します。",
+            "det_score": 0.8473611008841545,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1045,
+                    525
+                ],
+                [
+                    1230,
+                    525
+                ],
+                [
+                    1230,
+                    567
+                ],
+                [
+                    1045,
+                    567
+                ]
+            ],
+            "rec_score": 0.9999468326568604
+        },
+        {
+            "content": "の拡幅を推進します。",
+            "det_score": 0.9195681304308566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    528
+                ],
+                [
+                    346,
+                    528
+                ],
+                [
+                    346,
+                    561
+                ],
+                [
+                    46,
+                    561
+                ]
+            ],
+            "rec_score": 0.9989717602729797
+        },
+        {
+            "content": "ます。規制緩和により常設店舗を設置し、にぎわい創出を",
+            "det_score": 0.7783736481965776,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1051,
+                    492
+                ],
+                [
+                    1867,
+                    492
+                ],
+                [
+                    1867,
+                    525
+                ],
+                [
+                    1051,
+                    525
+                ]
+            ],
+            "rec_score": 0.9904080033302307
+        },
+        {
+            "content": "計画道路「大阪河内長野線」の整備と、多数ある狭除道路",
+            "det_score": 0.7899119796504337,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    489
+                ],
+                [
+                    866,
+                    489
+                ],
+                [
+                    866,
+                    523
+                ],
+                [
+                    46,
+                    523
+                ]
+            ],
+            "rec_score": 0.5915812253952026
+        },
+        {
+            "content": "しまだともあきプロフィール",
+            "det_score": 0.9322943007128632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1960,
+                    478
+                ],
+                [
+                    2575,
+                    481
+                ],
+                [
+                    2575,
+                    534
+                ],
+                [
+                    1960,
+                    531
+                ]
+            ],
+            "rec_score": 0.9951874613761902
+        },
+        {
+            "content": "渋滞や狭除道路の多さが課題です。余部地区を通る都市",
+            "det_score": 0.8461874921905234,
+            "direction": "horizontal",
+            "points": [
+                [
+                    52,
+                    459
+                ],
+                [
+                    866,
+                    459
+                ],
+                [
+                    866,
+                    484
+                ],
+                [
+                    52,
+                    484
+                ]
+            ],
+            "rec_score": 0.48343217372894287
+        },
+        {
+            "content": "狭山池は、史跡のため、様々な規制の対象となってい",
+            "det_score": 0.8350878715713653,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1051,
+                    453
+                ],
+                [
+                    1867,
+                    453
+                ],
+                [
+                    1867,
+                    486
+                ],
+                [
+                    1051,
+                    486
+                ]
+            ],
+            "rec_score": 0.9844825863838196
+        },
+        {
+            "content": "(元大阪南部高速道路事業化促進協議会会長 任期:2016年8月3日~2023年5月27日)",
+            "det_score": 0.9124316179102007,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1924,
+                    414
+                ],
+                [
+                    3266,
+                    411
+                ],
+                [
+                    3266,
+                    453
+                ],
+                [
+                    1924,
+                    456
+                ]
+            ],
+            "rec_score": 0.9935898184776306
+        },
+        {
+            "content": "堺市美原区は急速に都市化が進みましたが、幹線道路の",
+            "det_score": 0.7254836719704756,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    417
+                ],
+                [
+                    866,
+                    417
+                ],
+                [
+                    866,
+                    450
+                ],
+                [
+                    46,
+                    450
+                ]
+            ],
+            "rec_score": 0.9976029992103577
+        },
+        {
+            "content": "近隣市町村からも多くの人が憩いの場として利用する",
+            "det_score": 0.8626211924968084,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1051,
+                    414
+                ],
+                [
+                    1867,
+                    414
+                ],
+                [
+                    1867,
+                    447
+                ],
+                [
+                    1051,
+                    447
+                ]
+            ],
+            "rec_score": 0.9790871739387512
+        },
+        {
+            "content": "@",
+            "det_score": 0.6244805338456458,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4096,
+                    387
+                ],
+                [
+                    4167,
+                    395
+                ],
+                [
+                    4157,
+                    486
+                ],
+                [
+                    4086,
+                    479
+                ]
+            ],
+            "rec_score": 0.22854608297348022
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7664091864067489,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1157,
+                    370
+                ],
+                [
+                    1312,
+                    370
+                ],
+                [
+                    1312,
+                    411
+                ],
+                [
+                    1157,
+                    411
+                ]
+            ],
+            "rec_score": 0.9996369481086731
+        },
+        {
+            "content": "をもっと!",
+            "det_score": 0.7955907048850224,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    370
+                ],
+                [
+                    308,
+                    370
+                ],
+                [
+                    308,
+                    411
+                ],
+                [
+                    155,
+                    411
+                ]
+            ],
+            "rec_score": 0.9991470575332642
+        },
+        {
+            "content": "多数ある狭除道路の拡幅",
+            "det_score": 0.8475206968342436,
+            "direction": "horizontal",
+            "points": [
+                [
+                    430,
+                    367
+                ],
+                [
+                    830,
+                    367
+                ],
+                [
+                    830,
+                    400
+                ],
+                [
+                    430,
+                    400
+                ]
+            ],
+            "rec_score": 0.582381010055542
+        },
+        {
+            "content": "に常設店舗を設置",
+            "det_score": 0.812748005661634,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1429,
+                    359
+                ],
+                [
+                    1685,
+                    359
+                ],
+                [
+                    1685,
+                    400
+                ],
+                [
+                    1429,
+                    400
+                ]
+            ],
+            "rec_score": 0.9999164342880249
+        },
+        {
+            "content": "自由ともあぎ",
+            "det_score": 0.8149150249387581,
+            "direction": "vertical",
+            "points": [
+                [
+                    3770,
+                    239
+                ],
+                [
+                    4105,
+                    239
+                ],
+                [
+                    4105,
+                    1326
+                ],
+                [
+                    3770,
+                    1326
+                ]
+            ],
+            "rec_score": 0.023989558219909668
+        },
+        {
+            "content": "大阪南部高速道路の実現を推進します!",
+            "det_score": 0.9105067331122585,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1919,
+                    317
+                ],
+                [
+                    3274,
+                    311
+                ],
+                [
+                    3275,
+                    395
+                ],
+                [
+                    1919,
+                    400
+                ]
+            ],
+            "rec_score": 0.9942394495010376
+        },
+        {
+            "content": "8つの地域で全力疾走!",
+            "det_score": 0.8361380274399777,
+            "direction": "vertical",
+            "points": [
+                [
+                    906,
+                    306
+                ],
+                [
+                    1013,
+                    306
+                ],
+                [
+                    1013,
+                    1398
+                ],
+                [
+                    906,
+                    1398
+                ]
+            ],
+            "rec_score": 0.9992585182189941
+        },
+        {
+            "content": "市美原区",
+            "det_score": 0.7663753920761573,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    322
+                ],
+                [
+                    316,
+                    322
+                ],
+                [
+                    316,
+                    367
+                ],
+                [
+                    136,
+                    367
+                ]
+            ],
+            "rec_score": 0.9999752044677734
+        },
+        {
+            "content": "阪狭山市",
+            "det_score": 0.8003180999213747,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1140,
+                    314
+                ],
+                [
+                    1328,
+                    314
+                ],
+                [
+                    1328,
+                    375
+                ],
+                [
+                    1140,
+                    375
+                ]
+            ],
+            "rec_score": 0.9998223781585693
+        },
+        {
+            "content": "大",
+            "det_score": 0.6416582585450245,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1037,
+                    300
+                ],
+                [
+                    1160,
+                    300
+                ],
+                [
+                    1160,
+                    420
+                ],
+                [
+                    1037,
+                    420
+                ]
+            ],
+            "rec_score": 0.26368212699890137
+        },
+        {
+            "content": "都市計画道路の整備と",
+            "det_score": 0.829412142221676,
+            "direction": "horizontal",
+            "points": [
+                [
+                    425,
+                    317
+                ],
+                [
+                    795,
+                    317
+                ],
+                [
+                    795,
+                    359
+                ],
+                [
+                    425,
+                    359
+                ]
+            ],
+            "rec_score": 0.9997274279594421
+        },
+        {
+            "content": "堺",
+            "det_score": 0.5453682190482666,
+            "direction": "horizontal",
+            "points": [
+                [
+                    24,
+                    300
+                ],
+                [
+                    150,
+                    300
+                ],
+                [
+                    150,
+                    420
+                ],
+                [
+                    24,
+                    420
+                ]
+            ],
+            "rec_score": 0.08479302376508713
+        },
+        {
+            "content": "規制緩和により史跡「狭山池」",
+            "det_score": 0.8794512857036728,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1418,
+                    308
+                ],
+                [
+                    1846,
+                    311
+                ],
+                [
+                    1845,
+                    361
+                ],
+                [
+                    1418,
+                    358
+                ]
+            ],
+            "rec_score": 0.9978499412536621
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.670523106506685,
+            "direction": "vertical",
+            "points": [
+                [
+                    1018,
+                    311
+                ],
+                [
+                    1053,
+                    311
+                ],
+                [
+                    1053,
+                    414
+                ],
+                [
+                    1018,
+                    414
+                ]
+            ],
+            "rec_score": 0.4683729410171509
+        },
+        {
+            "content": "全力疾走",
+            "det_score": 0.7325511709468006,
+            "direction": "vertical",
+            "points": [
+                [
+                    16,
+                    309
+                ],
+                [
+                    49,
+                    309
+                ],
+                [
+                    49,
+                    411
+                ],
+                [
+                    16,
+                    411
+                ]
+            ],
+            "rec_score": 0.8182673454284668
+        },
+        {
+            "content": "働いて、働いて、働いて、働いて、働いて、働いります。",
+            "det_score": 0.8976371583228449,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    189
+                ],
+                [
+                    3658,
+                    189
+                ],
+                [
+                    3658,
+                    306
+                ],
+                [
+                    109,
+                    306
+                ]
+            ],
+            "rec_score": 0.05532292649149895
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8549441644863767,
+            "direction": "vertical",
+            "points": [
+                [
+                    4172,
+                    129
+                ],
+                [
+                    4325,
+                    127
+                ],
+                [
+                    4331,
+                    799
+                ],
+                [
+                    4179,
+                    801
+                ]
+            ],
+            "rec_score": 0.848687469959259
+        },
+        {
+            "content": "市長経験を活かして、未来へ全力疾走!",
+            "det_score": 0.8996161766815658,
+            "direction": "horizontal",
+            "points": [
+                [
+                    106,
+                    19
+                ],
+                [
+                    3729,
+                    17
+                ],
+                [
+                    3729,
+                    153
+                ],
+                [
+                    106,
+                    156
+                ]
+            ],
+            "rec_score": 0.9272891283035278
+        }
+    ]
+}

@@ -1,0 +1,1892 @@
+{
+    "figures": [
+        {
+            "box": [
+                106,
+                374,
+                706,
+                991
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        202,
+                        414,
+                        618,
+                        564
+                    ],
+                    "contents": "国民の不安を\n払拭する",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        121,
+                        574,
+                        689,
+                        674
+                    ],
+                    "contents": "「外国人政策」",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        316,
+                        681,
+                        473,
+                        766
+                    ],
+                    "contents": "Rule",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        160,
+                        894,
+                        649,
+                        974
+                    ],
+                    "contents": "違法外国人ゼロ",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3561,
+                977,
+                3926,
+                1307
+            ],
+            "direction": "horizontal",
+            "order": 35,
+            "paragraphs": [
+                {
+                    "box": [
+                        3548,
+                        1204,
+                        3670,
+                        1267
+                    ],
+                    "contents": "2017年5月",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                4026,
+                71,
+                4384,
+                525
+            ],
+            "direction": "horizontal",
+            "order": 37,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                4028,
+                575,
+                4403,
+                1354
+            ],
+            "direction": "vertical",
+            "order": 38,
+            "paragraphs": [
+                {
+                    "box": [
+                        4030,
+                        576,
+                        4397,
+                        1354
+                    ],
+                    "contents": "りょうせい\n田中町",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                73,
+                71,
+                2413,
+                267
+            ],
+            "contents": "新しい政治へ 私はブレない!",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                917,
+                296,
+                1464,
+                373
+            ],
+            "contents": "|| 7つの政策 !!",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                756,
+                403,
+                1296,
+                474
+            ],
+            "contents": "賃金底上げと投資による",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                860,
+                471,
+                1296,
+                541
+            ],
+            "contents": "『成長の好循環』",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                1048,
+                553,
+                1296,
+                606
+            ],
+            "contents": "誰もが自由に",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                1003,
+                603,
+                1296,
+                656
+            ],
+            "contents": "働ける環境整備",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                764,
+                732,
+                1113,
+                794
+            ],
+            "contents": "政治の信頼を",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                764,
+                809,
+                1001,
+                882
+            ],
+            "contents": "取り戻す",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                767,
+                888,
+                1262,
+                968
+            ],
+            "contents": "『無派閥の覚悟』",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                164,
+                1056,
+                858,
+                1213
+            ],
+            "contents": "地元のために\n田中良生の取組",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1342,
+                364,
+                1544,
+                684
+            ],
+            "contents": "(1)",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1550,
+                414,
+                1986,
+                647
+            ],
+            "contents": "こどもど真ん中!\n「日本を担う\n人材』の育成",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1354,
+                723,
+                1695,
+                804
+            ],
+            "contents": "“いのち”と",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1354,
+                800,
+                1870,
+                883
+            ],
+            "contents": "“なりわい”を守る",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1354,
+                879,
+                1732,
+                959
+            ],
+            "contents": "「国土強靭化」",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                986,
+                1041,
+                1616,
+                1089
+            ],
+            "contents": "埼京線ホームドア早期設置要望",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                986,
+                1112,
+                1575,
+                1160
+            ],
+            "contents": "戸田蕨衛生センター修繕支援",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                972,
+                1182,
+                1702,
+                1232
+            ],
+            "contents": "出産費·こども医療費の「実質無償化」を推進",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                2067,
+                399,
+                2350,
+                662
+            ],
+            "contents": "「総合的\nな国力』\nで国益を守り抜く\n外交·防衛",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                2069,
+                768,
+                2341,
+                821
+            ],
+            "contents": "時代に即した",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                2057,
+                832,
+                2361,
+                897
+            ],
+            "contents": "『憲法改正』",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2133,
+                906,
+                2279,
+                962
+            ],
+            "contents": "の実現",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1783,
+                1041,
+                2501,
+                1090
+            ],
+            "contents": "看護師·介護士の処遇改善·賃上げ",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1782,
+                1112,
+                2426,
+                1161
+            ],
+            "contents": "京浜東北線ホームドア早期設置",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1745,
+                1121,
+                1804,
+                1150
+            ],
+            "contents": "-",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1795,
+                1183,
+                2544,
+                1232
+            ],
+            "contents": "笹目橋 上流部盛十整備による越水防止",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                2519,
+                90,
+                3959,
+                395
+            ],
+            "contents": "今、日本は大きな時代の分岐点に立っています。政治に求められ\nているのは、進むべき道を示す「責任ある決断」、そして実行力です。\n「美しく、強く、成長する日本をつくる」私は、このビジョンこそが\n今の日本に、そしてこの地域に必要だと確信しています。",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                2509,
+                458,
+                3928,
+                527
+            ],
+            "contents": "政治の安定なくして、この国の成長はありません。",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                2512,
+                549,
+                3911,
+                878
+            ],
+            "contents": "「日本を守り抜く。\n未来を切り拓く。」",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                2507,
+                903,
+                3854,
+                973
+            ],
+            "contents": "私、田中良生に、皆様の未来を託してください。",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2653,
+                1041,
+                3195,
+                1089
+            ],
+            "contents": "| 荒川第二·第三調節池整備",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2648,
+                1112,
+                3207,
+                1161
+            ],
+            "contents": "■ 公立小中学校安全確保支援",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2654,
+                1183,
+                3374,
+                1232
+            ],
+            "contents": "通学路の道路改修·歩道橋架け替え",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                138,
+                1271,
+                3542,
+                1341
+            ],
+            "contents": "自民党\n経歴\n党政務調査会副会長/元 衆議院財務金融委員長/元 内閣府副大臣·国土交通副大臣\nwww.tanaka-ryosei.com/",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                3594,
+                1320,
+                3971,
+                1353
+            ],
+            "contents": "あなたのために、たなカエル。",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "あなたのために、たなカエル。",
+            "det_score": 0.7607016235343681,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3595,
+                    1318
+                ],
+                [
+                    3974,
+                    1318
+                ],
+                [
+                    3974,
+                    1353
+                ],
+                [
+                    3595,
+                    1353
+                ]
+            ],
+            "rec_score": 0.9812981486320496
+        },
+        {
+            "content": "www.tanaka-ryosei.com/",
+            "det_score": 0.8485082066838395,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2816,
+                    1283
+                ],
+                [
+                    3541,
+                    1283
+                ],
+                [
+                    3541,
+                    1336
+                ],
+                [
+                    2816,
+                    1336
+                ]
+            ],
+            "rec_score": 0.9985496401786804
+        },
+        {
+            "content": "党政務調査会副会長/元 衆議院財務金融委員長/元 内閣府副大臣·国土交通副大臣",
+            "det_score": 0.8829838849338955,
+            "direction": "horizontal",
+            "points": [
+                [
+                    573,
+                    1277
+                ],
+                [
+                    2738,
+                    1277
+                ],
+                [
+                    2738,
+                    1330
+                ],
+                [
+                    573,
+                    1330
+                ]
+            ],
+            "rec_score": 0.9488749504089355
+        },
+        {
+            "content": "経歴",
+            "det_score": 0.8032975295701853,
+            "direction": "horizontal",
+            "points": [
+                [
+                    424,
+                    1277
+                ],
+                [
+                    537,
+                    1277
+                ],
+                [
+                    537,
+                    1333
+                ],
+                [
+                    424,
+                    1333
+                ]
+            ],
+            "rec_score": 0.9802822470664978
+        },
+        {
+            "content": "自民党",
+            "det_score": 0.8949961966997839,
+            "direction": "horizontal",
+            "points": [
+                [
+                    129,
+                    1262
+                ],
+                [
+                    354,
+                    1262
+                ],
+                [
+                    354,
+                    1347
+                ],
+                [
+                    129,
+                    1347
+                ]
+            ],
+            "rec_score": 0.9992687106132507
+        },
+        {
+            "content": "2017年5月",
+            "det_score": 0.6023572682269982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3548,
+                    1220
+                ],
+                [
+                    3664,
+                    1204
+                ],
+                [
+                    3670,
+                    1251
+                ],
+                [
+                    3554,
+                    1267
+                ]
+            ],
+            "rec_score": 0.01835855282843113
+        },
+        {
+            "content": "通学路の道路改修·歩道橋架け替え",
+            "det_score": 0.9108978570090055,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2656,
+                    1185
+                ],
+                [
+                    3370,
+                    1185
+                ],
+                [
+                    3370,
+                    1230
+                ],
+                [
+                    2656,
+                    1230
+                ]
+            ],
+            "rec_score": 0.995414137840271
+        },
+        {
+            "content": "笹目橋 上流部盛十整備による越水防止",
+            "det_score": 0.9056965095673021,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1802,
+                    1188
+                ],
+                [
+                    2535,
+                    1188
+                ],
+                [
+                    2535,
+                    1224
+                ],
+                [
+                    1802,
+                    1224
+                ]
+            ],
+            "rec_score": 0.15416570007801056
+        },
+        {
+            "content": "出産費·こども医療費の「実質無償化」を推進",
+            "det_score": 0.9010531542549612,
+            "direction": "horizontal",
+            "points": [
+                [
+                    987,
+                    1188
+                ],
+                [
+                    1689,
+                    1188
+                ],
+                [
+                    1689,
+                    1224
+                ],
+                [
+                    987,
+                    1224
+                ]
+            ],
+            "rec_score": 0.5326372981071472
+        },
+        {
+            "content": "田中良生の取組",
+            "det_score": 0.9098147851432926,
+            "direction": "horizontal",
+            "points": [
+                [
+                    169,
+                    1115
+                ],
+                [
+                    854,
+                    1112
+                ],
+                [
+                    855,
+                    1203
+                ],
+                [
+                    169,
+                    1206
+                ]
+            ],
+            "rec_score": 0.9679170250892639
+        },
+        {
+            "content": "京浜東北線ホームドア早期設置",
+            "det_score": 0.9049564676252206,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1796,
+                    1118
+                ],
+                [
+                    2417,
+                    1118
+                ],
+                [
+                    2417,
+                    1153
+                ],
+                [
+                    1796,
+                    1153
+                ]
+            ],
+            "rec_score": 0.9265992045402527
+        },
+        {
+            "content": "-",
+            "det_score": 0.5024927866955597,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1745,
+                    1121
+                ],
+                [
+                    1804,
+                    1121
+                ],
+                [
+                    1804,
+                    1150
+                ],
+                [
+                    1745,
+                    1150
+                ]
+            ],
+            "rec_score": 0.08982039988040924
+        },
+        {
+            "content": "戸田蕨衛生センター修繕支援",
+            "det_score": 0.9081777096820264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    987,
+                    1118
+                ],
+                [
+                    1566,
+                    1118
+                ],
+                [
+                    1566,
+                    1153
+                ],
+                [
+                    987,
+                    1153
+                ]
+            ],
+            "rec_score": 0.3328039348125458
+        },
+        {
+            "content": "■ 公立小中学校安全確保支援",
+            "det_score": 0.8759458490422827,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2600,
+                    1112
+                ],
+                [
+                    3198,
+                    1112
+                ],
+                [
+                    3198,
+                    1156
+                ],
+                [
+                    2600,
+                    1156
+                ]
+            ],
+            "rec_score": 0.5144288539886475
+        },
+        {
+            "content": "地元のために",
+            "det_score": 0.8692378069809142,
+            "direction": "horizontal",
+            "points": [
+                [
+                    374,
+                    1059
+                ],
+                [
+                    649,
+                    1059
+                ],
+                [
+                    649,
+                    1103
+                ],
+                [
+                    374,
+                    1103
+                ]
+            ],
+            "rec_score": 0.9999269247055054
+        },
+        {
+            "content": "埼京線ホームドア早期設置要望",
+            "det_score": 0.9059863095185017,
+            "direction": "horizontal",
+            "points": [
+                [
+                    995,
+                    1047
+                ],
+                [
+                    1608,
+                    1047
+                ],
+                [
+                    1608,
+                    1083
+                ],
+                [
+                    995,
+                    1083
+                ]
+            ],
+            "rec_score": 0.956879198551178
+        },
+        {
+            "content": "| 荒川第二·第三調節池整備",
+            "det_score": 0.8920547594157024,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2597,
+                    1044
+                ],
+                [
+                    3187,
+                    1038
+                ],
+                [
+                    3187,
+                    1082
+                ],
+                [
+                    2597,
+                    1089
+                ]
+            ],
+            "rec_score": 0.25536733865737915
+        },
+        {
+            "content": "看護師·介護士の処遇改善·賃上げ",
+            "det_score": 0.9031258645496345,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1799,
+                    1041
+                ],
+                [
+                    2493,
+                    1041
+                ],
+                [
+                    2493,
+                    1085
+                ],
+                [
+                    1799,
+                    1085
+                ]
+            ],
+            "rec_score": 0.9956216216087341
+        },
+        {
+            "content": "りょうせい",
+            "det_score": 0.7425589922529,
+            "direction": "vertical",
+            "points": [
+                [
+                    4289,
+                    980
+                ],
+                [
+                    4393,
+                    980
+                ],
+                [
+                    4393,
+                    1347
+                ],
+                [
+                    4289,
+                    1347
+                ]
+            ],
+            "rec_score": 0.8873931765556335
+        },
+        {
+            "content": "私、田中良生に、皆様の未来を託してください。",
+            "det_score": 0.89886634684624,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2516,
+                    906
+                ],
+                [
+                    3845,
+                    906
+                ],
+                [
+                    3845,
+                    968
+                ],
+                [
+                    2516,
+                    968
+                ]
+            ],
+            "rec_score": 0.9855839014053345
+        },
+        {
+            "content": "の実現",
+            "det_score": 0.8593087856547307,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2133,
+                    906
+                ],
+                [
+                    2279,
+                    906
+                ],
+                [
+                    2279,
+                    962
+                ],
+                [
+                    2133,
+                    962
+                ]
+            ],
+            "rec_score": 0.9997682571411133
+        },
+        {
+            "content": "違法外国人ゼロ",
+            "det_score": 0.8977685908491316,
+            "direction": "horizontal",
+            "points": [
+                [
+                    160,
+                    894
+                ],
+                [
+                    649,
+                    894
+                ],
+                [
+                    649,
+                    974
+                ],
+                [
+                    160,
+                    974
+                ]
+            ],
+            "rec_score": 0.9964361786842346
+        },
+        {
+            "content": "『無派閥の覚悟』",
+            "det_score": 0.8882913768227748,
+            "direction": "horizontal",
+            "points": [
+                [
+                    768,
+                    888
+                ],
+                [
+                    1262,
+                    895
+                ],
+                [
+                    1261,
+                    968
+                ],
+                [
+                    767,
+                    962
+                ]
+            ],
+            "rec_score": 0.16427557170391083
+        },
+        {
+            "content": "「国土強靭化」",
+            "det_score": 0.9013832453500632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1355,
+                    879
+                ],
+                [
+                    1732,
+                    886
+                ],
+                [
+                    1731,
+                    959
+                ],
+                [
+                    1354,
+                    953
+                ]
+            ],
+            "rec_score": 0.5837852954864502
+        },
+        {
+            "content": "『憲法改正』",
+            "det_score": 0.8894045431372808,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2057,
+                    832
+                ],
+                [
+                    2361,
+                    832
+                ],
+                [
+                    2361,
+                    897
+                ],
+                [
+                    2057,
+                    897
+                ]
+            ],
+            "rec_score": 0.6952881217002869
+        },
+        {
+            "content": "取り戻す",
+            "det_score": 0.8943122368099635,
+            "direction": "horizontal",
+            "points": [
+                [
+                    764,
+                    809
+                ],
+                [
+                    1001,
+                    809
+                ],
+                [
+                    1001,
+                    882
+                ],
+                [
+                    764,
+                    882
+                ]
+            ],
+            "rec_score": 0.9999847412109375
+        },
+        {
+            "content": "“なりわい”を守る",
+            "det_score": 0.8729955427175344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1356,
+                    800
+                ],
+                [
+                    1870,
+                    809
+                ],
+                [
+                    1868,
+                    883
+                ],
+                [
+                    1354,
+                    873
+                ]
+            ],
+            "rec_score": 0.9455760717391968
+        },
+        {
+            "content": "時代に即した",
+            "det_score": 0.8617483297394494,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2069,
+                    768
+                ],
+                [
+                    2341,
+                    768
+                ],
+                [
+                    2341,
+                    821
+                ],
+                [
+                    2069,
+                    821
+                ]
+            ],
+            "rec_score": 0.9890424609184265
+        },
+        {
+            "content": "未来を切り拓く。」",
+            "det_score": 0.9114860280623996,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2752,
+                    738
+                ],
+                [
+                    3898,
+                    738
+                ],
+                [
+                    3898,
+                    865
+                ],
+                [
+                    2752,
+                    865
+                ]
+            ],
+            "rec_score": 0.4152728021144867
+        },
+        {
+            "content": "政治の信頼を",
+            "det_score": 0.8906714849682016,
+            "direction": "horizontal",
+            "points": [
+                [
+                    764,
+                    732
+                ],
+                [
+                    1113,
+                    732
+                ],
+                [
+                    1113,
+                    794
+                ],
+                [
+                    764,
+                    794
+                ]
+            ],
+            "rec_score": 0.9997411966323853
+        },
+        {
+            "content": "“いのち”と",
+            "det_score": 0.884732596919829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1356,
+                    723
+                ],
+                [
+                    1695,
+                    730
+                ],
+                [
+                    1694,
+                    804
+                ],
+                [
+                    1354,
+                    797
+                ]
+            ],
+            "rec_score": 0.9777138233184814
+        },
+        {
+            "content": "Rule",
+            "det_score": 0.8253908548504114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    320,
+                    681
+                ],
+                [
+                    473,
+                    690
+                ],
+                [
+                    470,
+                    766
+                ],
+                [
+                    316,
+                    758
+                ]
+            ],
+            "rec_score": 0.960733950138092
+        },
+        {
+            "content": "田中町",
+            "det_score": 0.8031151109874936,
+            "direction": "vertical",
+            "points": [
+                [
+                    3998,
+                    515
+                ],
+                [
+                    4422,
+                    523
+                ],
+                [
+                    4408,
+                    1412
+                ],
+                [
+                    3983,
+                    1407
+                ]
+            ],
+            "rec_score": 0.11774139851331711
+        },
+        {
+            "content": "外交·防衛",
+            "det_score": 0.8419158049282573,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2077,
+                    603
+                ],
+                [
+                    2336,
+                    603
+                ],
+                [
+                    2336,
+                    659
+                ],
+                [
+                    2077,
+                    659
+                ]
+            ],
+            "rec_score": 0.8819548487663269
+        },
+        {
+            "content": "働ける環境整備",
+            "det_score": 0.8724611852331401,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1003,
+                    603
+                ],
+                [
+                    1296,
+                    603
+                ],
+                [
+                    1296,
+                    656
+                ],
+                [
+                    1003,
+                    656
+                ]
+            ],
+            "rec_score": 0.9997798204421997
+        },
+        {
+            "content": "「外国人政策」",
+            "det_score": 0.8942242959569097,
+            "direction": "horizontal",
+            "points": [
+                [
+                    121,
+                    574
+                ],
+                [
+                    689,
+                    574
+                ],
+                [
+                    689,
+                    674
+                ],
+                [
+                    121,
+                    674
+                ]
+            ],
+            "rec_score": 0.7955465912818909
+        },
+        {
+            "content": "「日本を守り抜く。",
+            "det_score": 0.9074604889743073,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2524,
+                    559
+                ],
+                [
+                    3659,
+                    559
+                ],
+                [
+                    3659,
+                    685
+                ],
+                [
+                    2524,
+                    685
+                ]
+            ],
+            "rec_score": 0.9550655484199524
+        },
+        {
+            "content": "人材』の育成",
+            "det_score": 0.8570422395210876,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1557,
+                    568
+                ],
+                [
+                    1970,
+                    568
+                ],
+                [
+                    1970,
+                    641
+                ],
+                [
+                    1557,
+                    641
+                ]
+            ],
+            "rec_score": 0.968466579914093
+        },
+        {
+            "content": "誰もが自由に",
+            "det_score": 0.8642093852162362,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1048,
+                    553
+                ],
+                [
+                    1296,
+                    553
+                ],
+                [
+                    1296,
+                    606
+                ],
+                [
+                    1048,
+                    606
+                ]
+            ],
+            "rec_score": 0.9998799562454224
+        },
+        {
+            "content": "で国益を守り抜く",
+            "det_score": 0.889430331468985,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2063,
+                    544
+                ],
+                [
+                    2350,
+                    544
+                ],
+                [
+                    2350,
+                    600
+                ],
+                [
+                    2063,
+                    600
+                ]
+            ],
+            "rec_score": 0.9974428415298462
+        },
+        {
+            "content": "「日本を担う",
+            "det_score": 0.9088596755106534,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1552,
+                    482
+                ],
+                [
+                    1937,
+                    489
+                ],
+                [
+                    1936,
+                    571
+                ],
+                [
+                    1551,
+                    564
+                ]
+            ],
+            "rec_score": 0.7939637899398804
+        },
+        {
+            "content": "払拭する",
+            "det_score": 0.8524211468165072,
+            "direction": "horizontal",
+            "points": [
+                [
+                    261,
+                    479
+                ],
+                [
+                    551,
+                    479
+                ],
+                [
+                    551,
+                    562
+                ],
+                [
+                    261,
+                    562
+                ]
+            ],
+            "rec_score": 0.9989144802093506
+        },
+        {
+            "content": "『成長の好循環』",
+            "det_score": 0.8751291096483896,
+            "direction": "horizontal",
+            "points": [
+                [
+                    860,
+                    471
+                ],
+                [
+                    1296,
+                    471
+                ],
+                [
+                    1296,
+                    541
+                ],
+                [
+                    860,
+                    541
+                ]
+            ],
+            "rec_score": 0.8687978982925415
+        },
+        {
+            "content": "な国力』",
+            "det_score": 0.8842859170058879,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2122,
+                    462
+                ],
+                [
+                    2358,
+                    462
+                ],
+                [
+                    2358,
+                    544
+                ],
+                [
+                    2122,
+                    544
+                ]
+            ],
+            "rec_score": 0.8907325863838196
+        },
+        {
+            "content": "政治の安定なくして、この国の成長はありません。",
+            "det_score": 0.8504127625455247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2518,
+                    465
+                ],
+                [
+                    3918,
+                    465
+                ],
+                [
+                    3918,
+                    518
+                ],
+                [
+                    2518,
+                    518
+                ]
+            ],
+            "rec_score": 0.9690344929695129
+        },
+        {
+            "content": "国民の不安を",
+            "det_score": 0.8574946403730531,
+            "direction": "horizontal",
+            "points": [
+                [
+                    202,
+                    415
+                ],
+                [
+                    616,
+                    415
+                ],
+                [
+                    616,
+                    488
+                ],
+                [
+                    202,
+                    488
+                ]
+            ],
+            "rec_score": 0.9988265633583069
+        },
+        {
+            "content": "こどもど真ん中!",
+            "det_score": 0.8829990649353546,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1560,
+                    412
+                ],
+                [
+                    1987,
+                    412
+                ],
+                [
+                    1987,
+                    474
+                ],
+                [
+                    1560,
+                    474
+                ]
+            ],
+            "rec_score": 0.997270941734314
+        },
+        {
+            "content": "(1)",
+            "det_score": 0.6667650925227597,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1342,
+                    378
+                ],
+                [
+                    1522,
+                    364
+                ],
+                [
+                    1544,
+                    669
+                ],
+                [
+                    1365,
+                    684
+                ]
+            ],
+            "rec_score": 0.20165574550628662
+        },
+        {
+            "content": "賃金底上げと投資による",
+            "det_score": 0.8315418588517826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    756,
+                    403
+                ],
+                [
+                    1296,
+                    403
+                ],
+                [
+                    1296,
+                    474
+                ],
+                [
+                    756,
+                    474
+                ]
+            ],
+            "rec_score": 0.9647389650344849
+        },
+        {
+            "content": "「総合的",
+            "det_score": 0.8905660336995873,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2063,
+                    388
+                ],
+                [
+                    2299,
+                    388
+                ],
+                [
+                    2299,
+                    471
+                ],
+                [
+                    2063,
+                    471
+                ]
+            ],
+            "rec_score": 0.5099488496780396
+        },
+        {
+            "content": "今の日本に、そしてこの地域に必要だと確信しています。",
+            "det_score": 0.8274479268264749,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2516,
+                    344
+                ],
+                [
+                    3713,
+                    344
+                ],
+                [
+                    3713,
+                    388
+                ],
+                [
+                    2516,
+                    388
+                ]
+            ],
+            "rec_score": 0.9990576505661011
+        },
+        {
+            "content": "|| 7つの政策 !!",
+            "det_score": 0.8939678212124683,
+            "direction": "horizontal",
+            "points": [
+                [
+                    916,
+                    294
+                ],
+                [
+                    1462,
+                    294
+                ],
+                [
+                    1462,
+                    374
+                ],
+                [
+                    916,
+                    374
+                ]
+            ],
+            "rec_score": 0.35543376207351685
+        },
+        {
+            "content": "「美しく、強く、成長する日本をつくる」私は、このビジョンこそが",
+            "det_score": 0.8408909712830324,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2566,
+                    265
+                ],
+                [
+                    3938,
+                    265
+                ],
+                [
+                    3938,
+                    309
+                ],
+                [
+                    2566,
+                    309
+                ]
+            ],
+            "rec_score": 0.15653374791145325
+        },
+        {
+            "content": "ているのは、進むべき道を示す「責任ある決断」、そして実行力です。",
+            "det_score": 0.9238346314267982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2518,
+                    171
+                ],
+                [
+                    3943,
+                    171
+                ],
+                [
+                    3943,
+                    215
+                ],
+                [
+                    2518,
+                    215
+                ]
+            ],
+            "rec_score": 0.9983547925949097
+        },
+        {
+            "content": "新しい政治へ 私はブレない!",
+            "det_score": 0.9113891349886373,
+            "direction": "horizontal",
+            "points": [
+                [
+                    82,
+                    74
+                ],
+                [
+                    2414,
+                    74
+                ],
+                [
+                    2414,
+                    262
+                ],
+                [
+                    82,
+                    262
+                ]
+            ],
+            "rec_score": 0.791408360004425
+        },
+        {
+            "content": "今、日本は大きな時代の分岐点に立っています。政治に求められ",
+            "det_score": 0.8207236158081717,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2563,
+                    91
+                ],
+                [
+                    3946,
+                    91
+                ],
+                [
+                    3946,
+                    135
+                ],
+                [
+                    2563,
+                    135
+                ]
+            ],
+            "rec_score": 0.9953541159629822
+        }
+    ]
+}

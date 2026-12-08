@@ -1,0 +1,3742 @@
+{
+    "figures": [
+        {
+            "box": [
+                636,
+                429,
+                1038,
+                678
+            ],
+            "direction": "horizontal",
+            "order": 13,
+            "paragraphs": [
+                {
+                    "box": [
+                        654,
+                        452,
+                        1027,
+                        502
+                    ],
+                    "contents": "3本の柱 約21系3000億円\n(予備費 約7000億円含む)",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        653,
+                        510,
+                        1023,
+                        554
+                    ],
+                    "contents": "O\n約11兆7000億円",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        662,
+                        547,
+                        874,
+                        627
+                    ],
+                    "contents": "○ ··································································································",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        682,
+                        569,
+                        1020,
+                        607
+                    ],
+                    "contents": "約7兆2000億円",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        683,
+                        627,
+                        1018,
+                        655
+                    ],
+                    "contents": "3 防衛力と外交力の強化\n約1兆7000億円",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                634,
+                690,
+                1035,
+                841
+            ],
+            "direction": "horizontal",
+            "order": 14,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1774,
+                573,
+                2290,
+                962
+            ],
+            "direction": "horizontal",
+            "order": 29,
+            "paragraphs": [
+                {
+                    "box": [
+                        1798,
+                        588,
+                        2272,
+                        947
+                    ],
+                    "contents": "(5)\nOne for all\nAll for One",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2234,
+                987,
+                2451,
+                1158
+            ],
+            "direction": "horizontal",
+            "order": 40,
+            "paragraphs": [
+                {
+                    "box": [
+                        2255,
+                        998,
+                        2440,
+                        1107
+                    ],
+                    "contents": "詳しい政策は\nホームページを\nご覧ください",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3413,
+                48,
+                4398,
+                1334
+            ],
+            "direction": "vertical",
+            "order": 41,
+            "paragraphs": [
+                {
+                    "box": [
+                        4317,
+                        572,
+                        4413,
+                        993
+                    ],
+                    "contents": "自民党公認",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4050,
+                        572,
+                        4313,
+                        1336
+                    ],
+                    "contents": "DIJIJIN",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3827,
+                        839,
+                        4072,
+                        1119
+                    ],
+                    "contents": "光",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3851,
+                        1104,
+                        4054,
+                        1183
+                    ],
+                    "contents": "こういち",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3891,
+                        1191,
+                        4019,
+                        1291
+                    ],
+                    "contents": "62",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3425,
+                        43,
+                        3830,
+                        1215
+                    ],
+                    "contents": "日本を前へ!\n決断と実行。",
+                    "direction": "vertical",
+                    "order": 5,
+                    "role": "section_headings"
+                },
+                {
+                    "box": [
+                        3913,
+                        1262,
+                        3997,
+                        1340
+                    ],
+                    "contents": "蔵",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                173,
+                37,
+                2266,
+                253
+            ],
+            "contents": "日本の\n今までも、これからも\n八王子の\n将来に責任ある政策を実現! 街づくりに国政から追い風を送ります!",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                202,
+                287,
+                1061,
+                335
+            ],
+            "contents": "2040年、時代の変化に対応できる人材育成を",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                215,
+                333,
+                900,
+                394
+            ],
+            "contents": "●100年ぶりの教育大改革",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                210,
+                427,
+                471,
+                516
+            ],
+            "contents": "総合経済対策\n約21.3兆円の",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                216,
+                518,
+                521,
+                563
+            ],
+            "contents": "補正予算を成立!",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                230,
+                564,
+                426,
+                622
+            ],
+            "contents": "●自民党",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                256,
+                621,
+                596,
+                682
+            ],
+            "contents": "日本成長戦略",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                248,
+                680,
+                500,
+                739
+            ],
+            "contents": "本部 始動",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                200,
+                746,
+                599,
+                771
+            ],
+            "contents": "※党則第79条に定める総裁直轄の特別な組織で、",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                208,
+                769,
+                561,
+                791
+            ],
+            "contents": "その時々の重要政策や課題解決のために",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                211,
+                788,
+                499,
+                811
+            ],
+            "contents": "設置することのできる会議体です。",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                211,
+                809,
+                600,
+                832
+            ],
+            "contents": "政府の「日本成長戦略会議」のカウンターとして",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                215,
+                828,
+                410,
+                853
+            ],
+            "contents": "党内議論を牽引します。",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                210,
+                871,
+                1008,
+                979
+            ],
+            "contents": "課題は3年以内に整理をめざし\n●高等学校就学支援を拡大決定",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                1124,
+                288,
+                2254,
+                395
+            ],
+            "contents": "医療刑務所の跡地 約5haが市民の憩いの公園に\n●2026年·秋、JR八王子駅南口に「桑都の杜|オープン",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1112,
+                413,
+                1760,
+                459
+            ],
+            "contents": "高尾山20年ぶりに景観伐採を実施",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1118,
+                458,
+                2281,
+                520
+            ],
+            "contents": "●山頂展望デッキの整備に向けて~富士山を望む~",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                1114,
+                538,
+                1685,
+                583
+            ],
+            "contents": "国道20号バイパス整備に併せ",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1124,
+                584,
+                1744,
+                645
+            ],
+            "contents": "○北野卸売市場の再整備",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1112,
+                664,
+                1326,
+                707
+            ],
+            "contents": "駅周辺整備",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1146,
+                708,
+                1627,
+                769
+            ],
+            "contents": "●高尾駅橋上化計画",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1117,
+                772,
+                1565,
+                817
+            ],
+            "contents": "●八王子~羽田をつなぐ",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1152,
+                818,
+                1687,
+                865
+            ],
+            "contents": "エアポートライナーの整備を",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1100,
+                876,
+                1483,
+                920
+            ],
+            "contents": "八王子西インターに",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1100,
+                920,
+                1774,
+                982
+            ],
+            "contents": "●PA+道の駅複合施設を整備",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1286,
+                1006,
+                1532,
+                1046
+            ],
+            "contents": "■プロフィール",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1280,
+                1050,
+                2129,
+                1187
+            ],
+            "contents": "昭和38年8月31日、八王子市生まれ 共励保育園卒園、第十小学校卒業、\n第二中学校入学、ひよどり山中学校卒業、早稲田実業高等部、明治大学卒業\n●平成 3年:27歳最年少(当時)で八王子市議会議員に初当選、以降3期\n病院対策委員長として東海大八王子病院の誘致·開院",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1282,
+                1191,
+                2202,
+                1226
+            ],
+            "contents": "●平成13年:東京都議会議員(1期)東京オリンピック·バラリンピック誘致を提言",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1283,
+                1228,
+                2220,
+                1298
+            ],
+            "contents": "●平成15年:衆議院議員(7期)\n内閣官房副長官、文科大臣(2期)、経産大臣(2期)、党政調会長(2期)",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1283,
+                1300,
+                1885,
+                1334
+            ],
+            "contents": "●令和 7年:高市内閣にて自民党幹事長代行に就任",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                59,
+                232,
+                134,
+                950
+            ],
+            "contents": "比例代表も自民党へ",
+            "direction": "vertical",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                64,
+                1011,
+                1245,
+                1078
+            ],
+            "contents": "明日の八王子、次の日本へ!私達ははぎうた光ーさんを応援します",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2325,
+                52,
+                2435,
+                929
+            ],
+            "contents": "私、はぎうだ光二に皆様のお力をお貸し\nいただけますようお願い申し上げます。",
+            "direction": "vertical",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2472,
+                50,
+                2956,
+                1315
+            ],
+            "contents": "皆様にご心配をおかけしたことを改めてお詫び申し上げます。\nこの上は仕事をもって信頼回復ができるよう初心に帰って、現在は\n約2年ぶりに党役員に戻り、党幹事長代行として忙しい毎日を\n全力で働かせていただいております。憲政史上初の女性総理が\n誕生した今、日本の政治は大きく変わろうとしております。\n厳しい国際情勢の中、外交での日本の果たす役割を見極め、\n国内では食料·エネルギー·サプライチェーン等、自己完結できる\n強靭化に向け、「人づくり」、「ものづくり」を足もとから見直し、\nそして故郷八王子の将来に責任を持って行動してまいります。",
+            "direction": "vertical",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                2434,
+                94,
+                2484,
+                621
+            ],
+            "contents": "決断と実行。日本を前へ!",
+            "direction": "vertical",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2997,
+                50,
+                3426,
+                1324
+            ],
+            "contents": "両親共稼ぎのサラリーマン家庭に育った私は、高校生の頃から\n「困っている人を助けたい」「自分の街、八王子をもっと魅力的な\n街にしたい」と思うようになり「政治」を志すようになりました。\n地盤も肩書きも財力もない中で、マイク一本で街頭に立ち、27歳で\n八王子市議会議員に当選。以来、皆様にお育ていただき都議会議\n員を経て衆議院7期、内閣官房副長官、党幹事長代行、文科相、\n経産相、党政調会長等の要職を経験させていただき、少なからず\n政策で実績を残すことができたと思っております。",
+            "direction": "vertical",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                2959,
+                103,
+                3001,
+                1142
+            ],
+            "contents": "一方、私の至らなさから政治不信を招く事態を起こし、",
+            "direction": "vertical",
+            "order": 43,
+            "role": null
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                639,
+                694,
+                1033,
+                836
+            ],
+            "cells": [
+                {
+                    "box": [
+                        639,
+                        694,
+                        770,
+                        750
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "食料品の\n物価高対策",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        770,
+                        694,
+                        903,
+                        750
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "電気·ガス代の\n補助金",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        902,
+                        694,
+                        1032,
+                        775
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "(2)\n子ども”支援",
+                    "row": 1,
+                    "row_span": 2
+                },
+                {
+                    "box": [
+                        639,
+                        749,
+                        771,
+                        774
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "おこめ券",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        770,
+                        750,
+                        902,
+                        828
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "3か月間で\n約7300円",
+                    "row": 2,
+                    "row_span": 2
+                },
+                {
+                    "box": [
+                        639,
+                        772,
+                        772,
+                        831
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2052年0\n電子クーポン",
+                    "row": 3,
+                    "row_span": 2
+                },
+                {
+                    "box": [
+                        902,
+                        774,
+                        1033,
+                        828
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "給食費支援\n小中学校等",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        770,
+                        827,
+                        902,
+                        829
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        902,
+                        827,
+                        1032,
+                        829
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 3,
+            "n_row": 4,
+            "order": 15
+        },
+        {
+            "box": [
+                59,
+                1088,
+                1253,
+                1332
+            ],
+            "cells": [
+                {
+                    "box": [
+                        59,
+                        1088,
+                        346,
+                        1141
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "●自民党総裁",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        344,
+                        1088,
+                        604,
+                        1138
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "高市 早苗",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        604,
+                        1088,
+                        1253,
+                        1183
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "●八王子商工会議所 女性経営者の会 シルクレイズ\n名誉会長町田 典子",
+                    "row": 1,
+                    "row_span": 2
+                },
+                {
+                    "box": [
+                        59,
+                        1139,
+                        345,
+                        1187
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "●日本維新の会 代表 吉村 洋文",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        344,
+                        1138,
+                        604,
+                        1183
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        59,
+                        1185,
+                        347,
+                        1232
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "●八王子市長",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        347,
+                        1184,
+                        604,
+                        1230
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "しやけ 和夫",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        605,
+                        1181,
+                        1252,
+                        1230
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "●日本私立中学高等学校連合会 会長 吉田 晋",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        59,
+                        1231,
+                        336,
+                        1279
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "●東京都議会議員",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        337,
+                        1230,
+                        604,
+                        1277
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "員 伊藤しょうこう",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        606,
+                        1228,
+                        1252,
+                        1277
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "内野 彰裕\n●八王子市私立幼稚園協会 会長",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        61,
+                        1278,
+                        336,
+                        1331
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "●歌 手",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        336,
+                        1277,
+                        605,
+                        1331
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "北島 三郎",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        604,
+                        1277,
+                        1252,
+                        1331
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "山下恵理子\n●八王子市私立保育協会 会長",
+                    "row": 5,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 3,
+            "n_row": 5,
+            "order": 36
+        }
+    ],
+    "words": [
+        {
+            "content": "●令和 7年:高市内閣にて自民党幹事長代行に就任",
+            "det_score": 0.837452203230489,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1278,
+                    1294
+                ],
+                [
+                    1887,
+                    1294
+                ],
+                [
+                    1887,
+                    1337
+                ],
+                [
+                    1278,
+                    1337
+                ]
+            ],
+            "rec_score": 0.9948776960372925
+        },
+        {
+            "content": "●八王子市私立保育協会 会長",
+            "det_score": 0.8083378666325619,
+            "direction": "horizontal",
+            "points": [
+                [
+                    622,
+                    1285
+                ],
+                [
+                    966,
+                    1285
+                ],
+                [
+                    966,
+                    1320
+                ],
+                [
+                    622,
+                    1320
+                ]
+            ],
+            "rec_score": 0.9929183125495911
+        },
+        {
+            "content": "●歌 手",
+            "det_score": 0.8299386740378711,
+            "direction": "horizontal",
+            "points": [
+                [
+                    67,
+                    1280
+                ],
+                [
+                    193,
+                    1280
+                ],
+                [
+                    193,
+                    1325
+                ],
+                [
+                    67,
+                    1325
+                ]
+            ],
+            "rec_score": 0.9945531487464905
+        },
+        {
+            "content": "山下恵理子",
+            "det_score": 0.8916305856189536,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1038,
+                    1277
+                ],
+                [
+                    1248,
+                    1277
+                ],
+                [
+                    1248,
+                    1322
+                ],
+                [
+                    1038,
+                    1322
+                ]
+            ],
+            "rec_score": 0.9997748136520386
+        },
+        {
+            "content": "北島 三郎",
+            "det_score": 0.790009603113354,
+            "direction": "horizontal",
+            "points": [
+                [
+                    346,
+                    1274
+                ],
+                [
+                    586,
+                    1274
+                ],
+                [
+                    586,
+                    1325
+                ],
+                [
+                    346,
+                    1325
+                ]
+            ],
+            "rec_score": 0.9991269111633301
+        },
+        {
+            "content": "蔵",
+            "det_score": 0.798193349741226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3913,
+                    1262
+                ],
+                [
+                    3997,
+                    1262
+                ],
+                [
+                    3997,
+                    1340
+                ],
+                [
+                    3913,
+                    1340
+                ]
+            ],
+            "rec_score": 0.8518242239952087
+        },
+        {
+            "content": "内閣官房副長官、文科大臣(2期)、経産大臣(2期)、党政調会長(2期)",
+            "det_score": 0.863986618226176,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1435,
+                    1262
+                ],
+                [
+                    2225,
+                    1262
+                ],
+                [
+                    2225,
+                    1297
+                ],
+                [
+                    1435,
+                    1297
+                ]
+            ],
+            "rec_score": 0.9851200580596924
+        },
+        {
+            "content": "●東京都議会議員",
+            "det_score": 0.8063314068946335,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    1239
+                ],
+                [
+                    327,
+                    1239
+                ],
+                [
+                    327,
+                    1274
+                ],
+                [
+                    73,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9985343217849731
+        },
+        {
+            "content": "●八王子市私立幼稚園協会 会長",
+            "det_score": 0.8783345412736558,
+            "direction": "horizontal",
+            "points": [
+                [
+                    620,
+                    1234
+                ],
+                [
+                    991,
+                    1234
+                ],
+                [
+                    991,
+                    1277
+                ],
+                [
+                    620,
+                    1277
+                ]
+            ],
+            "rec_score": 0.9963553547859192
+        },
+        {
+            "content": "員 伊藤しょうこう",
+            "det_score": 0.7627626846215225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    307,
+                    1228
+                ],
+                [
+                    592,
+                    1228
+                ],
+                [
+                    592,
+                    1280
+                ],
+                [
+                    307,
+                    1280
+                ]
+            ],
+            "rec_score": 0.4582068622112274
+        },
+        {
+            "content": "内野 彰裕",
+            "det_score": 0.887536018888684,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1038,
+                    1228
+                ],
+                [
+                    1239,
+                    1228
+                ],
+                [
+                    1239,
+                    1274
+                ],
+                [
+                    1038,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9967363476753235
+        },
+        {
+            "content": "●平成15年:衆議院議員(7期)",
+            "det_score": 0.8043602188892454,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1278,
+                    1228
+                ],
+                [
+                    1641,
+                    1228
+                ],
+                [
+                    1641,
+                    1262
+                ],
+                [
+                    1278,
+                    1262
+                ]
+            ],
+            "rec_score": 0.9974419474601746
+        },
+        {
+            "content": "62",
+            "det_score": 0.8290887491269545,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3891,
+                    1191
+                ],
+                [
+                    4019,
+                    1191
+                ],
+                [
+                    4019,
+                    1291
+                ],
+                [
+                    3891,
+                    1291
+                ]
+            ],
+            "rec_score": 0.996401309967041
+        },
+        {
+            "content": "●八王子市長",
+            "det_score": 0.8257247965940288,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1191
+                ],
+                [
+                    265,
+                    1191
+                ],
+                [
+                    265,
+                    1234
+                ],
+                [
+                    70,
+                    1234
+                ]
+            ],
+            "rec_score": 0.994571328163147
+        },
+        {
+            "content": "●平成13年:東京都議会議員(1期)東京オリンピック·バラリンピック誘致を提言",
+            "det_score": 0.7863427788243258,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1284,
+                    1191
+                ],
+                [
+                    2202,
+                    1191
+                ],
+                [
+                    2202,
+                    1225
+                ],
+                [
+                    1284,
+                    1225
+                ]
+            ],
+            "rec_score": 0.8181670308113098
+        },
+        {
+            "content": "しやけ 和夫",
+            "det_score": 0.8793624921241491,
+            "direction": "horizontal",
+            "points": [
+                [
+                    352,
+                    1185
+                ],
+                [
+                    583,
+                    1185
+                ],
+                [
+                    583,
+                    1228
+                ],
+                [
+                    352,
+                    1228
+                ]
+            ],
+            "rec_score": 0.9918602705001831
+        },
+        {
+            "content": "●日本私立中学高等学校連合会 会長 吉田 晋",
+            "det_score": 0.7833065508734767,
+            "direction": "horizontal",
+            "points": [
+                [
+                    620,
+                    1179
+                ],
+                [
+                    1228,
+                    1179
+                ],
+                [
+                    1228,
+                    1231
+                ],
+                [
+                    620,
+                    1231
+                ]
+            ],
+            "rec_score": 0.9898096919059753
+        },
+        {
+            "content": "病院対策委員長として東海大八王子病院の誘致·開院",
+            "det_score": 0.8032756088266395,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1435,
+                    1154
+                ],
+                [
+                    2046,
+                    1154
+                ],
+                [
+                    2046,
+                    1188
+                ],
+                [
+                    1435,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9972172975540161
+        },
+        {
+            "content": "●日本維新の会 代表 吉村 洋文",
+            "det_score": 0.7756984907591069,
+            "direction": "horizontal",
+            "points": [
+                [
+                    73,
+                    1142
+                ],
+                [
+                    581,
+                    1142
+                ],
+                [
+                    581,
+                    1185
+                ],
+                [
+                    73,
+                    1185
+                ]
+            ],
+            "rec_score": 0.995999276638031
+        },
+        {
+            "content": "名誉会長町田 典子",
+            "det_score": 0.8180206013011171,
+            "direction": "horizontal",
+            "points": [
+                [
+                    929,
+                    1134
+                ],
+                [
+                    1236,
+                    1131
+                ],
+                [
+                    1237,
+                    1176
+                ],
+                [
+                    930,
+                    1180
+                ]
+            ],
+            "rec_score": 0.9905016422271729
+        },
+        {
+            "content": "こういち",
+            "det_score": 0.8151635749940853,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3854,
+                    1104
+                ],
+                [
+                    4054,
+                    1112
+                ],
+                [
+                    4051,
+                    1183
+                ],
+                [
+                    3851,
+                    1176
+                ]
+            ],
+            "rec_score": 0.9995255470275879
+        },
+        {
+            "content": "●平成 3年:27歳最年少(当時)で八王子市議会議員に初当選、以降3期",
+            "det_score": 0.7997894929302157,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1281,
+                    1119
+                ],
+                [
+                    2119,
+                    1119
+                ],
+                [
+                    2119,
+                    1154
+                ],
+                [
+                    1281,
+                    1154
+                ]
+            ],
+            "rec_score": 0.9898397326469421
+        },
+        {
+            "content": "●自民党総裁",
+            "det_score": 0.8411612158872672,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1099
+                ],
+                [
+                    265,
+                    1099
+                ],
+                [
+                    265,
+                    1142
+                ],
+                [
+                    70,
+                    1142
+                ]
+            ],
+            "rec_score": 0.9949142932891846
+        },
+        {
+            "content": "●八王子商工会議所 女性経営者の会 シルクレイズ",
+            "det_score": 0.8749690775704735,
+            "direction": "horizontal",
+            "points": [
+                [
+                    620,
+                    1096
+                ],
+                [
+                    1195,
+                    1096
+                ],
+                [
+                    1195,
+                    1139
+                ],
+                [
+                    620,
+                    1139
+                ]
+            ],
+            "rec_score": 0.9917066693305969
+        },
+        {
+            "content": "高市 早苗",
+            "det_score": 0.7933328505945496,
+            "direction": "horizontal",
+            "points": [
+                [
+                    346,
+                    1088
+                ],
+                [
+                    583,
+                    1088
+                ],
+                [
+                    583,
+                    1142
+                ],
+                [
+                    346,
+                    1142
+                ]
+            ],
+            "rec_score": 0.999693751335144
+        },
+        {
+            "content": "第二中学校入学、ひよどり山中学校卒業、早稲田実業高等部、明治大学卒業",
+            "det_score": 0.8035846130376149,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1281,
+                    1082
+                ],
+                [
+                    2130,
+                    1082
+                ],
+                [
+                    2130,
+                    1116
+                ],
+                [
+                    1281,
+                    1116
+                ]
+            ],
+            "rec_score": 0.9522466063499451
+        },
+        {
+            "content": "ご覧ください",
+            "det_score": 0.806317778482179,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2258,
+                    1065
+                ],
+                [
+                    2437,
+                    1065
+                ],
+                [
+                    2437,
+                    1108
+                ],
+                [
+                    2258,
+                    1108
+                ]
+            ],
+            "rec_score": 0.9998335838317871
+        },
+        {
+            "content": "昭和38年8月31日、八王子市生まれ 共励保育園卒園、第十小学校卒業、",
+            "det_score": 0.7955358211760936,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1278,
+                    1048
+                ],
+                [
+                    2105,
+                    1048
+                ],
+                [
+                    2105,
+                    1082
+                ],
+                [
+                    1278,
+                    1082
+                ]
+            ],
+            "rec_score": 0.9914912581443787
+        },
+        {
+            "content": "ホームページを",
+            "det_score": 0.7432902649965849,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2238,
+                    1031
+                ],
+                [
+                    2450,
+                    1024
+                ],
+                [
+                    2451,
+                    1070
+                ],
+                [
+                    2239,
+                    1077
+                ]
+            ],
+            "rec_score": 0.974989116191864
+        },
+        {
+            "content": "明日の八王子、次の日本へ!私達ははぎうた光ーさんを応援します",
+            "det_score": 0.818855420435499,
+            "direction": "horizontal",
+            "points": [
+                [
+                    61,
+                    1013
+                ],
+                [
+                    1242,
+                    1013
+                ],
+                [
+                    1242,
+                    1073
+                ],
+                [
+                    61,
+                    1073
+                ]
+            ],
+            "rec_score": 0.46751704812049866
+        },
+        {
+            "content": "■プロフィール",
+            "det_score": 0.821951400977615,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1281,
+                    999
+                ],
+                [
+                    1541,
+                    999
+                ],
+                [
+                    1541,
+                    1051
+                ],
+                [
+                    1281,
+                    1051
+                ]
+            ],
+            "rec_score": 0.9991139769554138
+        },
+        {
+            "content": "詳しい政策は",
+            "det_score": 0.7928612724812388,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2258,
+                    993
+                ],
+                [
+                    2437,
+                    993
+                ],
+                [
+                    2437,
+                    1036
+                ],
+                [
+                    2258,
+                    1036
+                ]
+            ],
+            "rec_score": 0.9996932744979858
+        },
+        {
+            "content": "●PA+道の駅複合施設を整備",
+            "det_score": 0.820653150287584,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1119,
+                    925
+                ],
+                [
+                    1767,
+                    925
+                ],
+                [
+                    1767,
+                    976
+                ],
+                [
+                    1119,
+                    976
+                ]
+            ],
+            "rec_score": 0.9854205846786499
+        },
+        {
+            "content": "●高等学校就学支援を拡大決定",
+            "det_score": 0.8567518719122675,
+            "direction": "horizontal",
+            "points": [
+                [
+                    212,
+                    916
+                ],
+                [
+                    1008,
+                    916
+                ],
+                [
+                    1008,
+                    976
+                ],
+                [
+                    212,
+                    976
+                ]
+            ],
+            "rec_score": 0.9976720809936523
+        },
+        {
+            "content": "光",
+            "det_score": 0.7403927973463258,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3827,
+                    839
+                ],
+                [
+                    4072,
+                    839
+                ],
+                [
+                    4072,
+                    1119
+                ],
+                [
+                    3827,
+                    1119
+                ]
+            ],
+            "rec_score": 0.6865915060043335
+        },
+        {
+            "content": "八王子西インターに",
+            "det_score": 0.843122294285844,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1111,
+                    864
+                ],
+                [
+                    1485,
+                    867
+                ],
+                [
+                    1485,
+                    928
+                ],
+                [
+                    1111,
+                    924
+                ]
+            ],
+            "rec_score": 0.9957612156867981
+        },
+        {
+            "content": "課題は3年以内に整理をめざし",
+            "det_score": 0.8630045140171433,
+            "direction": "horizontal",
+            "points": [
+                [
+                    207,
+                    870
+                ],
+                [
+                    768,
+                    870
+                ],
+                [
+                    768,
+                    913
+                ],
+                [
+                    207,
+                    913
+                ]
+            ],
+            "rec_score": 0.9994099140167236
+        },
+        {
+            "content": "党内議論を牽引します。",
+            "det_score": 0.7407620251871818,
+            "direction": "horizontal",
+            "points": [
+                [
+                    207,
+                    821
+                ],
+                [
+                    411,
+                    825
+                ],
+                [
+                    410,
+                    859
+                ],
+                [
+                    206,
+                    856
+                ]
+            ],
+            "rec_score": 0.8196359276771545
+        },
+        {
+            "content": "エアポートライナーの整備を",
+            "det_score": 0.8645145393584086,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1158,
+                    819
+                ],
+                [
+                    1683,
+                    819
+                ],
+                [
+                    1683,
+                    862
+                ],
+                [
+                    1158,
+                    862
+                ]
+            ],
+            "rec_score": 0.9996200203895569
+        },
+        {
+            "content": "政府の「日本成長戦略会議」のカウンターとして",
+            "det_score": 0.6949442047508139,
+            "direction": "horizontal",
+            "points": [
+                [
+                    206,
+                    802
+                ],
+                [
+                    606,
+                    799
+                ],
+                [
+                    606,
+                    836
+                ],
+                [
+                    207,
+                    839
+                ]
+            ],
+            "rec_score": 0.6669539213180542
+        },
+        {
+            "content": "2052年0",
+            "det_score": 0.6267298021167517,
+            "direction": "horizontal",
+            "points": [
+                [
+                    633,
+                    788
+                ],
+                [
+                    766,
+                    780
+                ],
+                [
+                    769,
+                    835
+                ],
+                [
+                    636,
+                    843
+                ]
+            ],
+            "rec_score": 0.00021517144341487437
+        },
+        {
+            "content": "給食費支援",
+            "det_score": 0.7331864835991376,
+            "direction": "horizontal",
+            "points": [
+                [
+                    916,
+                    784
+                ],
+                [
+                    1022,
+                    784
+                ],
+                [
+                    1022,
+                    822
+                ],
+                [
+                    916,
+                    822
+                ]
+            ],
+            "rec_score": 0.9968875050544739
+        },
+        {
+            "content": "設置することのできる会議体です。",
+            "det_score": 0.6775545655534817,
+            "direction": "horizontal",
+            "points": [
+                [
+                    204,
+                    779
+                ],
+                [
+                    508,
+                    779
+                ],
+                [
+                    508,
+                    813
+                ],
+                [
+                    204,
+                    813
+                ]
+            ],
+            "rec_score": 0.994520902633667
+        },
+        {
+            "content": "約7300円",
+            "det_score": 0.7794197496512661,
+            "direction": "horizontal",
+            "points": [
+                [
+                    784,
+                    779
+                ],
+                [
+                    888,
+                    779
+                ],
+                [
+                    888,
+                    813
+                ],
+                [
+                    784,
+                    813
+                ]
+            ],
+            "rec_score": 0.9971253275871277
+        },
+        {
+            "content": "●八王子~羽田をつなぐ",
+            "det_score": 0.8971516530794702,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1117,
+                    767
+                ],
+                [
+                    1566,
+                    770
+                ],
+                [
+                    1566,
+                    816
+                ],
+                [
+                    1116,
+                    813
+                ]
+            ],
+            "rec_score": 0.9977695345878601
+        },
+        {
+            "content": "小中学校等",
+            "det_score": 0.6312521180701912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    921,
+                    770
+                ],
+                [
+                    1010,
+                    770
+                ],
+                [
+                    1010,
+                    799
+                ],
+                [
+                    921,
+                    799
+                ]
+            ],
+            "rec_score": 0.1601620614528656
+        },
+        {
+            "content": "電子クーポン",
+            "det_score": 0.6940832151496997,
+            "direction": "horizontal",
+            "points": [
+                [
+                    656,
+                    770
+                ],
+                [
+                    754,
+                    770
+                ],
+                [
+                    754,
+                    802
+                ],
+                [
+                    656,
+                    802
+                ]
+            ],
+            "rec_score": 0.6887991428375244
+        },
+        {
+            "content": "その時々の重要政策や課題解決のために",
+            "det_score": 0.6714334827614333,
+            "direction": "horizontal",
+            "points": [
+                [
+                    204,
+                    758
+                ],
+                [
+                    561,
+                    762
+                ],
+                [
+                    561,
+                    796
+                ],
+                [
+                    204,
+                    793
+                ]
+            ],
+            "rec_score": 0.9606879949569702
+        },
+        {
+            "content": "3か月間で",
+            "det_score": 0.7082081149565056,
+            "direction": "horizontal",
+            "points": [
+                [
+                    793,
+                    756
+                ],
+                [
+                    879,
+                    756
+                ],
+                [
+                    879,
+                    784
+                ],
+                [
+                    793,
+                    784
+                ]
+            ],
+            "rec_score": 0.9943998456001282
+        },
+        {
+            "content": "おこめ券",
+            "det_score": 0.6999133680317853,
+            "direction": "horizontal",
+            "points": [
+                [
+                    653,
+                    744
+                ],
+                [
+                    740,
+                    744
+                ],
+                [
+                    740,
+                    773
+                ],
+                [
+                    653,
+                    773
+                ]
+            ],
+            "rec_score": 0.8140063285827637
+        },
+        {
+            "content": "※党則第79条に定める総裁直轄の特別な組織で、",
+            "det_score": 0.681325892454202,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    744
+                ],
+                [
+                    606,
+                    744
+                ],
+                [
+                    606,
+                    770
+                ],
+                [
+                    193,
+                    770
+                ]
+            ],
+            "rec_score": 0.6432324647903442
+        },
+        {
+            "content": "(2)",
+            "det_score": 0.6521058119301285,
+            "direction": "horizontal",
+            "points": [
+                [
+                    904,
+                    710
+                ],
+                [
+                    1036,
+                    710
+                ],
+                [
+                    1036,
+                    787
+                ],
+                [
+                    904,
+                    787
+                ]
+            ],
+            "rec_score": 0.023871365934610367
+        },
+        {
+            "content": "補助金",
+            "det_score": 0.7496339483580119,
+            "direction": "horizontal",
+            "points": [
+                [
+                    804,
+                    721
+                ],
+                [
+                    871,
+                    721
+                ],
+                [
+                    871,
+                    747
+                ],
+                [
+                    804,
+                    747
+                ]
+            ],
+            "rec_score": 0.9997369050979614
+        },
+        {
+            "content": "●高尾駅橋上化計画",
+            "det_score": 0.8616651242902112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1114,
+                    707
+                ],
+                [
+                    1627,
+                    707
+                ],
+                [
+                    1627,
+                    767
+                ],
+                [
+                    1114,
+                    767
+                ]
+            ],
+            "rec_score": 0.9977837800979614
+        },
+        {
+            "content": "物価高対策",
+            "det_score": 0.7584542301369878,
+            "direction": "horizontal",
+            "points": [
+                [
+                    650,
+                    716
+                ],
+                [
+                    759,
+                    716
+                ],
+                [
+                    759,
+                    750
+                ],
+                [
+                    650,
+                    750
+                ]
+            ],
+            "rec_score": 0.9796589016914368
+        },
+        {
+            "content": "子ども”支援",
+            "det_score": 0.7201395081751274,
+            "direction": "horizontal",
+            "points": [
+                [
+                    910,
+                    696
+                ],
+                [
+                    1033,
+                    696
+                ],
+                [
+                    1033,
+                    730
+                ],
+                [
+                    910,
+                    730
+                ]
+            ],
+            "rec_score": 0.7573350667953491
+        },
+        {
+            "content": "電気·ガス代の",
+            "det_score": 0.7046752572059631,
+            "direction": "horizontal",
+            "points": [
+                [
+                    776,
+                    696
+                ],
+                [
+                    896,
+                    696
+                ],
+                [
+                    896,
+                    730
+                ],
+                [
+                    776,
+                    730
+                ]
+            ],
+            "rec_score": 0.7353700995445251
+        },
+        {
+            "content": "食料品の",
+            "det_score": 0.7784806346834297,
+            "direction": "horizontal",
+            "points": [
+                [
+                    662,
+                    698
+                ],
+                [
+                    748,
+                    698
+                ],
+                [
+                    748,
+                    727
+                ],
+                [
+                    662,
+                    727
+                ]
+            ],
+            "rec_score": 0.9733569622039795
+        },
+        {
+            "content": "(5)",
+            "det_score": 0.8340916291384782,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1761,
+                    593
+                ],
+                [
+                    2322,
+                    593
+                ],
+                [
+                    2322,
+                    979
+                ],
+                [
+                    1761,
+                    979
+                ]
+            ],
+            "rec_score": 0.16653305292129517
+        },
+        {
+            "content": "本部 始動",
+            "det_score": 0.8364007375139632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    240,
+                    673
+                ],
+                [
+                    508,
+                    673
+                ],
+                [
+                    508,
+                    744
+                ],
+                [
+                    240,
+                    744
+                ]
+            ],
+            "rec_score": 0.9124960899353027
+        },
+        {
+            "content": "駅周辺整備",
+            "det_score": 0.8267011864046598,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1116,
+                    661
+                ],
+                [
+                    1331,
+                    661
+                ],
+                [
+                    1331,
+                    710
+                ],
+                [
+                    1116,
+                    710
+                ]
+            ],
+            "rec_score": 0.999875545501709
+        },
+        {
+            "content": "All for One",
+            "det_score": 0.7385305994701639,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2040,
+                    633
+                ],
+                [
+                    2241,
+                    633
+                ],
+                [
+                    2241,
+                    678
+                ],
+                [
+                    2040,
+                    678
+                ]
+            ],
+            "rec_score": 0.9109653234481812
+        },
+        {
+            "content": "日本成長戦略",
+            "det_score": 0.8555755771214155,
+            "direction": "horizontal",
+            "points": [
+                [
+                    243,
+                    615
+                ],
+                [
+                    603,
+                    615
+                ],
+                [
+                    603,
+                    687
+                ],
+                [
+                    243,
+                    687
+                ]
+            ],
+            "rec_score": 0.9997727870941162
+        },
+        {
+            "content": "約1兆7000億円",
+            "det_score": 0.7850732996183283,
+            "direction": "horizontal",
+            "points": [
+                [
+                    857,
+                    624
+                ],
+                [
+                    1024,
+                    624
+                ],
+                [
+                    1024,
+                    658
+                ],
+                [
+                    857,
+                    658
+                ]
+            ],
+            "rec_score": 0.9626128077507019
+        },
+        {
+            "content": "DIJIJIN",
+            "det_score": 0.7987218319180927,
+            "direction": "vertical",
+            "points": [
+                [
+                    4018,
+                    520
+                ],
+                [
+                    4361,
+                    523
+                ],
+                [
+                    4353,
+                    1372
+                ],
+                [
+                    4010,
+                    1369
+                ]
+            ],
+            "rec_score": 0.013833490200340748
+        },
+        {
+            "content": "3 防衛力と外交力の強化",
+            "det_score": 0.7517222907571565,
+            "direction": "horizontal",
+            "points": [
+                [
+                    673,
+                    618
+                ],
+                [
+                    862,
+                    618
+                ],
+                [
+                    862,
+                    661
+                ],
+                [
+                    673,
+                    661
+                ]
+            ],
+            "rec_score": 0.6102957725524902
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8580014442236281,
+            "direction": "vertical",
+            "points": [
+                [
+                    4321,
+                    569
+                ],
+                [
+                    4413,
+                    571
+                ],
+                [
+                    4407,
+                    994
+                ],
+                [
+                    4315,
+                    992
+                ]
+            ],
+            "rec_score": 0.9989184737205505
+        },
+        {
+            "content": "One for all",
+            "det_score": 0.8860290639833682,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1957,
+                    590
+                ],
+                [
+                    2160,
+                    590
+                ],
+                [
+                    2160,
+                    635
+                ],
+                [
+                    1957,
+                    635
+                ]
+            ],
+            "rec_score": 0.967767596244812
+        },
+        {
+            "content": "○北野卸売市場の再整備",
+            "det_score": 0.8007563874073849,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1122,
+                    587
+                ],
+                [
+                    1739,
+                    587
+                ],
+                [
+                    1739,
+                    638
+                ],
+                [
+                    1122,
+                    638
+                ]
+            ],
+            "rec_score": 0.6708869338035583
+        },
+        {
+            "content": "約7兆2000億円",
+            "det_score": 0.7905188323259353,
+            "direction": "horizontal",
+            "points": [
+                [
+                    860,
+                    570
+                ],
+                [
+                    1024,
+                    570
+                ],
+                [
+                    1024,
+                    604
+                ],
+                [
+                    860,
+                    604
+                ]
+            ],
+            "rec_score": 0.9954052567481995
+        },
+        {
+            "content": "●自民党",
+            "det_score": 0.7776247644846418,
+            "direction": "horizontal",
+            "points": [
+                [
+                    204,
+                    558
+                ],
+                [
+                    433,
+                    558
+                ],
+                [
+                    433,
+                    630
+                ],
+                [
+                    204,
+                    630
+                ]
+            ],
+            "rec_score": 0.9961987733840942
+        },
+        {
+            "content": "○ ··································································································",
+            "det_score": 0.5830633656811515,
+            "direction": "horizontal",
+            "points": [
+                [
+                    662,
+                    547
+                ],
+                [
+                    874,
+                    547
+                ],
+                [
+                    874,
+                    627
+                ],
+                [
+                    662,
+                    627
+                ]
+            ],
+            "rec_score": 0.05954350531101227
+        },
+        {
+            "content": "国道20号バイパス整備に併せ",
+            "det_score": 0.8005685042168783,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1119,
+                    538
+                ],
+                [
+                    1680,
+                    538
+                ],
+                [
+                    1680,
+                    581
+                ],
+                [
+                    1119,
+                    581
+                ]
+            ],
+            "rec_score": 0.8942827582359314
+        },
+        {
+            "content": "補正予算を成立!",
+            "det_score": 0.821992044162944,
+            "direction": "horizontal",
+            "points": [
+                [
+                    207,
+                    515
+                ],
+                [
+                    525,
+                    515
+                ],
+                [
+                    525,
+                    567
+                ],
+                [
+                    207,
+                    567
+                ]
+            ],
+            "rec_score": 0.9974089860916138
+        },
+        {
+            "content": "約11兆7000億円",
+            "det_score": 0.789897460596902,
+            "direction": "horizontal",
+            "points": [
+                [
+                    823,
+                    515
+                ],
+                [
+                    1024,
+                    515
+                ],
+                [
+                    1024,
+                    550
+                ],
+                [
+                    823,
+                    550
+                ]
+            ],
+            "rec_score": 0.9881520867347717
+        },
+        {
+            "content": "O",
+            "det_score": 0.5401402725729831,
+            "direction": "horizontal",
+            "points": [
+                [
+                    648,
+                    515
+                ],
+                [
+                    684,
+                    515
+                ],
+                [
+                    684,
+                    547
+                ],
+                [
+                    648,
+                    547
+                ]
+            ],
+            "rec_score": 0.37637564539909363
+        },
+        {
+            "content": "(予備費 約7000億円含む)",
+            "det_score": 0.7322340912384089,
+            "direction": "horizontal",
+            "points": [
+                [
+                    835,
+                    478
+                ],
+                [
+                    1022,
+                    478
+                ],
+                [
+                    1022,
+                    504
+                ],
+                [
+                    835,
+                    504
+                ]
+            ],
+            "rec_score": 0.9191640615463257
+        },
+        {
+            "content": "約21.3兆円の",
+            "det_score": 0.9023831287049688,
+            "direction": "horizontal",
+            "points": [
+                [
+                    209,
+                    472
+                ],
+                [
+                    475,
+                    472
+                ],
+                [
+                    475,
+                    515
+                ],
+                [
+                    209,
+                    515
+                ]
+            ],
+            "rec_score": 0.9995530843734741
+        },
+        {
+            "content": "●山頂展望デッキの整備に向けて~富士山を望む~",
+            "det_score": 0.8396098038435825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1119,
+                    461
+                ],
+                [
+                    2283,
+                    461
+                ],
+                [
+                    2283,
+                    512
+                ],
+                [
+                    1119,
+                    512
+                ]
+            ],
+            "rec_score": 0.767794668674469
+        },
+        {
+            "content": "3本の柱 約21系3000億円",
+            "det_score": 0.7425772938104359,
+            "direction": "horizontal",
+            "points": [
+                [
+                    639,
+                    438
+                ],
+                [
+                    1047,
+                    438
+                ],
+                [
+                    1047,
+                    510
+                ],
+                [
+                    639,
+                    510
+                ]
+            ],
+            "rec_score": 0.3186889886856079
+        },
+        {
+            "content": "総合経済対策",
+            "det_score": 0.9014299803050646,
+            "direction": "horizontal",
+            "points": [
+                [
+                    207,
+                    424
+                ],
+                [
+                    463,
+                    424
+                ],
+                [
+                    463,
+                    475
+                ],
+                [
+                    207,
+                    475
+                ]
+            ],
+            "rec_score": 0.9999849796295166
+        },
+        {
+            "content": "高尾山20年ぶりに景観伐採を実施",
+            "det_score": 0.9024556158323279,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1119,
+                    412
+                ],
+                [
+                    1758,
+                    412
+                ],
+                [
+                    1758,
+                    455
+                ],
+                [
+                    1119,
+                    455
+                ]
+            ],
+            "rec_score": 0.9835307002067566
+        },
+        {
+            "content": "●100年ぶりの教育大改革",
+            "det_score": 0.8249541689238222,
+            "direction": "horizontal",
+            "points": [
+                [
+                    212,
+                    338
+                ],
+                [
+                    896,
+                    338
+                ],
+                [
+                    896,
+                    389
+                ],
+                [
+                    212,
+                    389
+                ]
+            ],
+            "rec_score": 0.9840821623802185
+        },
+        {
+            "content": "●2026年·秋、JR八王子駅南口に「桑都の杜|オープン",
+            "det_score": 0.8205426996176849,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1122,
+                    335
+                ],
+                [
+                    2255,
+                    335
+                ],
+                [
+                    2255,
+                    386
+                ],
+                [
+                    1122,
+                    386
+                ]
+            ],
+            "rec_score": 0.6051855087280273
+        },
+        {
+            "content": "医療刑務所の跡地 約5haが市民の憩いの公園に",
+            "det_score": 0.8187999570766856,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1122,
+                    289
+                ],
+                [
+                    2021,
+                    289
+                ],
+                [
+                    2021,
+                    332
+                ],
+                [
+                    1122,
+                    332
+                ]
+            ],
+            "rec_score": 0.9978811740875244
+        },
+        {
+            "content": "2040年、時代の変化に対応できる人材育成を",
+            "det_score": 0.8076871852648382,
+            "direction": "horizontal",
+            "points": [
+                [
+                    209,
+                    289
+                ],
+                [
+                    1061,
+                    289
+                ],
+                [
+                    1061,
+                    332
+                ],
+                [
+                    209,
+                    332
+                ]
+            ],
+            "rec_score": 0.9999239444732666
+        },
+        {
+            "content": "比例代表も自民党へ",
+            "det_score": 0.8470647581464922,
+            "direction": "vertical",
+            "points": [
+                [
+                    59,
+                    232
+                ],
+                [
+                    134,
+                    232
+                ],
+                [
+                    134,
+                    950
+                ],
+                [
+                    59,
+                    950
+                ]
+            ],
+            "rec_score": 0.9724506139755249
+        },
+        {
+            "content": "将来に責任ある政策を実現! 街づくりに国政から追い風を送ります!",
+            "det_score": 0.9035762533206554,
+            "direction": "horizontal",
+            "points": [
+                [
+                    184,
+                    166
+                ],
+                [
+                    2264,
+                    166
+                ],
+                [
+                    2264,
+                    243
+                ],
+                [
+                    184,
+                    243
+                ]
+            ],
+            "rec_score": 0.9858317375183105
+        },
+        {
+            "content": "日本を前へ!",
+            "det_score": 0.751027255351634,
+            "direction": "vertical",
+            "points": [
+                [
+                    3417,
+                    97
+                ],
+                [
+                    3649,
+                    99
+                ],
+                [
+                    3639,
+                    1360
+                ],
+                [
+                    3408,
+                    1358
+                ]
+            ],
+            "rec_score": 0.995482861995697
+        },
+        {
+            "content": "一方、私の至らなさから政治不信を招く事態を起こし、",
+            "det_score": 0.7780523168977607,
+            "direction": "vertical",
+            "points": [
+                [
+                    2959,
+                    103
+                ],
+                [
+                    3001,
+                    103
+                ],
+                [
+                    3001,
+                    1142
+                ],
+                [
+                    2959,
+                    1142
+                ]
+            ],
+            "rec_score": 0.9875377416610718
+        },
+        {
+            "content": "両親共稼ぎのサラリーマン家庭に育った私は、高校生の頃から",
+            "det_score": 0.7683708055105326,
+            "direction": "vertical",
+            "points": [
+                [
+                    3375,
+                    97
+                ],
+                [
+                    3416,
+                    97
+                ],
+                [
+                    3416,
+                    1322
+                ],
+                [
+                    3375,
+                    1322
+                ]
+            ],
+            "rec_score": 0.9953931570053101
+        },
+        {
+            "content": "決断と実行。日本を前へ!",
+            "det_score": 0.7626099881554694,
+            "direction": "vertical",
+            "points": [
+                [
+                    2434,
+                    94
+                ],
+                [
+                    2484,
+                    94
+                ],
+                [
+                    2484,
+                    621
+                ],
+                [
+                    2434,
+                    621
+                ]
+            ],
+            "rec_score": 0.9976330399513245
+        },
+        {
+            "content": "決断と実行。",
+            "det_score": 0.790385627567678,
+            "direction": "vertical",
+            "points": [
+                [
+                    3569,
+                    17
+                ],
+                [
+                    3828,
+                    13
+                ],
+                [
+                    3845,
+                    1254
+                ],
+                [
+                    3585,
+                    1258
+                ]
+            ],
+            "rec_score": 0.9978187680244446
+        },
+        {
+            "content": "八王子の",
+            "det_score": 0.9006464753120084,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1477,
+                    31
+                ],
+                [
+                    1879,
+                    31
+                ],
+                [
+                    1879,
+                    166
+                ],
+                [
+                    1477,
+                    166
+                ]
+            ],
+            "rec_score": 0.998849630355835
+        },
+        {
+            "content": "日本の",
+            "det_score": 0.8294573607400009,
+            "direction": "horizontal",
+            "points": [
+                [
+                    472,
+                    29
+                ],
+                [
+                    776,
+                    29
+                ],
+                [
+                    776,
+                    177
+                ],
+                [
+                    472,
+                    177
+                ]
+            ],
+            "rec_score": 0.9921111464500427
+        },
+        {
+            "content": "街にしたい」と思うようになり「政治」を志すようになりました。",
+            "det_score": 0.7841135088964202,
+            "direction": "vertical",
+            "points": [
+                [
+                    3263,
+                    52
+                ],
+                [
+                    3313,
+                    52
+                ],
+                [
+                    3313,
+                    1282
+                ],
+                [
+                    3263,
+                    1282
+                ]
+            ],
+            "rec_score": 0.9951005578041077
+        },
+        {
+            "content": "八王子市議会議員に当選。以来、皆様にお育ていただき都議会議",
+            "det_score": 0.806219436756164,
+            "direction": "vertical",
+            "points": [
+                [
+                    3160,
+                    52
+                ],
+                [
+                    3210,
+                    52
+                ],
+                [
+                    3210,
+                    1320
+                ],
+                [
+                    3160,
+                    1320
+                ]
+            ],
+            "rec_score": 0.9919850826263428
+        },
+        {
+            "content": "経産相、党政調会長等の要職を経験させていただき、少なからず",
+            "det_score": 0.7624794599839619,
+            "direction": "vertical",
+            "points": [
+                [
+                    3054,
+                    49
+                ],
+                [
+                    3112,
+                    49
+                ],
+                [
+                    3112,
+                    1331
+                ],
+                [
+                    3054,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9969007968902588
+        },
+        {
+            "content": "政策で実績を残すことができたと思っております。",
+            "det_score": 0.7953660542976296,
+            "direction": "vertical",
+            "points": [
+                [
+                    3006,
+                    52
+                ],
+                [
+                    3056,
+                    52
+                ],
+                [
+                    3056,
+                    1022
+                ],
+                [
+                    3006,
+                    1022
+                ]
+            ],
+            "rec_score": 0.9998533725738525
+        },
+        {
+            "content": "全力で働かせていただいております。憲政史上初の女性総理が",
+            "det_score": 0.7946485220516212,
+            "direction": "vertical",
+            "points": [
+                [
+                    2747,
+                    49
+                ],
+                [
+                    2797,
+                    49
+                ],
+                [
+                    2794,
+                    1251
+                ],
+                [
+                    2744,
+                    1251
+                ]
+            ],
+            "rec_score": 0.9960704445838928
+        },
+        {
+            "content": "誕生した今、日本の政治は大きく変わろうとしております。",
+            "det_score": 0.78256086298901,
+            "direction": "vertical",
+            "points": [
+                [
+                    2694,
+                    52
+                ],
+                [
+                    2744,
+                    52
+                ],
+                [
+                    2744,
+                    1205
+                ],
+                [
+                    2694,
+                    1205
+                ]
+            ],
+            "rec_score": 0.9988215565681458
+        },
+        {
+            "content": "国内では食料·エネルギー·サプライチェーン等、自己完結できる",
+            "det_score": 0.7854903968302555,
+            "direction": "vertical",
+            "points": [
+                [
+                    2590,
+                    52
+                ],
+                [
+                    2641,
+                    52
+                ],
+                [
+                    2641,
+                    1265
+                ],
+                [
+                    2590,
+                    1265
+                ]
+            ],
+            "rec_score": 0.5443829894065857
+        },
+        {
+            "content": "強靭化に向け、「人づくり」、「ものづくり」を足もとから見直し、",
+            "det_score": 0.7784584714759626,
+            "direction": "vertical",
+            "points": [
+                [
+                    2537,
+                    52
+                ],
+                [
+                    2587,
+                    52
+                ],
+                [
+                    2587,
+                    1268
+                ],
+                [
+                    2537,
+                    1268
+                ]
+            ],
+            "rec_score": 0.9930324554443359
+        },
+        {
+            "content": "私、はぎうだ光二に皆様のお力をお貸し",
+            "det_score": 0.787913421701551,
+            "direction": "vertical",
+            "points": [
+                [
+                    2378,
+                    49
+                ],
+                [
+                    2437,
+                    49
+                ],
+                [
+                    2437,
+                    925
+                ],
+                [
+                    2378,
+                    925
+                ]
+            ],
+            "rec_score": 0.48953649401664734
+        },
+        {
+            "content": "「困っている人を助けたい」「自分の街、八王子をもっと魅力的な",
+            "det_score": 0.7930547414156782,
+            "direction": "vertical",
+            "points": [
+                [
+                    3319,
+                    49
+                ],
+                [
+                    3369,
+                    49
+                ],
+                [
+                    3369,
+                    1265
+                ],
+                [
+                    3319,
+                    1265
+                ]
+            ],
+            "rec_score": 0.9983153939247131
+        },
+        {
+            "content": "地盤も肩書きも財力もない中で、マイク一本で街頭に立ち、27歳で",
+            "det_score": 0.793768716110402,
+            "direction": "vertical",
+            "points": [
+                [
+                    3213,
+                    49
+                ],
+                [
+                    3263,
+                    49
+                ],
+                [
+                    3263,
+                    1320
+                ],
+                [
+                    3213,
+                    1320
+                ]
+            ],
+            "rec_score": 0.9478601813316345
+        },
+        {
+            "content": "員を経て衆議院7期、内閣官房副長官、党幹事長代行、文科相、",
+            "det_score": 0.7888706627558643,
+            "direction": "vertical",
+            "points": [
+                [
+                    3112,
+                    52
+                ],
+                [
+                    3154,
+                    52
+                ],
+                [
+                    3154,
+                    1314
+                ],
+                [
+                    3112,
+                    1314
+                ]
+            ],
+            "rec_score": 0.7962628602981567
+        },
+        {
+            "content": "皆様にご心配をおかけしたことを改めてお詫び申し上げます。",
+            "det_score": 0.7841854408288715,
+            "direction": "vertical",
+            "points": [
+                [
+                    2903,
+                    49
+                ],
+                [
+                    2953,
+                    49
+                ],
+                [
+                    2953,
+                    1262
+                ],
+                [
+                    2903,
+                    1262
+                ]
+            ],
+            "rec_score": 0.9993513822555542
+        },
+        {
+            "content": "この上は仕事をもって信頼回復ができるよう初心に帰って、現在は",
+            "det_score": 0.7867927518070384,
+            "direction": "vertical",
+            "points": [
+                [
+                    2847,
+                    49
+                ],
+                [
+                    2897,
+                    49
+                ],
+                [
+                    2897,
+                    1322
+                ],
+                [
+                    2847,
+                    1322
+                ]
+            ],
+            "rec_score": 0.9707363843917847
+        },
+        {
+            "content": "約2年ぶりに党役員に戻り、党幹事長代行として忙しい毎日を",
+            "det_score": 0.7564048257917625,
+            "direction": "vertical",
+            "points": [
+                [
+                    2797,
+                    49
+                ],
+                [
+                    2847,
+                    49
+                ],
+                [
+                    2847,
+                    1274
+                ],
+                [
+                    2797,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9869818091392517
+        },
+        {
+            "content": "厳しい国際情勢の中、外交での日本の果たす役割を見極め、",
+            "det_score": 0.7674407625220615,
+            "direction": "vertical",
+            "points": [
+                [
+                    2641,
+                    49
+                ],
+                [
+                    2691,
+                    49
+                ],
+                [
+                    2691,
+                    1191
+                ],
+                [
+                    2641,
+                    1191
+                ]
+            ],
+            "rec_score": 0.9976291060447693
+        },
+        {
+            "content": "そして故郷八王子の将来に責任を持って行動してまいります。",
+            "det_score": 0.7578429864867086,
+            "direction": "vertical",
+            "points": [
+                [
+                    2479,
+                    43
+                ],
+                [
+                    2537,
+                    43
+                ],
+                [
+                    2540,
+                    1242
+                ],
+                [
+                    2481,
+                    1242
+                ]
+            ],
+            "rec_score": 0.9988631010055542
+        },
+        {
+            "content": "いただけますようお願い申し上げます。",
+            "det_score": 0.7711523756937355,
+            "direction": "vertical",
+            "points": [
+                [
+                    2322,
+                    43
+                ],
+                [
+                    2389,
+                    43
+                ],
+                [
+                    2389,
+                    933
+                ],
+                [
+                    2322,
+                    933
+                ]
+            ],
+            "rec_score": 0.9999291896820068
+        },
+        {
+            "content": "今までも、これからも",
+            "det_score": 0.8742601885367556,
+            "direction": "horizontal",
+            "points": [
+                [
+                    818,
+                    37
+                ],
+                [
+                    1421,
+                    37
+                ],
+                [
+                    1421,
+                    123
+                ],
+                [
+                    818,
+                    123
+                ]
+            ],
+            "rec_score": 0.9998965263366699
+        }
+    ]
+}

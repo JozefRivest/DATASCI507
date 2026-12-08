@@ -1,0 +1,4256 @@
+{
+    "figures": [
+        {
+            "box": [
+                155,
+                29,
+                2838,
+                1237
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        180,
+                        0,
+                        767,
+                        241
+                    ],
+                    "contents": "国にプロを·\n塚、いばらき!\n経済·",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        204,
+                        261,
+                        379,
+                        305
+                    ],
+                    "contents": "現役世代",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        180,
+                        317,
+                        645,
+                        369
+                    ],
+                    "contents": "安心子育て·くらしの充実",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        177,
+                        397,
+                        425,
+                        437
+                    ],
+                    "contents": "●手取りアップ!",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        178,
+                        441,
+                        485,
+                        481
+                    ],
+                    "contents": "●保険料負担軽減へ!(",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        179,
+                        487,
+                        522,
+                        526
+                    ],
+                    "contents": "● 出産費用の無償化へ",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        177,
+                        531,
+                        563,
+                        570
+                    ],
+                    "contents": "●つくばの高校問題解決!",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        199,
+                        586,
+                        426,
+                        631
+                    ],
+                    "contents": "くらしの安心",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        176,
+                        643,
+                        371,
+                        682
+                    ],
+                    "contents": "●米価安定!",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        175,
+                        687,
+                        612,
+                        727
+                    ],
+                    "contents": "●お一人暮らしの方の安心を!",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        708,
+                        187,
+                        870,
+                        276
+                    ],
+                    "contents": "経済·\nまちづくり",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        971,
+                        63,
+                        2508,
+                        191
+                    ],
+                    "contents": "皆様のお声、国政に届け実現!",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        913,
+                        203,
+                        1235,
+                        255
+                    ],
+                    "contents": "安全·調和·発展",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        692,
+                        291,
+                        1225,
+                        331
+                    ],
+                    "contents": "●物価高に対応した国県市の発注改革!",
+                    "direction": "horizontal",
+                    "order": 13,
+                    "role": null
+                },
+                {
+                    "box": [
+                        696,
+                        338,
+                        1238,
+                        380
+                    ],
+                    "contents": "●道路整備促進!(国道·スマートICなど)",
+                    "direction": "horizontal",
+                    "order": 14,
+                    "role": null
+                },
+                {
+                    "box": [
+                        694,
+                        387,
+                        1222,
+                        429
+                    ],
+                    "contents": "●基礎研究·イノベーション·投資推進!",
+                    "direction": "horizontal",
+                    "order": 15,
+                    "role": null
+                },
+                {
+                    "box": [
+                        692,
+                        435,
+                        1166,
+                        476
+                    ],
+                    "contents": "●外国人との秩序ある共生社会へ!",
+                    "direction": "horizontal",
+                    "order": 16,
+                    "role": null
+                },
+                {
+                    "box": [
+                        633,
+                        511,
+                        796,
+                        618
+                    ],
+                    "contents": "354バイパス\n工事進捗中!(小野\n川区間の事業化\n決定も!)",
+                    "direction": "horizontal",
+                    "order": 17,
+                    "role": null
+                },
+                {
+                    "box": [
+                        652,
+                        641,
+                        800,
+                        674
+                    ],
+                    "contents": "国道354号",
+                    "direction": "horizontal",
+                    "order": 18,
+                    "role": null
+                },
+                {
+                    "box": [
+                        178,
+                        733,
+                        658,
+                        779
+                    ],
+                    "contents": "医療·介護·福祉·保育充実",
+                    "direction": "horizontal",
+                    "order": 19,
+                    "role": null
+                },
+                {
+                    "box": [
+                        186,
+                        796,
+                        555,
+                        846
+                    ],
+                    "contents": "誰一人取り残さない",
+                    "direction": "horizontal",
+                    "order": 20,
+                    "role": null
+                },
+                {
+                    "box": [
+                        175,
+                        872,
+                        581,
+                        913
+                    ],
+                    "contents": "●厳しい経営·処遇改善へ!",
+                    "direction": "horizontal",
+                    "order": 21,
+                    "role": null
+                },
+                {
+                    "box": [
+                        174,
+                        917,
+                        589,
+                        958
+                    ],
+                    "contents": "●霞ヶ浦医療センター整備!",
+                    "direction": "horizontal",
+                    "order": 22,
+                    "role": null
+                },
+                {
+                    "box": [
+                        172,
+                        968,
+                        557,
+                        1007
+                    ],
+                    "contents": "【国光あやのプロフィール】",
+                    "direction": "horizontal",
+                    "order": 23,
+                    "role": null
+                },
+                {
+                    "box": [
+                        815,
+                        524,
+                        953,
+                        583
+                    ],
+                    "contents": "125パイパス\n完成あと少し!",
+                    "direction": "horizontal",
+                    "order": 24,
+                    "role": null
+                },
+                {
+                    "box": [
+                        805,
+                        595,
+                        949,
+                        629
+                    ],
+                    "contents": "国道125号",
+                    "direction": "horizontal",
+                    "order": 25,
+                    "role": null
+                },
+                {
+                    "box": [
+                        781,
+                        711,
+                        823,
+                        754
+                    ],
+                    "contents": "祝",
+                    "direction": "horizontal",
+                    "order": 26,
+                    "role": null
+                },
+                {
+                    "box": [
+                        980,
+                        554,
+                        1149,
+                        624
+                    ],
+                    "contents": "令和6年\n事業化決定!",
+                    "direction": "horizontal",
+                    "order": 27,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1069,
+                        631,
+                        1139,
+                        667
+                    ],
+                    "contents": "土浦",
+                    "direction": "horizontal",
+                    "order": 28,
+                    "role": null
+                },
+                {
+                    "box": [
+                        864,
+                        665,
+                        1031,
+                        843
+                    ],
+                    "contents": "令和7年\n3月開通!\n圏央道\nつくは西\nスマートC",
+                    "direction": "horizontal",
+                    "order": 29,
+                    "role": null
+                },
+                {
+                    "box": [
+                        695,
+                        853,
+                        996,
+                        951
+                    ],
+                    "contents": "つくばみらい\n令和8年1\nスマートC\n秋開通!",
+                    "direction": "horizontal",
+                    "order": 30,
+                    "role": null
+                },
+                {
+                    "box": [
+                        169,
+                        1011,
+                        924,
+                        1225
+                    ],
+                    "contents": "衆議院議員、医師、医学博士。当選3回(茨城6区)。総務大\n臣政務官、厚労部会長代理などを歴任。高校生の子育て\n中。山口県周防大島出身。長崎大学医学部卒業。病院勤\n務後、厚生労働省に入省し、医療介護政策を担当。公衆\n衛生学修士(カリフォルニア大学ロサンゼルス校(UCLA))、\n医学博士(東京医科歯科大学) 特技:柔道剣道。",
+                    "direction": "horizontal",
+                    "order": 31,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1283,
+                        383,
+                        1471,
+                        420
+                    ],
+                    "contents": "常磐自動車道",
+                    "direction": "horizontal",
+                    "order": 32,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1228,
+                        447,
+                        1399,
+                        517
+                    ],
+                    "contents": "令和4年\n事業化決定!",
+                    "direction": "horizontal",
+                    "order": 33,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1175,
+                        520,
+                        1342,
+                        620
+                    ],
+                    "contents": "要件\n(反称)",
+                    "direction": "horizontal",
+                    "order": 34,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1025,
+                        666,
+                        1186,
+                        741
+                    ],
+                    "contents": "スマートC\n(仮称)",
+                    "direction": "horizontal",
+                    "order": 35,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1426,
+                        433,
+                        1540,
+                        468
+                    ],
+                    "contents": "国道6号",
+                    "direction": "horizontal",
+                    "order": 36,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1257,
+                        667,
+                        1446,
+                        728
+                    ],
+                    "contents": "千代田石岡",
+                    "direction": "horizontal",
+                    "order": 37,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1540,
+                        191,
+                        1598,
+                        354
+                    ],
+                    "contents": "すように。",
+                    "direction": "vertical",
+                    "order": 38,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1425,
+                        676,
+                        1545,
+                        717
+                    ],
+                    "contents": "工事進捗中!",
+                    "direction": "horizontal",
+                    "order": 39,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1280,
+                        713,
+                        1433,
+                        753
+                    ],
+                    "contents": "バイバスト",
+                    "direction": "horizontal",
+                    "order": 40,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1446,
+                        711,
+                        1541,
+                        746
+                    ],
+                    "contents": "あと少し!",
+                    "direction": "horizontal",
+                    "order": 41,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1227,
+                        753,
+                        1530,
+                        784
+                    ],
+                    "contents": "かすみがうら区間の事業化決定も!",
+                    "direction": "horizontal",
+                    "order": 42,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1154,
+                        816,
+                        1246,
+                        875
+                    ],
+                    "contents": "工事進歩中!\nあと少し!",
+                    "direction": "horizontal",
+                    "order": 43,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1299,
+                        794,
+                        1507,
+                        891
+                    ],
+                    "contents": "霞ヶ浦三橋\n実現に向けて!",
+                    "direction": "horizontal",
+                    "order": 44,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1358,
+                        925,
+                        1454,
+                        961
+                    ],
+                    "contents": "園央道",
+                    "direction": "horizontal",
+                    "order": 45,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1004,
+                        976,
+                        1468,
+                        1052
+                    ],
+                    "contents": "国光あやのオフィシャルサイト\nhttps://kunimitsu-ayano.jp/",
+                    "direction": "horizontal",
+                    "order": 46,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1080,
+                        1057,
+                        1137,
+                        1123
+                    ],
+                    "contents": "d",
+                    "direction": "horizontal",
+                    "order": 47,
+                    "role": null
+                },
+                {
+                    "box": [
+                        981,
+                        1134,
+                        1144,
+                        1213
+                    ],
+                    "contents": "G",
+                    "direction": "horizontal",
+                    "order": 48,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1169,
+                        1095,
+                        1346,
+                        1130
+                    ],
+                    "contents": "QRコードから",
+                    "direction": "horizontal",
+                    "order": 49,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1169,
+                        1138,
+                        1347,
+                        1174
+                    ],
+                    "contents": "簡単アクセス!",
+                    "direction": "horizontal",
+                    "order": 50,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1577,
+                        194,
+                        1629,
+                        519
+                    ],
+                    "contents": "したい!」と政治を志",
+                    "direction": "vertical",
+                    "order": 51,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1748,
+                        277,
+                        1915,
+                        407
+                    ],
+                    "contents": "子どもを出産!~\n子育てとの ●\n両立の大変さも\n実感",
+                    "direction": "horizontal",
+                    "order": 52,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1746,
+                        531,
+                        1813,
+                        672
+                    ],
+                    "contents": "一一",
+                    "direction": "vertical",
+                    "order": 53,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2080,
+                        187,
+                        2139,
+                        530
+                    ],
+                    "contents": "看取り、救急医療、へき",
+                    "direction": "vertical",
+                    "order": 54,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2122,
+                        194,
+                        2174,
+                        519
+                    ],
+                    "contents": "医師となり、出産から",
+                    "direction": "vertical",
+                    "order": 55,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2225,
+                        110,
+                        2541,
+                        583
+                    ],
+                    "contents": "(2)",
+                    "direction": "horizontal",
+                    "order": 56,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2197,
+                        198,
+                        2364,
+                        514
+                    ],
+                    "contents": "医療の大切さを蒲た\nいと思うように。\n感し、医師になりた",
+                    "direction": "vertical",
+                    "order": 57,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2367,
+                        198,
+                        2478,
+                        503
+                    ],
+                    "contents": "実家はみかん農家。",
+                    "direction": "vertical",
+                    "order": 58,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2709,
+                        179,
+                        2808,
+                        389
+                    ],
+                    "contents": "国光あやの\n物語",
+                    "direction": "vertical",
+                    "order": 59,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2533,
+                        417,
+                        2795,
+                        511
+                    ],
+                    "contents": "オレン゙カラー\nは、みかんカラー",
+                    "direction": "horizontal",
+                    "order": 60,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2525,
+                        541,
+                        2647,
+                        855
+                    ],
+                    "contents": "患者さんの病気の背景\nにある社会構造や政治\nの重要性を痛感。",
+                    "direction": "vertical",
+                    "order": 61,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2658,
+                        540,
+                        2808,
+                        867
+                    ],
+                    "contents": "医学生時代は、アフリカ\nなどでバックパッカー\nをしながら、医療活動に\n没頭,",
+                    "direction": "vertical",
+                    "order": 62,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1757,
+                        892,
+                        2620,
+                        941
+                    ],
+                    "contents": "外務副大臣として、国益を守る力強い外交を!",
+                    "direction": "horizontal",
+                    "order": 63,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1795,
+                        966,
+                        2651,
+                        1213
+                    ],
+                    "contents": "外交の力で、日本の国益、国民の安心安全を守り\n抜く。国際社会の平和と安定に貢献する。国益の\n観点から、主張すべきは主張する。もちろん外交\n以外の課題も、オールラウンダーとして\n引き続き全力!",
+                    "direction": "horizontal",
+                    "order": 64,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2068,
+                        527,
+                        2152,
+                        877
+                    ],
+                    "contents": "極力が少なし小さい子",
+                    "direction": "vertical",
+                    "order": 65,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2050,
+                        536,
+                        2101,
+                        874
+                    ],
+                    "contents": "育て中の国光には、政治",
+                    "direction": "vertical",
+                    "order": 66,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2014,
+                        536,
+                        2065,
+                        861
+                    ],
+                    "contents": "のご縁はなかなかあり",
+                    "direction": "vertical",
+                    "order": 67,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2122,
+                        536,
+                        2173,
+                        868
+                    ],
+                    "contents": "ごく普通の家庭、地盤看",
+                    "direction": "vertical",
+                    "order": 68,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2048,
+                        192,
+                        2101,
+                        519
+                    ],
+                    "contents": "地医療、訪問診療など",
+                    "direction": "vertical",
+                    "order": 69,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2014,
+                        192,
+                        2067,
+                        290
+                    ],
+                    "contents": "奔走。",
+                    "direction": "horizontal",
+                    "order": 70,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1974,
+                        531,
+                        2030,
+                        690
+                    ],
+                    "contents": "ません ..。",
+                    "direction": "vertical",
+                    "order": 71,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1939,
+                        534,
+                        1991,
+                        859
+                    ],
+                    "contents": "が、諦めず、政治の勉強",
+                    "direction": "vertical",
+                    "order": 72,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1909,
+                        538,
+                        1947,
+                        868
+                    ],
+                    "contents": "をする中で、チャンスを",
+                    "direction": "vertical",
+                    "order": 73,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1669,
+                        591,
+                        1749,
+                        682
+                    ],
+                    "contents": "2",
+                    "direction": "horizontal",
+                    "order": 74,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1577,
+                        1156,
+                        1728,
+                        1190
+                    ],
+                    "contents": "外務副大臣",
+                    "direction": "horizontal",
+                    "order": 75,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1791,
+                        536,
+                        1842,
+                        796
+                    ],
+                    "contents": "る皆様のおかげで",
+                    "direction": "vertical",
+                    "order": 76,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1831,
+                        536,
+                        1882,
+                        872
+                    ],
+                    "contents": "厳しい中、支えてくださ",
+                    "direction": "vertical",
+                    "order": 77,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1865,
+                        536,
+                        1918,
+                        746
+                    ],
+                    "contents": "頂き候補者に。",
+                    "direction": "vertical",
+                    "order": 78,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1553,
+                        542,
+                        1664,
+                        863
+                    ],
+                    "contents": "以来3期8年。\n皆様のお声を国政に届\nけるべく、日々全力!",
+                    "direction": "vertical",
+                    "order": 79,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1616,
+                        196,
+                        1667,
+                        528
+                    ],
+                    "contents": "「政策、政治から何とか",
+                    "direction": "vertical",
+                    "order": 80,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1657,
+                        196,
+                        1701,
+                        519
+                    ],
+                    "contents": "営難など現場課題を、",
+                    "direction": "vertical",
+                    "order": 81,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1690,
+                        196,
+                        1741,
+                        528
+                    ],
+                    "contents": "医療逼迫、人手不足、経",
+                    "direction": "vertical",
+                    "order": 82,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2920,
+                35,
+                3163,
+                358
+            ],
+            "direction": "horizontal",
+            "order": 3,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                805,
+                2,
+                2641,
+                46
+            ],
+            "contents": "尚巾政権のもと外務副大臣を拝価:Japan IS DaCK、強く、豊かな日本",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                132,
+                1372,
+                2732,
+                1464
+            ],
+            "contents": "11月17年11月17日11月1日(日)\n-                                           - -              ······                                  ",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2890,
+                459,
+                3252,
+                1206
+            ],
+            "contents": "自民党公認\n80\nVL\n国光あやの",
+            "direction": "vertical",
+            "order": 4,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "-                                           - -              ······                                  ",
+            "det_score": 0.6063455034758298,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1210,
+                    1382
+                ],
+                [
+                    2617,
+                    1384
+                ],
+                [
+                    2616,
+                    1465
+                ],
+                [
+                    1210,
+                    1465
+                ]
+            ],
+            "rec_score": 0.0
+        },
+        {
+            "content": "11月17年11月17日11月1日(日)",
+            "det_score": 0.6013797532929592,
+            "direction": "horizontal",
+            "points": [
+                [
+                    480,
+                    1384
+                ],
+                [
+                    1151,
+                    1384
+                ],
+                [
+                    1151,
+                    1465
+                ],
+                [
+                    480,
+                    1465
+                ]
+            ],
+            "rec_score": 2.698199386941269e-05
+        },
+        {
+            "content": "医学博士(東京医科歯科大学) 特技:柔道剣道。",
+            "det_score": 0.8233707300581348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    171,
+                    1186
+                ],
+                [
+                    810,
+                    1186
+                ],
+                [
+                    810,
+                    1219
+                ],
+                [
+                    171,
+                    1219
+                ]
+            ],
+            "rec_score": 0.6521474123001099
+        },
+        {
+            "content": "引き続き全力!",
+            "det_score": 0.8863009818320003,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1796,
+                    1166
+                ],
+                [
+                    2040,
+                    1166
+                ],
+                [
+                    2040,
+                    1214
+                ],
+                [
+                    1796,
+                    1214
+                ]
+            ],
+            "rec_score": 0.9912275075912476
+        },
+        {
+            "content": "外務副大臣",
+            "det_score": 0.8128066021127416,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1575,
+                    1151
+                ],
+                [
+                    1728,
+                    1151
+                ],
+                [
+                    1728,
+                    1192
+                ],
+                [
+                    1575,
+                    1192
+                ]
+            ],
+            "rec_score": 0.9996992945671082
+        },
+        {
+            "content": "衛生学修士(カリフォルニア大学ロサンゼルス校(UCLA))、",
+            "det_score": 0.8335453386438471,
+            "direction": "horizontal",
+            "points": [
+                [
+                    168,
+                    1151
+                ],
+                [
+                    928,
+                    1153
+                ],
+                [
+                    928,
+                    1188
+                ],
+                [
+                    168,
+                    1186
+                ]
+            ],
+            "rec_score": 0.6740747094154358
+        },
+        {
+            "content": "G",
+            "det_score": 0.5797289901680046,
+            "direction": "horizontal",
+            "points": [
+                [
+                    973,
+                    1134
+                ],
+                [
+                    1048,
+                    1134
+                ],
+                [
+                    1048,
+                    1210
+                ],
+                [
+                    973,
+                    1210
+                ]
+            ],
+            "rec_score": 0.1852651834487915
+        },
+        {
+            "content": "簡単アクセス!",
+            "det_score": 0.8381810826837801,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1164,
+                    1136
+                ],
+                [
+                    1356,
+                    1136
+                ],
+                [
+                    1356,
+                    1175
+                ],
+                [
+                    1164,
+                    1175
+                ]
+            ],
+            "rec_score": 0.9993577003479004
+        },
+        {
+            "content": "以外の課題も、オールラウンダーとして",
+            "det_score": 0.8469686427296474,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1800,
+                    1121
+                ],
+                [
+                    2421,
+                    1121
+                ],
+                [
+                    2421,
+                    1160
+                ],
+                [
+                    1800,
+                    1160
+                ]
+            ],
+            "rec_score": 0.9999368190765381
+        },
+        {
+            "content": "務後、厚生労働省に入省し、医療介護政策を担当。公衆",
+            "det_score": 0.8418811490001226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    171,
+                    1118
+                ],
+                [
+                    909,
+                    1118
+                ],
+                [
+                    909,
+                    1151
+                ],
+                [
+                    171,
+                    1151
+                ]
+            ],
+            "rec_score": 0.999719500541687
+        },
+        {
+            "content": "QRコードから",
+            "det_score": 0.8105536012375082,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1164,
+                    1090
+                ],
+                [
+                    1349,
+                    1090
+                ],
+                [
+                    1349,
+                    1131
+                ],
+                [
+                    1164,
+                    1131
+                ]
+            ],
+            "rec_score": 0.9997793436050415
+        },
+        {
+            "content": "中。山口県周防大島出身。長崎大学医学部卒業。病院勤",
+            "det_score": 0.8205373067568112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    171,
+                    1083
+                ],
+                [
+                    914,
+                    1083
+                ],
+                [
+                    914,
+                    1116
+                ],
+                [
+                    171,
+                    1116
+                ]
+            ],
+            "rec_score": 0.9977521896362305
+        },
+        {
+            "content": "観点から、主張すべきは主張する。もちろん外交",
+            "det_score": 0.8346182191214933,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    1068
+                ],
+                [
+                    2612,
+                    1070
+                ],
+                [
+                    2612,
+                    1112
+                ],
+                [
+                    1798,
+                    1110
+                ]
+            ],
+            "rec_score": 0.9996778964996338
+        },
+        {
+            "content": "d",
+            "det_score": 0.6365226034804717,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1080,
+                    1057
+                ],
+                [
+                    1137,
+                    1057
+                ],
+                [
+                    1137,
+                    1123
+                ],
+                [
+                    1080,
+                    1123
+                ]
+            ],
+            "rec_score": 0.15123581886291504
+        },
+        {
+            "content": "臣政務官、厚労部会長代理などを歴任。高校生の子育て",
+            "det_score": 0.822569431078902,
+            "direction": "horizontal",
+            "points": [
+                [
+                    173,
+                    1049
+                ],
+                [
+                    920,
+                    1049
+                ],
+                [
+                    920,
+                    1081
+                ],
+                [
+                    173,
+                    1081
+                ]
+            ],
+            "rec_score": 0.9982797503471375
+        },
+        {
+            "content": "抜く。国際社会の平和と安定に貢献する。国益の",
+            "det_score": 0.8131744588195385,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1800,
+                    1020
+                ],
+                [
+                    2646,
+                    1020
+                ],
+                [
+                    2646,
+                    1060
+                ],
+                [
+                    1800,
+                    1060
+                ]
+            ],
+            "rec_score": 0.998928964138031
+        },
+        {
+            "content": "https://kunimitsu-ayano.jp/",
+            "det_score": 0.8105842509958284,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1006,
+                    1016
+                ],
+                [
+                    1467,
+                    1016
+                ],
+                [
+                    1467,
+                    1049
+                ],
+                [
+                    1006,
+                    1049
+                ]
+            ],
+            "rec_score": 0.9960790872573853
+        },
+        {
+            "content": "衆議院議員、医師、医学博士。当選3回(茨城6区)。総務大",
+            "det_score": 0.8233626992063189,
+            "direction": "horizontal",
+            "points": [
+                [
+                    171,
+                    1014
+                ],
+                [
+                    922,
+                    1014
+                ],
+                [
+                    922,
+                    1046
+                ],
+                [
+                    171,
+                    1046
+                ]
+            ],
+            "rec_score": 0.9984778761863708
+        },
+        {
+            "content": "国光あやのオフィシャルサイト",
+            "det_score": 0.8633928328431631,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1074,
+                    979
+                ],
+                [
+                    1404,
+                    979
+                ],
+                [
+                    1404,
+                    1005
+                ],
+                [
+                    1074,
+                    1005
+                ]
+            ],
+            "rec_score": 0.9971098899841309
+        },
+        {
+            "content": "外交の力で、日本の国益、国民の安心安全を守り",
+            "det_score": 0.8841198855543015,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1796,
+                    964
+                ],
+                [
+                    2644,
+                    968
+                ],
+                [
+                    2644,
+                    1014
+                ],
+                [
+                    1795,
+                    1009
+                ]
+            ],
+            "rec_score": 0.9976236820220947
+        },
+        {
+            "content": "【国光あやのプロフィール】",
+            "det_score": 0.838651012699005,
+            "direction": "horizontal",
+            "points": [
+                [
+                    173,
+                    968
+                ],
+                [
+                    552,
+                    968
+                ],
+                [
+                    552,
+                    1007
+                ],
+                [
+                    173,
+                    1007
+                ]
+            ],
+            "rec_score": 0.9743810892105103
+        },
+        {
+            "content": "園央道",
+            "det_score": 0.8211418971609159,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1354,
+                    918
+                ],
+                [
+                    1457,
+                    918
+                ],
+                [
+                    1457,
+                    966
+                ],
+                [
+                    1354,
+                    966
+                ]
+            ],
+            "rec_score": 0.2056586891412735
+        },
+        {
+            "content": "●霞ヶ浦医療センター整備!",
+            "det_score": 0.8579590744157722,
+            "direction": "horizontal",
+            "points": [
+                [
+                    175,
+                    918
+                ],
+                [
+                    587,
+                    918
+                ],
+                [
+                    587,
+                    957
+                ],
+                [
+                    175,
+                    957
+                ]
+            ],
+            "rec_score": 0.9841861724853516
+        },
+        {
+            "content": "秋開通!",
+            "det_score": 0.735008627760644,
+            "direction": "horizontal",
+            "points": [
+                [
+                    693,
+                    911
+                ],
+                [
+                    815,
+                    911
+                ],
+                [
+                    815,
+                    953
+                ],
+                [
+                    693,
+                    953
+                ]
+            ],
+            "rec_score": 0.9807446599006653
+        },
+        {
+            "content": "外務副大臣として、国益を守る力強い外交を!",
+            "det_score": 0.8200661187863187,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1762,
+                    896
+                ],
+                [
+                    2617,
+                    896
+                ],
+                [
+                    2617,
+                    935
+                ],
+                [
+                    1762,
+                    935
+                ]
+            ],
+            "rec_score": 0.9982941746711731
+        },
+        {
+            "content": "スマートC",
+            "det_score": 0.6625670195632689,
+            "direction": "horizontal",
+            "points": [
+                [
+                    819,
+                    889
+                ],
+                [
+                    987,
+                    889
+                ],
+                [
+                    987,
+                    931
+                ],
+                [
+                    819,
+                    931
+                ]
+            ],
+            "rec_score": 0.3743061125278473
+        },
+        {
+            "content": "令和8年1",
+            "det_score": 0.6903963860368457,
+            "direction": "horizontal",
+            "points": [
+                [
+                    693,
+                    874
+                ],
+                [
+                    821,
+                    874
+                ],
+                [
+                    821,
+                    922
+                ],
+                [
+                    693,
+                    922
+                ]
+            ],
+            "rec_score": 0.515129804611206
+        },
+        {
+            "content": "●厳しい経営·処遇改善へ!",
+            "det_score": 0.8462919513863253,
+            "direction": "horizontal",
+            "points": [
+                [
+                    177,
+                    872
+                ],
+                [
+                    581,
+                    872
+                ],
+                [
+                    581,
+                    911
+                ],
+                [
+                    177,
+                    911
+                ]
+            ],
+            "rec_score": 0.9971765875816345
+        },
+        {
+            "content": "つくばみらい",
+            "det_score": 0.7183982108056156,
+            "direction": "horizontal",
+            "points": [
+                [
+                    800,
+                    852
+                ],
+                [
+                    1006,
+                    852
+                ],
+                [
+                    1006,
+                    894
+                ],
+                [
+                    800,
+                    894
+                ]
+            ],
+            "rec_score": 0.684183657169342
+        },
+        {
+            "content": "実現に向けて!",
+            "det_score": 0.8609195650149485,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1309,
+                    850
+                ],
+                [
+                    1516,
+                    850
+                ],
+                [
+                    1516,
+                    892
+                ],
+                [
+                    1309,
+                    892
+                ]
+            ],
+            "rec_score": 0.9958242177963257
+        },
+        {
+            "content": "あと少し!",
+            "det_score": 0.8187209684569556,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1158,
+                    842
+                ],
+                [
+                    1255,
+                    842
+                ],
+                [
+                    1255,
+                    876
+                ],
+                [
+                    1158,
+                    876
+                ]
+            ],
+            "rec_score": 0.7871838212013245
+        },
+        {
+            "content": "工事進歩中!",
+            "det_score": 0.7815782570654584,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1145,
+                    813
+                ],
+                [
+                    1257,
+                    813
+                ],
+                [
+                    1257,
+                    848
+                ],
+                [
+                    1145,
+                    848
+                ]
+            ],
+            "rec_score": 0.7882181406021118
+        },
+        {
+            "content": "霞ヶ浦三橋",
+            "det_score": 0.7948148296647327,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1311,
+                    802
+                ],
+                [
+                    1484,
+                    802
+                ],
+                [
+                    1484,
+                    850
+                ],
+                [
+                    1311,
+                    850
+                ]
+            ],
+            "rec_score": 0.6395062208175659
+        },
+        {
+            "content": "スマートC",
+            "det_score": 0.8027821903216078,
+            "direction": "horizontal",
+            "points": [
+                [
+                    871,
+                    804
+                ],
+                [
+                    1031,
+                    804
+                ],
+                [
+                    1031,
+                    846
+                ],
+                [
+                    871,
+                    846
+                ]
+            ],
+            "rec_score": 0.7588540315628052
+        },
+        {
+            "content": "誰一人取り残さない",
+            "det_score": 0.8674721769411017,
+            "direction": "horizontal",
+            "points": [
+                [
+                    183,
+                    796
+                ],
+                [
+                    558,
+                    796
+                ],
+                [
+                    558,
+                    848
+                ],
+                [
+                    183,
+                    848
+                ]
+            ],
+            "rec_score": 0.9944228529930115
+        },
+        {
+            "content": "つくは西",
+            "det_score": 0.7707016572649843,
+            "direction": "horizontal",
+            "points": [
+                [
+                    880,
+                    770
+                ],
+                [
+                    1027,
+                    770
+                ],
+                [
+                    1027,
+                    811
+                ],
+                [
+                    880,
+                    811
+                ]
+            ],
+            "rec_score": 0.50373774766922
+        },
+        {
+            "content": "かすみがうら区間の事業化決定も!",
+            "det_score": 0.7971826549412476,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1225,
+                    750
+                ],
+                [
+                    1539,
+                    750
+                ],
+                [
+                    1539,
+                    783
+                ],
+                [
+                    1225,
+                    783
+                ]
+            ],
+            "rec_score": 0.9568760991096497
+        },
+        {
+            "content": "医療·介護·福祉·保育充実",
+            "det_score": 0.8777694124754787,
+            "direction": "horizontal",
+            "points": [
+                [
+                    175,
+                    732
+                ],
+                [
+                    661,
+                    732
+                ],
+                [
+                    661,
+                    778
+                ],
+                [
+                    175,
+                    778
+                ]
+            ],
+            "rec_score": 0.996051549911499
+        },
+        {
+            "content": "圏央道",
+            "det_score": 0.7180202369573254,
+            "direction": "horizontal",
+            "points": [
+                [
+                    895,
+                    730
+                ],
+                [
+                    1017,
+                    730
+                ],
+                [
+                    1017,
+                    778
+                ],
+                [
+                    895,
+                    778
+                ]
+            ],
+            "rec_score": 0.33566364645957947
+        },
+        {
+            "content": "バイバスト",
+            "det_score": 0.6932795679455168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1275,
+                    713
+                ],
+                [
+                    1443,
+                    708
+                ],
+                [
+                    1444,
+                    750
+                ],
+                [
+                    1276,
+                    755
+                ]
+            ],
+            "rec_score": 0.22189855575561523
+        },
+        {
+            "content": "あと少し!",
+            "det_score": 0.7429595208343337,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1446,
+                    711
+                ],
+                [
+                    1541,
+                    711
+                ],
+                [
+                    1541,
+                    746
+                ],
+                [
+                    1446,
+                    746
+                ]
+            ],
+            "rec_score": 0.9726120233535767
+        },
+        {
+            "content": "祝",
+            "det_score": 0.7325531957196254,
+            "direction": "horizontal",
+            "points": [
+                [
+                    781,
+                    711
+                ],
+                [
+                    823,
+                    711
+                ],
+                [
+                    823,
+                    754
+                ],
+                [
+                    781,
+                    754
+                ]
+            ],
+            "rec_score": 0.9669815301895142
+        },
+        {
+            "content": "(仮称)",
+            "det_score": 0.7488336766049976,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1050,
+                    695
+                ],
+                [
+                    1158,
+                    695
+                ],
+                [
+                    1158,
+                    743
+                ],
+                [
+                    1050,
+                    743
+                ]
+            ],
+            "rec_score": 0.9150409698486328
+        },
+        {
+            "content": "3月開通!",
+            "det_score": 0.8317033013755067,
+            "direction": "horizontal",
+            "points": [
+                [
+                    863,
+                    695
+                ],
+                [
+                    1002,
+                    695
+                ],
+                [
+                    1002,
+                    737
+                ],
+                [
+                    863,
+                    737
+                ]
+            ],
+            "rec_score": 0.9972438216209412
+        },
+        {
+            "content": "80",
+            "det_score": 0.5398461496941658,
+            "direction": "vertical",
+            "points": [
+                [
+                    3075,
+                    678
+                ],
+                [
+                    3143,
+                    678
+                ],
+                [
+                    3143,
+                    824
+                ],
+                [
+                    3075,
+                    824
+                ]
+            ],
+            "rec_score": 0.38452619314193726
+        },
+        {
+            "content": "●お一人暮らしの方の安心を!",
+            "det_score": 0.8475406093368474,
+            "direction": "horizontal",
+            "points": [
+                [
+                    175,
+                    687
+                ],
+                [
+                    615,
+                    687
+                ],
+                [
+                    615,
+                    726
+                ],
+                [
+                    175,
+                    726
+                ]
+            ],
+            "rec_score": 0.9873145818710327
+        },
+        {
+            "content": "工事進捗中!",
+            "det_score": 0.7432846014990526,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1425,
+                    676
+                ],
+                [
+                    1545,
+                    676
+                ],
+                [
+                    1545,
+                    717
+                ],
+                [
+                    1425,
+                    717
+                ]
+            ],
+            "rec_score": 0.8368810415267944
+        },
+        {
+            "content": "千代田石岡",
+            "det_score": 0.6481906048714813,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1257,
+                    667
+                ],
+                [
+                    1446,
+                    667
+                ],
+                [
+                    1446,
+                    728
+                ],
+                [
+                    1257,
+                    728
+                ]
+            ],
+            "rec_score": 0.7674224972724915
+        },
+        {
+            "content": "スマートC",
+            "det_score": 0.78475168507014,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1023,
+                    661
+                ],
+                [
+                    1189,
+                    661
+                ],
+                [
+                    1189,
+                    709
+                ],
+                [
+                    1023,
+                    709
+                ]
+            ],
+            "rec_score": 0.27571794390678406
+        },
+        {
+            "content": "令和7年",
+            "det_score": 0.8649220701800772,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    661
+                ],
+                [
+                    983,
+                    661
+                ],
+                [
+                    983,
+                    702
+                ],
+                [
+                    859,
+                    702
+                ]
+            ],
+            "rec_score": 0.9996462464332581
+        },
+        {
+            "content": "●米価安定!",
+            "det_score": 0.8317257841508234,
+            "direction": "horizontal",
+            "points": [
+                [
+                    173,
+                    637
+                ],
+                [
+                    375,
+                    637
+                ],
+                [
+                    375,
+                    685
+                ],
+                [
+                    173,
+                    685
+                ]
+            ],
+            "rec_score": 0.9921735525131226
+        },
+        {
+            "content": "国道354号",
+            "det_score": 0.7781813699623634,
+            "direction": "horizontal",
+            "points": [
+                [
+                    646,
+                    637
+                ],
+                [
+                    798,
+                    637
+                ],
+                [
+                    798,
+                    671
+                ],
+                [
+                    646,
+                    671
+                ]
+            ],
+            "rec_score": 0.9705113768577576
+        },
+        {
+            "content": "土浦",
+            "det_score": 0.7353589792303213,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1063,
+                    628
+                ],
+                [
+                    1147,
+                    628
+                ],
+                [
+                    1147,
+                    671
+                ],
+                [
+                    1063,
+                    671
+                ]
+            ],
+            "rec_score": 0.9946315884590149
+        },
+        {
+            "content": "2",
+            "det_score": 0.5158392630551196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1669,
+                    605
+                ],
+                [
+                    1732,
+                    591
+                ],
+                [
+                    1749,
+                    668
+                ],
+                [
+                    1686,
+                    682
+                ]
+            ],
+            "rec_score": 0.014715703204274178
+        },
+        {
+            "content": "国道125号",
+            "det_score": 0.7886830082942442,
+            "direction": "horizontal",
+            "points": [
+                [
+                    800,
+                    591
+                ],
+                [
+                    956,
+                    591
+                ],
+                [
+                    956,
+                    632
+                ],
+                [
+                    800,
+                    632
+                ]
+            ],
+            "rec_score": 0.873822808265686
+        },
+        {
+            "content": "決定も!)",
+            "det_score": 0.7978433330713863,
+            "direction": "horizontal",
+            "points": [
+                [
+                    625,
+                    589
+                ],
+                [
+                    718,
+                    589
+                ],
+                [
+                    718,
+                    623
+                ],
+                [
+                    625,
+                    623
+                ]
+            ],
+            "rec_score": 0.9055601954460144
+        },
+        {
+            "content": "くらしの安心",
+            "det_score": 0.8409574271578175,
+            "direction": "horizontal",
+            "points": [
+                [
+                    189,
+                    584
+                ],
+                [
+                    423,
+                    584
+                ],
+                [
+                    423,
+                    632
+                ],
+                [
+                    189,
+                    632
+                ]
+            ],
+            "rec_score": 0.9997711181640625
+        },
+        {
+            "content": "事業化決定!",
+            "det_score": 0.8076465308374049,
+            "direction": "horizontal",
+            "points": [
+                [
+                    979,
+                    584
+                ],
+                [
+                    1156,
+                    584
+                ],
+                [
+                    1156,
+                    626
+                ],
+                [
+                    979,
+                    626
+                ]
+            ],
+            "rec_score": 0.8756515979766846
+        },
+        {
+            "content": "(反称)",
+            "det_score": 0.7719332902419447,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1202,
+                    576
+                ],
+                [
+                    1305,
+                    576
+                ],
+                [
+                    1305,
+                    626
+                ],
+                [
+                    1202,
+                    626
+                ]
+            ],
+            "rec_score": 0.33744513988494873
+        },
+        {
+            "content": "川区間の事業化",
+            "det_score": 0.7971985241069514,
+            "direction": "horizontal",
+            "points": [
+                [
+                    627,
+                    562
+                ],
+                [
+                    785,
+                    562
+                ],
+                [
+                    785,
+                    595
+                ],
+                [
+                    627,
+                    595
+                ]
+            ],
+            "rec_score": 0.9457933306694031
+        },
+        {
+            "content": "令和6年",
+            "det_score": 0.8581824453453636,
+            "direction": "horizontal",
+            "points": [
+                [
+                    976,
+                    552
+                ],
+                [
+                    1100,
+                    547
+                ],
+                [
+                    1102,
+                    590
+                ],
+                [
+                    978,
+                    596
+                ]
+            ],
+            "rec_score": 0.9998356103897095
+        },
+        {
+            "content": "完成あと少し!",
+            "det_score": 0.7737747704201614,
+            "direction": "horizontal",
+            "points": [
+                [
+                    815,
+                    552
+                ],
+                [
+                    958,
+                    552
+                ],
+                [
+                    958,
+                    584
+                ],
+                [
+                    815,
+                    584
+                ]
+            ],
+            "rec_score": 0.9929678440093994
+        },
+        {
+            "content": "医学生時代は、アフリカ",
+            "det_score": 0.7951057527616474,
+            "direction": "vertical",
+            "points": [
+                [
+                    2760,
+                    536
+                ],
+                [
+                    2810,
+                    536
+                ],
+                [
+                    2810,
+                    870
+                ],
+                [
+                    2760,
+                    870
+                ]
+            ],
+            "rec_score": 0.9979566335678101
+        },
+        {
+            "content": "などでバックパッカー",
+            "det_score": 0.8010069733797426,
+            "direction": "vertical",
+            "points": [
+                [
+                    2722,
+                    538
+                ],
+                [
+                    2766,
+                    538
+                ],
+                [
+                    2766,
+                    863
+                ],
+                [
+                    2722,
+                    863
+                ]
+            ],
+            "rec_score": 0.9981489777565002
+        },
+        {
+            "content": "没頭,",
+            "det_score": 0.7108615160310011,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2635,
+                    536
+                ],
+                [
+                    2692,
+                    536
+                ],
+                [
+                    2692,
+                    626
+                ],
+                [
+                    2635,
+                    626
+                ]
+            ],
+            "rec_score": 0.5920444130897522
+        },
+        {
+            "content": "にある社会構造や政治",
+            "det_score": 0.8002822987378865,
+            "direction": "vertical",
+            "points": [
+                [
+                    2562,
+                    536
+                ],
+                [
+                    2608,
+                    537
+                ],
+                [
+                    2604,
+                    855
+                ],
+                [
+                    2557,
+                    854
+                ]
+            ],
+            "rec_score": 0.9997020959854126
+        },
+        {
+            "content": "の重要性を痛感。",
+            "det_score": 0.7794719592340267,
+            "direction": "vertical",
+            "points": [
+                [
+                    2524,
+                    541
+                ],
+                [
+                    2562,
+                    541
+                ],
+                [
+                    2562,
+                    767
+                ],
+                [
+                    2524,
+                    767
+                ]
+            ],
+            "rec_score": 0.9688223600387573
+        },
+        {
+            "content": "ごく普通の家庭、地盤看",
+            "det_score": 0.746171158385573,
+            "direction": "vertical",
+            "points": [
+                [
+                    2126,
+                    536
+                ],
+                [
+                    2173,
+                    537
+                ],
+                [
+                    2168,
+                    868
+                ],
+                [
+                    2122,
+                    867
+                ]
+            ],
+            "rec_score": 0.9381231069564819
+        },
+        {
+            "content": "極力が少なし小さい子",
+            "det_score": 0.7583553996035662,
+            "direction": "vertical",
+            "points": [
+                [
+                    2068,
+                    529
+                ],
+                [
+                    2140,
+                    527
+                ],
+                [
+                    2152,
+                    875
+                ],
+                [
+                    2081,
+                    877
+                ]
+            ],
+            "rec_score": 0.07025766372680664
+        },
+        {
+            "content": "育て中の国光には、政治",
+            "det_score": 0.7066687292885035,
+            "direction": "vertical",
+            "points": [
+                [
+                    2050,
+                    536
+                ],
+                [
+                    2101,
+                    536
+                ],
+                [
+                    2101,
+                    874
+                ],
+                [
+                    2050,
+                    874
+                ]
+            ],
+            "rec_score": 0.9989741444587708
+        },
+        {
+            "content": "のご縁はなかなかあり",
+            "det_score": 0.7673587759378517,
+            "direction": "vertical",
+            "points": [
+                [
+                    2014,
+                    536
+                ],
+                [
+                    2065,
+                    536
+                ],
+                [
+                    2065,
+                    861
+                ],
+                [
+                    2014,
+                    861
+                ]
+            ],
+            "rec_score": 0.9311223030090332
+        },
+        {
+            "content": "頂き候補者に。",
+            "det_score": 0.7428841034164194,
+            "direction": "vertical",
+            "points": [
+                [
+                    1865,
+                    537
+                ],
+                [
+                    1913,
+                    536
+                ],
+                [
+                    1918,
+                    745
+                ],
+                [
+                    1870,
+                    746
+                ]
+            ],
+            "rec_score": 0.9952213168144226
+        },
+        {
+            "content": "厳しい中、支えてくださ",
+            "det_score": 0.759608194247054,
+            "direction": "vertical",
+            "points": [
+                [
+                    1831,
+                    536
+                ],
+                [
+                    1882,
+                    536
+                ],
+                [
+                    1882,
+                    872
+                ],
+                [
+                    1831,
+                    872
+                ]
+            ],
+            "rec_score": 0.9978561401367188
+        },
+        {
+            "content": "る皆様のおかげで",
+            "det_score": 0.781446879260729,
+            "direction": "vertical",
+            "points": [
+                [
+                    1791,
+                    537
+                ],
+                [
+                    1837,
+                    536
+                ],
+                [
+                    1842,
+                    795
+                ],
+                [
+                    1796,
+                    796
+                ]
+            ],
+            "rec_score": 0.9990301728248596
+        },
+        {
+            "content": "一一",
+            "det_score": 0.7308565606920229,
+            "direction": "vertical",
+            "points": [
+                [
+                    1746,
+                    534
+                ],
+                [
+                    1807,
+                    531
+                ],
+                [
+                    1813,
+                    670
+                ],
+                [
+                    1752,
+                    672
+                ]
+            ],
+            "rec_score": 0.013575578108429909
+        },
+        {
+            "content": "皆様のお声を国政に届",
+            "det_score": 0.7906586442907304,
+            "direction": "vertical",
+            "points": [
+                [
+                    1583,
+                    538
+                ],
+                [
+                    1627,
+                    538
+                ],
+                [
+                    1627,
+                    868
+                ],
+                [
+                    1583,
+                    868
+                ]
+            ],
+            "rec_score": 0.9884412884712219
+        },
+        {
+            "content": "をしながら、医療活動に",
+            "det_score": 0.8051490563196536,
+            "direction": "vertical",
+            "points": [
+                [
+                    2680,
+                    534
+                ],
+                [
+                    2730,
+                    534
+                ],
+                [
+                    2730,
+                    870
+                ],
+                [
+                    2680,
+                    870
+                ]
+            ],
+            "rec_score": 0.9978756904602051
+        },
+        {
+            "content": "患者さんの病気の背景",
+            "det_score": 0.7839491100829414,
+            "direction": "vertical",
+            "points": [
+                [
+                    2602,
+                    534
+                ],
+                [
+                    2648,
+                    535
+                ],
+                [
+                    2644,
+                    855
+                ],
+                [
+                    2597,
+                    854
+                ]
+            ],
+            "rec_score": 0.9981322884559631
+        },
+        {
+            "content": "が、諦めず、政治の勉強",
+            "det_score": 0.7690011142150666,
+            "direction": "vertical",
+            "points": [
+                [
+                    1939,
+                    534
+                ],
+                [
+                    1991,
+                    534
+                ],
+                [
+                    1991,
+                    859
+                ],
+                [
+                    1939,
+                    859
+                ]
+            ],
+            "rec_score": 0.9947208166122437
+        },
+        {
+            "content": "をする中で、チャンスを",
+            "det_score": 0.7628247019580819,
+            "direction": "vertical",
+            "points": [
+                [
+                    1909,
+                    538
+                ],
+                [
+                    1947,
+                    538
+                ],
+                [
+                    1947,
+                    868
+                ],
+                [
+                    1909,
+                    868
+                ]
+            ],
+            "rec_score": 0.9999037981033325
+        },
+        {
+            "content": "以来3期8年。",
+            "det_score": 0.7716439730933436,
+            "direction": "vertical",
+            "points": [
+                [
+                    1616,
+                    535
+                ],
+                [
+                    1663,
+                    534
+                ],
+                [
+                    1668,
+                    756
+                ],
+                [
+                    1621,
+                    757
+                ]
+            ],
+            "rec_score": 0.9964388012886047
+        },
+        {
+            "content": "けるべく、日々全力!",
+            "det_score": 0.7776081457752213,
+            "direction": "vertical",
+            "points": [
+                [
+                    1543,
+                    535
+                ],
+                [
+                    1587,
+                    534
+                ],
+                [
+                    1592,
+                    856
+                ],
+                [
+                    1547,
+                    857
+                ]
+            ],
+            "rec_score": 0.9784446358680725
+        },
+        {
+            "content": "ません ..。",
+            "det_score": 0.7126709287922224,
+            "direction": "vertical",
+            "points": [
+                [
+                    1974,
+                    534
+                ],
+                [
+                    2022,
+                    531
+                ],
+                [
+                    2030,
+                    687
+                ],
+                [
+                    1982,
+                    690
+                ]
+            ],
+            "rec_score": 0.3323267102241516
+        },
+        {
+            "content": "工事進捗中!(小野",
+            "det_score": 0.820172237938848,
+            "direction": "horizontal",
+            "points": [
+                [
+                    634,
+                    541
+                ],
+                [
+                    796,
+                    541
+                ],
+                [
+                    796,
+                    567
+                ],
+                [
+                    634,
+                    567
+                ]
+            ],
+            "rec_score": 0.667656421661377
+        },
+        {
+            "content": "●つくばの高校問題解決!",
+            "det_score": 0.8306836022847347,
+            "direction": "horizontal",
+            "points": [
+                [
+                    177,
+                    530
+                ],
+                [
+                    560,
+                    530
+                ],
+                [
+                    560,
+                    569
+                ],
+                [
+                    177,
+                    569
+                ]
+            ],
+            "rec_score": 0.9683606028556824
+        },
+        {
+            "content": "国光あやの",
+            "det_score": 0.8365046780095111,
+            "direction": "vertical",
+            "points": [
+                [
+                    2869,
+                    453
+                ],
+                [
+                    3107,
+                    453
+                ],
+                [
+                    3107,
+                    1225
+                ],
+                [
+                    2869,
+                    1225
+                ]
+            ],
+            "rec_score": 0.9562165141105652
+        },
+        {
+            "content": "要件",
+            "det_score": 0.5524540309687271,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1156,
+                    499
+                ],
+                [
+                    1362,
+                    499
+                ],
+                [
+                    1362,
+                    608
+                ],
+                [
+                    1156,
+                    608
+                ]
+            ],
+            "rec_score": 0.04009352996945381
+        },
+        {
+            "content": "125パイパス",
+            "det_score": 0.8194255229669164,
+            "direction": "horizontal",
+            "points": [
+                [
+                    810,
+                    521
+                ],
+                [
+                    954,
+                    521
+                ],
+                [
+                    954,
+                    554
+                ],
+                [
+                    810,
+                    554
+                ]
+            ],
+            "rec_score": 0.516185998916626
+        },
+        {
+            "content": "354バイパス",
+            "det_score": 0.7983917935706272,
+            "direction": "horizontal",
+            "points": [
+                [
+                    650,
+                    506
+                ],
+                [
+                    791,
+                    506
+                ],
+                [
+                    791,
+                    541
+                ],
+                [
+                    650,
+                    541
+                ]
+            ],
+            "rec_score": 0.37370261549949646
+        },
+        {
+            "content": "VL",
+            "det_score": 0.5736317529541547,
+            "direction": "vertical",
+            "points": [
+                [
+                    3080,
+                    488
+                ],
+                [
+                    3141,
+                    488
+                ],
+                [
+                    3141,
+                    637
+                ],
+                [
+                    3080,
+                    637
+                ]
+            ],
+            "rec_score": 0.20102962851524353
+        },
+        {
+            "content": "● 出産費用の無償化へ",
+            "det_score": 0.8407694620218917,
+            "direction": "horizontal",
+            "points": [
+                [
+                    175,
+                    484
+                ],
+                [
+                    526,
+                    482
+                ],
+                [
+                    526,
+                    523
+                ],
+                [
+                    175,
+                    525
+                ]
+            ],
+            "rec_score": 0.9655325412750244
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8597477473422133,
+            "direction": "vertical",
+            "points": [
+                [
+                    3147,
+                    457
+                ],
+                [
+                    3244,
+                    459
+                ],
+                [
+                    3239,
+                    912
+                ],
+                [
+                    3142,
+                    911
+                ]
+            ],
+            "rec_score": 0.9976155757904053
+        },
+        {
+            "content": "事業化決定!",
+            "det_score": 0.8086710980469378,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1225,
+                    480
+                ],
+                [
+                    1402,
+                    480
+                ],
+                [
+                    1402,
+                    519
+                ],
+                [
+                    1225,
+                    519
+                ]
+            ],
+            "rec_score": 0.9904740452766418
+        },
+        {
+            "content": "は、みかんカラー",
+            "det_score": 0.7181929900958124,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2527,
+                    452
+                ],
+                [
+                    2800,
+                    439
+                ],
+                [
+                    2803,
+                    507
+                ],
+                [
+                    2530,
+                    520
+                ]
+            ],
+            "rec_score": 0.9463801980018616
+        },
+        {
+            "content": "令和4年",
+            "det_score": 0.8272461091811734,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1225,
+                    445
+                ],
+                [
+                    1347,
+                    445
+                ],
+                [
+                    1347,
+                    486
+                ],
+                [
+                    1225,
+                    486
+                ]
+            ],
+            "rec_score": 0.9999396800994873
+        },
+        {
+            "content": "●保険料負担軽減へ!(",
+            "det_score": 0.8160457733292652,
+            "direction": "horizontal",
+            "points": [
+                [
+                    175,
+                    438
+                ],
+                [
+                    516,
+                    438
+                ],
+                [
+                    516,
+                    484
+                ],
+                [
+                    175,
+                    484
+                ]
+            ],
+            "rec_score": 0.6467833518981934
+        },
+        {
+            "content": "●外国人との秩序ある共生社会へ!",
+            "det_score": 0.8724106218405935,
+            "direction": "horizontal",
+            "points": [
+                [
+                    688,
+                    434
+                ],
+                [
+                    1164,
+                    436
+                ],
+                [
+                    1164,
+                    475
+                ],
+                [
+                    688,
+                    473
+                ]
+            ],
+            "rec_score": 0.9965086579322815
+        },
+        {
+            "content": "国道6号",
+            "det_score": 0.8409852416939047,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1423,
+                    429
+                ],
+                [
+                    1543,
+                    429
+                ],
+                [
+                    1543,
+                    471
+                ],
+                [
+                    1423,
+                    471
+                ]
+            ],
+            "rec_score": 0.9974465370178223
+        },
+        {
+            "content": "オレン゙カラー",
+            "det_score": 0.670148586112191,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2515,
+                    408
+                ],
+                [
+                    2798,
+                    400
+                ],
+                [
+                    2800,
+                    481
+                ],
+                [
+                    2517,
+                    489
+                ]
+            ],
+            "rec_score": 0.31451308727264404
+        },
+        {
+            "content": "●手取りアップ!",
+            "det_score": 0.8890058576836622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    175,
+                    392
+                ],
+                [
+                    425,
+                    392
+                ],
+                [
+                    425,
+                    438
+                ],
+                [
+                    175,
+                    438
+                ]
+            ],
+            "rec_score": 0.9972416162490845
+        },
+        {
+            "content": "●基礎研究·イノベーション·投資推進!",
+            "det_score": 0.8332718255483618,
+            "direction": "horizontal",
+            "points": [
+                [
+                    693,
+                    390
+                ],
+                [
+                    1223,
+                    390
+                ],
+                [
+                    1223,
+                    423
+                ],
+                [
+                    693,
+                    423
+                ]
+            ],
+            "rec_score": 0.9271063804626465
+        },
+        {
+            "content": "常磐自動車道",
+            "det_score": 0.8087394244029743,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1282,
+                    379
+                ],
+                [
+                    1471,
+                    379
+                ],
+                [
+                    1471,
+                    421
+                ],
+                [
+                    1282,
+                    421
+                ]
+            ],
+            "rec_score": 0.9705735445022583
+        },
+        {
+            "content": "実感",
+            "det_score": 0.5058349389373586,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1756,
+                    375
+                ],
+                [
+                    1806,
+                    375
+                ],
+                [
+                    1806,
+                    403
+                ],
+                [
+                    1756,
+                    403
+                ]
+            ],
+            "rec_score": 0.9865261912345886
+        },
+        {
+            "content": "●道路整備促進!(国道·スマートICなど)",
+            "det_score": 0.8322984502367351,
+            "direction": "horizontal",
+            "points": [
+                [
+                    688,
+                    336
+                ],
+                [
+                    1236,
+                    336
+                ],
+                [
+                    1236,
+                    375
+                ],
+                [
+                    688,
+                    375
+                ]
+            ],
+            "rec_score": 0.9551544189453125
+        },
+        {
+            "content": "両立の大変さも",
+            "det_score": 0.7478602384658236,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1746,
+                    339
+                ],
+                [
+                    1916,
+                    326
+                ],
+                [
+                    1919,
+                    367
+                ],
+                [
+                    1749,
+                    380
+                ]
+            ],
+            "rec_score": 0.9344660043716431
+        },
+        {
+            "content": "安心子育て·くらしの充実",
+            "det_score": 0.8355990935187553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    179,
+                    318
+                ],
+                [
+                    644,
+                    318
+                ],
+                [
+                    644,
+                    364
+                ],
+                [
+                    179,
+                    364
+                ]
+            ],
+            "rec_score": 0.9939310550689697
+        },
+        {
+            "content": "子育てとの ●",
+            "det_score": 0.7364757712064094,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1747,
+                    310
+                ],
+                [
+                    1906,
+                    305
+                ],
+                [
+                    1908,
+                    344
+                ],
+                [
+                    1748,
+                    349
+                ]
+            ],
+            "rec_score": 0.261578768491745
+        },
+        {
+            "content": "物語",
+            "det_score": 0.7681663063478608,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2700,
+                    293
+                ],
+                [
+                    2758,
+                    289
+                ],
+                [
+                    2765,
+                    392
+                ],
+                [
+                    2706,
+                    396
+                ]
+            ],
+            "rec_score": 0.9966223239898682
+        },
+        {
+            "content": "●物価高に対応した国県市の発注改革!",
+            "det_score": 0.8339985033337264,
+            "direction": "horizontal",
+            "points": [
+                [
+                    690,
+                    290
+                ],
+                [
+                    1221,
+                    290
+                ],
+                [
+                    1221,
+                    329
+                ],
+                [
+                    690,
+                    329
+                ]
+            ],
+            "rec_score": 0.9790133833885193
+        },
+        {
+            "content": "子どもを出産!~",
+            "det_score": 0.7032741925794206,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1742,
+                    280
+                ],
+                [
+                    1929,
+                    267
+                ],
+                [
+                    1931,
+                    309
+                ],
+                [
+                    1745,
+                    321
+                ]
+            ],
+            "rec_score": 0.26429930329322815
+        },
+        {
+            "content": "現役世代",
+            "det_score": 0.8780396792571992,
+            "direction": "horizontal",
+            "points": [
+                [
+                    198,
+                    257
+                ],
+                [
+                    379,
+                    257
+                ],
+                [
+                    379,
+                    312
+                ],
+                [
+                    198,
+                    312
+                ]
+            ],
+            "rec_score": 0.9996959567070007
+        },
+        {
+            "content": "まちづくり",
+            "det_score": 0.878762873559026,
+            "direction": "horizontal",
+            "points": [
+                [
+                    707,
+                    229
+                ],
+                [
+                    867,
+                    229
+                ],
+                [
+                    867,
+                    277
+                ],
+                [
+                    707,
+                    277
+                ]
+            ],
+            "rec_score": 0.9998533725738525
+        },
+        {
+            "content": "安全·調和·発展",
+            "det_score": 0.8583864793367529,
+            "direction": "horizontal",
+            "points": [
+                [
+                    911,
+                    203
+                ],
+                [
+                    1236,
+                    203
+                ],
+                [
+                    1236,
+                    255
+                ],
+                [
+                    911,
+                    255
+                ]
+            ],
+            "rec_score": 0.9995077848434448
+        },
+        {
+            "content": "医療逼迫、人手不足、経",
+            "det_score": 0.7641730162928854,
+            "direction": "vertical",
+            "points": [
+                [
+                    1695,
+                    196
+                ],
+                [
+                    1741,
+                    197
+                ],
+                [
+                    1736,
+                    528
+                ],
+                [
+                    1690,
+                    527
+                ]
+            ],
+            "rec_score": 0.8593924641609192
+        },
+        {
+            "content": "「政策、政治から何とか",
+            "det_score": 0.7721636851828144,
+            "direction": "vertical",
+            "points": [
+                [
+                    1616,
+                    197
+                ],
+                [
+                    1663,
+                    196
+                ],
+                [
+                    1667,
+                    527
+                ],
+                [
+                    1621,
+                    528
+                ]
+            ],
+            "rec_score": 0.9979469776153564
+        },
+        {
+            "content": "いと思うように。",
+            "det_score": 0.719364337851557,
+            "direction": "vertical",
+            "points": [
+                [
+                    2179,
+                    185
+                ],
+                [
+                    2259,
+                    185
+                ],
+                [
+                    2259,
+                    486
+                ],
+                [
+                    2179,
+                    486
+                ]
+            ],
+            "rec_score": 0.9787936210632324
+        },
+        {
+            "content": "医師となり、出産から",
+            "det_score": 0.7569576007532082,
+            "direction": "vertical",
+            "points": [
+                [
+                    2122,
+                    194
+                ],
+                [
+                    2174,
+                    194
+                ],
+                [
+                    2174,
+                    519
+                ],
+                [
+                    2122,
+                    519
+                ]
+            ],
+            "rec_score": 0.996271550655365
+        },
+        {
+            "content": "営難など現場課題を、",
+            "det_score": 0.7146312941745715,
+            "direction": "vertical",
+            "points": [
+                [
+                    1657,
+                    196
+                ],
+                [
+                    1701,
+                    196
+                ],
+                [
+                    1701,
+                    519
+                ],
+                [
+                    1657,
+                    519
+                ]
+            ],
+            "rec_score": 0.9949964880943298
+        },
+        {
+            "content": "したい!」と政治を志",
+            "det_score": 0.7590518368137478,
+            "direction": "vertical",
+            "points": [
+                [
+                    1577,
+                    194
+                ],
+                [
+                    1629,
+                    194
+                ],
+                [
+                    1629,
+                    519
+                ],
+                [
+                    1577,
+                    519
+                ]
+            ],
+            "rec_score": 0.8621576428413391
+        },
+        {
+            "content": "すように。",
+            "det_score": 0.7244121293494055,
+            "direction": "vertical",
+            "points": [
+                [
+                    1540,
+                    193
+                ],
+                [
+                    1593,
+                    191
+                ],
+                [
+                    1598,
+                    352
+                ],
+                [
+                    1546,
+                    354
+                ]
+            ],
+            "rec_score": 0.9485845565795898
+        },
+        {
+            "content": "実家はみかん農家。",
+            "det_score": 0.7512203277868518,
+            "direction": "vertical",
+            "points": [
+                [
+                    2425,
+                    190
+                ],
+                [
+                    2477,
+                    189
+                ],
+                [
+                    2482,
+                    512
+                ],
+                [
+                    2429,
+                    513
+                ]
+            ],
+            "rec_score": 0.9996412992477417
+        },
+        {
+            "content": "医療の大切さを蒲た",
+            "det_score": 0.7169850460041687,
+            "direction": "vertical",
+            "points": [
+                [
+                    2246,
+                    181
+                ],
+                [
+                    2330,
+                    181
+                ],
+                [
+                    2330,
+                    514
+                ],
+                [
+                    2246,
+                    514
+                ]
+            ],
+            "rec_score": 0.09714353084564209
+        },
+        {
+            "content": "感し、医師になりた",
+            "det_score": 0.7230733533505137,
+            "direction": "vertical",
+            "points": [
+                [
+                    2217,
+                    183
+                ],
+                [
+                    2288,
+                    184
+                ],
+                [
+                    2284,
+                    528
+                ],
+                [
+                    2212,
+                    527
+                ]
+            ],
+            "rec_score": 0.7618667483329773
+        },
+        {
+            "content": "看取り、救急医療、へき",
+            "det_score": 0.7510483989343779,
+            "direction": "vertical",
+            "points": [
+                [
+                    2080,
+                    187
+                ],
+                [
+                    2139,
+                    187
+                ],
+                [
+                    2139,
+                    530
+                ],
+                [
+                    2080,
+                    530
+                ]
+            ],
+            "rec_score": 0.8316615223884583
+        },
+        {
+            "content": "地医療、訪問診療など",
+            "det_score": 0.7460151353924538,
+            "direction": "vertical",
+            "points": [
+                [
+                    2048,
+                    192
+                ],
+                [
+                    2101,
+                    192
+                ],
+                [
+                    2101,
+                    519
+                ],
+                [
+                    2048,
+                    519
+                ]
+            ],
+            "rec_score": 0.986273467540741
+        },
+        {
+            "content": "(2)",
+            "det_score": 0.6926012654251339,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2225,
+                    127
+                ],
+                [
+                    2517,
+                    110
+                ],
+                [
+                    2541,
+                    566
+                ],
+                [
+                    2249,
+                    583
+                ]
+            ],
+            "rec_score": 0.036863915622234344
+        },
+        {
+            "content": "奔走。",
+            "det_score": 0.7294294423618806,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2014,
+                    192
+                ],
+                [
+                    2067,
+                    192
+                ],
+                [
+                    2067,
+                    290
+                ],
+                [
+                    2014,
+                    290
+                ]
+            ],
+            "rec_score": 0.5734115839004517
+        },
+        {
+            "content": "経済·",
+            "det_score": 0.8372262474673484,
+            "direction": "horizontal",
+            "points": [
+                [
+                    701,
+                    179
+                ],
+                [
+                    810,
+                    179
+                ],
+                [
+                    810,
+                    238
+                ],
+                [
+                    701,
+                    238
+                ]
+            ],
+            "rec_score": 0.9467165470123291
+        },
+        {
+            "content": "国光あやの",
+            "det_score": 0.8368205528691779,
+            "direction": "vertical",
+            "points": [
+                [
+                    2747,
+                    170
+                ],
+                [
+                    2812,
+                    170
+                ],
+                [
+                    2812,
+                    397
+                ],
+                [
+                    2747,
+                    397
+                ]
+            ],
+            "rec_score": 0.99051433801651
+        },
+        {
+            "content": "皆様のお声、国政に届け実現!",
+            "det_score": 0.9016314611942825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    973,
+                    68
+                ],
+                [
+                    2505,
+                    68
+                ],
+                [
+                    2505,
+                    187
+                ],
+                [
+                    973,
+                    187
+                ]
+            ],
+            "rec_score": 0.7025272250175476
+        },
+        {
+            "content": "塚、いばらき!",
+            "det_score": 0.8462271187894759,
+            "direction": "horizontal",
+            "points": [
+                [
+                    210,
+                    116
+                ],
+                [
+                    760,
+                    28
+                ],
+                [
+                    780,
+                    164
+                ],
+                [
+                    230,
+                    251
+                ]
+            ],
+            "rec_score": 0.11160440742969513
+        },
+        {
+            "content": "国にプロを·",
+            "det_score": 0.7980092038710912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    201,
+                    20
+                ],
+                [
+                    568,
+                    0
+                ],
+                [
+                    582,
+                    87
+                ],
+                [
+                    216,
+                    136
+                ]
+            ],
+            "rec_score": 0.22447971999645233
+        },
+        {
+            "content": "尚巾政権のもと外務副大臣を拝価:Japan IS DaCK、強く、豊かな日本",
+            "det_score": 0.6837198330124977,
+            "direction": "horizontal",
+            "points": [
+                [
+                    815,
+                    0
+                ],
+                [
+                    2545,
+                    0
+                ],
+                [
+                    2545,
+                    39
+                ],
+                [
+                    815,
+                    39
+                ]
+            ],
+            "rec_score": 0.006926787085831165
+        }
+    ]
+}

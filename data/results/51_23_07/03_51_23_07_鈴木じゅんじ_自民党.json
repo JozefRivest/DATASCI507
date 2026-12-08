@@ -1,0 +1,1975 @@
+{
+    "figures": [
+        {
+            "box": [
+                437,
+                297,
+                1170,
+                679
+            ],
+            "direction": "horizontal",
+            "order": 17,
+            "paragraphs": [
+                {
+                    "box": [
+                        644,
+                        338,
+                        1049,
+                        393
+                    ],
+                    "contents": "平和と安定のために",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": "section_headings"
+                },
+                {
+                    "box": [
+                        462,
+                        402,
+                        1073,
+                        431
+                    ],
+                    "contents": "◆生活·経済·食料·エネルギー資源の安全保障の確立",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        461,
+                        440,
+                        929,
+                        468
+                    ],
+                    "contents": "◆国·県·市町が連携してのインフラ整備",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        462,
+                        476,
+                        887,
+                        505
+                    ],
+                    "contents": "◆防災·減災に向けた国土強靭化対策",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        462,
+                        513,
+                        1148,
+                        542
+                    ],
+                    "contents": "◆子育て·教育·介護など安心できる全世代型社会保障を構築",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        463,
+                        550,
+                        939,
+                        578
+                    ],
+                    "contents": "◆戦略投資、防衛産業強化で築く安全保障",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        461,
+                        587,
+                        871,
+                        615
+                    ],
+                    "contents": "◆サイバーセキュリティ対策の強化",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        464,
+                        624,
+                        772,
+                        652
+                    ],
+                    "contents": "◆健康医療安全保障の構築",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1220,
+                295,
+                1984,
+                680
+            ],
+            "direction": "horizontal",
+            "order": 19,
+            "paragraphs": [
+                {
+                    "box": [
+                        1303,
+                        350,
+                        1341,
+                        399
+                    ],
+                    "contents": "¥",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1402,
+                        337,
+                        1860,
+                        393
+                    ],
+                    "contents": "強い経済再生のために",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1245,
+                        417,
+                        1625,
+                        445
+                    ],
+                    "contents": "◆世界最先端の内燃機関技術保持",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1244,
+                        454,
+                        1676,
+                        482
+                    ],
+                    "contents": "◆電源構成や原子力規制の最適化推進",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1243,
+                        490,
+                        1677,
+                        519
+                    ],
+                    "contents": "◆付加価値の高い都市近郊農業の拡充",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1244,
+                        526,
+                        1849,
+                        556
+                    ],
+                    "contents": "◆中小企業の賃上げと投資、公共契約の価格転嫁徹底",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1264,
+                        563,
+                        1527,
+                        593
+                    ],
+                    "contents": "地方重視の物価高対策",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1243,
+                        601,
+                        1763,
+                        630
+                    ],
+                    "contents": "◆AI·半導体·サイバーへ官民連携の戦略投資",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1898,
+                        397,
+                        1968,
+                        418
+                    ],
+                    "contents": "尾張旭市",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1919,
+                        426,
+                        2000,
+                        460
+                    ],
+                    "contents": "長久手市",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1892,
+                        483,
+                        1944,
+                        501
+                    ],
+                    "contents": "白進市",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1850,
+                        560,
+                        1902,
+                        579
+                    ],
+                    "contents": "豊明市",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1801,
+                        603,
+                        1853,
+                        621
+                    ],
+                    "contents": "大府市",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1913,
+                        528,
+                        1961,
+                        547
+                    ],
+                    "contents": "東郷町",
+                    "direction": "horizontal",
+                    "order": 13,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1986,
+                27,
+                2089,
+                146
+            ],
+            "direction": "horizontal",
+            "order": 20,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2137,
+                26,
+                2387,
+                288
+            ],
+            "direction": "horizontal",
+            "order": 23,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                95,
+                31,
+                309,
+                67
+            ],
+            "contents": "プロフィール",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                45,
+                105,
+                308,
+                256
+            ],
+            "contents": "昭和33年瀬戸市生まれ、\n愛知県立千種高等学校を経て\n早稲田大学法学部を卒業。\n松下政経塾、瀬戸市議会議員\n(2期)を経て、衆議院議員6期。",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                50,
+                271,
+                264,
+                297
+            ],
+            "contents": "【これまでの主な役職】",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                45,
+                306,
+                148,
+                328
+            ],
+            "contents": "■ 総務大臣",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                46,
+                339,
+                169,
+                360
+            ],
+            "contents": "■ 総務副大臣",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                371,
+                209,
+                392
+            ],
+            "contents": "■ 経済産業副大臣",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                45,
+                403,
+                209,
+                425
+            ],
+            "contents": "■ 総務大臣政務官",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                46,
+                435,
+                229,
+                457
+            ],
+            "contents": "■ 衆議院法務委員長",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                467,
+                371,
+                490
+            ],
+            "contents": "■ 原子力問題調査特別委員会委員長",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                500,
+                371,
+                522
+            ],
+            "contents": "■ 党組織運動本部地方組織議員総局長",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                532,
+                345,
+                554
+            ],
+            "contents": "■ 党政務調査会副会長·会長補佐",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                564,
+                367,
+                611
+            ],
+            "contents": "■ 党原子力規制に関する特別委員会\n委員長",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                47,
+                621,
+                364,
+                644
+            ],
+            "contents": "■ 党愛知県第七,選挙区支部長 など",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                401,
+                0,
+                595,
+                115
+            ],
+            "contents": "今です",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                532,
+                14,
+                937,
+                180
+            ],
+            "contents": "IZ",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                938,
+                52,
+                1859,
+                167
+            ],
+            "contents": "大府市/尾張旭市\n再起動!\n豊明市/日進市\n長久手市/東郷町",
+            "direction": "horizontal",
+            "order": 15,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                434,
+                201,
+                1977,
+                289
+            ],
+            "contents": "「政治の安定」なくして、力強い経済政策も、力強い外交·安全保障も推進できません。国民の暮らしと命を守り、\n日本の誇るべき国柄を未来を担う次の世代へとしっかりと引き継いでいくために私はチャレンジします。",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                36,
+                707,
+                834,
+                755
+            ],
+            "contents": "高市総裁とともに未来に責任を持つ政治を!",
+            "direction": "horizontal",
+            "order": 18,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2000,
+                147,
+                2071,
+                171
+            ],
+            "contents": "自民党",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2010,
+                199,
+                2073,
+                479
+            ],
+            "contents": "自民党公認〈愛知7区〉",
+            "direction": "vertical",
+            "order": 22,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2124,
+                319,
+                2397,
+                749
+            ],
+            "contents": "鮎木\nじゅんじ",
+            "direction": "vertical",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                2388,
+                378,
+                2414,
+                432
+            ],
+            "contents": "すず",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                2388,
+                523,
+                2414,
+                546
+            ],
+            "contents": "き",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                870,
+                696,
+                1980,
+                751
+            ],
+            "contents": "高市早苗総裁とは、松下政経塾当時より45年来のつながり。国会においても自民党政調会などで高市政調会長(当時)と一緒に\nさまざまな政策づくりに携わってきました。これまでに培った経験と人脈のすべてを活かし、さらなる推進に努めます。",
+            "direction": "horizontal",
+            "order": 27,
+            "role": "page_footer"
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "さまざまな政策づくりに携わってきました。これまでに培った経験と人脈のすべてを活かし、さらなる推進に努めます。",
+            "det_score": 0.8162451831696765,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    729
+                ],
+                [
+                    1881,
+                    729
+                ],
+                [
+                    1881,
+                    747
+                ],
+                [
+                    874,
+                    747
+                ]
+            ],
+            "rec_score": 0.9958989024162292
+        },
+        {
+            "content": "高市総裁とともに未来に責任を持つ政治を!",
+            "det_score": 0.8985390009966909,
+            "direction": "horizontal",
+            "points": [
+                [
+                    40,
+                    710
+                ],
+                [
+                    831,
+                    710
+                ],
+                [
+                    831,
+                    751
+                ],
+                [
+                    40,
+                    751
+                ]
+            ],
+            "rec_score": 0.9600382447242737
+        },
+        {
+            "content": "高市早苗総裁とは、松下政経塾当時より45年来のつながり。国会においても自民党政調会などで高市政調会長(当時)と一緒に",
+            "det_score": 0.9118225004882122,
+            "direction": "horizontal",
+            "points": [
+                [
+                    874,
+                    700
+                ],
+                [
+                    1974,
+                    700
+                ],
+                [
+                    1974,
+                    718
+                ],
+                [
+                    874,
+                    718
+                ]
+            ],
+            "rec_score": 0.5808618068695068
+        },
+        {
+            "content": "◆健康医療安全保障の構築",
+            "det_score": 0.901394650288205,
+            "direction": "horizontal",
+            "points": [
+                [
+                    464,
+                    623
+                ],
+                [
+                    770,
+                    623
+                ],
+                [
+                    770,
+                    651
+                ],
+                [
+                    464,
+                    651
+                ]
+            ],
+            "rec_score": 0.9992454648017883
+        },
+        {
+            "content": "■ 党愛知県第七,選挙区支部長 など",
+            "det_score": 0.8613271039134988,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    623
+                ],
+                [
+                    360,
+                    623
+                ],
+                [
+                    360,
+                    641
+                ],
+                [
+                    49,
+                    641
+                ]
+            ],
+            "rec_score": 0.40097805857658386
+        },
+        {
+            "content": "◆AI·半導体·サイバーへ官民連携の戦略投資",
+            "det_score": 0.8414545749060858,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1245,
+                    600
+                ],
+                [
+                    1761,
+                    600
+                ],
+                [
+                    1761,
+                    628
+                ],
+                [
+                    1245,
+                    628
+                ]
+            ],
+            "rec_score": 0.8440896272659302
+        },
+        {
+            "content": "大府市",
+            "det_score": 0.703306244568127,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1796,
+                    597
+                ],
+                [
+                    1857,
+                    597
+                ],
+                [
+                    1857,
+                    626
+                ],
+                [
+                    1796,
+                    626
+                ]
+            ],
+            "rec_score": 0.9858258962631226
+        },
+        {
+            "content": "◆サイバーセキュリティ対策の強化",
+            "det_score": 0.8678439297464662,
+            "direction": "horizontal",
+            "points": [
+                [
+                    462,
+                    586
+                ],
+                [
+                    865,
+                    586
+                ],
+                [
+                    865,
+                    614
+                ],
+                [
+                    462,
+                    614
+                ]
+            ],
+            "rec_score": 0.9996760487556458
+        },
+        {
+            "content": "委員長",
+            "det_score": 0.8922819254191026,
+            "direction": "horizontal",
+            "points": [
+                [
+                    64,
+                    588
+                ],
+                [
+                    128,
+                    588
+                ],
+                [
+                    128,
+                    612
+                ],
+                [
+                    64,
+                    612
+                ]
+            ],
+            "rec_score": 0.9999749660491943
+        },
+        {
+            "content": "地方重視の物価高対策",
+            "det_score": 0.846895419650696,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1265,
+                    564
+                ],
+                [
+                    1524,
+                    564
+                ],
+                [
+                    1524,
+                    591
+                ],
+                [
+                    1265,
+                    591
+                ]
+            ],
+            "rec_score": 0.9996129870414734
+        },
+        {
+            "content": "■ 党原子力規制に関する特別委員会",
+            "det_score": 0.8757890431488768,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    564
+                ],
+                [
+                    365,
+                    564
+                ],
+                [
+                    365,
+                    586
+                ],
+                [
+                    46,
+                    586
+                ]
+            ],
+            "rec_score": 0.9983872175216675
+        },
+        {
+            "content": "豊明市",
+            "det_score": 0.8046976098477251,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1846,
+                    554
+                ],
+                [
+                    1907,
+                    554
+                ],
+                [
+                    1907,
+                    583
+                ],
+                [
+                    1846,
+                    583
+                ]
+            ],
+            "rec_score": 0.9938504695892334
+        },
+        {
+            "content": "◆戦略投資、防衛産業強化で築く安全保障",
+            "det_score": 0.8399690155663208,
+            "direction": "horizontal",
+            "points": [
+                [
+                    462,
+                    548
+                ],
+                [
+                    934,
+                    548
+                ],
+                [
+                    934,
+                    576
+                ],
+                [
+                    462,
+                    576
+                ]
+            ],
+            "rec_score": 0.9680124521255493
+        },
+        {
+            "content": "■ 党政務調査会副会長·会長補佐",
+            "det_score": 0.8265283828922108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    47,
+                    533
+                ],
+                [
+                    342,
+                    533
+                ],
+                [
+                    342,
+                    551
+                ],
+                [
+                    47,
+                    551
+                ]
+            ],
+            "rec_score": 0.9621912837028503
+        },
+        {
+            "content": "◆中小企業の賃上げと投資、公共契約の価格転嫁徹底",
+            "det_score": 0.8837997461525867,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1245,
+                    525
+                ],
+                [
+                    1846,
+                    525
+                ],
+                [
+                    1846,
+                    553
+                ],
+                [
+                    1245,
+                    553
+                ]
+            ],
+            "rec_score": 0.9780222177505493
+        },
+        {
+            "content": "東郷町",
+            "det_score": 0.7818084173089829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1907,
+                    524
+                ],
+                [
+                    1967,
+                    524
+                ],
+                [
+                    1967,
+                    548
+                ],
+                [
+                    1907,
+                    548
+                ]
+            ],
+            "rec_score": 0.9978510737419128
+        },
+        {
+            "content": "き",
+            "det_score": 0.6924795374735114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2388,
+                    518
+                ],
+                [
+                    2415,
+                    518
+                ],
+                [
+                    2415,
+                    550
+                ],
+                [
+                    2388,
+                    550
+                ]
+            ],
+            "rec_score": 0.9293140769004822
+        },
+        {
+            "content": "◆子育て·教育·介護など安心できる全世代型社会保障を構築",
+            "det_score": 0.8790189690476695,
+            "direction": "horizontal",
+            "points": [
+                [
+                    464,
+                    513
+                ],
+                [
+                    1144,
+                    513
+                ],
+                [
+                    1144,
+                    541
+                ],
+                [
+                    464,
+                    541
+                ]
+            ],
+            "rec_score": 0.9768669605255127
+        },
+        {
+            "content": "■ 党組織運動本部地方組織議員総局長",
+            "det_score": 0.8451551089457272,
+            "direction": "horizontal",
+            "points": [
+                [
+                    47,
+                    501
+                ],
+                [
+                    366,
+                    501
+                ],
+                [
+                    366,
+                    519
+                ],
+                [
+                    47,
+                    519
+                ]
+            ],
+            "rec_score": 0.8636072874069214
+        },
+        {
+            "content": "◆付加価値の高い都市近郊農業の拡充",
+            "det_score": 0.8479741062957292,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1245,
+                    490
+                ],
+                [
+                    1674,
+                    490
+                ],
+                [
+                    1674,
+                    518
+                ],
+                [
+                    1245,
+                    518
+                ]
+            ],
+            "rec_score": 0.9982635974884033
+        },
+        {
+            "content": "白進市",
+            "det_score": 0.8023688585469217,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1890,
+                    480
+                ],
+                [
+                    1948,
+                    480
+                ],
+                [
+                    1948,
+                    504
+                ],
+                [
+                    1890,
+                    504
+                ]
+            ],
+            "rec_score": 0.9604035019874573
+        },
+        {
+            "content": "◆防災·減災に向けた国土強靭化対策",
+            "det_score": 0.8925160461242794,
+            "direction": "horizontal",
+            "points": [
+                [
+                    462,
+                    475
+                ],
+                [
+                    883,
+                    475
+                ],
+                [
+                    883,
+                    502
+                ],
+                [
+                    462,
+                    502
+                ]
+            ],
+            "rec_score": 0.9492197632789612
+        },
+        {
+            "content": "■ 原子力問題調査特別委員会委員長",
+            "det_score": 0.8446182741338707,
+            "direction": "horizontal",
+            "points": [
+                [
+                    47,
+                    469
+                ],
+                [
+                    366,
+                    469
+                ],
+                [
+                    366,
+                    487
+                ],
+                [
+                    47,
+                    487
+                ]
+            ],
+            "rec_score": 0.9946045279502869
+        },
+        {
+            "content": "◆電源構成や原子力規制の最適化推進",
+            "det_score": 0.8511618240663069,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1246,
+                    455
+                ],
+                [
+                    1671,
+                    455
+                ],
+                [
+                    1671,
+                    478
+                ],
+                [
+                    1246,
+                    478
+                ]
+            ],
+            "rec_score": 0.9827172756195068
+        },
+        {
+            "content": "◆国·県·市町が連携してのインフラ整備",
+            "det_score": 0.8599484600960435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    464,
+                    440
+                ],
+                [
+                    926,
+                    440
+                ],
+                [
+                    926,
+                    467
+                ],
+                [
+                    464,
+                    467
+                ]
+            ],
+            "rec_score": 0.9943533539772034
+        },
+        {
+            "content": "■ 衆議院法務委員長",
+            "det_score": 0.9336894391404353,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    435
+                ],
+                [
+                    226,
+                    435
+                ],
+                [
+                    226,
+                    454
+                ],
+                [
+                    46,
+                    454
+                ]
+            ],
+            "rec_score": 0.968774676322937
+        },
+        {
+            "content": "長久手市",
+            "det_score": 0.7572852562588105,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1919,
+                    426
+                ],
+                [
+                    2000,
+                    426
+                ],
+                [
+                    2000,
+                    460
+                ],
+                [
+                    1919,
+                    460
+                ]
+            ],
+            "rec_score": 0.9990724325180054
+        },
+        {
+            "content": "◆世界最先端の内燃機関技術保持",
+            "det_score": 0.8510709290176065,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1245,
+                    417
+                ],
+                [
+                    1622,
+                    417
+                ],
+                [
+                    1622,
+                    444
+                ],
+                [
+                    1245,
+                    444
+                ]
+            ],
+            "rec_score": 0.9917078018188477
+        },
+        {
+            "content": "◆生活·経済·食料·エネルギー資源の安全保障の確立",
+            "det_score": 0.8623196085272021,
+            "direction": "horizontal",
+            "points": [
+                [
+                    465,
+                    405
+                ],
+                [
+                    1069,
+                    405
+                ],
+                [
+                    1069,
+                    428
+                ],
+                [
+                    465,
+                    428
+                ]
+            ],
+            "rec_score": 0.9889838099479675
+        },
+        {
+            "content": "■ 総務大臣政務官",
+            "det_score": 0.9338015305627253,
+            "direction": "horizontal",
+            "points": [
+                [
+                    47,
+                    405
+                ],
+                [
+                    206,
+                    405
+                ],
+                [
+                    206,
+                    423
+                ],
+                [
+                    47,
+                    423
+                ]
+            ],
+            "rec_score": 0.9336820840835571
+        },
+        {
+            "content": "尾張旭市",
+            "det_score": 0.7829916793724586,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1892,
+                    396
+                ],
+                [
+                    1971,
+                    396
+                ],
+                [
+                    1971,
+                    420
+                ],
+                [
+                    1892,
+                    420
+                ]
+            ],
+            "rec_score": 0.9991269707679749
+        },
+        {
+            "content": "すず",
+            "det_score": 0.6355299053751693,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2385,
+                    371
+                ],
+                [
+                    2420,
+                    371
+                ],
+                [
+                    2420,
+                    437
+                ],
+                [
+                    2385,
+                    437
+                ]
+            ],
+            "rec_score": 0.9925321936607361
+        },
+        {
+            "content": "■ 経済産業副大臣",
+            "det_score": 0.9338086485739582,
+            "direction": "horizontal",
+            "points": [
+                [
+                    47,
+                    373
+                ],
+                [
+                    206,
+                    373
+                ],
+                [
+                    206,
+                    391
+                ],
+                [
+                    47,
+                    391
+                ]
+            ],
+            "rec_score": 0.997394859790802
+        },
+        {
+            "content": "¥",
+            "det_score": 0.5885938474222233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1303,
+                    350
+                ],
+                [
+                    1341,
+                    350
+                ],
+                [
+                    1341,
+                    399
+                ],
+                [
+                    1303,
+                    399
+                ]
+            ],
+            "rec_score": 0.5734931230545044
+        },
+        {
+            "content": "鮎木",
+            "det_score": 0.7450800235104161,
+            "direction": "vertical",
+            "points": [
+                [
+                    2244,
+                    315
+                ],
+                [
+                    2389,
+                    315
+                ],
+                [
+                    2389,
+                    619
+                ],
+                [
+                    2244,
+                    619
+                ]
+            ],
+            "rec_score": 0.06733788549900055
+        },
+        {
+            "content": "強い経済再生のために",
+            "det_score": 0.8738280288600297,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1407,
+                    342
+                ],
+                [
+                    1858,
+                    342
+                ],
+                [
+                    1858,
+                    388
+                ],
+                [
+                    1407,
+                    388
+                ]
+            ],
+            "rec_score": 0.9992960691452026
+        },
+        {
+            "content": "平和と安定のために",
+            "det_score": 0.887994579070668,
+            "direction": "horizontal",
+            "points": [
+                [
+                    645,
+                    342
+                ],
+                [
+                    1047,
+                    342
+                ],
+                [
+                    1047,
+                    388
+                ],
+                [
+                    645,
+                    388
+                ]
+            ],
+            "rec_score": 0.9989159107208252
+        },
+        {
+            "content": "じゅんじ",
+            "det_score": 0.7991128991710755,
+            "direction": "vertical",
+            "points": [
+                [
+                    2107,
+                    301
+                ],
+                [
+                    2266,
+                    301
+                ],
+                [
+                    2266,
+                    755
+                ],
+                [
+                    2107,
+                    755
+                ]
+            ],
+            "rec_score": 0.9938803911209106
+        },
+        {
+            "content": "■ 総務副大臣",
+            "det_score": 0.8702989456029565,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    338
+                ],
+                [
+                    168,
+                    338
+                ],
+                [
+                    168,
+                    360
+                ],
+                [
+                    46,
+                    360
+                ]
+            ],
+            "rec_score": 0.9990758299827576
+        },
+        {
+            "content": "■ 総務大臣",
+            "det_score": 0.8893969327552954,
+            "direction": "horizontal",
+            "points": [
+                [
+                    44,
+                    305
+                ],
+                [
+                    148,
+                    305
+                ],
+                [
+                    148,
+                    328
+                ],
+                [
+                    44,
+                    328
+                ]
+            ],
+            "rec_score": 0.9998102188110352
+        },
+        {
+            "content": "【これまでの主な役職】",
+            "det_score": 0.8682689687155323,
+            "direction": "horizontal",
+            "points": [
+                [
+                    50,
+                    272
+                ],
+                [
+                    261,
+                    272
+                ],
+                [
+                    261,
+                    295
+                ],
+                [
+                    50,
+                    295
+                ]
+            ],
+            "rec_score": 0.9906104803085327
+        },
+        {
+            "content": "日本の誇るべき国柄を未来を担う次の世代へとしっかりと引き継いでいくために私はチャレンジします。",
+            "det_score": 0.8762346322874764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    442,
+                    254
+                ],
+                [
+                    1840,
+                    254
+                ],
+                [
+                    1840,
+                    286
+                ],
+                [
+                    442,
+                    286
+                ]
+            ],
+            "rec_score": 0.9201937317848206
+        },
+        {
+            "content": "(2期)を経て、衆議院議員6期。",
+            "det_score": 0.8411071588853737,
+            "direction": "horizontal",
+            "points": [
+                [
+                    49,
+                    234
+                ],
+                [
+                    310,
+                    234
+                ],
+                [
+                    310,
+                    257
+                ],
+                [
+                    49,
+                    257
+                ]
+            ],
+            "rec_score": 0.9994966387748718
+        },
+        {
+            "content": "自民党公認〈愛知7区〉",
+            "det_score": 0.8622546341933354,
+            "direction": "vertical",
+            "points": [
+                [
+                    2012,
+                    199
+                ],
+                [
+                    2072,
+                    199
+                ],
+                [
+                    2072,
+                    748
+                ],
+                [
+                    2012,
+                    748
+                ]
+            ],
+            "rec_score": 0.9638900756835938
+        },
+        {
+            "content": "「政治の安定」なくして、力強い経済政策も、力強い外交·安全保障も推進できません。国民の暮らしと命を守り、",
+            "det_score": 0.8808980680802581,
+            "direction": "horizontal",
+            "points": [
+                [
+                    436,
+                    202
+                ],
+                [
+                    1976,
+                    209
+                ],
+                [
+                    1976,
+                    251
+                ],
+                [
+                    436,
+                    243
+                ]
+            ],
+            "rec_score": 0.9915024638175964
+        },
+        {
+            "content": "松下政経塾、瀬戸市議会議員",
+            "det_score": 0.7980814222942528,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    202
+                ],
+                [
+                    297,
+                    202
+                ],
+                [
+                    297,
+                    225
+                ],
+                [
+                    46,
+                    225
+                ]
+            ],
+            "rec_score": 0.9973816871643066
+        },
+        {
+            "content": "早稲田大学法学部を卒業。",
+            "det_score": 0.8046825421598665,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    170
+                ],
+                [
+                    275,
+                    170
+                ],
+                [
+                    275,
+                    192
+                ],
+                [
+                    46,
+                    192
+                ]
+            ],
+            "rec_score": 0.9997749328613281
+        },
+        {
+            "content": "自民党",
+            "det_score": 0.8090134530786484,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1996,
+                    142
+                ],
+                [
+                    2075,
+                    142
+                ],
+                [
+                    2075,
+                    176
+                ],
+                [
+                    1996,
+                    176
+                ]
+            ],
+            "rec_score": 0.9987593293190002
+        },
+        {
+            "content": "愛知県立千種高等学校を経て",
+            "det_score": 0.864119666525317,
+            "direction": "horizontal",
+            "points": [
+                [
+                    47,
+                    137
+                ],
+                [
+                    302,
+                    137
+                ],
+                [
+                    302,
+                    156
+                ],
+                [
+                    47,
+                    156
+                ]
+            ],
+            "rec_score": 0.9782025814056396
+        },
+        {
+            "content": "長久手市/東郷町",
+            "det_score": 0.8693981448277123,
+            "direction": "horizontal",
+            "points": [
+                [
+                    938,
+                    133
+                ],
+                [
+                    1141,
+                    133
+                ],
+                [
+                    1141,
+                    165
+                ],
+                [
+                    938,
+                    165
+                ]
+            ],
+            "rec_score": 0.9531080722808838
+        },
+        {
+            "content": "昭和33年瀬戸市生まれ、",
+            "det_score": 0.9048995578379342,
+            "direction": "horizontal",
+            "points": [
+                [
+                    46,
+                    105
+                ],
+                [
+                    261,
+                    105
+                ],
+                [
+                    261,
+                    128
+                ],
+                [
+                    46,
+                    128
+                ]
+            ],
+            "rec_score": 0.9998799562454224
+        },
+        {
+            "content": "豊明市/日進市",
+            "det_score": 0.871069186160392,
+            "direction": "horizontal",
+            "points": [
+                [
+                    954,
+                    93
+                ],
+                [
+                    1138,
+                    93
+                ],
+                [
+                    1138,
+                    125
+                ],
+                [
+                    954,
+                    125
+                ]
+            ],
+            "rec_score": 0.985092282295227
+        },
+        {
+            "content": "再起動!",
+            "det_score": 0.8853532259039074,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1153,
+                    40
+                ],
+                [
+                    1866,
+                    40
+                ],
+                [
+                    1866,
+                    176
+                ],
+                [
+                    1153,
+                    176
+                ]
+            ],
+            "rec_score": 0.6183925867080688
+        },
+        {
+            "content": "IZ",
+            "det_score": 0.8242278949159789,
+            "direction": "horizontal",
+            "points": [
+                [
+                    532,
+                    14
+                ],
+                [
+                    937,
+                    14
+                ],
+                [
+                    937,
+                    180
+                ],
+                [
+                    532,
+                    180
+                ]
+            ],
+            "rec_score": 0.028850259259343147
+        },
+        {
+            "content": "大府市/尾張旭市",
+            "det_score": 0.8994373087081368,
+            "direction": "horizontal",
+            "points": [
+                [
+                    943,
+                    50
+                ],
+                [
+                    1152,
+                    50
+                ],
+                [
+                    1152,
+                    82
+                ],
+                [
+                    943,
+                    82
+                ]
+            ],
+            "rec_score": 0.7495469450950623
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8868459180266828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    98,
+                    31
+                ],
+                [
+                    308,
+                    31
+                ],
+                [
+                    308,
+                    69
+                ],
+                [
+                    98,
+                    69
+                ]
+            ],
+            "rec_score": 0.9999351501464844
+        },
+        {
+            "content": "今です",
+            "det_score": 0.8041585221994225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    401,
+                    20
+                ],
+                [
+                    585,
+                    0
+                ],
+                [
+                    595,
+                    95
+                ],
+                [
+                    412,
+                    115
+                ]
+            ],
+            "rec_score": 0.30436789989471436
+        }
+    ]
+}

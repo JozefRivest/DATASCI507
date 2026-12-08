@@ -1,0 +1,3211 @@
+{
+    "figures": [
+        {
+            "box": [
+                4013,
+                16,
+                4365,
+                494
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                4097,
+                1022,
+                4332,
+                1771
+            ],
+            "direction": "vertical",
+            "order": 3,
+            "paragraphs": [
+                {
+                    "box": [
+                        4102,
+                        1022,
+                        4318,
+                        1768
+                    ],
+                    "contents": "ふな だ\n船田はじめ",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                102,
+                72,
+                3696,
+                496
+            ],
+            "contents": "いまを大切にしつつ、未来につなぐ政治を\n高市早苗総理とともに強い日本をとりもどす",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                4143,
+                555,
+                4230,
+                931
+            ],
+            "contents": "自由民主党",
+            "direction": "vertical",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                3826,
+                1033,
+                3906,
+                1745
+            ],
+            "contents": "昭和28年1月2日(2歳)",
+            "direction": "vertical",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                3605,
+                588,
+                3696,
+                1165
+            ],
+            "contents": "●決意を新たに",
+            "direction": "vertical",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                2951,
+                582,
+                3578,
+                1748
+            ],
+            "contents": "日本は過去30年近く経済の低迷に悩まされま\nしたが、適切な経済·財政運営により、ようやく\n脱却しようとしています。しかしながら、さらに\n強い経済と安定した生活を進めるためには、中\n小企業や農業分野でのDX化、科学技術の推進、\n賃金のアップ、環境保全、世界の中での日本の存\n在を高める努力が不可欠です。そのために、もの\n言う政治を断行し、これらの政策を必ず実行し\nて参ります。",
+            "direction": "vertical",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                2767,
+                608,
+                2881,
+                1626
+            ],
+            "contents": "未来につなぐ政治を実現",
+            "direction": "vertical",
+            "order": 7,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2524,
+                629,
+                2758,
+                1733
+            ],
+            "contents": "◆教育無償化や探究学習を普及し、次世\n代人材を育成すること。\n首都機能を分散し、地方創生や災害に",
+            "direction": "vertical",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                2462,
+                670,
+                2538,
+                1273
+            ],
+            "contents": "強い国をつくること。",
+            "direction": "vertical",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                2089,
+                665,
+                2491,
+                1736
+            ],
+            "contents": "地球環境を守るため、再生可能エネル\nギーの活用や、食品ロス削減に取り組\nむこと。\n◆憲法を改正して、自衛隊をきちんと位\n置付けることを目指します。",
+            "direction": "vertical",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1940,
+                610,
+                2049,
+                1730
+            ],
+            "contents": "いまを大切にする政治を実現",
+            "direction": "vertical",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1492,
+                631,
+                1936,
+                1756
+            ],
+            "contents": "◆企業の供給力を高める設備投資や、適\n切な金利引上げなどの物価高対策。\n若者の給与や、医療、介護、保育など公\n定価格をアップする。\n◆農業·中小企業にAI技術を導入し、\n生産性を高めていきます。",
+            "direction": "vertical",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1339,
+                612,
+                1443,
+                1534
+            ],
+            "contents": "地域創生を確実に推進",
+            "direction": "vertical",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1102,
+                673,
+                1323,
+                1732
+            ],
+            "contents": "◆宇都宮や上三川の課題として、LRT\n西側延伸、文化と知の創造拠点、県立\n病院の再編高度化を推進する。",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                928,
+                1688,
+                993,
+                1724
+            ],
+            "contents": "HP",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                689,
+                1688,
+                733,
+                1725
+            ],
+            "contents": "×",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                373,
+                1688,
+                546,
+                1725
+            ],
+            "contents": "YouTube",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                112,
+                1689,
+                303,
+                1726
+            ],
+            "contents": "Facebook",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                400,
+                591,
+                796,
+                630
+            ],
+            "contents": "船田 元 プロフィール",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                146,
+                848,
+                304,
+                891
+            ],
+            "contents": "昭和 62年",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                144,
+                816,
+                301,
+                859
+            ],
+            "contents": "昭和 60年",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                149,
+                982,
+                298,
+                1019
+            ],
+            "contents": "平成 15年",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                146,
+                1249,
+                304,
+                1293
+            ],
+            "contents": "平成 29年",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                152,
+                1284,
+                298,
+                1322
+            ],
+            "contents": "平成 30年",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                149,
+                1217,
+                301,
+                1258
+            ],
+            "contents": "平成 26年",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                144,
+                749,
+                301,
+                792
+            ],
+            "contents": "昭和 58年",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                146,
+                1381,
+                304,
+                1424
+            ],
+            "contents": "令和 5年",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                146,
+                1078,
+                304,
+                1121
+            ],
+            "contents": "平成 19年",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                149,
+                1115,
+                301,
+                1156
+            ],
+            "contents": "平成 21年",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                152,
+                1051,
+                298,
+                1089
+            ],
+            "contents": "平成 17年",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                146,
+                912,
+                301,
+                958
+            ],
+            "contents": "平成 4年",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                149,
+                882,
+                301,
+                923
+            ],
+            "contents": "平成 2年",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                123,
+                612,
+                1040,
+                1441
+            ],
+            "cells": [
+                {
+                    "box": [
+                        123,
+                        612,
+                        1040,
+                        640
+                    ],
+                    "col": 1,
+                    "col_span": 3,
+                    "contents": "",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        613,
+                        314,
+                        687
+                    ],
+                    "col": 1,
+                    "col_span": 2,
+                    "contents": "昭和 28年",
+                    "row": 1,
+                    "row_span": 2
+                },
+                {
+                    "box": [
+                        316,
+                        638,
+                        1039,
+                        687
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "宇都宮市に生まれる",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        124,
+                        686,
+                        314,
+                        752
+                    ],
+                    "col": 1,
+                    "col_span": 2,
+                    "contents": "昭和 54年",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        687,
+                        1039,
+                        753
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "衆議院第35回総選挙に最年少の25歳で初当選以来\n14期当選",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        124,
+                        752,
+                        215,
+                        788
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        752,
+                        314,
+                        788
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        752,
+                        1039,
+                        788
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "慶應義塾大学大学院修十社会学研究科修了",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        788,
+                        215,
+                        820
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        788,
+                        314,
+                        820
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "昭和 59年",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        788,
+                        1039,
+                        820
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党青年局長",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        821,
+                        215,
+                        854
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        821,
+                        314,
+                        854
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        821,
+                        1039,
+                        854
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "総務政務次官就任",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        854,
+                        215,
+                        888
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        854,
+                        314,
+                        888
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        854,
+                        1039,
+                        888
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "文部政務次官就任",
+                    "row": 7,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        887,
+                        215,
+                        921
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        887,
+                        314,
+                        921
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        887,
+                        1039,
+                        921
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党外交部会長就任",
+                    "row": 8,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        921,
+                        215,
+                        954
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        921,
+                        314,
+                        954
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        921,
+                        1039,
+                        954
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "国務大臣経済企画庁長官就任(39歳最年少)",
+                    "row": 9,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        954,
+                        215,
+                        987
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        954,
+                        314,
+                        987
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "平成 11年",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        954,
+                        1039,
+                        987
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党財務委員長",
+                    "row": 10,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        987,
+                        215,
+                        1021
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        987,
+                        314,
+                        1021
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        987,
+                        1039,
+                        1021
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "衆議院憲法調査会筆頭幹事",
+                    "row": 11,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1021,
+                        215,
+                        1054
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 12,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1021,
+                        314,
+                        1054
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "平成 16年",
+                    "row": 12,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1021,
+                        1039,
+                        1054
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "衆議院イラク人道復興支援活動特別委員会委員長",
+                    "row": 12,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1054,
+                        215,
+                        1087
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 13,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1054,
+                        314,
+                        1087
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 13,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1054,
+                        1039,
+                        1087
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党憲法調査会長",
+                    "row": 13,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1087,
+                        215,
+                        1121
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 14,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1087,
+                        314,
+                        1121
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 14,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1087,
+                        1039,
+                        1121
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党科学技術創造立国推進調査会長",
+                    "row": 14,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1121,
+                        215,
+                        1155
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 15,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1121,
+                        314,
+                        1155
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 15,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1121,
+                        1039,
+                        1155
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "衆議院消費者問題に関する特別委員会委員長",
+                    "row": 15,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1154,
+                        315,
+                        1219
+                    ],
+                    "col": 1,
+                    "col_span": 2,
+                    "contents": "平成 25年",
+                    "row": 16,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1154,
+                        1039,
+                        1220
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党消費者問題調査会会長(現在に至る)\n弾効裁判所裁判長",
+                    "row": 16,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1220,
+                        215,
+                        1254
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 17,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1220,
+                        314,
+                        1254
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 17,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1220,
+                        1039,
+                        1254
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党憲法改正推進本部長",
+                    "row": 17,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1254,
+                        215,
+                        1288
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 18,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1254,
+                        314,
+                        1288
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 18,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1254,
+                        1039,
+                        1288
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党衆議院議員総会長(現在に至る)",
+                    "row": 18,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1288,
+                        215,
+                        1321
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 19,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1288,
+                        314,
+                        1321
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 19,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1288,
+                        1039,
+                        1321
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党憲法改正推進本部顧問(現在に至る)",
+                    "row": 19,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1320,
+                        314,
+                        1386
+                    ],
+                    "col": 1,
+                    "col_span": 2,
+                    "contents": "令和 元年",
+                    "row": 20,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1321,
+                        1039,
+                        1386
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "自民党科学技術イノベーション戦略調査会顧問(現在\nに至る)",
+                    "row": 20,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        123,
+                        1386,
+                        215,
+                        1440
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 21,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        217,
+                        1386,
+                        314,
+                        1440
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 21,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        316,
+                        1386,
+                        1039,
+                        1440
+                    ],
+                    "col": 3,
+                    "col_span": 1,
+                    "contents": "弾効裁判所裁判長就任(8回目)",
+                    "row": 21,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 3,
+            "n_row": 21,
+            "order": 19
+        }
+    ],
+    "words": [
+        {
+            "content": "YouTube",
+            "det_score": 0.8661122853932142,
+            "direction": "horizontal",
+            "points": [
+                [
+                    369,
+                    1683
+                ],
+                [
+                    546,
+                    1683
+                ],
+                [
+                    546,
+                    1727
+                ],
+                [
+                    369,
+                    1727
+                ]
+            ],
+            "rec_score": 0.9967560768127441
+        },
+        {
+            "content": "Facebook",
+            "det_score": 0.836978034186764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    110,
+                    1683
+                ],
+                [
+                    304,
+                    1683
+                ],
+                [
+                    304,
+                    1727
+                ],
+                [
+                    110,
+                    1727
+                ]
+            ],
+            "rec_score": 0.9997214078903198
+        },
+        {
+            "content": "HP",
+            "det_score": 0.8588994204094916,
+            "direction": "horizontal",
+            "points": [
+                [
+                    923,
+                    1678
+                ],
+                [
+                    996,
+                    1678
+                ],
+                [
+                    996,
+                    1730
+                ],
+                [
+                    923,
+                    1730
+                ]
+            ],
+            "rec_score": 0.9987938404083252
+        },
+        {
+            "content": "×",
+            "det_score": 0.7524040598599683,
+            "direction": "horizontal",
+            "points": [
+                [
+                    687,
+                    1681
+                ],
+                [
+                    732,
+                    1681
+                ],
+                [
+                    732,
+                    1730
+                ],
+                [
+                    687,
+                    1730
+                ]
+            ],
+            "rec_score": 0.5751127600669861
+        },
+        {
+            "content": "弾効裁判所裁判長就任(8回目)",
+            "det_score": 0.7096819664782889,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1386
+                ],
+                [
+                    729,
+                    1386
+                ],
+                [
+                    729,
+                    1421
+                ],
+                [
+                    329,
+                    1421
+                ]
+            ],
+            "rec_score": 0.5911297798156738
+        },
+        {
+            "content": "令和 5年",
+            "det_score": 0.7289583349540348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    1381
+                ],
+                [
+                    304,
+                    1381
+                ],
+                [
+                    304,
+                    1424
+                ],
+                [
+                    146,
+                    1424
+                ]
+            ],
+            "rec_score": 0.9995690584182739
+        },
+        {
+            "content": "に至る)",
+            "det_score": 0.7797977274195069,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    1351
+                ],
+                [
+                    431,
+                    1351
+                ],
+                [
+                    431,
+                    1389
+                ],
+                [
+                    326,
+                    1389
+                ]
+            ],
+            "rec_score": 0.9960550665855408
+        },
+        {
+            "content": "自民党科学技術イノベーション戦略調査会顧問(現在",
+            "det_score": 0.8390984109420886,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1319
+                ],
+                [
+                    1016,
+                    1319
+                ],
+                [
+                    1016,
+                    1354
+                ],
+                [
+                    329,
+                    1354
+                ]
+            ],
+            "rec_score": 0.9990738034248352
+        },
+        {
+            "content": "令和 元年",
+            "det_score": 0.7745068216453428,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    1316
+                ],
+                [
+                    304,
+                    1316
+                ],
+                [
+                    304,
+                    1360
+                ],
+                [
+                    146,
+                    1360
+                ]
+            ],
+            "rec_score": 0.9989855289459229
+        },
+        {
+            "content": "自民党憲法改正推進本部顧問(現在に至る)",
+            "det_score": 0.8034539711436415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1287
+                ],
+                [
+                    886,
+                    1287
+                ],
+                [
+                    886,
+                    1322
+                ],
+                [
+                    329,
+                    1322
+                ]
+            ],
+            "rec_score": 0.9989084005355835
+        },
+        {
+            "content": "平成 30年",
+            "det_score": 0.85282581448555,
+            "direction": "horizontal",
+            "points": [
+                [
+                    152,
+                    1284
+                ],
+                [
+                    298,
+                    1284
+                ],
+                [
+                    298,
+                    1322
+                ],
+                [
+                    152,
+                    1322
+                ]
+            ],
+            "rec_score": 0.9998127222061157
+        },
+        {
+            "content": "自民党衆議院議員総会長(現在に至る)",
+            "det_score": 0.7952724239978535,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1252
+                ],
+                [
+                    830,
+                    1252
+                ],
+                [
+                    830,
+                    1287
+                ],
+                [
+                    329,
+                    1287
+                ]
+            ],
+            "rec_score": 0.9996212720870972
+        },
+        {
+            "content": "平成 29年",
+            "det_score": 0.7615283655286327,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    1249
+                ],
+                [
+                    304,
+                    1249
+                ],
+                [
+                    304,
+                    1293
+                ],
+                [
+                    146,
+                    1293
+                ]
+            ],
+            "rec_score": 0.9998204708099365
+        },
+        {
+            "content": "自民党憲法改正推進本部長",
+            "det_score": 0.8422908211330405,
+            "direction": "horizontal",
+            "points": [
+                [
+                    323,
+                    1217
+                ],
+                [
+                    681,
+                    1214
+                ],
+                [
+                    681,
+                    1252
+                ],
+                [
+                    324,
+                    1255
+                ]
+            ],
+            "rec_score": 0.998241126537323
+        },
+        {
+            "content": "平成 26年",
+            "det_score": 0.7597928750065138,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    1217
+                ],
+                [
+                    301,
+                    1217
+                ],
+                [
+                    301,
+                    1258
+                ],
+                [
+                    149,
+                    1258
+                ]
+            ],
+            "rec_score": 0.9993590116500854
+        },
+        {
+            "content": "弾効裁判所裁判長",
+            "det_score": 0.7592942292623698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    1185
+                ],
+                [
+                    568,
+                    1185
+                ],
+                [
+                    568,
+                    1220
+                ],
+                [
+                    326,
+                    1220
+                ]
+            ],
+            "rec_score": 0.6366866827011108
+        },
+        {
+            "content": "自民党消費者問題調査会会長(現在に至る)",
+            "det_score": 0.7997723219093975,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1153
+                ],
+                [
+                    872,
+                    1153
+                ],
+                [
+                    872,
+                    1188
+                ],
+                [
+                    329,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9946768283843994
+        },
+        {
+            "content": "平成 25年",
+            "det_score": 0.7852834314721112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    1150
+                ],
+                [
+                    301,
+                    1150
+                ],
+                [
+                    301,
+                    1191
+                ],
+                [
+                    149,
+                    1191
+                ]
+            ],
+            "rec_score": 0.9999127388000488
+        },
+        {
+            "content": "衆議院消費者問題に関する特別委員会委員長",
+            "det_score": 0.7848753071294392,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1124
+                ],
+                [
+                    906,
+                    1124
+                ],
+                [
+                    906,
+                    1150
+                ],
+                [
+                    329,
+                    1150
+                ]
+            ],
+            "rec_score": 0.9994909167289734
+        },
+        {
+            "content": "平成 21年",
+            "det_score": 0.8003626569259635,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    1115
+                ],
+                [
+                    301,
+                    1115
+                ],
+                [
+                    301,
+                    1156
+                ],
+                [
+                    149,
+                    1156
+                ]
+            ],
+            "rec_score": 0.9993234276771545
+        },
+        {
+            "content": "自民党科学技術創造立国推進調査会長",
+            "det_score": 0.8291461137251076,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1086
+                ],
+                [
+                    827,
+                    1086
+                ],
+                [
+                    827,
+                    1121
+                ],
+                [
+                    329,
+                    1121
+                ]
+            ],
+            "rec_score": 0.9988065958023071
+        },
+        {
+            "content": "平成 19年",
+            "det_score": 0.8060123577713966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    1078
+                ],
+                [
+                    304,
+                    1078
+                ],
+                [
+                    304,
+                    1121
+                ],
+                [
+                    146,
+                    1121
+                ]
+            ],
+            "rec_score": 0.9986003041267395
+        },
+        {
+            "content": "自民党憲法調査会長",
+            "det_score": 0.8262689804525974,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    1054
+                ],
+                [
+                    597,
+                    1054
+                ],
+                [
+                    597,
+                    1089
+                ],
+                [
+                    326,
+                    1089
+                ]
+            ],
+            "rec_score": 0.9998171329498291
+        },
+        {
+            "content": "船田はじめ",
+            "det_score": 0.8480301417200112,
+            "direction": "vertical",
+            "points": [
+                [
+                    4108,
+                    1011
+                ],
+                [
+                    4266,
+                    1011
+                ],
+                [
+                    4266,
+                    1759
+                ],
+                [
+                    4108,
+                    1759
+                ]
+            ],
+            "rec_score": 0.6551790237426758
+        },
+        {
+            "content": "平成 17年",
+            "det_score": 0.8083577158776196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    152,
+                    1051
+                ],
+                [
+                    298,
+                    1051
+                ],
+                [
+                    298,
+                    1089
+                ],
+                [
+                    152,
+                    1089
+                ]
+            ],
+            "rec_score": 0.9999148845672607
+        },
+        {
+            "content": "ふな だ",
+            "det_score": 0.7128276622137636,
+            "direction": "vertical",
+            "points": [
+                [
+                    4268,
+                    1034
+                ],
+                [
+                    4330,
+                    1034
+                ],
+                [
+                    4330,
+                    1282
+                ],
+                [
+                    4268,
+                    1282
+                ]
+            ],
+            "rec_score": 0.6037155389785767
+        },
+        {
+            "content": "昭和28年1月2日(2歳)",
+            "det_score": 0.8641264516231775,
+            "direction": "vertical",
+            "points": [
+                [
+                    3832,
+                    1031
+                ],
+                [
+                    3900,
+                    1031
+                ],
+                [
+                    3900,
+                    1736
+                ],
+                [
+                    3832,
+                    1736
+                ]
+            ],
+            "rec_score": 0.6610055565834045
+        },
+        {
+            "content": "衆議院イラク人道復興支援活動特別委員会委員長",
+            "det_score": 0.8062836222886486,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    1019
+                ],
+                [
+                    959,
+                    1019
+                ],
+                [
+                    959,
+                    1046
+                ],
+                [
+                    329,
+                    1046
+                ]
+            ],
+            "rec_score": 0.6433484554290771
+        },
+        {
+            "content": "平成 16年",
+            "det_score": 0.8061192868349378,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    1019
+                ],
+                [
+                    301,
+                    1019
+                ],
+                [
+                    301,
+                    1054
+                ],
+                [
+                    149,
+                    1054
+                ]
+            ],
+            "rec_score": 0.9997885227203369
+        },
+        {
+            "content": "衆議院憲法調査会筆頭幹事",
+            "det_score": 0.8331134523426699,
+            "direction": "horizontal",
+            "points": [
+                [
+                    323,
+                    985
+                ],
+                [
+                    684,
+                    981
+                ],
+                [
+                    684,
+                    1019
+                ],
+                [
+                    324,
+                    1022
+                ]
+            ],
+            "rec_score": 0.9824960827827454
+        },
+        {
+            "content": "平成 15年",
+            "det_score": 0.7815742186614587,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    982
+                ],
+                [
+                    298,
+                    982
+                ],
+                [
+                    298,
+                    1019
+                ],
+                [
+                    149,
+                    1019
+                ]
+            ],
+            "rec_score": 0.9998651742935181
+        },
+        {
+            "content": "自民党財務委員長",
+            "det_score": 0.7440203668756618,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    952
+                ],
+                [
+                    566,
+                    952
+                ],
+                [
+                    566,
+                    987
+                ],
+                [
+                    329,
+                    987
+                ]
+            ],
+            "rec_score": 0.9998509883880615
+        },
+        {
+            "content": "平成 11年",
+            "det_score": 0.8081855153907901,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    952
+                ],
+                [
+                    298,
+                    952
+                ],
+                [
+                    298,
+                    987
+                ],
+                [
+                    149,
+                    987
+                ]
+            ],
+            "rec_score": 0.999860405921936
+        },
+        {
+            "content": "国務大臣経済企画庁長官就任(39歳最年少)",
+            "det_score": 0.80367759964751,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    920
+                ],
+                [
+                    898,
+                    920
+                ],
+                [
+                    898,
+                    955
+                ],
+                [
+                    329,
+                    955
+                ]
+            ],
+            "rec_score": 0.9945295453071594
+        },
+        {
+            "content": "平成 4年",
+            "det_score": 0.7667518625127487,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    912
+                ],
+                [
+                    301,
+                    912
+                ],
+                [
+                    301,
+                    958
+                ],
+                [
+                    146,
+                    958
+                ]
+            ],
+            "rec_score": 0.9990638494491577
+        },
+        {
+            "content": "自民党外交部会長就任",
+            "det_score": 0.8398820779047107,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    885
+                ],
+                [
+                    622,
+                    885
+                ],
+                [
+                    622,
+                    920
+                ],
+                [
+                    329,
+                    920
+                ]
+            ],
+            "rec_score": 0.9996140003204346
+        },
+        {
+            "content": "平成 2年",
+            "det_score": 0.7170971960856997,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    882
+                ],
+                [
+                    301,
+                    882
+                ],
+                [
+                    301,
+                    923
+                ],
+                [
+                    149,
+                    923
+                ]
+            ],
+            "rec_score": 0.9998342990875244
+        },
+        {
+            "content": "文部政務次官就任",
+            "det_score": 0.8583941223682966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    853
+                ],
+                [
+                    568,
+                    853
+                ],
+                [
+                    568,
+                    888
+                ],
+                [
+                    326,
+                    888
+                ]
+            ],
+            "rec_score": 0.9933728575706482
+        },
+        {
+            "content": "昭和 62年",
+            "det_score": 0.7726067854712406,
+            "direction": "horizontal",
+            "points": [
+                [
+                    146,
+                    848
+                ],
+                [
+                    304,
+                    848
+                ],
+                [
+                    304,
+                    891
+                ],
+                [
+                    146,
+                    891
+                ]
+            ],
+            "rec_score": 0.9988744854927063
+        },
+        {
+            "content": "総務政務次官就任",
+            "det_score": 0.873390579555795,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    818
+                ],
+                [
+                    566,
+                    818
+                ],
+                [
+                    566,
+                    853
+                ],
+                [
+                    326,
+                    853
+                ]
+            ],
+            "rec_score": 0.9936515688896179
+        },
+        {
+            "content": "昭和 60年",
+            "det_score": 0.8071112642727137,
+            "direction": "horizontal",
+            "points": [
+                [
+                    144,
+                    816
+                ],
+                [
+                    301,
+                    816
+                ],
+                [
+                    301,
+                    859
+                ],
+                [
+                    144,
+                    859
+                ]
+            ],
+            "rec_score": 0.9996713399887085
+        },
+        {
+            "content": "自民党青年局長",
+            "det_score": 0.7734166727616236,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    786
+                ],
+                [
+                    537,
+                    786
+                ],
+                [
+                    537,
+                    821
+                ],
+                [
+                    326,
+                    821
+                ]
+            ],
+            "rec_score": 0.9985007047653198
+        },
+        {
+            "content": "昭和 59年",
+            "det_score": 0.8290538974912651,
+            "direction": "horizontal",
+            "points": [
+                [
+                    149,
+                    786
+                ],
+                [
+                    301,
+                    786
+                ],
+                [
+                    301,
+                    821
+                ],
+                [
+                    149,
+                    821
+                ]
+            ],
+            "rec_score": 0.9998043775558472
+        },
+        {
+            "content": "慶應義塾大学大学院修十社会学研究科修了",
+            "det_score": 0.8506180584159412,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    749
+                ],
+                [
+                    881,
+                    749
+                ],
+                [
+                    881,
+                    783
+                ],
+                [
+                    329,
+                    783
+                ]
+            ],
+            "rec_score": 0.9520983099937439
+        },
+        {
+            "content": "昭和 58年",
+            "det_score": 0.845151632705815,
+            "direction": "horizontal",
+            "points": [
+                [
+                    144,
+                    749
+                ],
+                [
+                    301,
+                    749
+                ],
+                [
+                    301,
+                    792
+                ],
+                [
+                    144,
+                    792
+                ]
+            ],
+            "rec_score": 0.9991280436515808
+        },
+        {
+            "content": "14期当選",
+            "det_score": 0.8524782517820262,
+            "direction": "horizontal",
+            "points": [
+                [
+                    332,
+                    719
+                ],
+                [
+                    467,
+                    719
+                ],
+                [
+                    467,
+                    754
+                ],
+                [
+                    332,
+                    754
+                ]
+            ],
+            "rec_score": 0.9997406005859375
+        },
+        {
+            "content": "ギーの活用や、食品ロス削減に取り組",
+            "det_score": 0.8196752946439309,
+            "direction": "vertical",
+            "points": [
+                [
+                    2316,
+                    676
+                ],
+                [
+                    2383,
+                    676
+                ],
+                [
+                    2383,
+                    1724
+                ],
+                [
+                    2316,
+                    1724
+                ]
+            ],
+            "rec_score": 0.9986186027526855
+        },
+        {
+            "content": "置付けることを目指します。",
+            "det_score": 0.8505885879815425,
+            "direction": "vertical",
+            "points": [
+                [
+                    2088,
+                    676
+                ],
+                [
+                    2155,
+                    676
+                ],
+                [
+                    2155,
+                    1453
+                ],
+                [
+                    2088,
+                    1453
+                ]
+            ],
+            "rec_score": 0.9997398853302002
+        },
+        {
+            "content": "生産性を高めていきます。",
+            "det_score": 0.8456037426138218,
+            "direction": "vertical",
+            "points": [
+                [
+                    1486,
+                    676
+                ],
+                [
+                    1553,
+                    676
+                ],
+                [
+                    1553,
+                    1386
+                ],
+                [
+                    1486,
+                    1386
+                ]
+            ],
+            "rec_score": 0.9996333718299866
+        },
+        {
+            "content": "西側延伸、文化と知の創造拠点、県立",
+            "det_score": 0.8525449731270311,
+            "direction": "vertical",
+            "points": [
+                [
+                    1185,
+                    679
+                ],
+                [
+                    1244,
+                    679
+                ],
+                [
+                    1244,
+                    1724
+                ],
+                [
+                    1185,
+                    1724
+                ]
+            ],
+            "rec_score": 0.9391394853591919
+        },
+        {
+            "content": "病院の再編高度化を推進する。",
+            "det_score": 0.8534567015818679,
+            "direction": "vertical",
+            "points": [
+                [
+                    1109,
+                    679
+                ],
+                [
+                    1168,
+                    679
+                ],
+                [
+                    1168,
+                    1512
+                ],
+                [
+                    1109,
+                    1512
+                ]
+            ],
+            "rec_score": 0.9994667768478394
+        },
+        {
+            "content": "衆議院第35回総選挙に最年少の25歳で初当選以来",
+            "det_score": 0.82138748010747,
+            "direction": "horizontal",
+            "points": [
+                [
+                    329,
+                    690
+                ],
+                [
+                    1016,
+                    690
+                ],
+                [
+                    1016,
+                    716
+                ],
+                [
+                    329,
+                    716
+                ]
+            ],
+            "rec_score": 0.9431155323982239
+        },
+        {
+            "content": "強い国をつくること。",
+            "det_score": 0.823137794883721,
+            "direction": "vertical",
+            "points": [
+                [
+                    2462,
+                    670
+                ],
+                [
+                    2538,
+                    670
+                ],
+                [
+                    2538,
+                    1273
+                ],
+                [
+                    2462,
+                    1273
+                ]
+            ],
+            "rec_score": 0.9973228573799133
+        },
+        {
+            "content": "切な金利引上げなどの物価高対策。",
+            "det_score": 0.8118654850686328,
+            "direction": "vertical",
+            "points": [
+                [
+                    1781,
+                    670
+                ],
+                [
+                    1857,
+                    670
+                ],
+                [
+                    1857,
+                    1643
+                ],
+                [
+                    1781,
+                    1643
+                ]
+            ],
+            "rec_score": 0.9991657137870789
+        },
+        {
+            "content": "定価格をアップする。",
+            "det_score": 0.8236420835192139,
+            "direction": "vertical",
+            "points": [
+                [
+                    1638,
+                    673
+                ],
+                [
+                    1705,
+                    673
+                ],
+                [
+                    1705,
+                    1267
+                ],
+                [
+                    1638,
+                    1267
+                ]
+            ],
+            "rec_score": 0.9999278783798218
+        },
+        {
+            "content": "昭和 54年",
+            "det_score": 0.7607981504572465,
+            "direction": "horizontal",
+            "points": [
+                [
+                    144,
+                    682
+                ],
+                [
+                    301,
+                    682
+                ],
+                [
+                    301,
+                    725
+                ],
+                [
+                    144,
+                    725
+                ]
+            ],
+            "rec_score": 0.9998291730880737
+        },
+        {
+            "content": "代人材を育成すること。",
+            "det_score": 0.8302288923495681,
+            "direction": "vertical",
+            "points": [
+                [
+                    2617,
+                    667
+                ],
+                [
+                    2685,
+                    667
+                ],
+                [
+                    2678,
+                    1331
+                ],
+                [
+                    2611,
+                    1331
+                ]
+            ],
+            "rec_score": 0.9992422461509705
+        },
+        {
+            "content": "地球環境を守るため、再生可能エネル",
+            "det_score": 0.8230688108454558,
+            "direction": "vertical",
+            "points": [
+                [
+                    2395,
+                    673
+                ],
+                [
+                    2454,
+                    673
+                ],
+                [
+                    2454,
+                    1724
+                ],
+                [
+                    2395,
+                    1724
+                ]
+            ],
+            "rec_score": 0.9997265338897705
+        },
+        {
+            "content": "むこと。",
+            "det_score": 0.8201271867632267,
+            "direction": "vertical",
+            "points": [
+                [
+                    2234,
+                    664
+                ],
+                [
+                    2316,
+                    664
+                ],
+                [
+                    2316,
+                    900
+                ],
+                [
+                    2234,
+                    900
+                ]
+            ],
+            "rec_score": 0.9987051486968994
+        },
+        {
+            "content": "若者の給与や、医療、介護、保育など公",
+            "det_score": 0.8426339783138541,
+            "direction": "vertical",
+            "points": [
+                [
+                    1711,
+                    655
+                ],
+                [
+                    1778,
+                    655
+                ],
+                [
+                    1775,
+                    1730
+                ],
+                [
+                    1708,
+                    1730
+                ]
+            ],
+            "rec_score": 0.9963952898979187
+        },
+        {
+            "content": "首都機能を分散し、地方創生や災害に",
+            "det_score": 0.8433245477965963,
+            "direction": "vertical",
+            "points": [
+                [
+                    2541,
+                    655
+                ],
+                [
+                    2608,
+                    655
+                ],
+                [
+                    2608,
+                    1727
+                ],
+                [
+                    2541,
+                    1727
+                ]
+            ],
+            "rec_score": 0.9975796341896057
+        },
+        {
+            "content": "◆企業の供給力を高める設備投資や、適",
+            "det_score": 0.8465678709321192,
+            "direction": "vertical",
+            "points": [
+                [
+                    1860,
+                    644
+                ],
+                [
+                    1927,
+                    644
+                ],
+                [
+                    1927,
+                    1730
+                ],
+                [
+                    1860,
+                    1730
+                ]
+            ],
+            "rec_score": 0.7577921748161316
+        },
+        {
+            "content": "宇都宮市に生まれる",
+            "det_score": 0.7120332732223548,
+            "direction": "horizontal",
+            "points": [
+                [
+                    326,
+                    652
+                ],
+                [
+                    585,
+                    652
+                ],
+                [
+                    585,
+                    687
+                ],
+                [
+                    326,
+                    687
+                ]
+            ],
+            "rec_score": 0.9999094009399414
+        },
+        {
+            "content": "昭和 28年",
+            "det_score": 0.8270295979494744,
+            "direction": "horizontal",
+            "points": [
+                [
+                    144,
+                    647
+                ],
+                [
+                    301,
+                    647
+                ],
+                [
+                    301,
+                    690
+                ],
+                [
+                    144,
+                    690
+                ]
+            ],
+            "rec_score": 0.9997711181640625
+        },
+        {
+            "content": "◆憲法を改正して、自衛隊をきちんと位",
+            "det_score": 0.8545854400991364,
+            "direction": "vertical",
+            "points": [
+                [
+                    2167,
+                    632
+                ],
+                [
+                    2234,
+                    632
+                ],
+                [
+                    2234,
+                    1730
+                ],
+                [
+                    2167,
+                    1730
+                ]
+            ],
+            "rec_score": 0.8726334571838379
+        },
+        {
+            "content": "日本は過去30年近く経済の低迷に悩まされま",
+            "det_score": 0.8381527219408829,
+            "direction": "vertical",
+            "points": [
+                [
+                    3514,
+                    632
+                ],
+                [
+                    3573,
+                    632
+                ],
+                [
+                    3573,
+                    1730
+                ],
+                [
+                    3514,
+                    1730
+                ]
+            ],
+            "rec_score": 0.9844014644622803
+        },
+        {
+            "content": "いまを大切にする政治を実現",
+            "det_score": 0.8589436763327642,
+            "direction": "vertical",
+            "points": [
+                [
+                    1950,
+                    615
+                ],
+                [
+                    2043,
+                    615
+                ],
+                [
+                    2043,
+                    1721
+                ],
+                [
+                    1950,
+                    1721
+                ]
+            ],
+            "rec_score": 0.997012734413147
+        },
+        {
+            "content": "◆農業·中小企業にAI技術を導入し、",
+            "det_score": 0.8170209419553784,
+            "direction": "vertical",
+            "points": [
+                [
+                    1553,
+                    618
+                ],
+                [
+                    1629,
+                    617
+                ],
+                [
+                    1635,
+                    1753
+                ],
+                [
+                    1559,
+                    1753
+                ]
+            ],
+            "rec_score": 0.9616933465003967
+        },
+        {
+            "content": "未来につなぐ政治を実現",
+            "det_score": 0.8619087345246091,
+            "direction": "vertical",
+            "points": [
+                [
+                    2780,
+                    612
+                ],
+                [
+                    2873,
+                    612
+                ],
+                [
+                    2873,
+                    1619
+                ],
+                [
+                    2780,
+                    1619
+                ]
+            ],
+            "rec_score": 0.9995294809341431
+        },
+        {
+            "content": "◆教育無償化や探究学習を普及し、次世",
+            "det_score": 0.8315637032802646,
+            "direction": "vertical",
+            "points": [
+                [
+                    2690,
+                    620
+                ],
+                [
+                    2757,
+                    620
+                ],
+                [
+                    2757,
+                    1724
+                ],
+                [
+                    2690,
+                    1724
+                ]
+            ],
+            "rec_score": 0.9964613318443298
+        },
+        {
+            "content": "地域創生を確実に推進",
+            "det_score": 0.8496412568617059,
+            "direction": "vertical",
+            "points": [
+                [
+                    1345,
+                    612
+                ],
+                [
+                    1438,
+                    612
+                ],
+                [
+                    1438,
+                    1520
+                ],
+                [
+                    1345,
+                    1520
+                ]
+            ],
+            "rec_score": 0.9984728097915649
+        },
+        {
+            "content": "◆宇都宮や上三川の課題として、LRT",
+            "det_score": 0.8231989626395276,
+            "direction": "vertical",
+            "points": [
+                [
+                    1255,
+                    612
+                ],
+                [
+                    1322,
+                    612
+                ],
+                [
+                    1322,
+                    1730
+                ],
+                [
+                    1255,
+                    1730
+                ]
+            ],
+            "rec_score": 0.9241365790367126
+        },
+        {
+            "content": "●決意を新たに",
+            "det_score": 0.8703926622331211,
+            "direction": "vertical",
+            "points": [
+                [
+                    3610,
+                    588
+                ],
+                [
+                    3689,
+                    588
+                ],
+                [
+                    3689,
+                    1162
+                ],
+                [
+                    3610,
+                    1162
+                ]
+            ],
+            "rec_score": 0.6149085164070129
+        },
+        {
+            "content": "したが、適切な経済·財政運営により、ようやく",
+            "det_score": 0.8109551570437089,
+            "direction": "vertical",
+            "points": [
+                [
+                    3447,
+                    588
+                ],
+                [
+                    3497,
+                    588
+                ],
+                [
+                    3497,
+                    1727
+                ],
+                [
+                    3447,
+                    1727
+                ]
+            ],
+            "rec_score": 0.9913783073425293
+        },
+        {
+            "content": "強い経済と安定した生活を進めるためには、中",
+            "det_score": 0.8269801785051824,
+            "direction": "vertical",
+            "points": [
+                [
+                    3301,
+                    585
+                ],
+                [
+                    3360,
+                    585
+                ],
+                [
+                    3360,
+                    1730
+                ],
+                [
+                    3301,
+                    1730
+                ]
+            ],
+            "rec_score": 0.999701976776123
+        },
+        {
+            "content": "小企業や農業分野でのDX化、科学技術の推進、",
+            "det_score": 0.8252145948761609,
+            "direction": "vertical",
+            "points": [
+                [
+                    3222,
+                    580
+                ],
+                [
+                    3289,
+                    579
+                ],
+                [
+                    3295,
+                    1744
+                ],
+                [
+                    3227,
+                    1745
+                ]
+            ],
+            "rec_score": 0.9957883954048157
+        },
+        {
+            "content": "言う政治を断行し、これらの政策を必ず実行し",
+            "det_score": 0.8546082802383628,
+            "direction": "vertical",
+            "points": [
+                [
+                    3013,
+                    583
+                ],
+                [
+                    3075,
+                    582
+                ],
+                [
+                    3078,
+                    1727
+                ],
+                [
+                    3016,
+                    1727
+                ]
+            ],
+            "rec_score": 0.9976086020469666
+        },
+        {
+            "content": "脱却しようとしています。しかしながら、さらに",
+            "det_score": 0.8106820856702346,
+            "direction": "vertical",
+            "points": [
+                [
+                    3368,
+                    580
+                ],
+                [
+                    3436,
+                    580
+                ],
+                [
+                    3436,
+                    1730
+                ],
+                [
+                    3368,
+                    1730
+                ]
+            ],
+            "rec_score": 0.9946524500846863
+        },
+        {
+            "content": "賃金のアップ、環境保全、世界の中での日本の存",
+            "det_score": 0.8467330928605337,
+            "direction": "vertical",
+            "points": [
+                [
+                    3160,
+                    582
+                ],
+                [
+                    3219,
+                    582
+                ],
+                [
+                    3219,
+                    1730
+                ],
+                [
+                    3160,
+                    1730
+                ]
+            ],
+            "rec_score": 0.9978786706924438
+        },
+        {
+            "content": "在を高める努力が不可欠です。そのために、もの",
+            "det_score": 0.8482871287613174,
+            "direction": "vertical",
+            "points": [
+                [
+                    3087,
+                    582
+                ],
+                [
+                    3146,
+                    582
+                ],
+                [
+                    3146,
+                    1724
+                ],
+                [
+                    3087,
+                    1724
+                ]
+            ],
+            "rec_score": 0.9971792101860046
+        },
+        {
+            "content": "て参ります。",
+            "det_score": 0.8373819788225134,
+            "direction": "vertical",
+            "points": [
+                [
+                    2943,
+                    582
+                ],
+                [
+                    3005,
+                    582
+                ],
+                [
+                    3005,
+                    877
+                ],
+                [
+                    2943,
+                    877
+                ]
+            ],
+            "rec_score": 0.9999129772186279
+        },
+        {
+            "content": "船田 元 プロフィール",
+            "det_score": 0.8318185123344974,
+            "direction": "horizontal",
+            "points": [
+                [
+                    419,
+                    591
+                ],
+                [
+                    788,
+                    591
+                ],
+                [
+                    788,
+                    626
+                ],
+                [
+                    419,
+                    626
+                ]
+            ],
+            "rec_score": 0.8988590240478516
+        },
+        {
+            "content": "自由民主党",
+            "det_score": 0.8842627617422603,
+            "direction": "vertical",
+            "points": [
+                [
+                    4142,
+                    550
+                ],
+                [
+                    4229,
+                    550
+                ],
+                [
+                    4229,
+                    932
+                ],
+                [
+                    4142,
+                    932
+                ]
+            ],
+            "rec_score": 0.9980117082595825
+        },
+        {
+            "content": "高市早苗総理とともに強い日本をとりもどす",
+            "det_score": 0.9075801731870318,
+            "direction": "horizontal",
+            "points": [
+                [
+                    110,
+                    294
+                ],
+                [
+                    3686,
+                    294
+                ],
+                [
+                    3686,
+                    486
+                ],
+                [
+                    110,
+                    486
+                ]
+            ],
+            "rec_score": 0.9880781769752502
+        },
+        {
+            "content": "いまを大切にしつつ、未来につなぐ政治を",
+            "det_score": 0.9084947799425193,
+            "direction": "horizontal",
+            "points": [
+                [
+                    107,
+                    67
+                ],
+                [
+                    3697,
+                    67
+                ],
+                [
+                    3697,
+                    285
+                ],
+                [
+                    107,
+                    285
+                ]
+            ],
+            "rec_score": 0.998307466506958
+        }
+    ]
+}

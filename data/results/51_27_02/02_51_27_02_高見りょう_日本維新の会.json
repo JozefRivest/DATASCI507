@@ -1,0 +1,4892 @@
+{
+    "figures": [
+        {
+            "box": [
+                645,
+                579,
+                1173,
+                1038
+            ],
+            "direction": "horizontal",
+            "order": 9,
+            "paragraphs": [
+                {
+                    "box": [
+                        685,
+                        947,
+                        886,
+                        1027
+                    ],
+                    "contents": "議員歳費等の\nコストカット",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        932,
+                        947,
+                        1102,
+                        982
+                    ],
+                    "contents": "意思決定が",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        930,
+                        988,
+                        1155,
+                        1026
+                    ],
+                    "contents": "スピーディーに",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1199,
+                34,
+                1677,
+                534
+            ],
+            "direction": "horizontal",
+            "order": 12,
+            "paragraphs": [
+                {
+                    "box": [
+                        1314,
+                        62,
+                        1648,
+                        177
+                    ],
+                    "contents": "誰もが英語を話せる\n教育の実現\n実用的な",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1258,
+                        69,
+                        1345,
+                        186
+                    ],
+                    "contents": "4",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1477,
+                        182,
+                        1665,
+                        259
+                    ],
+                    "contents": "一学びで成長を!",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1222,
+                        446,
+                        1579,
+                        525
+                    ],
+                    "contents": "世界で活躍できる人材に\n育てる教育を",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1562,
+                686,
+                1983,
+                1034
+            ],
+            "direction": "horizontal",
+            "order": 19,
+            "paragraphs": [
+                {
+                    "box": [
+                        1599,
+                        718,
+                        1927,
+                        825
+                    ],
+                    "contents": "5\n2年間の飲食\n食料品消費税O",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3267,
+                380,
+                3696,
+                971
+            ],
+            "direction": "horizontal",
+            "order": 59,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                6,
+                27,
+                155,
+                859
+            ],
+            "contents": "高見さんは実行力が本物です。\n私達は強く推薦します。",
+            "direction": "vertical",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                20,
+                921,
+                147,
+                968
+            ],
+            "contents": "推薦人",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                5,
+                987,
+                154,
+                1374
+            ],
+            "contents": "横山ひでゆき\n吉村洋文",
+            "direction": "vertical",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                192,
+                28,
+                595,
+                769
+            ],
+            "contents": "2017年11月\n副首都大阪を実現",
+            "direction": "vertical",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                194,
+                829,
+                592,
+                963
+            ],
+            "contents": "5\nつの取組み\n高見りょうの",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                189,
+                981,
+                593,
+                1400
+            ],
+            "contents": "東京一極集中の是正と行\n財政改革を軸に、日本の成\n長と暮らしの安定を両立さ\nせることを目指しています。\n副首都制度の実現、教育改\n革、移住管理、生活負担の\n軽減を通じて、持続可能で\n競争力のある社会の構築\nに取り組みます。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                658,
+                62,
+                1169,
+                205
+            ],
+            "contents": "大阪を東京を超える都市へ\n副首都制度の実現",
+            "direction": "horizontal",
+            "order": 6,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                617,
+                75,
+                679,
+                205
+            ],
+            "contents": "[",
+            "direction": "vertical",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                657,
+                254,
+                1164,
+                547
+            ],
+            "contents": "東京一極集中を是正し、首都\n機能のバックアップと分散を\n図ることで、大阪を日本の成長\nエンジンとなる副首都として\n明確に位置づける制度の実現\nを目指します。",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                673,
+                1153,
+                975,
+                1260
+            ],
+            "contents": "3\n外国人移住の\n徹底管理",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                643,
+                1300,
+                1032,
+                1384
+            ],
+            "contents": "日本の安心と秩序を\n確保する外国人共生政策",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1118,
+                608,
+                1216,
+                733
+            ],
+            "contents": "2",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1189,
+                612,
+                1462,
+                716
+            ],
+            "contents": "議員定数削減·\n行政の効率化",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1182,
+                754,
+                1496,
+                1042
+            ],
+            "contents": "大阪では議員定数削\n減、行政の無駄をな\nくしました。同じよう\nに衆議院の定数削\n減、官僚組織の無駄\nを無くします。",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                1065,
+                1111,
+                1495,
+                1351
+            ],
+            "contents": "外国人受け入れ、外国人の\n土地取得について、ルー\nルと管理体制を\n厳格にしてい\nきます。",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                1082,
+                1359,
+                1184,
+                1393
+            ],
+            "contents": "RULES",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1685,
+                72,
+                1995,
+                607
+            ],
+            "contents": "今まで国の指導要\n領に沿った教育で\nは、結局英語が喋\nれない人がほとん\nどです。成果の出な\nい国に頼るのでは\nなく、地方が自由に\nカリキュラムを組め\nる制度にし、誰もが\n英語を喋れる教育\nを実現します。",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                1582,
+                1040,
+                1835,
+                1120
+            ],
+            "contents": "暮らしに\n直結する減税策",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1560,
+                1153,
+                1966,
+                1342
+            ],
+            "contents": "生活負担を軽減するため、\n飲食料品にかかる消費税\nを一定期間ゼロとする措\n置を掲げます。",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2078,
+                57,
+                2250,
+                160
+            ],
+            "contents": "提案 2016\n実現 2020",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                2080,
+                191,
+                2247,
+                229
+            ],
+            "contents": "提案 2018",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                2080,
+                255,
+                2238,
+                291
+            ],
+            "contents": "実現 2021",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                2077,
+                334,
+                2245,
+                438
+            ],
+            "contents": "提案 2021\n実現 2023",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                2080,
+                695,
+                2241,
+                730
+            ],
+            "contents": "提案 2021",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                2079,
+                756,
+                2243,
+                831
+            ],
+            "contents": "計画 2024\n作成",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                2078,
+                870,
+                2248,
+                972
+            ],
+            "contents": "提案 2022\n実現 2024",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                2278,
+                54,
+                2620,
+                159
+            ],
+            "contents": "タブレット等を\n生徒に1人1台支給",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                2282,
+                186,
+                2551,
+                286
+            ],
+            "contents": "長居植物園の\n魅力向上",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2281,
+                322,
+                2607,
+                544
+            ],
+            "contents": "5·6年生へ\n塾代助成の拡充\n所得制限無しの\n給食費無償化",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2285,
+                562,
+                2619,
+                664
+            ],
+            "contents": "保険外\n不妊治療への助成",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2279,
+                681,
+                2605,
+                782
+            ],
+            "contents": "長居障がい者\nSCの現地建替え",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2279,
+                862,
+                2578,
+                963
+            ],
+            "contents": "子ども医療費の\n所得制限撤廃",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                2071,
+                1096,
+                2445,
+                1190
+            ],
+            "contents": "日本維新の会×\n自由民主党連立合意",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2069,
+                1210,
+                2440,
+                1382
+            ],
+            "contents": "12本の矢\n日本再起への",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                2665,
+                62,
+                2817,
+                98
+            ],
+            "contents": "提案 2021",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2663,
+                126,
+                2827,
+                161
+            ],
+            "contents": "完成 2024.",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                2665,
+                204,
+                2829,
+                240
+            ],
+            "contents": "提案 2022",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2665,
+                267,
+                2825,
+                304
+            ],
+            "contents": "実現 2024",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2663,
+                339,
+                2827,
+                376
+            ],
+            "contents": "提案 2023",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2663,
+                402,
+                2825,
+                440
+            ],
+            "contents": "実現 2025",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                2664,
+                521,
+                2829,
+                556
+            ],
+            "contents": "提案 2023",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                2664,
+                584,
+                2831,
+                620
+            ],
+            "contents": "実現 2023-",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                2664,
+                660,
+                2829,
+                696
+            ],
+            "contents": "提案 2023",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                2663,
+                723,
+                2824,
+                760
+            ],
+            "contents": "実現 2024",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                2664,
+                801,
+                2826,
+                837
+            ],
+            "contents": "提案 2023",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                2664,
+                863,
+                2828,
+                898
+            ],
+            "contents": "2023~進行中",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                2475,
+                1101,
+                2829,
+                1376
+            ],
+            "contents": "自民党との連立は、維\n新が掲げた「12本の矢」\n政策合意が条件。現在、\n12項目63の合意事項\nのもと、具体的な協議が\n進んでいます。",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                2864,
+                53,
+                3090,
+                153
+            ],
+            "contents": "不登校\n特例校設立",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                2868,
+                197,
+                3052,
+                300
+            ],
+            "contents": "地域活動\n補助増額",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                3173,
+                18,
+                3472,
+                325
+            ],
+            "contents": "10年の実績!\n市会議員\n主な成果で証明\n提案力と\n実行力",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        },
+        {
+            "box": [
+                2862,
+                330,
+                3264,
+                489
+            ],
+            "contents": "阿倍野·東住吉·\n平野·生野への\nオンデマンドバスの実施",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                2867,
+                516,
+                3213,
+                622
+            ],
+            "contents": "市会議員定数削減\n現在の定数81→70",
+            "direction": "horizontal",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                2864,
+                655,
+                3142,
+                758
+            ],
+            "contents": "塾代助成の\n所得制限撤廃",
+            "direction": "horizontal",
+            "order": 55,
+            "role": null
+        },
+        {
+            "box": [
+                2867,
+                795,
+                3093,
+                897
+            ],
+            "contents": "公園遊具の\n魅力化",
+            "direction": "horizontal",
+            "order": 56,
+            "role": null
+        },
+        {
+            "box": [
+                3797,
+                33,
+                4312,
+                1273
+            ],
+            "contents": "高見町\n47才\n1人娘の父\nたかみ\n日本維新会国",
+            "direction": "horizontal",
+            "order": 57,
+            "role": null
+        },
+        {
+            "box": [
+                3519,
+                34,
+                3993,
+                176
+            ],
+            "contents": "3期10年\n大阪市会議員\n47才\n1人娘の父",
+            "direction": "horizontal",
+            "order": 58,
+            "role": null
+        },
+        {
+            "box": [
+                3517,
+                1038,
+                3785,
+                1247
+            ],
+            "contents": "■公認会計士\n■大阪大学卒業\n■税理士\n■関西広域連合\n議会議員 歴任",
+            "direction": "horizontal",
+            "order": 60,
+            "role": null
+        },
+        {
+            "box": [
+                3520,
+                1268,
+                4231,
+                1413
+            ],
+            "contents": "大阪維新の会 政調会長\n日本維新の会 政調会長代行",
+            "direction": "horizontal",
+            "order": 61,
+            "role": null
+        },
+        {
+            "box": [
+                2868,
+                951,
+                3361,
+                1026
+            ],
+            "contents": "12本の矢からPick up!",
+            "direction": "horizontal",
+            "order": 62,
+            "role": null
+        },
+        {
+            "box": [
+                2908,
+                1053,
+                2961,
+                1370
+            ],
+            "contents": "治機構改革\n統",
+            "direction": "vertical",
+            "order": 63,
+            "role": null
+        },
+        {
+            "box": [
+                2925,
+                1053,
+                3446,
+                1368
+            ],
+            "contents": "高見りょうは、都構想プロ\n治機構改革\n統\nジェクトの責任者として、副\n首都法案にも関わり、大阪\nてきました。世界と戦える統\nの統治機構改革をリードし\n治機構を目指します。",
+            "direction": "horizontal",
+            "order": 64,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "に取り組みます。",
+            "det_score": 0.7802357357204631,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    1361
+                ],
+                [
+                    432,
+                    1361
+                ],
+                [
+                    432,
+                    1402
+                ],
+                [
+                    193,
+                    1402
+                ]
+            ],
+            "rec_score": 0.9999535083770752
+        },
+        {
+            "content": "RULES",
+            "det_score": 0.8120582128316164,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1076,
+                    1350
+                ],
+                [
+                    1187,
+                    1350
+                ],
+                [
+                    1187,
+                    1402
+                ],
+                [
+                    1076,
+                    1402
+                ]
+            ],
+            "rec_score": 0.9990893006324768
+        },
+        {
+            "content": "日本維新の会 政調会長代行",
+            "det_score": 0.8445208676978474,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3520,
+                    1341
+                ],
+                [
+                    4226,
+                    1341
+                ],
+                [
+                    4226,
+                    1408
+                ],
+                [
+                    3520,
+                    1408
+                ]
+            ],
+            "rec_score": 0.992280125617981
+        },
+        {
+            "content": "確保する外国人共生政策",
+            "det_score": 0.845212464777563,
+            "direction": "horizontal",
+            "points": [
+                [
+                    641,
+                    1341
+                ],
+                [
+                    1038,
+                    1341
+                ],
+                [
+                    1038,
+                    1383
+                ],
+                [
+                    641,
+                    1383
+                ]
+            ],
+            "rec_score": 0.9992682337760925
+        },
+        {
+            "content": "進んでいます。",
+            "det_score": 0.9434648211136825,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2475,
+                    1336
+                ],
+                [
+                    2681,
+                    1336
+                ],
+                [
+                    2681,
+                    1377
+                ],
+                [
+                    2475,
+                    1377
+                ]
+            ],
+            "rec_score": 0.9998843669891357
+        },
+        {
+            "content": "治機構を目指します。",
+            "det_score": 0.7825844726398434,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2991,
+                    1325
+                ],
+                [
+                    3327,
+                    1325
+                ],
+                [
+                    3327,
+                    1366
+                ],
+                [
+                    2991,
+                    1366
+                ]
+            ],
+            "rec_score": 0.9990747570991516
+        },
+        {
+            "content": "競争力のある社会の構築",
+            "det_score": 0.8622003303017727,
+            "direction": "horizontal",
+            "points": [
+                [
+                    196,
+                    1316
+                ],
+                [
+                    587,
+                    1316
+                ],
+                [
+                    587,
+                    1350
+                ],
+                [
+                    196,
+                    1350
+                ]
+            ],
+            "rec_score": 0.9992430806159973
+        },
+        {
+            "content": "きます。",
+            "det_score": 0.8202038434054285,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1296,
+                    1308
+                ],
+                [
+                    1410,
+                    1308
+                ],
+                [
+                    1410,
+                    1352
+                ],
+                [
+                    1296,
+                    1352
+                ]
+            ],
+            "rec_score": 0.9999812841415405
+        },
+        {
+            "content": "置を掲げます。",
+            "det_score": 0.8308362358059929,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1562,
+                    1300
+                ],
+                [
+                    1779,
+                    1300
+                ],
+                [
+                    1779,
+                    1341
+                ],
+                [
+                    1562,
+                    1341
+                ]
+            ],
+            "rec_score": 0.9984755516052246
+        },
+        {
+            "content": "12本の矢",
+            "det_score": 0.9139286387697915,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2060,
+                    1269
+                ],
+                [
+                    2445,
+                    1276
+                ],
+                [
+                    2443,
+                    1389
+                ],
+                [
+                    2058,
+                    1382
+                ]
+            ],
+            "rec_score": 0.9993131160736084
+        },
+        {
+            "content": "日本の安心と秩序を",
+            "det_score": 0.8552215641800961,
+            "direction": "horizontal",
+            "points": [
+                [
+                    641,
+                    1300
+                ],
+                [
+                    983,
+                    1294
+                ],
+                [
+                    984,
+                    1336
+                ],
+                [
+                    641,
+                    1342
+                ]
+            ],
+            "rec_score": 0.5783731937408447
+        },
+        {
+            "content": "のもと、具体的な協議が",
+            "det_score": 0.8003340998676214,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2480,
+                    1289
+                ],
+                [
+                    2828,
+                    1289
+                ],
+                [
+                    2828,
+                    1330
+                ],
+                [
+                    2480,
+                    1330
+                ]
+            ],
+            "rec_score": 0.9998925924301147
+        },
+        {
+            "content": "大阪維新の会 政調会長",
+            "det_score": 0.8466390973517112,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3518,
+                    1272
+                ],
+                [
+                    4112,
+                    1272
+                ],
+                [
+                    4112,
+                    1330
+                ],
+                [
+                    3518,
+                    1330
+                ]
+            ],
+            "rec_score": 0.995115339756012
+        },
+        {
+            "content": "てきました。世界と戦える統",
+            "det_score": 0.8409641293393111,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2993,
+                    1269
+                ],
+                [
+                    3439,
+                    1269
+                ],
+                [
+                    3439,
+                    1311
+                ],
+                [
+                    2993,
+                    1311
+                ]
+            ],
+            "rec_score": 0.9979162812232971
+        },
+        {
+            "content": "軽減を通じて、持続可能で",
+            "det_score": 0.8723876181096709,
+            "direction": "horizontal",
+            "points": [
+                [
+                    196,
+                    1269
+                ],
+                [
+                    589,
+                    1269
+                ],
+                [
+                    589,
+                    1303
+                ],
+                [
+                    196,
+                    1303
+                ]
+            ],
+            "rec_score": 0.9837820529937744
+        },
+        {
+            "content": "厳格にしてい",
+            "det_score": 0.9238694174064173,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1268,
+                    1261
+                ],
+                [
+                    1494,
+                    1261
+                ],
+                [
+                    1494,
+                    1303
+                ],
+                [
+                    1268,
+                    1303
+                ]
+            ],
+            "rec_score": 0.999676525592804
+        },
+        {
+            "content": "を一定期間ゼロとする措",
+            "det_score": 0.8469943653922095,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1565,
+                    1250
+                ],
+                [
+                    1961,
+                    1250
+                ],
+                [
+                    1961,
+                    1292
+                ],
+                [
+                    1565,
+                    1292
+                ]
+            ],
+            "rec_score": 0.9903626441955566
+        },
+        {
+            "content": "12項目63の合意事項",
+            "det_score": 0.8555157766372217,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2483,
+                    1244
+                ],
+                [
+                    2825,
+                    1244
+                ],
+                [
+                    2825,
+                    1278
+                ],
+                [
+                    2483,
+                    1278
+                ]
+            ],
+            "rec_score": 0.978801429271698
+        },
+        {
+            "content": "日本再起への",
+            "det_score": 0.9007920825760907,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2070,
+                    1214
+                ],
+                [
+                    2436,
+                    1214
+                ],
+                [
+                    2436,
+                    1278
+                ],
+                [
+                    2070,
+                    1278
+                ]
+            ],
+            "rec_score": 0.999451220035553
+        },
+        {
+            "content": "の統治機構改革をリードし",
+            "det_score": 0.9065257057894108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2996,
+                    1219
+                ],
+                [
+                    3436,
+                    1219
+                ],
+                [
+                    3436,
+                    1253
+                ],
+                [
+                    2996,
+                    1253
+                ]
+            ],
+            "rec_score": 0.9941281080245972
+        },
+        {
+            "content": "革、移住管理、生活負担の",
+            "det_score": 0.8366834831051805,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    1217
+                ],
+                [
+                    589,
+                    1217
+                ],
+                [
+                    589,
+                    1258
+                ],
+                [
+                    193,
+                    1258
+                ]
+            ],
+            "rec_score": 0.9981521368026733
+        },
+        {
+            "content": "ルと管理体制を",
+            "det_score": 0.9394117647760054,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1236,
+                    1214
+                ],
+                [
+                    1486,
+                    1214
+                ],
+                [
+                    1486,
+                    1247
+                ],
+                [
+                    1236,
+                    1247
+                ]
+            ],
+            "rec_score": 0.9986261129379272
+        },
+        {
+            "content": "議会議員 歴任",
+            "det_score": 0.8540619573935898,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3543,
+                    1194
+                ],
+                [
+                    3790,
+                    1200
+                ],
+                [
+                    3788,
+                    1253
+                ],
+                [
+                    3542,
+                    1247
+                ]
+            ],
+            "rec_score": 0.997918426990509
+        },
+        {
+            "content": "飲食料品にかかる消費税",
+            "det_score": 0.7622272541695402,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1562,
+                    1200
+                ],
+                [
+                    1961,
+                    1200
+                ],
+                [
+                    1961,
+                    1242
+                ],
+                [
+                    1562,
+                    1242
+                ]
+            ],
+            "rec_score": 0.9999123811721802
+        },
+        {
+            "content": "徹底管理",
+            "det_score": 0.8513581046834588,
+            "direction": "horizontal",
+            "points": [
+                [
+                    735,
+                    1207
+                ],
+                [
+                    902,
+                    1193
+                ],
+                [
+                    906,
+                    1246
+                ],
+                [
+                    739,
+                    1260
+                ]
+            ],
+            "rec_score": 0.9999366998672485
+        },
+        {
+            "content": "政策合意が条件。現在、",
+            "det_score": 0.8792939004112885,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2480,
+                    1197
+                ],
+                [
+                    2817,
+                    1197
+                ],
+                [
+                    2817,
+                    1231
+                ],
+                [
+                    2480,
+                    1231
+                ]
+            ],
+            "rec_score": 0.9985159635543823
+        },
+        {
+            "content": "副首都制度の実現、教育改",
+            "det_score": 0.8008310931847821,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    1170
+                ],
+                [
+                    589,
+                    1170
+                ],
+                [
+                    589,
+                    1211
+                ],
+                [
+                    193,
+                    1211
+                ]
+            ],
+            "rec_score": 0.9979124665260315
+        },
+        {
+            "content": "3",
+            "det_score": 0.799039549203146,
+            "direction": "horizontal",
+            "points": [
+                [
+                    663,
+                    1153
+                ],
+                [
+                    747,
+                    1153
+                ],
+                [
+                    747,
+                    1275
+                ],
+                [
+                    663,
+                    1275
+                ]
+            ],
+            "rec_score": 0.999096155166626
+        },
+        {
+            "content": "■関西広域連合",
+            "det_score": 0.8846306923539081,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3515,
+                    1158
+                ],
+                [
+                    3776,
+                    1158
+                ],
+                [
+                    3776,
+                    1211
+                ],
+                [
+                    3515,
+                    1211
+                ]
+            ],
+            "rec_score": 0.9992525577545166
+        },
+        {
+            "content": "首都法案にも関わり、大阪",
+            "det_score": 0.8701792369859341,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2991,
+                    1161
+                ],
+                [
+                    3439,
+                    1161
+                ],
+                [
+                    3439,
+                    1203
+                ],
+                [
+                    2991,
+                    1203
+                ]
+            ],
+            "rec_score": 0.9970314502716064
+        },
+        {
+            "content": "土地取得について、ルー",
+            "det_score": 0.838179081474265,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1149,
+                    1164
+                ],
+                [
+                    1486,
+                    1164
+                ],
+                [
+                    1486,
+                    1197
+                ],
+                [
+                    1149,
+                    1197
+                ]
+            ],
+            "rec_score": 0.987629771232605
+        },
+        {
+            "content": "外国人移住の",
+            "det_score": 0.8181051019311957,
+            "direction": "horizontal",
+            "points": [
+                [
+                    735,
+                    1160
+                ],
+                [
+                    973,
+                    1143
+                ],
+                [
+                    976,
+                    1196
+                ],
+                [
+                    738,
+                    1212
+                ]
+            ],
+            "rec_score": 0.9998598098754883
+        },
+        {
+            "content": "生活負担を軽減するため、",
+            "det_score": 0.8483890859418647,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1559,
+                    1147
+                ],
+                [
+                    1956,
+                    1150
+                ],
+                [
+                    1956,
+                    1192
+                ],
+                [
+                    1559,
+                    1189
+                ]
+            ],
+            "rec_score": 0.9984951615333557
+        },
+        {
+            "content": "治機構改革",
+            "det_score": 0.638787292985506,
+            "direction": "vertical",
+            "points": [
+                [
+                    2902,
+                    1136
+                ],
+                [
+                    2970,
+                    1138
+                ],
+                [
+                    2963,
+                    1378
+                ],
+                [
+                    2895,
+                    1376
+                ]
+            ],
+            "rec_score": 0.9985859394073486
+        },
+        {
+            "content": "新が掲げた「12本の矢」",
+            "det_score": 0.8738050457083475,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2477,
+                    1145
+                ],
+                [
+                    2825,
+                    1145
+                ],
+                [
+                    2825,
+                    1186
+                ],
+                [
+                    2477,
+                    1186
+                ]
+            ],
+            "rec_score": 0.9975359439849854
+        },
+        {
+            "content": "自由民主党連立合意",
+            "det_score": 0.8946840458851066,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2070,
+                    1142
+                ],
+                [
+                    2445,
+                    1142
+                ],
+                [
+                    2445,
+                    1192
+                ],
+                [
+                    2070,
+                    1192
+                ]
+            ],
+            "rec_score": 0.9964240789413452
+        },
+        {
+            "content": "せることを目指しています。",
+            "det_score": 0.8806406943886368,
+            "direction": "horizontal",
+            "points": [
+                [
+                    196,
+                    1125
+                ],
+                [
+                    584,
+                    1125
+                ],
+                [
+                    584,
+                    1158
+                ],
+                [
+                    196,
+                    1158
+                ]
+            ],
+            "rec_score": 0.9996859431266785
+        },
+        {
+            "content": "■大阪大学卒業",
+            "det_score": 0.8578183955629828,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3512,
+                    1117
+                ],
+                [
+                    3778,
+                    1117
+                ],
+                [
+                    3778,
+                    1167
+                ],
+                [
+                    3512,
+                    1167
+                ]
+            ],
+            "rec_score": 0.9816659688949585
+        },
+        {
+            "content": "統",
+            "det_score": 0.6724172936331841,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2909,
+                    1111
+                ],
+                [
+                    2963,
+                    1111
+                ],
+                [
+                    2963,
+                    1167
+                ],
+                [
+                    2909,
+                    1167
+                ]
+            ],
+            "rec_score": 0.9843212366104126
+        },
+        {
+            "content": "外国人受け入れ、外国人の",
+            "det_score": 0.8857633094995767,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1067,
+                    1114
+                ],
+                [
+                    1486,
+                    1114
+                ],
+                [
+                    1486,
+                    1147
+                ],
+                [
+                    1067,
+                    1147
+                ]
+            ],
+            "rec_score": 0.999800443649292
+        },
+        {
+            "content": "ジェクトの責任者として、副",
+            "det_score": 0.8797466545843805,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2988,
+                    1109
+                ],
+                [
+                    3439,
+                    1109
+                ],
+                [
+                    3439,
+                    1150
+                ],
+                [
+                    2988,
+                    1150
+                ]
+            ],
+            "rec_score": 0.9996140003204346
+        },
+        {
+            "content": "自民党との連立は、維",
+            "det_score": 0.9279969668161414,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2480,
+                    1098
+                ],
+                [
+                    2828,
+                    1098
+                ],
+                [
+                    2828,
+                    1139
+                ],
+                [
+                    2480,
+                    1139
+                ]
+            ],
+            "rec_score": 0.9896469116210938
+        },
+        {
+            "content": "日本維新の会×",
+            "det_score": 0.8812060174161354,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2070,
+                    1098
+                ],
+                [
+                    2352,
+                    1098
+                ],
+                [
+                    2352,
+                    1139
+                ],
+                [
+                    2070,
+                    1139
+                ]
+            ],
+            "rec_score": 0.9944513440132141
+        },
+        {
+            "content": "■税理士",
+            "det_score": 0.8266789541126062,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3515,
+                    1078
+                ],
+                [
+                    3667,
+                    1078
+                ],
+                [
+                    3667,
+                    1122
+                ],
+                [
+                    3515,
+                    1122
+                ]
+            ],
+            "rec_score": 0.9978514909744263
+        },
+        {
+            "content": "直結する減税策",
+            "det_score": 0.8272281709151489,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1578,
+                    1078
+                ],
+                [
+                    1831,
+                    1078
+                ],
+                [
+                    1831,
+                    1120
+                ],
+                [
+                    1578,
+                    1120
+                ]
+            ],
+            "rec_score": 0.9986952543258667
+        },
+        {
+            "content": "長と暮らしの安定を両立さ",
+            "det_score": 0.8088592981949821,
+            "direction": "horizontal",
+            "points": [
+                [
+                    198,
+                    1078
+                ],
+                [
+                    587,
+                    1078
+                ],
+                [
+                    587,
+                    1111
+                ],
+                [
+                    198,
+                    1111
+                ]
+            ],
+            "rec_score": 0.998097836971283
+        },
+        {
+            "content": "高見りょうは、都構想プロ",
+            "det_score": 0.8265273328281377,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2993,
+                    1053
+                ],
+                [
+                    3436,
+                    1053
+                ],
+                [
+                    3436,
+                    1095
+                ],
+                [
+                    2993,
+                    1095
+                ]
+            ],
+            "rec_score": 0.9911263585090637
+        },
+        {
+            "content": "■公認会計士",
+            "det_score": 0.8354594607575698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3512,
+                    1034
+                ],
+                [
+                    3743,
+                    1034
+                ],
+                [
+                    3743,
+                    1084
+                ],
+                [
+                    3512,
+                    1084
+                ]
+            ],
+            "rec_score": 0.9066988825798035
+        },
+        {
+            "content": "暮らしに",
+            "det_score": 0.8760944232896523,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1578,
+                    1037
+                ],
+                [
+                    1722,
+                    1037
+                ],
+                [
+                    1722,
+                    1081
+                ],
+                [
+                    1578,
+                    1081
+                ]
+            ],
+            "rec_score": 0.999934196472168
+        },
+        {
+            "content": "財政改革を軸に、日本の成",
+            "det_score": 0.8604650412894278,
+            "direction": "horizontal",
+            "points": [
+                [
+                    193,
+                    1025
+                ],
+                [
+                    589,
+                    1025
+                ],
+                [
+                    589,
+                    1067
+                ],
+                [
+                    193,
+                    1067
+                ]
+            ],
+            "rec_score": 0.9993849992752075
+        },
+        {
+            "content": "を無くします。",
+            "det_score": 0.8584548381699122,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1184,
+                    1003
+                ],
+                [
+                    1393,
+                    1003
+                ],
+                [
+                    1393,
+                    1045
+                ],
+                [
+                    1184,
+                    1045
+                ]
+            ],
+            "rec_score": 0.9999374151229858
+        },
+        {
+            "content": "吉村洋文",
+            "det_score": 0.8218467702611911,
+            "direction": "vertical",
+            "points": [
+                [
+                    73,
+                    973
+                ],
+                [
+                    168,
+                    973
+                ],
+                [
+                    168,
+                    1261
+                ],
+                [
+                    73,
+                    1261
+                ]
+            ],
+            "rec_score": 0.9014994502067566
+        },
+        {
+            "content": "横山ひでゆき",
+            "det_score": 0.8651374392822141,
+            "direction": "vertical",
+            "points": [
+                [
+                    11,
+                    981
+                ],
+                [
+                    87,
+                    981
+                ],
+                [
+                    87,
+                    1380
+                ],
+                [
+                    11,
+                    1380
+                ]
+            ],
+            "rec_score": 0.993280827999115
+        },
+        {
+            "content": "コストカット",
+            "det_score": 0.7863167662943542,
+            "direction": "horizontal",
+            "points": [
+                [
+                    682,
+                    987
+                ],
+                [
+                    869,
+                    987
+                ],
+                [
+                    869,
+                    1028
+                ],
+                [
+                    682,
+                    1028
+                ]
+            ],
+            "rec_score": 0.9999679327011108
+        },
+        {
+            "content": "スピーディーに",
+            "det_score": 0.8497246034034397,
+            "direction": "horizontal",
+            "points": [
+                [
+                    926,
+                    981
+                ],
+                [
+                    1157,
+                    981
+                ],
+                [
+                    1157,
+                    1031
+                ],
+                [
+                    926,
+                    1031
+                ]
+            ],
+            "rec_score": 0.9993211627006531
+        },
+        {
+            "content": "東京一極集中の是正と行",
+            "det_score": 0.8408118562236738,
+            "direction": "horizontal",
+            "points": [
+                [
+                    196,
+                    981
+                ],
+                [
+                    587,
+                    981
+                ],
+                [
+                    587,
+                    1014
+                ],
+                [
+                    196,
+                    1014
+                ]
+            ],
+            "rec_score": 0.8065773248672485
+        },
+        {
+            "content": "12本の矢からPick up!",
+            "det_score": 0.8678420451058622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2865,
+                    959
+                ],
+                [
+                    3359,
+                    947
+                ],
+                [
+                    3361,
+                    1014
+                ],
+                [
+                    2867,
+                    1026
+                ]
+            ],
+            "rec_score": 0.9348493814468384
+        },
+        {
+            "content": "減、官僚組織の無駄",
+            "det_score": 0.9110084238479722,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1184,
+                    953
+                ],
+                [
+                    1497,
+                    953
+                ],
+                [
+                    1497,
+                    995
+                ],
+                [
+                    1184,
+                    995
+                ]
+            ],
+            "rec_score": 0.9548554420471191
+        },
+        {
+            "content": "議員歳費等の",
+            "det_score": 0.8521107007466738,
+            "direction": "horizontal",
+            "points": [
+                [
+                    682,
+                    945
+                ],
+                [
+                    891,
+                    945
+                ],
+                [
+                    891,
+                    987
+                ],
+                [
+                    682,
+                    987
+                ]
+            ],
+            "rec_score": 0.9925577044487
+        },
+        {
+            "content": "意思決定が",
+            "det_score": 0.8651949367646513,
+            "direction": "horizontal",
+            "points": [
+                [
+                    929,
+                    942
+                ],
+                [
+                    1106,
+                    942
+                ],
+                [
+                    1106,
+                    987
+                ],
+                [
+                    929,
+                    987
+                ]
+            ],
+            "rec_score": 0.9998824596405029
+        },
+        {
+            "content": "実現 2024",
+            "det_score": 0.8401366738136858,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2078,
+                    928
+                ],
+                [
+                    2246,
+                    928
+                ],
+                [
+                    2246,
+                    973
+                ],
+                [
+                    2078,
+                    973
+                ]
+            ],
+            "rec_score": 0.9987954497337341
+        },
+        {
+            "content": "推薦人",
+            "det_score": 0.7484389889692322,
+            "direction": "horizontal",
+            "points": [
+                [
+                    14,
+                    915
+                ],
+                [
+                    158,
+                    915
+                ],
+                [
+                    158,
+                    976
+                ],
+                [
+                    14,
+                    976
+                ]
+            ],
+            "rec_score": 0.9986139535903931
+        },
+        {
+            "content": "所得制限撤廃",
+            "det_score": 0.8477905522666725,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2276,
+                    915
+                ],
+                [
+                    2551,
+                    915
+                ],
+                [
+                    2551,
+                    964
+                ],
+                [
+                    2276,
+                    964
+                ]
+            ],
+            "rec_score": 0.9995956420898438
+        },
+        {
+            "content": "に衆議院の定数削",
+            "det_score": 0.9093720803865915,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1184,
+                    904
+                ],
+                [
+                    1497,
+                    904
+                ],
+                [
+                    1497,
+                    945
+                ],
+                [
+                    1184,
+                    945
+                ]
+            ],
+            "rec_score": 0.9976860284805298
+        },
+        {
+            "content": "つの取組み",
+            "det_score": 0.868913100999075,
+            "direction": "horizontal",
+            "points": [
+                [
+                    282,
+                    892
+                ],
+                [
+                    595,
+                    892
+                ],
+                [
+                    595,
+                    962
+                ],
+                [
+                    282,
+                    962
+                ]
+            ],
+            "rec_score": 0.9998383522033691
+        },
+        {
+            "content": "提案 2022",
+            "det_score": 0.8207278579007835,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2075,
+                    867
+                ],
+                [
+                    2246,
+                    867
+                ],
+                [
+                    2246,
+                    909
+                ],
+                [
+                    2075,
+                    909
+                ]
+            ],
+            "rec_score": 0.9985643029212952
+        },
+        {
+            "content": "子ども医療費の",
+            "det_score": 0.8761272426746293,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2276,
+                    859
+                ],
+                [
+                    2583,
+                    859
+                ],
+                [
+                    2583,
+                    909
+                ],
+                [
+                    2276,
+                    909
+                ]
+            ],
+            "rec_score": 0.9998663663864136
+        },
+        {
+            "content": "2023~進行中",
+            "det_score": 0.8408898111588942,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    859
+                ],
+                [
+                    2836,
+                    859
+                ],
+                [
+                    2836,
+                    901
+                ],
+                [
+                    2659,
+                    901
+                ]
+            ],
+            "rec_score": 0.9782488942146301
+        },
+        {
+            "content": "くしました。同じよう",
+            "det_score": 0.9107411399483681,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1190,
+                    856
+                ],
+                [
+                    1491,
+                    856
+                ],
+                [
+                    1491,
+                    890
+                ],
+                [
+                    1190,
+                    890
+                ]
+            ],
+            "rec_score": 0.9829333424568176
+        },
+        {
+            "content": "魅力化",
+            "det_score": 0.8661121227587872,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2857,
+                    843
+                ],
+                [
+                    3007,
+                    843
+                ],
+                [
+                    3007,
+                    904
+                ],
+                [
+                    2857,
+                    904
+                ]
+            ],
+            "rec_score": 0.999884843826294
+        },
+        {
+            "content": "高見りょうの",
+            "det_score": 0.8312392645012373,
+            "direction": "horizontal",
+            "points": [
+                [
+                    307,
+                    834
+                ],
+                [
+                    579,
+                    834
+                ],
+                [
+                    579,
+                    887
+                ],
+                [
+                    307,
+                    887
+                ]
+            ],
+            "rec_score": 0.9987103343009949
+        },
+        {
+            "content": "減、行政の無駄をな",
+            "det_score": 0.9123021421546028,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1187,
+                    807
+                ],
+                [
+                    1491,
+                    807
+                ],
+                [
+                    1491,
+                    840
+                ],
+                [
+                    1187,
+                    840
+                ]
+            ],
+            "rec_score": 0.9984349608421326
+        },
+        {
+            "content": "提案 2023",
+            "det_score": 0.8313774689569235,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    798
+                ],
+                [
+                    2830,
+                    798
+                ],
+                [
+                    2830,
+                    840
+                ],
+                [
+                    2659,
+                    840
+                ]
+            ],
+            "rec_score": 0.999817967414856
+        },
+        {
+            "content": "公園遊具の",
+            "det_score": 0.8740088017311114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2860,
+                    793
+                ],
+                [
+                    3091,
+                    793
+                ],
+                [
+                    3091,
+                    843
+                ],
+                [
+                    2860,
+                    843
+                ]
+            ],
+            "rec_score": 0.999762773513794
+        },
+        {
+            "content": "作成",
+            "det_score": 0.8591633295226427,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2072,
+                    790
+                ],
+                [
+                    2154,
+                    790
+                ],
+                [
+                    2154,
+                    837
+                ],
+                [
+                    2072,
+                    837
+                ]
+            ],
+            "rec_score": 0.9998912811279297
+        },
+        {
+            "content": "食料品消費税O",
+            "det_score": 0.8341443432189191,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1658,
+                    772
+                ],
+                [
+                    1923,
+                    753
+                ],
+                [
+                    1927,
+                    805
+                ],
+                [
+                    1662,
+                    824
+                ]
+            ],
+            "rec_score": 0.8859724402427673
+        },
+        {
+            "content": "5",
+            "det_score": 0.7524120826893451,
+            "direction": "horizontal",
+            "points": [
+                [
+                    179,
+                    737
+                ],
+                [
+                    307,
+                    737
+                ],
+                [
+                    307,
+                    967
+                ],
+                [
+                    179,
+                    967
+                ]
+            ],
+            "rec_score": 0.7078126072883606
+        },
+        {
+            "content": "大阪では議員定数削",
+            "det_score": 0.8729896178172325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1187,
+                    757
+                ],
+                [
+                    1491,
+                    757
+                ],
+                [
+                    1491,
+                    790
+                ],
+                [
+                    1187,
+                    790
+                ]
+            ],
+            "rec_score": 0.9924299716949463
+        },
+        {
+            "content": "計画 2024",
+            "det_score": 0.7730991425491421,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2070,
+                    746
+                ],
+                [
+                    2252,
+                    746
+                ],
+                [
+                    2252,
+                    798
+                ],
+                [
+                    2070,
+                    798
+                ]
+            ],
+            "rec_score": 0.9828235507011414
+        },
+        {
+            "content": "SCの現地建替え",
+            "det_score": 0.9163996430944248,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2279,
+                    734
+                ],
+                [
+                    2605,
+                    734
+                ],
+                [
+                    2605,
+                    776
+                ],
+                [
+                    2279,
+                    776
+                ]
+            ],
+            "rec_score": 0.9989138245582581
+        },
+        {
+            "content": "5",
+            "det_score": 0.8317404287067098,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1584,
+                    721
+                ],
+                [
+                    1660,
+                    721
+                ],
+                [
+                    1660,
+                    834
+                ],
+                [
+                    1584,
+                    834
+                ]
+            ],
+            "rec_score": 0.99151211977005
+        },
+        {
+            "content": "2年間の飲食",
+            "det_score": 0.8442062308172603,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1653,
+                    724
+                ],
+                [
+                    1880,
+                    711
+                ],
+                [
+                    1883,
+                    764
+                ],
+                [
+                    1656,
+                    777
+                ]
+            ],
+            "rec_score": 0.9990707635879517
+        },
+        {
+            "content": "実現 2024",
+            "det_score": 0.835752874196316,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    718
+                ],
+                [
+                    2828,
+                    718
+                ],
+                [
+                    2828,
+                    762
+                ],
+                [
+                    2659,
+                    762
+                ]
+            ],
+            "rec_score": 0.8709258437156677
+        },
+        {
+            "content": "所得制限撤廃",
+            "det_score": 0.8694036341145963,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2863,
+                    710
+                ],
+                [
+                    3140,
+                    710
+                ],
+                [
+                    3140,
+                    759
+                ],
+                [
+                    2863,
+                    759
+                ]
+            ],
+            "rec_score": 0.9995492696762085
+        },
+        {
+            "content": "提案 2021",
+            "det_score": 0.8401966145886897,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2075,
+                    690
+                ],
+                [
+                    2244,
+                    690
+                ],
+                [
+                    2244,
+                    734
+                ],
+                [
+                    2075,
+                    734
+                ]
+            ],
+            "rec_score": 0.9997347593307495
+        },
+        {
+            "content": "長居障がい者",
+            "det_score": 0.8093708013815265,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2274,
+                    679
+                ],
+                [
+                    2548,
+                    679
+                ],
+                [
+                    2548,
+                    729
+                ],
+                [
+                    2274,
+                    729
+                ]
+            ],
+            "rec_score": 0.995917797088623
+        },
+        {
+            "content": "行政の効率化",
+            "det_score": 0.8397203703344119,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1197,
+                    669
+                ],
+                [
+                    1443,
+                    650
+                ],
+                [
+                    1446,
+                    700
+                ],
+                [
+                    1200,
+                    719
+                ]
+            ],
+            "rec_score": 0.9999403953552246
+        },
+        {
+            "content": "塾代助成の",
+            "det_score": 0.8899704861874673,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2863,
+                    654
+                ],
+                [
+                    3091,
+                    654
+                ],
+                [
+                    3091,
+                    704
+                ],
+                [
+                    2863,
+                    704
+                ]
+            ],
+            "rec_score": 0.9889965653419495
+        },
+        {
+            "content": "提案 2023",
+            "det_score": 0.8676679577225836,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2656,
+                    657
+                ],
+                [
+                    2830,
+                    657
+                ],
+                [
+                    2830,
+                    698
+                ],
+                [
+                    2656,
+                    698
+                ]
+            ],
+            "rec_score": 0.9997208118438721
+        },
+        {
+            "content": "2",
+            "det_score": 0.7709498288567195,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1118,
+                    614
+                ],
+                [
+                    1208,
+                    608
+                ],
+                [
+                    1216,
+                    727
+                ],
+                [
+                    1126,
+                    733
+                ]
+            ],
+            "rec_score": 0.9932957887649536
+        },
+        {
+            "content": "不妊治療への助成",
+            "det_score": 0.8968096842535404,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2282,
+                    615
+                ],
+                [
+                    2621,
+                    615
+                ],
+                [
+                    2621,
+                    665
+                ],
+                [
+                    2282,
+                    665
+                ]
+            ],
+            "rec_score": 0.9997605085372925
+        },
+        {
+            "content": "議員定数削減·",
+            "det_score": 0.8124416552079277,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1194,
+                    619
+                ],
+                [
+                    1453,
+                    600
+                ],
+                [
+                    1457,
+                    653
+                ],
+                [
+                    1198,
+                    672
+                ]
+            ],
+            "rec_score": 0.7948271036148071
+        },
+        {
+            "content": "実現 2023-",
+            "det_score": 0.8467724804354705,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    579
+                ],
+                [
+                    2838,
+                    579
+                ],
+                [
+                    2838,
+                    621
+                ],
+                [
+                    2659,
+                    621
+                ]
+            ],
+            "rec_score": 0.7643080353736877
+        },
+        {
+            "content": "現在の定数81→70",
+            "det_score": 0.9281033128074238,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2866,
+                    576
+                ],
+                [
+                    3208,
+                    576
+                ],
+                [
+                    3208,
+                    618
+                ],
+                [
+                    2866,
+                    618
+                ]
+            ],
+            "rec_score": 0.9752565622329712
+        },
+        {
+            "content": "を実現します。",
+            "det_score": 0.8530210058726192,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    568
+                ],
+                [
+                    1904,
+                    568
+                ],
+                [
+                    1904,
+                    610
+                ],
+                [
+                    1690,
+                    610
+                ]
+            ],
+            "rec_score": 0.9999759197235107
+        },
+        {
+            "content": "保険外",
+            "det_score": 0.8964507577077645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2279,
+                    557
+                ],
+                [
+                    2426,
+                    557
+                ],
+                [
+                    2426,
+                    618
+                ],
+                [
+                    2279,
+                    618
+                ]
+            ],
+            "rec_score": 0.9998687505722046
+        },
+        {
+            "content": "英語を喋れる教育",
+            "det_score": 0.8741730842097052,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    518
+                ],
+                [
+                    1988,
+                    518
+                ],
+                [
+                    1988,
+                    560
+                ],
+                [
+                    1690,
+                    560
+                ]
+            ],
+            "rec_score": 0.9918041229248047
+        },
+        {
+            "content": "市会議員定数削減",
+            "det_score": 0.9255535393070291,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2866,
+                    510
+                ],
+                [
+                    3197,
+                    513
+                ],
+                [
+                    3197,
+                    566
+                ],
+                [
+                    2865,
+                    562
+                ]
+            ],
+            "rec_score": 0.9992110729217529
+        },
+        {
+            "content": "提案 2023",
+            "det_score": 0.9115310345275872,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    515
+                ],
+                [
+                    2833,
+                    515
+                ],
+                [
+                    2833,
+                    560
+                ],
+                [
+                    2659,
+                    560
+                ]
+            ],
+            "rec_score": 0.9993463754653931
+        },
+        {
+            "content": "を目指します。",
+            "det_score": 0.8684362107075301,
+            "direction": "horizontal",
+            "points": [
+                [
+                    657,
+                    504
+                ],
+                [
+                    885,
+                    504
+                ],
+                [
+                    885,
+                    546
+                ],
+                [
+                    657,
+                    546
+                ]
+            ],
+            "rec_score": 0.9999829530715942
+        },
+        {
+            "content": "給食費無償化",
+            "det_score": 0.9548651761897318,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2282,
+                    496
+                ],
+                [
+                    2556,
+                    496
+                ],
+                [
+                    2556,
+                    546
+                ],
+                [
+                    2282,
+                    546
+                ]
+            ],
+            "rec_score": 0.9999297857284546
+        },
+        {
+            "content": "育てる教育を",
+            "det_score": 0.8660189269765004,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1220,
+                    482
+                ],
+                [
+                    1418,
+                    482
+                ],
+                [
+                    1418,
+                    524
+                ],
+                [
+                    1220,
+                    524
+                ]
+            ],
+            "rec_score": 0.9999767541885376
+        },
+        {
+            "content": "る制度にし、誰もが",
+            "det_score": 0.91711395585257,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1692,
+                    471
+                ],
+                [
+                    1991,
+                    471
+                ],
+                [
+                    1991,
+                    504
+                ],
+                [
+                    1692,
+                    504
+                ]
+            ],
+            "rec_score": 0.9998384714126587
+        },
+        {
+            "content": "明確に位置づける制度の実現",
+            "det_score": 0.8801959637252764,
+            "direction": "horizontal",
+            "points": [
+                [
+                    663,
+                    457
+                ],
+                [
+                    1154,
+                    457
+                ],
+                [
+                    1154,
+                    491
+                ],
+                [
+                    663,
+                    491
+                ]
+            ],
+            "rec_score": 0.9998873472213745
+        },
+        {
+            "content": "所得制限無しの",
+            "det_score": 0.8275940677394037,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2282,
+                    441
+                ],
+                [
+                    2594,
+                    441
+                ],
+                [
+                    2594,
+                    491
+                ],
+                [
+                    2282,
+                    491
+                ]
+            ],
+            "rec_score": 0.999617874622345
+        },
+        {
+            "content": "世界で活躍できる人材に",
+            "det_score": 0.8437269924335591,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1222,
+                    443
+                ],
+                [
+                    1578,
+                    443
+                ],
+                [
+                    1578,
+                    477
+                ],
+                [
+                    1222,
+                    477
+                ]
+            ],
+            "rec_score": 0.999931812286377
+        },
+        {
+            "content": "オンデマンドバスの実施",
+            "det_score": 0.8524467432992698,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2863,
+                    438
+                ],
+                [
+                    3265,
+                    438
+                ],
+                [
+                    3265,
+                    488
+                ],
+                [
+                    2863,
+                    488
+                ]
+            ],
+            "rec_score": 0.999890923500061
+        },
+        {
+            "content": "カリキュラムを組め",
+            "det_score": 0.9104402113478095,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1692,
+                    421
+                ],
+                [
+                    1988,
+                    421
+                ],
+                [
+                    1988,
+                    455
+                ],
+                [
+                    1692,
+                    455
+                ]
+            ],
+            "rec_score": 0.9982866644859314
+        },
+        {
+            "content": "エンジンとなる副首都として",
+            "det_score": 0.8543866351584729,
+            "direction": "horizontal",
+            "points": [
+                [
+                    657,
+                    405
+                ],
+                [
+                    1157,
+                    405
+                ],
+                [
+                    1157,
+                    446
+                ],
+                [
+                    657,
+                    446
+                ]
+            ],
+            "rec_score": 0.9972069263458252
+        },
+        {
+            "content": "実現 2025",
+            "det_score": 0.8663199854893582,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    399
+                ],
+                [
+                    2830,
+                    399
+                ],
+                [
+                    2830,
+                    441
+                ],
+                [
+                    2659,
+                    441
+                ]
+            ],
+            "rec_score": 0.9992357492446899
+        },
+        {
+            "content": "実現 2023",
+            "det_score": 0.8750410426810787,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2075,
+                    396
+                ],
+                [
+                    2246,
+                    396
+                ],
+                [
+                    2246,
+                    441
+                ],
+                [
+                    2075,
+                    441
+                ]
+            ],
+            "rec_score": 0.9988431334495544
+        },
+        {
+            "content": "平野·生野への",
+            "det_score": 0.9308953366544988,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2861,
+                    379
+                ],
+                [
+                    3143,
+                    386
+                ],
+                [
+                    3142,
+                    436
+                ],
+                [
+                    2860,
+                    429
+                ]
+            ],
+            "rec_score": 0.9986719489097595
+        },
+        {
+            "content": "塾代助成の拡充",
+            "det_score": 0.9014196296256233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2282,
+                    369
+                ],
+                [
+                    2616,
+                    369
+                ],
+                [
+                    2616,
+                    418
+                ],
+                [
+                    2282,
+                    418
+                ]
+            ],
+            "rec_score": 0.9649590849876404
+        },
+        {
+            "content": "なく、地方が自由に",
+            "det_score": 0.8586597029729323,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    366
+                ],
+                [
+                    1988,
+                    366
+                ],
+                [
+                    1988,
+                    407
+                ],
+                [
+                    1687,
+                    407
+                ]
+            ],
+            "rec_score": 0.9998732805252075
+        },
+        {
+            "content": "図ることで、大阪を日本の成長",
+            "det_score": 0.8550517437304397,
+            "direction": "horizontal",
+            "points": [
+                [
+                    663,
+                    358
+                ],
+                [
+                    1154,
+                    358
+                ],
+                [
+                    1154,
+                    391
+                ],
+                [
+                    663,
+                    391
+                ]
+            ],
+            "rec_score": 0.9997205138206482
+        },
+        {
+            "content": "高見町",
+            "det_score": 0.835832918563984,
+            "direction": "vertical",
+            "points": [
+                [
+                    3762,
+                    247
+                ],
+                [
+                    4115,
+                    247
+                ],
+                [
+                    4115,
+                    1292
+                ],
+                [
+                    3762,
+                    1292
+                ]
+            ],
+            "rec_score": 0.09157951921224594
+        },
+        {
+            "content": "提案 2023",
+            "det_score": 0.8407050528147686,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    335
+                ],
+                [
+                    2828,
+                    335
+                ],
+                [
+                    2828,
+                    380
+                ],
+                [
+                    2659,
+                    380
+                ]
+            ],
+            "rec_score": 0.9998104572296143
+        },
+        {
+            "content": "阿倍野·東住吉·",
+            "det_score": 0.8270936875284344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2866,
+                    330
+                ],
+                [
+                    3159,
+                    330
+                ],
+                [
+                    3159,
+                    380
+                ],
+                [
+                    2866,
+                    380
+                ]
+            ],
+            "rec_score": 0.9892060160636902
+        },
+        {
+            "content": "提案 2021",
+            "det_score": 0.8548584294009519,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2075,
+                    333
+                ],
+                [
+                    2241,
+                    333
+                ],
+                [
+                    2241,
+                    377
+                ],
+                [
+                    2075,
+                    377
+                ]
+            ],
+            "rec_score": 0.9997329711914062
+        },
+        {
+            "content": "5·6年生へ",
+            "det_score": 0.8365724269549052,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2282,
+                    319
+                ],
+                [
+                    2513,
+                    319
+                ],
+                [
+                    2513,
+                    371
+                ],
+                [
+                    2282,
+                    371
+                ]
+            ],
+            "rec_score": 0.9260842204093933
+        },
+        {
+            "content": "い国に頼るのでは",
+            "det_score": 0.8847109688188132,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1687,
+                    319
+                ],
+                [
+                    1991,
+                    319
+                ],
+                [
+                    1991,
+                    360
+                ],
+                [
+                    1687,
+                    360
+                ]
+            ],
+            "rec_score": 0.9983210563659668
+        },
+        {
+            "content": "機能のバックアップと分散を",
+            "det_score": 0.8866613358430282,
+            "direction": "horizontal",
+            "points": [
+                [
+                    660,
+                    308
+                ],
+                [
+                    1154,
+                    308
+                ],
+                [
+                    1154,
+                    341
+                ],
+                [
+                    660,
+                    341
+                ]
+            ],
+            "rec_score": 0.9982396960258484
+        },
+        {
+            "content": "どです。成果の出な",
+            "det_score": 0.8838998689813521,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    269
+                ],
+                [
+                    1994,
+                    269
+                ],
+                [
+                    1994,
+                    310
+                ],
+                [
+                    1690,
+                    310
+                ]
+            ],
+            "rec_score": 0.9997793436050415
+        },
+        {
+            "content": "実現 2024",
+            "det_score": 0.8431725649646035,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    261
+                ],
+                [
+                    2833,
+                    261
+                ],
+                [
+                    2833,
+                    305
+                ],
+                [
+                    2659,
+                    305
+                ]
+            ],
+            "rec_score": 0.9985164999961853
+        },
+        {
+            "content": "東京一極集中を是正し、首都",
+            "det_score": 0.8685724885635573,
+            "direction": "horizontal",
+            "points": [
+                [
+                    660,
+                    258
+                ],
+                [
+                    1157,
+                    258
+                ],
+                [
+                    1157,
+                    291
+                ],
+                [
+                    660,
+                    291
+                ]
+            ],
+            "rec_score": 0.8578361868858337
+        },
+        {
+            "content": "補助増額",
+            "det_score": 0.8349648975642212,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2860,
+                    247
+                ],
+                [
+                    3050,
+                    247
+                ],
+                [
+                    3050,
+                    299
+                ],
+                [
+                    2860,
+                    299
+                ]
+            ],
+            "rec_score": 0.9977038502693176
+        },
+        {
+            "content": "実行力",
+            "det_score": 0.8814241846277266,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3209,
+                    243
+                ],
+                [
+                    3433,
+                    231
+                ],
+                [
+                    3437,
+                    317
+                ],
+                [
+                    3213,
+                    328
+                ]
+            ],
+            "rec_score": 0.9802117943763733
+        },
+        {
+            "content": "実現 2021",
+            "det_score": 0.8990680411089436,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2078,
+                    249
+                ],
+                [
+                    2244,
+                    249
+                ],
+                [
+                    2244,
+                    294
+                ],
+                [
+                    2078,
+                    294
+                ]
+            ],
+            "rec_score": 0.9995604157447815
+        },
+        {
+            "content": "魅力向上",
+            "det_score": 0.8358936559668807,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2279,
+                    236
+                ],
+                [
+                    2464,
+                    236
+                ],
+                [
+                    2464,
+                    288
+                ],
+                [
+                    2279,
+                    288
+                ]
+            ],
+            "rec_score": 0.9999372959136963
+        },
+        {
+            "content": "れない人がほとん",
+            "det_score": 0.8721414233923886,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1692,
+                    222
+                ],
+                [
+                    1991,
+                    222
+                ],
+                [
+                    1991,
+                    255
+                ],
+                [
+                    1692,
+                    255
+                ]
+            ],
+            "rec_score": 0.9994612336158752
+        },
+        {
+            "content": "たかみ",
+            "det_score": 0.8552133422344923,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3846,
+                    208
+                ],
+                [
+                    4020,
+                    208
+                ],
+                [
+                    4020,
+                    269
+                ],
+                [
+                    3846,
+                    269
+                ]
+            ],
+            "rec_score": 0.9999696016311646
+        },
+        {
+            "content": "提案 2022",
+            "det_score": 0.7931065990279118,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2662,
+                    200
+                ],
+                [
+                    2830,
+                    200
+                ],
+                [
+                    2830,
+                    244
+                ],
+                [
+                    2662,
+                    244
+                ]
+            ],
+            "rec_score": 0.999441921710968
+        },
+        {
+            "content": "地域活動",
+            "det_score": 0.8360251617404609,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2863,
+                    194
+                ],
+                [
+                    3050,
+                    194
+                ],
+                [
+                    3050,
+                    247
+                ],
+                [
+                    2863,
+                    247
+                ]
+            ],
+            "rec_score": 0.9999698400497437
+        },
+        {
+            "content": "提案 2018",
+            "det_score": 0.8736971759196348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2078,
+                    188
+                ],
+                [
+                    2246,
+                    188
+                ],
+                [
+                    2246,
+                    230
+                ],
+                [
+                    2078,
+                    230
+                ]
+            ],
+            "rec_score": 0.9997456073760986
+        },
+        {
+            "content": "長居植物園の",
+            "det_score": 0.8646604877506566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2279,
+                    183
+                ],
+                [
+                    2551,
+                    183
+                ],
+                [
+                    2551,
+                    233
+                ],
+                [
+                    2279,
+                    233
+                ]
+            ],
+            "rec_score": 0.996248185634613
+        },
+        {
+            "content": "一学びで成長を!",
+            "det_score": 0.5833189894263081,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1476,
+                    152
+                ],
+                [
+                    1669,
+                    199
+                ],
+                [
+                    1652,
+                    271
+                ],
+                [
+                    1459,
+                    225
+                ]
+            ],
+            "rec_score": 0.9070866107940674
+        },
+        {
+            "content": "提案力と",
+            "det_score": 0.8704031988404595,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3180,
+                    170
+                ],
+                [
+                    3456,
+                    160
+                ],
+                [
+                    3459,
+                    241
+                ],
+                [
+                    3183,
+                    250
+                ]
+            ],
+            "rec_score": 0.999327540397644
+        },
+        {
+            "content": "は、結局英語が喋",
+            "det_score": 0.9225571323656341,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    169
+                ],
+                [
+                    1994,
+                    169
+                ],
+                [
+                    1994,
+                    211
+                ],
+                [
+                    1690,
+                    211
+                ]
+            ],
+            "rec_score": 0.9727228879928589
+        },
+        {
+            "content": "実用的な",
+            "det_score": 0.6753596482147652,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1529,
+                    113
+                ],
+                [
+                    1667,
+                    156
+                ],
+                [
+                    1648,
+                    220
+                ],
+                [
+                    1510,
+                    177
+                ]
+            ],
+            "rec_score": 0.2501629590988159
+        },
+        {
+            "content": "1人娘の父",
+            "det_score": 0.8480173627932867,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3819,
+                    125
+                ],
+                [
+                    3993,
+                    125
+                ],
+                [
+                    3993,
+                    177
+                ],
+                [
+                    3819,
+                    177
+                ]
+            ],
+            "rec_score": 0.999512791633606
+        },
+        {
+            "content": "副首都制度の実現",
+            "det_score": 0.8549165499925614,
+            "direction": "horizontal",
+            "points": [
+                [
+                    670,
+                    137
+                ],
+                [
+                    1155,
+                    113
+                ],
+                [
+                    1158,
+                    179
+                ],
+                [
+                    673,
+                    203
+                ]
+            ],
+            "rec_score": 0.9974104762077332
+        },
+        {
+            "content": "完成 2024.",
+            "det_score": 0.85843411879614,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    122
+                ],
+                [
+                    2830,
+                    122
+                ],
+                [
+                    2830,
+                    164
+                ],
+                [
+                    2659,
+                    164
+                ]
+            ],
+            "rec_score": 0.9748015403747559
+        },
+        {
+            "content": "実現 2020",
+            "det_score": 0.834502481606047,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2078,
+                    119
+                ],
+                [
+                    2246,
+                    119
+                ],
+                [
+                    2246,
+                    161
+                ],
+                [
+                    2078,
+                    161
+                ]
+            ],
+            "rec_score": 0.9995057582855225
+        },
+        {
+            "content": "領に沿った教育で",
+            "det_score": 0.8369194140417651,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1690,
+                    119
+                ],
+                [
+                    1991,
+                    119
+                ],
+                [
+                    1991,
+                    161
+                ],
+                [
+                    1690,
+                    161
+                ]
+            ],
+            "rec_score": 0.9981475472450256
+        },
+        {
+            "content": "教育の実現",
+            "det_score": 0.8190149026314417,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1327,
+                    120
+                ],
+                [
+                    1519,
+                    110
+                ],
+                [
+                    1522,
+                    165
+                ],
+                [
+                    1330,
+                    176
+                ]
+            ],
+            "rec_score": 0.9996842741966248
+        },
+        {
+            "content": "主な成果で証明",
+            "det_score": 0.8294452426126242,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3169,
+                    126
+                ],
+                [
+                    3461,
+                    107
+                ],
+                [
+                    3464,
+                    160
+                ],
+                [
+                    3172,
+                    178
+                ]
+            ],
+            "rec_score": 0.9999493360519409
+        },
+        {
+            "content": "生徒に1人1台支給",
+            "det_score": 0.8374340415400946,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2276,
+                    108
+                ],
+                [
+                    2616,
+                    108
+                ],
+                [
+                    2616,
+                    158
+                ],
+                [
+                    2276,
+                    158
+                ]
+            ],
+            "rec_score": 0.999842643737793
+        },
+        {
+            "content": "特例校設立",
+            "det_score": 0.8646746954665735,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2860,
+                    103
+                ],
+                [
+                    3094,
+                    103
+                ],
+                [
+                    3094,
+                    152
+                ],
+                [
+                    2860,
+                    152
+                ]
+            ],
+            "rec_score": 0.9993543028831482
+        },
+        {
+            "content": "3期10年",
+            "det_score": 0.8925995199596581,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3515,
+                    80
+                ],
+                [
+                    3776,
+                    80
+                ],
+                [
+                    3776,
+                    177
+                ],
+                [
+                    3515,
+                    177
+                ]
+            ],
+            "rec_score": 0.9989811778068542
+        },
+        {
+            "content": "4",
+            "det_score": 0.7510764144834468,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1258,
+                    69
+                ],
+                [
+                    1345,
+                    69
+                ],
+                [
+                    1345,
+                    186
+                ],
+                [
+                    1258,
+                    186
+                ]
+            ],
+            "rec_score": 0.7995826005935669
+        },
+        {
+            "content": "[",
+            "det_score": 0.5133468266506767,
+            "direction": "vertical",
+            "points": [
+                [
+                    617,
+                    75
+                ],
+                [
+                    679,
+                    75
+                ],
+                [
+                    679,
+                    205
+                ],
+                [
+                    617,
+                    205
+                ]
+            ],
+            "rec_score": 0.15289907157421112
+        },
+        {
+            "content": "日本維新会国",
+            "det_score": 0.840204884748998,
+            "direction": "vertical",
+            "points": [
+                [
+                    4104,
+                    12
+                ],
+                [
+                    4321,
+                    11
+                ],
+                [
+                    4330,
+                    1321
+                ],
+                [
+                    4113,
+                    1323
+                ]
+            ],
+            "rec_score": 0.16547785699367523
+        },
+        {
+            "content": "今まで国の指導要",
+            "det_score": 0.9300593913538282,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1692,
+                    72
+                ],
+                [
+                    1988,
+                    72
+                ],
+                [
+                    1988,
+                    105
+                ],
+                [
+                    1692,
+                    105
+                ]
+            ],
+            "rec_score": 0.999770998954773
+        },
+        {
+            "content": "大阪を東京を超える都市へ",
+            "det_score": 0.8113211867017059,
+            "direction": "horizontal",
+            "points": [
+                [
+                    665,
+                    84
+                ],
+                [
+                    1156,
+                    60
+                ],
+                [
+                    1158,
+                    110
+                ],
+                [
+                    667,
+                    134
+                ]
+            ],
+            "rec_score": 0.9952425956726074
+        },
+        {
+            "content": "10年の実績!",
+            "det_score": 0.8488329378132885,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3193,
+                    70
+                ],
+                [
+                    3423,
+                    57
+                ],
+                [
+                    3426,
+                    107
+                ],
+                [
+                    3196,
+                    120
+                ]
+            ],
+            "rec_score": 0.9989414215087891
+        },
+        {
+            "content": "誰もが英語を話せる",
+            "det_score": 0.8362491329922187,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1327,
+                    76
+                ],
+                [
+                    1647,
+                    54
+                ],
+                [
+                    1650,
+                    104
+                ],
+                [
+                    1330,
+                    126
+                ]
+            ],
+            "rec_score": 0.999180257320404
+        },
+        {
+            "content": "2017年11月",
+            "det_score": 0.7433399837060001,
+            "direction": "horizontal",
+            "points": [
+                [
+                    189,
+                    0
+                ],
+                [
+                    703,
+                    0
+                ],
+                [
+                    691,
+                    875
+                ],
+                [
+                    177,
+                    868
+                ]
+            ],
+            "rec_score": 0.06308484077453613
+        },
+        {
+            "content": "提案 2021",
+            "det_score": 0.8431161871761274,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2659,
+                    58
+                ],
+                [
+                    2825,
+                    58
+                ],
+                [
+                    2825,
+                    103
+                ],
+                [
+                    2659,
+                    103
+                ]
+            ],
+            "rec_score": 0.9996419548988342
+        },
+        {
+            "content": "副首都大阪を実現",
+            "det_score": 0.8519940413923851,
+            "direction": "vertical",
+            "points": [
+                [
+                    195,
+                    39
+                ],
+                [
+                    288,
+                    39
+                ],
+                [
+                    291,
+                    801
+                ],
+                [
+                    198,
+                    801
+                ]
+            ],
+            "rec_score": 0.7772799134254456
+        },
+        {
+            "content": "タブレット等を",
+            "det_score": 0.8977055185207046,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2271,
+                    50
+                ],
+                [
+                    2567,
+                    50
+                ],
+                [
+                    2567,
+                    108
+                ],
+                [
+                    2271,
+                    108
+                ]
+            ],
+            "rec_score": 0.9986434578895569
+        },
+        {
+            "content": "提案 2016",
+            "det_score": 0.8329130254815079,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2075,
+                    55
+                ],
+                [
+                    2246,
+                    55
+                ],
+                [
+                    2246,
+                    100
+                ],
+                [
+                    2075,
+                    100
+                ]
+            ],
+            "rec_score": 0.998998761177063
+        },
+        {
+            "content": "不登校",
+            "det_score": 0.8728453573770821,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2855,
+                    47
+                ],
+                [
+                    3007,
+                    47
+                ],
+                [
+                    3007,
+                    108
+                ],
+                [
+                    2855,
+                    108
+                ]
+            ],
+            "rec_score": 0.9986796975135803
+        },
+        {
+            "content": "47才",
+            "det_score": 0.8464864770423121,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3804,
+                    9
+                ],
+                [
+                    4005,
+                    18
+                ],
+                [
+                    4000,
+                    149
+                ],
+                [
+                    3798,
+                    140
+                ]
+            ],
+            "rec_score": 0.395466685295105
+        },
+        {
+            "content": "大阪市会議員",
+            "det_score": 0.8300674368400832,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3520,
+                    36
+                ],
+                [
+                    3770,
+                    36
+                ],
+                [
+                    3770,
+                    86
+                ],
+                [
+                    3520,
+                    86
+                ]
+            ],
+            "rec_score": 0.9999819993972778
+        },
+        {
+            "content": "高見さんは実行力が本物です。",
+            "det_score": 0.8440841538990392,
+            "direction": "vertical",
+            "points": [
+                [
+                    90,
+                    28
+                ],
+                [
+                    163,
+                    28
+                ],
+                [
+                    163,
+                    867
+                ],
+                [
+                    90,
+                    867
+                ]
+            ],
+            "rec_score": 0.9795677065849304
+        },
+        {
+            "content": "私達は強く推薦します。",
+            "det_score": 0.8421049559078876,
+            "direction": "vertical",
+            "points": [
+                [
+                    13,
+                    28
+                ],
+                [
+                    81,
+                    28
+                ],
+                [
+                    84,
+                    671
+                ],
+                [
+                    16,
+                    671
+                ]
+            ],
+            "rec_score": 0.9995388388633728
+        },
+        {
+            "content": "市会議員",
+            "det_score": 0.8658059266897348,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3221,
+                    23
+                ],
+                [
+                    3389,
+                    16
+                ],
+                [
+                    3391,
+                    69
+                ],
+                [
+                    3223,
+                    76
+                ]
+            ],
+            "rec_score": 0.9995428919792175
+        }
+    ]
+}

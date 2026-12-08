@@ -1,0 +1,1879 @@
+{
+    "figures": [
+        {
+            "box": [
+                190,
+                380,
+                473,
+                659
+            ],
+            "direction": "horizontal",
+            "order": 3,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1558,
+                93,
+                1781,
+                324
+            ],
+            "direction": "horizontal",
+            "order": 21,
+            "paragraphs": [
+                {
+                    "box": [
+                        1535,
+                        70,
+                        1793,
+                        277
+                    ],
+                    "contents": "28",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1634,
+                        214,
+                        1748,
+                        312
+                    ],
+                    "contents": "【蔵",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1221,
+                352,
+                1639,
+                1307
+            ],
+            "direction": "vertical",
+            "order": 22,
+            "paragraphs": [
+                {
+                    "box": [
+                        1461,
+                        353,
+                        1638,
+                        871
+                    ],
+                    "contents": "川田が挑む",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1114,
+                        325,
+                        1637,
+                        1370
+                    ],
+                    "contents": "Live8版",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3322,
+                392,
+                3783,
+                1000
+            ],
+            "direction": "horizontal",
+            "order": 34,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3859,
+                101,
+                4345,
+                1307
+            ],
+            "direction": "vertical",
+            "order": 35,
+            "paragraphs": [
+                {
+                    "box": [
+                        4236,
+                        101,
+                        4335,
+                        1285
+                    ],
+                    "contents": "中道改革連合公認\n広島県第1区小選挙区",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3801,
+                        51,
+                        4265,
+                        1372
+                    ],
+                    "contents": "川田海栄",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4182,
+                        191,
+                        4263,
+                        370
+                    ],
+                    "contents": "か ね",
+                    "direction": "vertical",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4193,
+                        601,
+                        4257,
+                        670
+                    ],
+                    "contents": "だ",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4190,
+                        860,
+                        4263,
+                        1034
+                    ],
+                    "contents": "か い",
+                    "direction": "vertical",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4199,
+                        1060,
+                        4260,
+                        1270
+                    ],
+                    "contents": "え い",
+                    "direction": "vertical",
+                    "order": 5,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                119,
+                107,
+                1328,
+                321
+            ],
+            "contents": "川田 海栄\nかわだ\nかいえい",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                111,
+                728,
+                161,
+                1080
+            ],
+            "contents": "川田 海栄プロフィール",
+            "direction": "vertical",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                123,
+                1189,
+                164,
+                1272
+            ],
+            "contents": "推薦",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                181,
+                725,
+                356,
+                771
+            ],
+            "contents": "●出 身",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                183,
+                771,
+                353,
+                814
+            ],
+            "contents": "● 生年月日",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                183,
+                814,
+                356,
+                860
+            ],
+            "contents": "●学 歴",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                183,
+                910,
+                358,
+                953
+            ],
+            "contents": "● 歴",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                478,
+                361,
+                898,
+                638
+            ],
+            "contents": "中道",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                850,
+                390,
+                1100,
+                546
+            ],
+            "contents": "改革",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                859,
+                482,
+                1100,
+                627
+            ],
+            "contents": "連合",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                611,
+                624,
+                959,
+                658
+            ],
+            "contents": "Centrist Reform Alliance",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                492,
+                728,
+                714,
+                762
+            ],
+            "contents": "広島県東広島市",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                495,
+                774,
+                931,
+                808
+            ],
+            "contents": "1997年(平成9年) 10月21日",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                495,
+                820,
+                1089,
+                855
+            ],
+            "contents": "近畿大学附属広島高等学校東広島校 卒業",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                497,
+                866,
+                1187,
+                901
+            ],
+            "contents": "国立大学法人山口大学 経済学部経済学科 卒業",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                492,
+                912,
+                873,
+                947
+            ],
+            "contents": "株式会社ビストロ·フーズ",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                495,
+                959,
+                881,
+                993
+            ],
+            "contents": "参議院議員 森本真治 秘書",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                495,
+                1005,
+                942,
+                1040
+            ],
+            "contents": "参議院議員 三上えり 公設秘書",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                198,
+                1049,
+                1087,
+                1087
+            ],
+            "contents": "● 座右の銘\n至誠\n● 好きなスポーツ\n野球",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                206,
+                1168,
+                1191,
+                1275
+            ],
+            "contents": "結集●ひろしま\nみんなのチカラをひとつに\nCon\n連合広島",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1702,
+                388,
+                1769,
+                501
+            ],
+            "contents": "1",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1696,
+                581,
+                1774,
+                692
+            ],
+            "contents": "2",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1701,
+                780,
+                1770,
+                875
+            ],
+            "contents": "3",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1816,
+                104,
+                3132,
+                317
+            ],
+            "contents": "若さと行動力!",
+            "direction": "horizontal",
+            "order": 26,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1803,
+                379,
+                3146,
+                517
+            ],
+            "contents": "政治改革~「今だけ、金だけ、自分だけ」の古い政治を大掃除~\n●企業·団体献金の受け手規制の強化 ●定年制の導入",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1807,
+                572,
+                3233,
+                711
+            ],
+            "contents": "経済·生活~物価高に勝つ!「使えるお金」を増やす緊急経済対策~\n●恒久的な食料品消費税 0(ゼロ) ●中小企業の社会保険料·負担軽減",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1797,
+                763,
+                3220,
+                905
+            ],
+            "contents": "教育·人づくり~貧困の連鎖を断ち、日本人の「心」を取り戻す~\n●「教育格差| の解消(チャンスの平等) ●「徳育」と「歴史」の重視",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1741,
+                955,
+                3054,
+                1096
+            ],
+            "contents": "エネルギー·地域~「広島モデル」のエネルギー自給~\n●自然エネルギーへの集中投資",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1796,
+                1149,
+                3235,
+                1291
+            ],
+            "contents": "平和·外交~広島から世界へ。「核兵器なき世界」をスローガンで終わらせない~\n●広島を「アジアの平和構築」の首都に ●「人間の安全保障」と現実的な防衛",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1701,
+                970,
+                1776,
+                1071
+            ],
+            "contents": "4",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                1701,
+                1164,
+                1770,
+                1265
+            ],
+            "contents": "5",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "●広島を「アジアの平和構築」の首都に ●「人間の安全保障」と現実的な防衛",
+            "det_score": 0.8449133067428677,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1812,
+                    1247
+                ],
+                [
+                    3112,
+                    1247
+                ],
+                [
+                    3112,
+                    1282
+                ],
+                [
+                    1812,
+                    1282
+                ]
+            ],
+            "rec_score": 0.9503638744354248
+        },
+        {
+            "content": "結集●ひろしま",
+            "det_score": 0.8204593047693474,
+            "direction": "horizontal",
+            "points": [
+                [
+                    203,
+                    1195
+                ],
+                [
+                    684,
+                    1195
+                ],
+                [
+                    684,
+                    1273
+                ],
+                [
+                    203,
+                    1273
+                ]
+            ],
+            "rec_score": 0.6482336521148682
+        },
+        {
+            "content": "連合広島",
+            "det_score": 0.8341242182879877,
+            "direction": "horizontal",
+            "points": [
+                [
+                    809,
+                    1187
+                ],
+                [
+                    1187,
+                    1187
+                ],
+                [
+                    1187,
+                    1268
+                ],
+                [
+                    809,
+                    1268
+                ]
+            ],
+            "rec_score": 0.9998648166656494
+        },
+        {
+            "content": "Con",
+            "det_score": 0.5003497344771708,
+            "direction": "horizontal",
+            "points": [
+                [
+                    709,
+                    1190
+                ],
+                [
+                    842,
+                    1190
+                ],
+                [
+                    842,
+                    1265
+                ],
+                [
+                    709,
+                    1265
+                ]
+            ],
+            "rec_score": 0.0072676921263337135
+        },
+        {
+            "content": "推薦",
+            "det_score": 0.817827559343659,
+            "direction": "horizontal",
+            "points": [
+                [
+                    114,
+                    1178
+                ],
+                [
+                    170,
+                    1178
+                ],
+                [
+                    170,
+                    1282
+                ],
+                [
+                    114,
+                    1282
+                ]
+            ],
+            "rec_score": 0.9794831871986389
+        },
+        {
+            "content": "5",
+            "det_score": 0.7835288879261714,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1701,
+                    1164
+                ],
+                [
+                    1770,
+                    1164
+                ],
+                [
+                    1770,
+                    1265
+                ],
+                [
+                    1701,
+                    1265
+                ]
+            ],
+            "rec_score": 0.9996594786643982
+        },
+        {
+            "content": "平和·外交~広島から世界へ。「核兵器なき世界」をスローガンで終わらせない~",
+            "det_score": 0.8107957096703082,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1803,
+                    1149
+                ],
+                [
+                    3251,
+                    1149
+                ],
+                [
+                    3251,
+                    1227
+                ],
+                [
+                    1803,
+                    1227
+                ]
+            ],
+            "rec_score": 0.8892329931259155
+        },
+        {
+            "content": "みんなのチカラをひとつに",
+            "det_score": 0.6945889543089739,
+            "direction": "horizontal",
+            "points": [
+                [
+                    311,
+                    1164
+                ],
+                [
+                    564,
+                    1164
+                ],
+                [
+                    564,
+                    1198
+                ],
+                [
+                    311,
+                    1198
+                ]
+            ],
+            "rec_score": 0.9991797804832458
+        },
+        {
+            "content": "え い",
+            "det_score": 0.5410969266642723,
+            "direction": "vertical",
+            "points": [
+                [
+                    4199,
+                    1060
+                ],
+                [
+                    4260,
+                    1060
+                ],
+                [
+                    4260,
+                    1270
+                ],
+                [
+                    4199,
+                    1270
+                ]
+            ],
+            "rec_score": 0.9820679426193237
+        },
+        {
+            "content": "●自然エネルギーへの集中投資",
+            "det_score": 0.8811206708598164,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1809,
+                    1051
+                ],
+                [
+                    2323,
+                    1051
+                ],
+                [
+                    2323,
+                    1094
+                ],
+                [
+                    1809,
+                    1094
+                ]
+            ],
+            "rec_score": 0.9953897595405579
+        },
+        {
+            "content": "● 好きなスポーツ",
+            "det_score": 0.8054398556053639,
+            "direction": "horizontal",
+            "points": [
+                [
+                    614,
+                    1051
+                ],
+                [
+                    878,
+                    1051
+                ],
+                [
+                    878,
+                    1086
+                ],
+                [
+                    614,
+                    1086
+                ]
+            ],
+            "rec_score": 0.9980520009994507
+        },
+        {
+            "content": "● 座右の銘",
+            "det_score": 0.8255910022258759,
+            "direction": "horizontal",
+            "points": [
+                [
+                    186,
+                    1051
+                ],
+                [
+                    350,
+                    1051
+                ],
+                [
+                    350,
+                    1086
+                ],
+                [
+                    186,
+                    1086
+                ]
+            ],
+            "rec_score": 0.9956067800521851
+        },
+        {
+            "content": "野球",
+            "det_score": 0.7814506798339405,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1006,
+                    1045
+                ],
+                [
+                    1089,
+                    1045
+                ],
+                [
+                    1089,
+                    1091
+                ],
+                [
+                    1006,
+                    1091
+                ]
+            ],
+            "rec_score": 0.999875545501709
+        },
+        {
+            "content": "至誠",
+            "det_score": 0.8708724698661703,
+            "direction": "horizontal",
+            "points": [
+                [
+                    492,
+                    1048
+                ],
+                [
+                    567,
+                    1048
+                ],
+                [
+                    567,
+                    1091
+                ],
+                [
+                    492,
+                    1091
+                ]
+            ],
+            "rec_score": 0.9998108148574829
+        },
+        {
+            "content": "参議院議員 三上えり 公設秘書",
+            "det_score": 0.8880854665724016,
+            "direction": "horizontal",
+            "points": [
+                [
+                    495,
+                    1005
+                ],
+                [
+                    942,
+                    1005
+                ],
+                [
+                    942,
+                    1040
+                ],
+                [
+                    495,
+                    1040
+                ]
+            ],
+            "rec_score": 0.9939399361610413
+        },
+        {
+            "content": "4",
+            "det_score": 0.7314002087315776,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1701,
+                    970
+                ],
+                [
+                    1776,
+                    970
+                ],
+                [
+                    1776,
+                    1071
+                ],
+                [
+                    1701,
+                    1071
+                ]
+            ],
+            "rec_score": 0.9988265037536621
+        },
+        {
+            "content": "エネルギー·地域~「広島モデル」のエネルギー自給~",
+            "det_score": 0.8527571554689503,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1803,
+                    956
+                ],
+                [
+                    3054,
+                    956
+                ],
+                [
+                    3054,
+                    1025
+                ],
+                [
+                    1803,
+                    1025
+                ]
+            ],
+            "rec_score": 0.8778491020202637
+        },
+        {
+            "content": "参議院議員 森本真治 秘書",
+            "det_score": 0.7768981199166397,
+            "direction": "horizontal",
+            "points": [
+                [
+                    495,
+                    959
+                ],
+                [
+                    881,
+                    959
+                ],
+                [
+                    881,
+                    993
+                ],
+                [
+                    495,
+                    993
+                ]
+            ],
+            "rec_score": 0.9976963996887207
+        },
+        {
+            "content": "株式会社ビストロ·フーズ",
+            "det_score": 0.7568701102683788,
+            "direction": "horizontal",
+            "points": [
+                [
+                    492,
+                    912
+                ],
+                [
+                    873,
+                    912
+                ],
+                [
+                    873,
+                    947
+                ],
+                [
+                    492,
+                    947
+                ]
+            ],
+            "rec_score": 0.9865033626556396
+        },
+        {
+            "content": "● 歴",
+            "det_score": 0.7500754674736237,
+            "direction": "horizontal",
+            "points": [
+                [
+                    183,
+                    910
+                ],
+                [
+                    358,
+                    910
+                ],
+                [
+                    358,
+                    953
+                ],
+                [
+                    183,
+                    953
+                ]
+            ],
+            "rec_score": 0.21403594315052032
+        },
+        {
+            "content": "か い",
+            "det_score": 0.6072686206099097,
+            "direction": "vertical",
+            "points": [
+                [
+                    4190,
+                    860
+                ],
+                [
+                    4263,
+                    860
+                ],
+                [
+                    4263,
+                    1034
+                ],
+                [
+                    4190,
+                    1034
+                ]
+            ],
+            "rec_score": 0.792715311050415
+        },
+        {
+            "content": "国立大学法人山口大学 経済学部経済学科 卒業",
+            "det_score": 0.7381787116720787,
+            "direction": "horizontal",
+            "points": [
+                [
+                    497,
+                    866
+                ],
+                [
+                    1187,
+                    866
+                ],
+                [
+                    1187,
+                    901
+                ],
+                [
+                    497,
+                    901
+                ]
+            ],
+            "rec_score": 0.9990697503089905
+        },
+        {
+            "content": "●「教育格差| の解消(チャンスの平等) ●「徳育」と「歴史」の重視",
+            "det_score": 0.7981334457933279,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1815,
+                    860
+                ],
+                [
+                    2957,
+                    860
+                ],
+                [
+                    2957,
+                    895
+                ],
+                [
+                    1815,
+                    895
+                ]
+            ],
+            "rec_score": 0.38175538182258606
+        },
+        {
+            "content": "近畿大学附属広島高等学校東広島校 卒業",
+            "det_score": 0.775817204659344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    495,
+                    820
+                ],
+                [
+                    1089,
+                    820
+                ],
+                [
+                    1089,
+                    855
+                ],
+                [
+                    495,
+                    855
+                ]
+            ],
+            "rec_score": 0.9994062781333923
+        },
+        {
+            "content": "●学 歴",
+            "det_score": 0.7579721550324133,
+            "direction": "horizontal",
+            "points": [
+                [
+                    183,
+                    814
+                ],
+                [
+                    356,
+                    814
+                ],
+                [
+                    356,
+                    860
+                ],
+                [
+                    183,
+                    860
+                ]
+            ],
+            "rec_score": 0.9930422902107239
+        },
+        {
+            "content": "3",
+            "det_score": 0.833558374584602,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1701,
+                    780
+                ],
+                [
+                    1770,
+                    780
+                ],
+                [
+                    1770,
+                    875
+                ],
+                [
+                    1701,
+                    875
+                ]
+            ],
+            "rec_score": 0.9998376369476318
+        },
+        {
+            "content": "教育·人づくり~貧困の連鎖を断ち、日本人の「心」を取り戻す~",
+            "det_score": 0.8532089153552331,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1803,
+                    768
+                ],
+                [
+                    3212,
+                    768
+                ],
+                [
+                    3212,
+                    837
+                ],
+                [
+                    1803,
+                    837
+                ]
+            ],
+            "rec_score": 0.9758445620536804
+        },
+        {
+            "content": "1997年(平成9年) 10月21日",
+            "det_score": 0.8533015745396939,
+            "direction": "horizontal",
+            "points": [
+                [
+                    495,
+                    774
+                ],
+                [
+                    931,
+                    774
+                ],
+                [
+                    931,
+                    808
+                ],
+                [
+                    495,
+                    808
+                ]
+            ],
+            "rec_score": 0.999663233757019
+        },
+        {
+            "content": "● 生年月日",
+            "det_score": 0.7574339005108857,
+            "direction": "horizontal",
+            "points": [
+                [
+                    183,
+                    771
+                ],
+                [
+                    353,
+                    771
+                ],
+                [
+                    353,
+                    814
+                ],
+                [
+                    183,
+                    814
+                ]
+            ],
+            "rec_score": 0.9967794418334961
+        },
+        {
+            "content": "中道改革連合公認",
+            "det_score": 0.795329058969788,
+            "direction": "vertical",
+            "points": [
+                [
+                    4263,
+                    745
+                ],
+                [
+                    4329,
+                    745
+                ],
+                [
+                    4329,
+                    1291
+                ],
+                [
+                    4263,
+                    1291
+                ]
+            ],
+            "rec_score": 0.9759126901626587
+        },
+        {
+            "content": "川田 海栄プロフィール",
+            "det_score": 0.7623704067075687,
+            "direction": "vertical",
+            "points": [
+                [
+                    111,
+                    728
+                ],
+                [
+                    161,
+                    728
+                ],
+                [
+                    161,
+                    1080
+                ],
+                [
+                    111,
+                    1080
+                ]
+            ],
+            "rec_score": 0.9768216013908386
+        },
+        {
+            "content": "広島県東広島市",
+            "det_score": 0.8249810438725975,
+            "direction": "horizontal",
+            "points": [
+                [
+                    492,
+                    728
+                ],
+                [
+                    714,
+                    728
+                ],
+                [
+                    714,
+                    762
+                ],
+                [
+                    492,
+                    762
+                ]
+            ],
+            "rec_score": 0.9999911785125732
+        },
+        {
+            "content": "●出 身",
+            "det_score": 0.7188174405342175,
+            "direction": "horizontal",
+            "points": [
+                [
+                    181,
+                    725
+                ],
+                [
+                    356,
+                    725
+                ],
+                [
+                    356,
+                    771
+                ],
+                [
+                    181,
+                    771
+                ]
+            ],
+            "rec_score": 0.9683089852333069
+        },
+        {
+            "content": "●恒久的な食料品消費税 0(ゼロ) ●中小企業の社会保険料·負担軽減",
+            "det_score": 0.7526870163880167,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1809,
+                    664
+                ],
+                [
+                    2995,
+                    664
+                ],
+                [
+                    2995,
+                    707
+                ],
+                [
+                    1809,
+                    707
+                ]
+            ],
+            "rec_score": 0.8841934204101562
+        },
+        {
+            "content": "Centrist Reform Alliance",
+            "det_score": 0.7657920582433463,
+            "direction": "horizontal",
+            "points": [
+                [
+                    611,
+                    624
+                ],
+                [
+                    959,
+                    624
+                ],
+                [
+                    959,
+                    658
+                ],
+                [
+                    611,
+                    658
+                ]
+            ],
+            "rec_score": 0.991680920124054
+        },
+        {
+            "content": "だ",
+            "det_score": 0.7703677774444829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4193,
+                    601
+                ],
+                [
+                    4257,
+                    601
+                ],
+                [
+                    4257,
+                    670
+                ],
+                [
+                    4193,
+                    670
+                ]
+            ],
+            "rec_score": 0.9879487752914429
+        },
+        {
+            "content": "2",
+            "det_score": 0.8370074935912087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1696,
+                    588
+                ],
+                [
+                    1765,
+                    581
+                ],
+                [
+                    1774,
+                    685
+                ],
+                [
+                    1705,
+                    692
+                ]
+            ],
+            "rec_score": 0.9998475313186646
+        },
+        {
+            "content": "経済·生活~物価高に勝つ!「使えるお金」を増やす緊急経済対策~",
+            "det_score": 0.848892883487803,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1801,
+                    575
+                ],
+                [
+                    3234,
+                    575
+                ],
+                [
+                    3234,
+                    644
+                ],
+                [
+                    1801,
+                    644
+                ]
+            ],
+            "rec_score": 0.9160535335540771
+        },
+        {
+            "content": "連合",
+            "det_score": 0.7887098427263566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    482
+                ],
+                [
+                    1100,
+                    482
+                ],
+                [
+                    1100,
+                    627
+                ],
+                [
+                    859,
+                    627
+                ]
+            ],
+            "rec_score": 0.9962921142578125
+        },
+        {
+            "content": "●企業·団体献金の受け手規制の強化 ●定年制の導入",
+            "det_score": 0.8137229036858842,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1806,
+                    471
+                ],
+                [
+                    2726,
+                    471
+                ],
+                [
+                    2726,
+                    514
+                ],
+                [
+                    1806,
+                    514
+                ]
+            ],
+            "rec_score": 0.9488852620124817
+        },
+        {
+            "content": "Live8版",
+            "det_score": 0.7775562558144532,
+            "direction": "vertical",
+            "points": [
+                [
+                    1114,
+                    381
+                ],
+                [
+                    1506,
+                    325
+                ],
+                [
+                    1637,
+                    1314
+                ],
+                [
+                    1245,
+                    1370
+                ]
+            ],
+            "rec_score": 0.007693597115576267
+        },
+        {
+            "content": "中道",
+            "det_score": 0.8604681517387419,
+            "direction": "horizontal",
+            "points": [
+                [
+                    478,
+                    361
+                ],
+                [
+                    898,
+                    361
+                ],
+                [
+                    898,
+                    638
+                ],
+                [
+                    478,
+                    638
+                ]
+            ],
+            "rec_score": 0.9945115447044373
+        },
+        {
+            "content": "改革",
+            "det_score": 0.7099258313998292,
+            "direction": "horizontal",
+            "points": [
+                [
+                    850,
+                    390
+                ],
+                [
+                    1100,
+                    390
+                ],
+                [
+                    1100,
+                    546
+                ],
+                [
+                    850,
+                    546
+                ]
+            ],
+            "rec_score": 0.9515469074249268
+        },
+        {
+            "content": "1",
+            "det_score": 0.7397574760974982,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1702,
+                    393
+                ],
+                [
+                    1760,
+                    388
+                ],
+                [
+                    1769,
+                    496
+                ],
+                [
+                    1710,
+                    501
+                ]
+            ],
+            "rec_score": 0.9990882277488708
+        },
+        {
+            "content": "川田が挑む",
+            "det_score": 0.7918828146203978,
+            "direction": "vertical",
+            "points": [
+                [
+                    1502,
+                    353
+                ],
+                [
+                    1638,
+                    365
+                ],
+                [
+                    1597,
+                    871
+                ],
+                [
+                    1461,
+                    859
+                ]
+            ],
+            "rec_score": 0.9958771467208862
+        },
+        {
+            "content": "政治改革~「今だけ、金だけ、自分だけ」の古い政治を大掃除~",
+            "det_score": 0.8233370765933826,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1803,
+                    381
+                ],
+                [
+                    3148,
+                    381
+                ],
+                [
+                    3148,
+                    450
+                ],
+                [
+                    1803,
+                    450
+                ]
+            ],
+            "rec_score": 0.9873738884925842
+        },
+        {
+            "content": "かいえい",
+            "det_score": 0.8458870118483901,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1107,
+                    242
+                ],
+                [
+                    1326,
+                    249
+                ],
+                [
+                    1324,
+                    313
+                ],
+                [
+                    1105,
+                    305
+                ]
+            ],
+            "rec_score": 0.9975289702415466
+        },
+        {
+            "content": "【蔵",
+            "det_score": 0.7146194053676305,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1634,
+                    214
+                ],
+                [
+                    1748,
+                    214
+                ],
+                [
+                    1748,
+                    312
+                ],
+                [
+                    1634,
+                    312
+                ]
+            ],
+            "rec_score": 0.02591860108077526
+        },
+        {
+            "content": "か ね",
+            "det_score": 0.7170119636999639,
+            "direction": "vertical",
+            "points": [
+                [
+                    4182,
+                    191
+                ],
+                [
+                    4263,
+                    191
+                ],
+                [
+                    4263,
+                    370
+                ],
+                [
+                    4182,
+                    370
+                ]
+            ],
+            "rec_score": 0.5247401595115662
+        },
+        {
+            "content": "かわだ",
+            "det_score": 0.8662143163292367,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1106,
+                    179
+                ],
+                [
+                    1278,
+                    179
+                ],
+                [
+                    1278,
+                    251
+                ],
+                [
+                    1106,
+                    251
+                ]
+            ],
+            "rec_score": 0.9997767210006714
+        },
+        {
+            "content": "川田海栄",
+            "det_score": 0.7348245106038407,
+            "direction": "vertical",
+            "points": [
+                [
+                    3801,
+                    69
+                ],
+                [
+                    4213,
+                    51
+                ],
+                [
+                    4265,
+                    1354
+                ],
+                [
+                    3854,
+                    1372
+                ]
+            ],
+            "rec_score": 0.7816908359527588
+        },
+        {
+            "content": "川田 海栄",
+            "det_score": 0.8908741549256449,
+            "direction": "horizontal",
+            "points": [
+                [
+                    117,
+                    104
+                ],
+                [
+                    1100,
+                    104
+                ],
+                [
+                    1100,
+                    318
+                ],
+                [
+                    117,
+                    318
+                ]
+            ],
+            "rec_score": 0.9883531332015991
+        },
+        {
+            "content": "若さと行動力!",
+            "det_score": 0.9002639377576371,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1812,
+                    95
+                ],
+                [
+                    3140,
+                    95
+                ],
+                [
+                    3140,
+                    326
+                ],
+                [
+                    1812,
+                    326
+                ]
+            ],
+            "rec_score": 0.6574445366859436
+        },
+        {
+            "content": "広島県第1区小選挙区",
+            "det_score": 0.8326439171882686,
+            "direction": "vertical",
+            "points": [
+                [
+                    4268,
+                    116
+                ],
+                [
+                    4327,
+                    116
+                ],
+                [
+                    4327,
+                    710
+                ],
+                [
+                    4268,
+                    710
+                ]
+            ],
+            "rec_score": 0.998578667640686
+        },
+        {
+            "content": "28",
+            "det_score": 0.7926916416728699,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1535,
+                    95
+                ],
+                [
+                    1776,
+                    70
+                ],
+                [
+                    1793,
+                    252
+                ],
+                [
+                    1553,
+                    277
+                ]
+            ],
+            "rec_score": 0.4577501118183136
+        }
+    ]
+}

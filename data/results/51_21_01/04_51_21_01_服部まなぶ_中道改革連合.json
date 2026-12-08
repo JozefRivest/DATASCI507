@@ -1,0 +1,2120 @@
+{
+    "figures": [
+        {
+            "box": [
+                14,
+                30,
+                917,
+                362
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        19,
+                        55,
+                        891,
+                        344
+                    ],
+                    "contents": "減税で負担軽減 !\n7\n手取りを増やし\n家計を守る。○中道\n連合\n改革\nCentrist Roform Allionce",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": "section_headings"
+                }
+            ]
+        },
+        {
+            "box": [
+                14,
+                615,
+                102,
+                763
+            ],
+            "direction": "horizontal",
+            "order": 7,
+            "paragraphs": [
+                {
+                    "box": [
+                        4,
+                        611,
+                        112,
+                        750
+                    ],
+                    "contents": "2",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                962,
+                32,
+                1191,
+                357
+            ],
+            "direction": "horizontal",
+            "order": 43,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                22,
+                389,
+                460,
+                424
+            ],
+            "contents": "●食料品の消費税、一時0%に",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                22,
+                432,
+                872,
+                469
+            ],
+            "contents": "●物価上昇を超える、働きに見合った賃金水準の引き上げ",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                22,
+                477,
+                521,
+                512
+            ],
+            "contents": "●自動車関係諸税の軽減と簡素化",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                22,
+                520,
+                920,
+                556
+            ],
+            "contents": "●所得に応じた「給付付き税額控除」(消費税還付制度)の導入",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                21,
+                563,
+                816,
+                600
+            ],
+            "contents": "●「130万円の壁」を埋める、就労支援給付制度の導入",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                23,
+                613,
+                911,
+                670
+            ],
+            "contents": "氷河期世代問題は政治主導で解決",
+            "direction": "horizontal",
+            "order": 6,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                7,
+                762,
+                106,
+                901
+            ],
+            "contents": "3",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                110,
+                680,
+                605,
+                714
+            ],
+            "contents": "●低年金状態を補完する制度の設計",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                110,
+                722,
+                860,
+                756
+            ],
+            "contents": "●職業訓練、正規雇用のほか、創業や就農などへの支援",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                107,
+                772,
+                875,
+                824
+            ],
+            "contents": "中小企業の成長は日本経済の成長",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                109,
+                833,
+                483,
+                860
+            ],
+            "contents": "●創業からの物心画面の経営支援",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                109,
+                864,
+                430,
+                890
+            ],
+            "contents": "●インボイス制度の早期廃止",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                539,
+                835,
+                810,
+                861
+            ],
+            "contents": "●「下請けいじめ」の根絶",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                539,
+                864,
+                916,
+                891
+            ],
+            "contents": "●中小企業の社会保険料負担軽減",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                108,
+                894,
+                829,
+                921
+            ],
+            "contents": "●納税者権利憲章、関連法の早期制定 ●起業家教育の実施、充実",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                102,
+                947,
+                382,
+                1011
+            ],
+            "contents": "包括(インクルーシブ)\n社会の実現",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                33,
+                1037,
+                258,
+                1065
+            ],
+            "contents": "●教育の無償化拡大",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                33,
+                1073,
+                417,
+                1102
+            ],
+            "contents": "●ジェンダー平等、多文化共生社会",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                81,
+                1127,
+                397,
+                1190
+            ],
+            "contents": "医療·介護·福祉の現場で\n働く人の処遇改善",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                32,
+                1214,
+                397,
+                1243
+            ],
+            "contents": "●職員の賃金引き上げ、負担軽減",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                32,
+                1251,
+                448,
+                1280
+            ],
+            "contents": "●キャリアアップ、スキルアップの支援",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                32,
+                1288,
+                427,
+                1317
+            ],
+            "contents": "●離職ゼロに向けた取り組みの強化",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                30,
+                1416,
+                83,
+                1439
+            ],
+            "contents": "学歴",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                27,
+                1497,
+                85,
+                1523
+            ],
+            "contents": "職歴",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                505,
+                962,
+                895,
+                994
+            ],
+            "contents": "日常生活や物流、観光を便利に",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                484,
+                1036,
+                911,
+                1065
+            ],
+            "contents": "●通勤·通学時間帯の混雑、渋滞の緩和",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                483,
+                1074,
+                913,
+                1102
+            ],
+            "contents": "●誰もが安心して暮らせる公共交通の整備",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                599,
+                1142,
+                803,
+                1173
+            ],
+            "contents": "本気の政治改革",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                483,
+                1215,
+                795,
+                1243
+            ],
+            "contents": "●企業·団体献金の厳格規制",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                483,
+                1252,
+                855,
+                1280
+            ],
+            "contents": "●平和憲法を活かす議論を進める",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                329,
+                1335,
+                637,
+                1370
+            ],
+            "contents": "くらしを真ん中へ!",
+            "direction": "horizontal",
+            "order": 32,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                109,
+                1391,
+                483,
+                1413
+            ],
+            "contents": "1987年 3月\n岐阜市立伊奈波中学校卒業",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                108,
+                1416,
+                562,
+                1439
+            ],
+            "contents": "1990年 3月\n岐阜県立岐山高等学校卒業(第30期)",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                109,
+                1443,
+                444,
+                1464
+            ],
+            "contents": "1990年 4月\n岐阜大学教育学部入学",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                108,
+                1473,
+                519,
+                1496
+            ],
+            "contents": "1998年11月\n岐阜一般労働組合書記長(現職)",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                107,
+                1500,
+                511,
+                1522
+            ],
+            "contents": "2017年11月\n連合岐阜·岐阜地域協議会議長",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                107,
+                1524,
+                608,
+                1547
+            ],
+            "contents": "2025年 3月\n中道改革連合岐阜県第1区総支部長(現職)",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                656,
+                1392,
+                894,
+                1440
+            ],
+            "contents": "服部まなぶの活動情報は\nこちらから↓",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                637,
+                1533,
+                701,
+                1548
+            ],
+            "contents": "YouTube",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                846,
+                1533,
+                917,
+                1548
+            ],
+            "contents": "FaceBook",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                740,
+                1534,
+                813,
+                1549
+            ],
+            "contents": "Instagram",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                965,
+                379,
+                1190,
+                1475
+            ],
+            "contents": "服部まなぶ\n改革連合\n公 認\n中道\nは",
+            "direction": "horizontal",
+            "order": 44,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1010,
+                1480,
+                1148,
+                1539
+            ],
+            "contents": "54歳",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "Instagram",
+            "det_score": 0.8722886627734597,
+            "direction": "horizontal",
+            "points": [
+                [
+                    741,
+                    1534
+                ],
+                [
+                    812,
+                    1534
+                ],
+                [
+                    812,
+                    1549
+                ],
+                [
+                    741,
+                    1549
+                ]
+            ],
+            "rec_score": 0.9994266629219055
+        },
+        {
+            "content": "FaceBook",
+            "det_score": 0.8384606856078565,
+            "direction": "horizontal",
+            "points": [
+                [
+                    846,
+                    1533
+                ],
+                [
+                    917,
+                    1533
+                ],
+                [
+                    917,
+                    1548
+                ],
+                [
+                    846,
+                    1548
+                ]
+            ],
+            "rec_score": 0.998192310333252
+        },
+        {
+            "content": "YouTube",
+            "det_score": 0.8382407256766505,
+            "direction": "horizontal",
+            "points": [
+                [
+                    636,
+                    1533
+                ],
+                [
+                    701,
+                    1533
+                ],
+                [
+                    701,
+                    1548
+                ],
+                [
+                    636,
+                    1548
+                ]
+            ],
+            "rec_score": 0.9978077411651611
+        },
+        {
+            "content": "中道改革連合岐阜県第1区総支部長(現職)",
+            "det_score": 0.8828789435725498,
+            "direction": "horizontal",
+            "points": [
+                [
+                    251,
+                    1526
+                ],
+                [
+                    605,
+                    1527
+                ],
+                [
+                    605,
+                    1545
+                ],
+                [
+                    251,
+                    1544
+                ]
+            ],
+            "rec_score": 0.9907211661338806
+        },
+        {
+            "content": "2025年 3月",
+            "det_score": 0.8641381831102336,
+            "direction": "horizontal",
+            "points": [
+                [
+                    107,
+                    1526
+                ],
+                [
+                    225,
+                    1526
+                ],
+                [
+                    225,
+                    1546
+                ],
+                [
+                    107,
+                    1546
+                ]
+            ],
+            "rec_score": 0.9999116659164429
+        },
+        {
+            "content": "連合岐阜·岐阜地域協議会議長",
+            "det_score": 0.9140037185402113,
+            "direction": "horizontal",
+            "points": [
+                [
+                    250,
+                    1500
+                ],
+                [
+                    509,
+                    1501
+                ],
+                [
+                    509,
+                    1520
+                ],
+                [
+                    250,
+                    1519
+                ]
+            ],
+            "rec_score": 0.9989727735519409
+        },
+        {
+            "content": "2017年11月",
+            "det_score": 0.8764506353132697,
+            "direction": "horizontal",
+            "points": [
+                [
+                    107,
+                    1500
+                ],
+                [
+                    224,
+                    1500
+                ],
+                [
+                    224,
+                    1521
+                ],
+                [
+                    107,
+                    1521
+                ]
+            ],
+            "rec_score": 0.9999521970748901
+        },
+        {
+            "content": "職歴",
+            "det_score": 0.8929258274863846,
+            "direction": "horizontal",
+            "points": [
+                [
+                    23,
+                    1494
+                ],
+                [
+                    89,
+                    1494
+                ],
+                [
+                    89,
+                    1527
+                ],
+                [
+                    23,
+                    1527
+                ]
+            ],
+            "rec_score": 0.998062252998352
+        },
+        {
+            "content": "54歳",
+            "det_score": 0.899407550360946,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1006,
+                    1475
+                ],
+                [
+                    1153,
+                    1475
+                ],
+                [
+                    1153,
+                    1543
+                ],
+                [
+                    1006,
+                    1543
+                ]
+            ],
+            "rec_score": 0.9998483657836914
+        },
+        {
+            "content": "岐阜一般労働組合書記長(現職)",
+            "det_score": 0.8312662208606214,
+            "direction": "horizontal",
+            "points": [
+                [
+                    252,
+                    1475
+                ],
+                [
+                    515,
+                    1475
+                ],
+                [
+                    515,
+                    1493
+                ],
+                [
+                    252,
+                    1493
+                ]
+            ],
+            "rec_score": 0.719970703125
+        },
+        {
+            "content": "1998年11月",
+            "det_score": 0.8595783445411004,
+            "direction": "horizontal",
+            "points": [
+                [
+                    108,
+                    1474
+                ],
+                [
+                    224,
+                    1474
+                ],
+                [
+                    224,
+                    1496
+                ],
+                [
+                    108,
+                    1496
+                ]
+            ],
+            "rec_score": 0.9999327659606934
+        },
+        {
+            "content": "岐阜大学教育学部入学",
+            "det_score": 0.8788944638848305,
+            "direction": "horizontal",
+            "points": [
+                [
+                    250,
+                    1443
+                ],
+                [
+                    444,
+                    1443
+                ],
+                [
+                    444,
+                    1464
+                ],
+                [
+                    250,
+                    1464
+                ]
+            ],
+            "rec_score": 0.9998589754104614
+        },
+        {
+            "content": "1990年 4月",
+            "det_score": 0.8303998458488234,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    1443
+                ],
+                [
+                    224,
+                    1443
+                ],
+                [
+                    224,
+                    1465
+                ],
+                [
+                    109,
+                    1465
+                ]
+            ],
+            "rec_score": 0.9999524354934692
+        },
+        {
+            "content": "こちらから↓",
+            "det_score": 0.8896619703586178,
+            "direction": "horizontal",
+            "points": [
+                [
+                    714,
+                    1418
+                ],
+                [
+                    834,
+                    1418
+                ],
+                [
+                    834,
+                    1440
+                ],
+                [
+                    714,
+                    1440
+                ]
+            ],
+            "rec_score": 0.9568642973899841
+        },
+        {
+            "content": "岐阜県立岐山高等学校卒業(第30期)",
+            "det_score": 0.8245138897263344,
+            "direction": "horizontal",
+            "points": [
+                [
+                    252,
+                    1418
+                ],
+                [
+                    559,
+                    1418
+                ],
+                [
+                    559,
+                    1436
+                ],
+                [
+                    252,
+                    1436
+                ]
+            ],
+            "rec_score": 0.9896644949913025
+        },
+        {
+            "content": "1990年 3月",
+            "det_score": 0.8573900518452593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    1417
+                ],
+                [
+                    224,
+                    1417
+                ],
+                [
+                    224,
+                    1439
+                ],
+                [
+                    109,
+                    1439
+                ]
+            ],
+            "rec_score": 0.9999226331710815
+        },
+        {
+            "content": "学歴",
+            "det_score": 0.8711944213270897,
+            "direction": "horizontal",
+            "points": [
+                [
+                    27,
+                    1413
+                ],
+                [
+                    87,
+                    1413
+                ],
+                [
+                    87,
+                    1442
+                ],
+                [
+                    27,
+                    1442
+                ]
+            ],
+            "rec_score": 0.9991042017936707
+        },
+        {
+            "content": "服部まなぶの活動情報は",
+            "det_score": 0.8387019380777986,
+            "direction": "horizontal",
+            "points": [
+                [
+                    657,
+                    1394
+                ],
+                [
+                    892,
+                    1394
+                ],
+                [
+                    892,
+                    1414
+                ],
+                [
+                    657,
+                    1414
+                ]
+            ],
+            "rec_score": 0.9984156489372253
+        },
+        {
+            "content": "岐阜市立伊奈波中学校卒業",
+            "det_score": 0.8580062276947633,
+            "direction": "horizontal",
+            "points": [
+                [
+                    252,
+                    1394
+                ],
+                [
+                    481,
+                    1394
+                ],
+                [
+                    481,
+                    1411
+                ],
+                [
+                    252,
+                    1411
+                ]
+            ],
+            "rec_score": 0.9940095543861389
+        },
+        {
+            "content": "1987年 3月",
+            "det_score": 0.8410916979876033,
+            "direction": "horizontal",
+            "points": [
+                [
+                    109,
+                    1393
+                ],
+                [
+                    225,
+                    1393
+                ],
+                [
+                    225,
+                    1413
+                ],
+                [
+                    109,
+                    1413
+                ]
+            ],
+            "rec_score": 0.9999620914459229
+        },
+        {
+            "content": "くらしを真ん中へ!",
+            "det_score": 0.8758230853809452,
+            "direction": "horizontal",
+            "points": [
+                [
+                    331,
+                    1337
+                ],
+                [
+                    636,
+                    1337
+                ],
+                [
+                    636,
+                    1367
+                ],
+                [
+                    331,
+                    1367
+                ]
+            ],
+            "rec_score": 0.7867714762687683
+        },
+        {
+            "content": "●離職ゼロに向けた取り組みの強化",
+            "det_score": 0.8543254777202158,
+            "direction": "horizontal",
+            "points": [
+                [
+                    34,
+                    1291
+                ],
+                [
+                    425,
+                    1291
+                ],
+                [
+                    425,
+                    1315
+                ],
+                [
+                    34,
+                    1315
+                ]
+            ],
+            "rec_score": 0.9678217172622681
+        },
+        {
+            "content": "●平和憲法を活かす議論を進める",
+            "det_score": 0.8677950810548251,
+            "direction": "horizontal",
+            "points": [
+                [
+                    485,
+                    1254
+                ],
+                [
+                    853,
+                    1254
+                ],
+                [
+                    853,
+                    1277
+                ],
+                [
+                    485,
+                    1277
+                ]
+            ],
+            "rec_score": 0.9904508590698242
+        },
+        {
+            "content": "●キャリアアップ、スキルアップの支援",
+            "det_score": 0.8615202613128924,
+            "direction": "horizontal",
+            "points": [
+                [
+                    33,
+                    1253
+                ],
+                [
+                    449,
+                    1253
+                ],
+                [
+                    449,
+                    1279
+                ],
+                [
+                    33,
+                    1279
+                ]
+            ],
+            "rec_score": 0.998586893081665
+        },
+        {
+            "content": "●企業·団体献金の厳格規制",
+            "det_score": 0.8512935128614318,
+            "direction": "horizontal",
+            "points": [
+                [
+                    485,
+                    1217
+                ],
+                [
+                    792,
+                    1217
+                ],
+                [
+                    792,
+                    1241
+                ],
+                [
+                    485,
+                    1241
+                ]
+            ],
+            "rec_score": 0.9894566535949707
+        },
+        {
+            "content": "●職員の賃金引き上げ、負担軽減",
+            "det_score": 0.8532695046067238,
+            "direction": "horizontal",
+            "points": [
+                [
+                    34,
+                    1217
+                ],
+                [
+                    396,
+                    1217
+                ],
+                [
+                    396,
+                    1241
+                ],
+                [
+                    34,
+                    1241
+                ]
+            ],
+            "rec_score": 0.9983127117156982
+        },
+        {
+            "content": "働く人の処遇改善",
+            "det_score": 0.8973898448241062,
+            "direction": "horizontal",
+            "points": [
+                [
+                    126,
+                    1160
+                ],
+                [
+                    353,
+                    1160
+                ],
+                [
+                    353,
+                    1189
+                ],
+                [
+                    126,
+                    1189
+                ]
+            ],
+            "rec_score": 0.9991219639778137
+        },
+        {
+            "content": "本気の政治改革",
+            "det_score": 0.9064764648047993,
+            "direction": "horizontal",
+            "points": [
+                [
+                    600,
+                    1144
+                ],
+                [
+                    801,
+                    1144
+                ],
+                [
+                    801,
+                    1172
+                ],
+                [
+                    600,
+                    1172
+                ]
+            ],
+            "rec_score": 0.9995270371437073
+        },
+        {
+            "content": "医療·介護·福祉の現場で",
+            "det_score": 0.8743474171729253,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1128
+                ],
+                [
+                    397,
+                    1128
+                ],
+                [
+                    397,
+                    1155
+                ],
+                [
+                    83,
+                    1155
+                ]
+            ],
+            "rec_score": 0.9997636079788208
+        },
+        {
+            "content": "●誰もが安心して暮らせる公共交通の整備",
+            "det_score": 0.8786016474261625,
+            "direction": "horizontal",
+            "points": [
+                [
+                    485,
+                    1076
+                ],
+                [
+                    911,
+                    1076
+                ],
+                [
+                    911,
+                    1100
+                ],
+                [
+                    485,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9974051713943481
+        },
+        {
+            "content": "●ジェンダー平等、多文化共生社会",
+            "det_score": 0.8924439849522245,
+            "direction": "horizontal",
+            "points": [
+                [
+                    34,
+                    1074
+                ],
+                [
+                    415,
+                    1075
+                ],
+                [
+                    415,
+                    1100
+                ],
+                [
+                    34,
+                    1099
+                ]
+            ],
+            "rec_score": 0.9984132051467896
+        },
+        {
+            "content": "●通勤·通学時間帯の混雑、渋滞の緩和",
+            "det_score": 0.865786720752464,
+            "direction": "horizontal",
+            "points": [
+                [
+                    485,
+                    1039
+                ],
+                [
+                    908,
+                    1038
+                ],
+                [
+                    908,
+                    1062
+                ],
+                [
+                    485,
+                    1063
+                ]
+            ],
+            "rec_score": 0.9950068593025208
+        },
+        {
+            "content": "●教育の無償化拡大",
+            "det_score": 0.8952848780177364,
+            "direction": "horizontal",
+            "points": [
+                [
+                    35,
+                    1038
+                ],
+                [
+                    258,
+                    1038
+                ],
+                [
+                    258,
+                    1064
+                ],
+                [
+                    35,
+                    1064
+                ]
+            ],
+            "rec_score": 0.9981717467308044
+        },
+        {
+            "content": "社会の実現",
+            "det_score": 0.9104796269985386,
+            "direction": "horizontal",
+            "points": [
+                [
+                    169,
+                    979
+                ],
+                [
+                    317,
+                    979
+                ],
+                [
+                    317,
+                    1010
+                ],
+                [
+                    169,
+                    1010
+                ]
+            ],
+            "rec_score": 0.9997454285621643
+        },
+        {
+            "content": "日常生活や物流、観光を便利に",
+            "det_score": 0.867982718060874,
+            "direction": "horizontal",
+            "points": [
+                [
+                    508,
+                    965
+                ],
+                [
+                    892,
+                    965
+                ],
+                [
+                    892,
+                    991
+                ],
+                [
+                    508,
+                    991
+                ]
+            ],
+            "rec_score": 0.9997067451477051
+        },
+        {
+            "content": "包括(インクルーシブ)",
+            "det_score": 0.8820007434275581,
+            "direction": "horizontal",
+            "points": [
+                [
+                    104,
+                    949
+                ],
+                [
+                    380,
+                    949
+                ],
+                [
+                    380,
+                    975
+                ],
+                [
+                    104,
+                    975
+                ]
+            ],
+            "rec_score": 0.9966689944267273
+        },
+        {
+            "content": "●納税者権利憲章、関連法の早期制定 ●起業家教育の実施、充実",
+            "det_score": 0.8625948527438401,
+            "direction": "horizontal",
+            "points": [
+                [
+                    111,
+                    893
+                ],
+                [
+                    826,
+                    895
+                ],
+                [
+                    826,
+                    921
+                ],
+                [
+                    111,
+                    919
+                ]
+            ],
+            "rec_score": 0.976188063621521
+        },
+        {
+            "content": "●中小企業の社会保険料負担軽減",
+            "det_score": 0.8522435147290126,
+            "direction": "horizontal",
+            "points": [
+                [
+                    541,
+                    866
+                ],
+                [
+                    915,
+                    866
+                ],
+                [
+                    915,
+                    890
+                ],
+                [
+                    541,
+                    890
+                ]
+            ],
+            "rec_score": 0.9990993142127991
+        },
+        {
+            "content": "●インボイス制度の早期廃止",
+            "det_score": 0.871436034982376,
+            "direction": "horizontal",
+            "points": [
+                [
+                    111,
+                    865
+                ],
+                [
+                    429,
+                    865
+                ],
+                [
+                    429,
+                    889
+                ],
+                [
+                    111,
+                    889
+                ]
+            ],
+            "rec_score": 0.9934951066970825
+        },
+        {
+            "content": "●「下請けいじめ」の根絶",
+            "det_score": 0.8803504869436024,
+            "direction": "horizontal",
+            "points": [
+                [
+                    539,
+                    836
+                ],
+                [
+                    807,
+                    836
+                ],
+                [
+                    807,
+                    860
+                ],
+                [
+                    539,
+                    860
+                ]
+            ],
+            "rec_score": 0.9910662174224854
+        },
+        {
+            "content": "●創業からの物心画面の経営支援",
+            "det_score": 0.8795004796515157,
+            "direction": "horizontal",
+            "points": [
+                [
+                    113,
+                    836
+                ],
+                [
+                    482,
+                    836
+                ],
+                [
+                    482,
+                    857
+                ],
+                [
+                    113,
+                    857
+                ]
+            ],
+            "rec_score": 0.73856520652771
+        },
+        {
+            "content": "中小企業の成長は日本経済の成長",
+            "det_score": 0.8989225255653934,
+            "direction": "horizontal",
+            "points": [
+                [
+                    114,
+                    774
+                ],
+                [
+                    873,
+                    772
+                ],
+                [
+                    873,
+                    821
+                ],
+                [
+                    114,
+                    823
+                ]
+            ],
+            "rec_score": 0.9999393224716187
+        },
+        {
+            "content": "3",
+            "det_score": 0.7349914551700939,
+            "direction": "horizontal",
+            "points": [
+                [
+                    7,
+                    762
+                ],
+                [
+                    106,
+                    762
+                ],
+                [
+                    106,
+                    901
+                ],
+                [
+                    7,
+                    901
+                ]
+            ],
+            "rec_score": 0.9428302645683289
+        },
+        {
+            "content": "●職業訓練、正規雇用のほか、創業や就農などへの支援",
+            "det_score": 0.8879261742302235,
+            "direction": "horizontal",
+            "points": [
+                [
+                    113,
+                    724
+                ],
+                [
+                    859,
+                    724
+                ],
+                [
+                    859,
+                    753
+                ],
+                [
+                    113,
+                    753
+                ]
+            ],
+            "rec_score": 0.9785258769989014
+        },
+        {
+            "content": "●低年金状態を補完する制度の設計",
+            "det_score": 0.87973490810812,
+            "direction": "horizontal",
+            "points": [
+                [
+                    113,
+                    682
+                ],
+                [
+                    604,
+                    682
+                ],
+                [
+                    604,
+                    712
+                ],
+                [
+                    113,
+                    712
+                ]
+            ],
+            "rec_score": 0.9904067516326904
+        },
+        {
+            "content": "2",
+            "det_score": 0.7847277439352829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4,
+                    611
+                ],
+                [
+                    112,
+                    611
+                ],
+                [
+                    112,
+                    750
+                ],
+                [
+                    4,
+                    750
+                ]
+            ],
+            "rec_score": 0.9643076062202454
+        },
+        {
+            "content": "氷河期世代問題は政治主導で解決",
+            "det_score": 0.9069798581550921,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    615
+                ],
+                [
+                    910,
+                    615
+                ],
+                [
+                    910,
+                    666
+                ],
+                [
+                    115,
+                    666
+                ]
+            ],
+            "rec_score": 0.9695563316345215
+        },
+        {
+            "content": "は",
+            "det_score": 0.5518581247186823,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1156,
+                    588
+                ],
+                [
+                    1187,
+                    588
+                ],
+                [
+                    1187,
+                    622
+                ],
+                [
+                    1156,
+                    622
+                ]
+            ],
+            "rec_score": 0.9993213415145874
+        },
+        {
+            "content": "服部まなぶ",
+            "det_score": 0.7421842281514697,
+            "direction": "vertical",
+            "points": [
+                [
+                    903,
+                    460
+                ],
+                [
+                    1224,
+                    471
+                ],
+                [
+                    1224,
+                    1535
+                ],
+                [
+                    869,
+                    1524
+                ]
+            ],
+            "rec_score": 0.16247393190860748
+        },
+        {
+            "content": "●「130万円の壁」を埋める、就労支援給付制度の導入",
+            "det_score": 0.8831535486392275,
+            "direction": "horizontal",
+            "points": [
+                [
+                    23,
+                    565
+                ],
+                [
+                    815,
+                    565
+                ],
+                [
+                    815,
+                    598
+                ],
+                [
+                    23,
+                    598
+                ]
+            ],
+            "rec_score": 0.9936864972114563
+        },
+        {
+            "content": "●所得に応じた「給付付き税額控除」(消費税還付制度)の導入",
+            "det_score": 0.8816929378361367,
+            "direction": "horizontal",
+            "points": [
+                [
+                    23,
+                    523
+                ],
+                [
+                    917,
+                    522
+                ],
+                [
+                    917,
+                    552
+                ],
+                [
+                    23,
+                    553
+                ]
+            ],
+            "rec_score": 0.9337371587753296
+        },
+        {
+            "content": "公 認",
+            "det_score": 0.8928466665862338,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1009,
+                    490
+                ],
+                [
+                    1140,
+                    490
+                ],
+                [
+                    1140,
+                    540
+                ],
+                [
+                    1009,
+                    540
+                ]
+            ],
+            "rec_score": 0.9232265949249268
+        },
+        {
+            "content": "●自動車関係諸税の軽減と簡素化",
+            "det_score": 0.8944206152639023,
+            "direction": "horizontal",
+            "points": [
+                [
+                    23,
+                    478
+                ],
+                [
+                    519,
+                    478
+                ],
+                [
+                    519,
+                    511
+                ],
+                [
+                    23,
+                    511
+                ]
+            ],
+            "rec_score": 0.9875720143318176
+        },
+        {
+            "content": "改革連合",
+            "det_score": 0.906120297630601,
+            "direction": "horizontal",
+            "points": [
+                [
+                    977,
+                    441
+                ],
+                [
+                    1168,
+                    441
+                ],
+                [
+                    1168,
+                    493
+                ],
+                [
+                    977,
+                    493
+                ]
+            ],
+            "rec_score": 0.998688817024231
+        },
+        {
+            "content": "●物価上昇を超える、働きに見合った賃金水準の引き上げ",
+            "det_score": 0.8743798101746162,
+            "direction": "horizontal",
+            "points": [
+                [
+                    23,
+                    435
+                ],
+                [
+                    870,
+                    434
+                ],
+                [
+                    870,
+                    465
+                ],
+                [
+                    23,
+                    466
+                ]
+            ],
+            "rec_score": 0.9894965887069702
+        },
+        {
+            "content": "●食料品の消費税、一時0%に",
+            "det_score": 0.8732643380151158,
+            "direction": "horizontal",
+            "points": [
+                [
+                    22,
+                    391
+                ],
+                [
+                    459,
+                    391
+                ],
+                [
+                    459,
+                    423
+                ],
+                [
+                    22,
+                    423
+                ]
+            ],
+            "rec_score": 0.9976924061775208
+        },
+        {
+            "content": "中道",
+            "det_score": 0.9098905144028839,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1011,
+                    377
+                ],
+                [
+                    1138,
+                    377
+                ],
+                [
+                    1138,
+                    446
+                ],
+                [
+                    1011,
+                    446
+                ]
+            ],
+            "rec_score": 0.9985048770904541
+        },
+        {
+            "content": "Centrist Roform Allionce",
+            "det_score": 0.7260035302599104,
+            "direction": "horizontal",
+            "points": [
+                [
+                    708,
+                    334
+                ],
+                [
+                    820,
+                    334
+                ],
+                [
+                    820,
+                    346
+                ],
+                [
+                    708,
+                    346
+                ]
+            ],
+            "rec_score": 0.14117076992988586
+        },
+        {
+            "content": "連合",
+            "det_score": 0.7599786416114804,
+            "direction": "horizontal",
+            "points": [
+                [
+                    782,
+                    278
+                ],
+                [
+                    870,
+                    278
+                ],
+                [
+                    870,
+                    340
+                ],
+                [
+                    782,
+                    340
+                ]
+            ],
+            "rec_score": 0.9864493012428284
+        },
+        {
+            "content": "家計を守る。○中道",
+            "det_score": 0.8350971861675357,
+            "direction": "horizontal",
+            "points": [
+                [
+                    74,
+                    237
+                ],
+                [
+                    814,
+                    237
+                ],
+                [
+                    814,
+                    354
+                ],
+                [
+                    74,
+                    354
+                ]
+            ],
+            "rec_score": 0.43413519859313965
+        },
+        {
+            "content": "改革",
+            "det_score": 0.7385679996069754,
+            "direction": "horizontal",
+            "points": [
+                [
+                    783,
+                    259
+                ],
+                [
+                    866,
+                    259
+                ],
+                [
+                    866,
+                    310
+                ],
+                [
+                    783,
+                    310
+                ]
+            ],
+            "rec_score": 0.9909214377403259
+        },
+        {
+            "content": "手取りを増やし",
+            "det_score": 0.8999775934578127,
+            "direction": "horizontal",
+            "points": [
+                [
+                    98,
+                    163
+                ],
+                [
+                    654,
+                    161
+                ],
+                [
+                    654,
+                    249
+                ],
+                [
+                    98,
+                    252
+                ]
+            ],
+            "rec_score": 0.9996228814125061
+        },
+        {
+            "content": "7",
+            "det_score": 0.68995329181433,
+            "direction": "horizontal",
+            "points": [
+                [
+                    15,
+                    131
+                ],
+                [
+                    83,
+                    133
+                ],
+                [
+                    80,
+                    241
+                ],
+                [
+                    11,
+                    239
+                ]
+            ],
+            "rec_score": 0.5751628279685974
+        },
+        {
+            "content": "減税で負担軽減 !",
+            "det_score": 0.8980332343682609,
+            "direction": "horizontal",
+            "points": [
+                [
+                    110,
+                    51
+                ],
+                [
+                    897,
+                    49
+                ],
+                [
+                    897,
+                    158
+                ],
+                [
+                    110,
+                    160
+                ]
+            ],
+            "rec_score": 0.6088229417800903
+        }
+    ]
+}

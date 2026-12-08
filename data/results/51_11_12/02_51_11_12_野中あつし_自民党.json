@@ -1,0 +1,3135 @@
+{
+    "figures": [
+        {
+            "box": [
+                71,
+                599,
+                353,
+                759
+            ],
+            "direction": "horizontal",
+            "order": 2,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                396,
+                1145,
+                635,
+                1324
+            ],
+            "direction": "horizontal",
+            "order": 10,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1235,
+                611,
+                2086,
+                851
+            ],
+            "direction": "horizontal",
+            "order": 11,
+            "paragraphs": [
+                {
+                    "box": [
+                        1544,
+                        706,
+                        1634,
+                        764
+                    ],
+                    "contents": ": 予算",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1788,
+                        639,
+                        2066,
+                        702
+                    ],
+                    "contents": "予算は国が",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1774,
+                        723,
+                        2085,
+                        777
+                    ],
+                    "contents": "政策は争力が",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1207,
+                964,
+                2087,
+                1315
+            ],
+            "direction": "horizontal",
+            "order": 13,
+            "paragraphs": [
+                {
+                    "box": [
+                        1306,
+                        1078,
+                        1432,
+                        1120
+                    ],
+                    "contents": "熊谷市",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1383,
+                        1142,
+                        1442,
+                        1169
+                    ],
+                    "contents": "政策",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1280,
+                        1205,
+                        1452,
+                        1274
+                    ],
+                    "contents": "地域電子マネー\nクマ PAY",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1503,
+                        1078,
+                        1626,
+                        1120
+                    ],
+                    "contents": "行田市",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1579,
+                        1141,
+                        1634,
+                        1170
+                    ],
+                    "contents": "政策",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1510,
+                        1220,
+                        1614,
+                        1256
+                    ],
+                    "contents": "商品券",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1691,
+                        1078,
+                        1819,
+                        1121
+                    ],
+                    "contents": "羽生市",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1775,
+                        1142,
+                        1835,
+                        1169
+                    ],
+                    "contents": "政策",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1682,
+                        1207,
+                        1833,
+                        1235
+                    ],
+                    "contents": "水道基本料金",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1695,
+                        1228,
+                        1821,
+                        1283
+                    ],
+                    "contents": "免除",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1890,
+                        1077,
+                        2014,
+                        1119
+                    ],
+                    "contents": "加須市",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1967,
+                        1141,
+                        2022,
+                        1169
+                    ],
+                    "contents": "政策",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1895,
+                        1222,
+                        2019,
+                        1255
+                    ],
+                    "contents": "サービス券",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2443,
+                712,
+                2661,
+                825
+            ],
+            "direction": "horizontal",
+            "order": 16,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3067,
+                700,
+                3228,
+                829
+            ],
+            "direction": "horizontal",
+            "order": 22,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3004,
+                1164,
+                3238,
+                1289
+            ],
+            "direction": "horizontal",
+            "order": 24,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                4033,
+                55,
+                4373,
+                511
+            ],
+            "direction": "horizontal",
+            "order": 36,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3935,
+                568,
+                4439,
+                1321
+            ],
+            "direction": "horizontal",
+            "order": 37,
+            "paragraphs": [
+                {
+                    "box": [
+                        3935,
+                        570,
+                        4430,
+                        1321
+                    ],
+                    "contents": "自民党公認\n野中\nあつし",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                100,
+                88,
+                3865,
+                373
+            ],
+            "contents": "地域をめぐり地域の声をかたちにする",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                146,
+                419,
+                2038,
+                595
+            ],
+            "contents": "物価高応費で生活を守る",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                105,
+                768,
+                315,
+                872
+            ],
+            "contents": "こども1人当たり\n給付額\n一律2万円",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                574,
+                644,
+                1070,
+                699
+            ],
+            "contents": "子育て応援手当2万円",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                360,
+                724,
+                1175,
+                871
+            ],
+            "contents": "物価高の影響を強く受けている子育て世代を力強く支援する\nとともに、我が国の子どもたちの健やかな成長を後押しする観\n点から、「物価高子育て応援手当」を支給いたします。高校生年\n代までの子どもを対象に、各自治体を通じて支給を行います。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                208,
+                914,
+                581,
+                969
+            ],
+            "contents": "地域企業を支援",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                739,
+                917,
+                1187,
+                971
+            ],
+            "contents": "未来への投資をする",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                678,
+                998,
+                1174,
+                1294
+            ],
+            "contents": "2025年度補正予算で約6兆\n4.330億円を計上し、Al·半導体、宇\n宙戦略、国土強靭化、サイバー対策\nなど未来への戦略投資を推進しま\nす。先端技術·スタートアップ支援\n文化芸術·スポーツ振興にも注力し、\n未来への投資を着実に推進し、日本\nの存在感を高めます。",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                116,
+                997,
+                613,
+                1319
+            ],
+            "contents": "米国との関税の影響を受ける中小企\n業に対して、資金のやりくりを助け\nる支援をしていきます。また、影響を\n受けた中小·小規模事業者が、新しい\n設備を導入しやすくな\nる対策を行い、地域の\n企業の経営を支援し\nてきます。",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1392,
+                860,
+                1925,
+                943
+            ],
+            "contents": "じゅうてんしえんちほうこうふきん\n重点支援地方交付金",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                2248,
+                436,
+                2550,
+                496
+            ],
+            "contents": "利根川新橋",
+            "direction": "horizontal",
+            "order": 14,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2152,
+                519,
+                2650,
+                828
+            ],
+            "contents": "利根川新橋の早期完成に向け、\n行田市酒巻から熊谷市間々田に\n至る利根川右岸の強化堤防延伸\nをキーポイントとして、国土交\n通省と連携を深め\nながら整備を推進\n四日田\nしてまいります。\n1999",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                2314,
+                888,
+                2491,
+                947
+            ],
+            "contents": "農 業",
+            "direction": "horizontal",
+            "order": 17,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2153,
+                971,
+                2650,
+                1279
+            ],
+            "contents": "埼玉県有数の米麦の産地と知ら\nれる加須や能谷 行田 羽生では\n生産基盤の整備や担い手対策力\n必要です。今後農業従事者の支\n援を拡充し、各地\n域の産業拡大につ\nなげてまいります。",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                2853,
+                437,
+                3092,
+                495
+            ],
+            "contents": "道路整備",
+            "direction": "horizontal",
+            "order": 19,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2722,
+                518,
+                3212,
+                828
+            ],
+            "contents": "上尾道路全線の開通および新大宮\n上尾道路の整備については近隣市\nと連携して要望を行ってきまし\nた。今後は「県北に高速道路を」と\nいう大きな希望に向け\nて、実現に向けた要望を\n継続してまいります。",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                2885,
+                888,
+                3065,
+                949
+            ],
+            "contents": "治 水",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                2719,
+                968,
+                3216,
+                1296
+            ],
+            "contents": "近年の気候変動による激甚化、頻\n発化する自然災害から地元(国)を\n守るため、長年治水対策をライフ\nワークにしています。治水事業は、\n住民の安心安全を\n守る為だけではな\nく、地域経済にも\n寄与しています。",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                3295,
+                432,
+                3549,
+                475
+            ],
+            "contents": "プロフィール",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                3292,
+                506,
+                3775,
+                686
+            ],
+            "contents": "昭和51年11月17日生まれ\n慶應義塾大学卒業\n埼玉県議会議員(2期)\n平成24年衆議院選初当選(5期)",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                3292,
+                705,
+                3842,
+                749
+            ],
+            "contents": "文部科学副大臣 農林水産副大臣",
+            "direction": "horizontal",
+            "order": 27,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3294,
+                768,
+                3771,
+                948
+            ],
+            "contents": "衆議院農林水産委員長\n自民党副幹事長 等歴任\n利根川治水同盟副会長\n自民党ケアラー議員連盟幹事長",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                3308,
+                973,
+                3677,
+                1004
+            ],
+            "contents": "野中あつし公式ホームページ",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                3319,
+                1027,
+                3679,
+                1067
+            ],
+            "contents": "野中あつし\nQ 検索",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                3330,
+                1116,
+                3803,
+                1162
+            ],
+            "contents": "私たちも応援しています",
+            "direction": "horizontal",
+            "order": 31,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                3271,
+                1185,
+                3845,
+                1234
+            ],
+            "contents": "熊谷市長 小林 哲也 行田市長 行田 邦子",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                3384,
+                1228,
+                3553,
+                1271
+            ],
+            "contents": "かくた もりよし、",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                3684,
+                1228,
+                3840,
+                1269
+            ],
+            "contents": "かわた こうめい.",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                3284,
+                1264,
+                3848,
+                1303
+            ],
+            "contents": "加須市長 角田 守良 羽生市長 河田 晃明",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "加須市長 角田 守良 羽生市長 河田 晃明",
+            "det_score": 0.8601981273513318,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3277,
+                    1260
+                ],
+                [
+                    3848,
+                    1260
+                ],
+                [
+                    3848,
+                    1303
+                ],
+                [
+                    3277,
+                    1303
+                ]
+            ],
+            "rec_score": 0.9884568452835083
+        },
+        {
+            "content": "寄与しています。",
+            "det_score": 0.922358492152945,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    1260
+                ],
+                [
+                    2962,
+                    1260
+                ],
+                [
+                    2962,
+                    1295
+                ],
+                [
+                    2721,
+                    1295
+                ]
+            ],
+            "rec_score": 0.999728798866272
+        },
+        {
+            "content": "の存在感を高めます。",
+            "det_score": 0.7867400976888677,
+            "direction": "horizontal",
+            "points": [
+                [
+                    677,
+                    1260
+                ],
+                [
+                    970,
+                    1260
+                ],
+                [
+                    970,
+                    1295
+                ],
+                [
+                    677,
+                    1295
+                ]
+            ],
+            "rec_score": 0.9997567534446716
+        },
+        {
+            "content": "てきます。",
+            "det_score": 0.8866499006604226,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1260
+                ],
+                [
+                    256,
+                    1260
+                ],
+                [
+                    256,
+                    1295
+                ],
+                [
+                    118,
+                    1295
+                ]
+            ],
+            "rec_score": 0.9999463558197021
+        },
+        {
+            "content": "なげてまいります。",
+            "det_score": 0.8641787747228118,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    1245
+                ],
+                [
+                    2426,
+                    1245
+                ],
+                [
+                    2426,
+                    1280
+                ],
+                [
+                    2156,
+                    1280
+                ]
+            ],
+            "rec_score": 0.9998151063919067
+        },
+        {
+            "content": "クマ PAY",
+            "det_score": 0.8611058736054594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1279,
+                    1237
+                ],
+                [
+                    1445,
+                    1237
+                ],
+                [
+                    1445,
+                    1271
+                ],
+                [
+                    1279,
+                    1271
+                ]
+            ],
+            "rec_score": 0.9986999034881592
+        },
+        {
+            "content": "免除",
+            "det_score": 0.8081611169107032,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1695,
+                    1228
+                ],
+                [
+                    1821,
+                    1228
+                ],
+                [
+                    1821,
+                    1283
+                ],
+                [
+                    1695,
+                    1283
+                ]
+            ],
+            "rec_score": 0.6727104783058167
+        },
+        {
+            "content": "かわた こうめい.",
+            "det_score": 0.53833902951351,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3684,
+                    1234
+                ],
+                [
+                    3838,
+                    1228
+                ],
+                [
+                    3840,
+                    1262
+                ],
+                [
+                    3686,
+                    1269
+                ]
+            ],
+            "rec_score": 0.391874223947525
+        },
+        {
+            "content": "かくた もりよし、",
+            "det_score": 0.5737792129688595,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3384,
+                    1228
+                ],
+                [
+                    3553,
+                    1228
+                ],
+                [
+                    3553,
+                    1271
+                ],
+                [
+                    3384,
+                    1271
+                ]
+            ],
+            "rec_score": 0.16459514200687408
+        },
+        {
+            "content": "あつし",
+            "det_score": 0.7641810256763455,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4030,
+                    1189
+                ],
+                [
+                    4411,
+                    1200
+                ],
+                [
+                    4408,
+                    1327
+                ],
+                [
+                    4026,
+                    1316
+                ]
+            ],
+            "rec_score": 0.9111819863319397
+        },
+        {
+            "content": "未来への投資を着実に推進し、日本",
+            "det_score": 0.8760281773284078,
+            "direction": "horizontal",
+            "points": [
+                [
+                    683,
+                    1225
+                ],
+                [
+                    1169,
+                    1225
+                ],
+                [
+                    1169,
+                    1251
+                ],
+                [
+                    683,
+                    1251
+                ]
+            ],
+            "rec_score": 0.983163595199585
+        },
+        {
+            "content": "企業の経営を支援し",
+            "det_score": 0.8254667141387615,
+            "direction": "horizontal",
+            "points": [
+                [
+                    115,
+                    1222
+                ],
+                [
+                    410,
+                    1222
+                ],
+                [
+                    410,
+                    1257
+                ],
+                [
+                    115,
+                    1257
+                ]
+            ],
+            "rec_score": 0.8809947371482849
+        },
+        {
+            "content": "く、地域経済にも",
+            "det_score": 0.7844613186036697,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    1214
+                ],
+                [
+                    2999,
+                    1214
+                ],
+                [
+                    2999,
+                    1257
+                ],
+                [
+                    2721,
+                    1257
+                ]
+            ],
+            "rec_score": 0.9936237931251526
+        },
+        {
+            "content": "サービス券",
+            "det_score": 0.8973303350889793,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1877,
+                    1214
+                ],
+                [
+                    2018,
+                    1214
+                ],
+                [
+                    2018,
+                    1260
+                ],
+                [
+                    1877,
+                    1260
+                ]
+            ],
+            "rec_score": 0.9995098114013672
+        },
+        {
+            "content": "商品券",
+            "det_score": 0.8538862678422231,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1501,
+                    1214
+                ],
+                [
+                    1616,
+                    1214
+                ],
+                [
+                    1616,
+                    1260
+                ],
+                [
+                    1501,
+                    1260
+                ]
+            ],
+            "rec_score": 0.9994934797286987
+        },
+        {
+            "content": "水道基本料金",
+            "det_score": 0.7814853203690741,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1672,
+                    1202
+                ],
+                [
+                    1830,
+                    1202
+                ],
+                [
+                    1830,
+                    1237
+                ],
+                [
+                    1672,
+                    1237
+                ]
+            ],
+            "rec_score": 0.9997999668121338
+        },
+        {
+            "content": "域の産業拡大につ",
+            "det_score": 0.8727285813499283,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    1199
+                ],
+                [
+                    2431,
+                    1199
+                ],
+                [
+                    2431,
+                    1234
+                ],
+                [
+                    2156,
+                    1234
+                ]
+            ],
+            "rec_score": 0.9994886517524719
+        },
+        {
+            "content": "地域電子マネー",
+            "det_score": 0.7579062791286167,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1270,
+                    1196
+                ],
+                [
+                    1436,
+                    1196
+                ],
+                [
+                    1436,
+                    1243
+                ],
+                [
+                    1270,
+                    1243
+                ]
+            ],
+            "rec_score": 0.7046298980712891
+        },
+        {
+            "content": "熊谷市長 小林 哲也 行田市長 行田 邦子",
+            "det_score": 0.7716647951234383,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3271,
+                    1188
+                ],
+                [
+                    3845,
+                    1185
+                ],
+                [
+                    3845,
+                    1231
+                ],
+                [
+                    3272,
+                    1234
+                ]
+            ],
+            "rec_score": 0.9723106026649475
+        },
+        {
+            "content": "文化芸術·スポーツ振興にも注力し、",
+            "det_score": 0.8748905334744725,
+            "direction": "horizontal",
+            "points": [
+                [
+                    683,
+                    1188
+                ],
+                [
+                    1166,
+                    1188
+                ],
+                [
+                    1166,
+                    1214
+                ],
+                [
+                    683,
+                    1214
+                ]
+            ],
+            "rec_score": 0.5243699550628662
+        },
+        {
+            "content": "る対策を行い、地域の",
+            "det_score": 0.7837031829500302,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1185
+                ],
+                [
+                    416,
+                    1185
+                ],
+                [
+                    416,
+                    1219
+                ],
+                [
+                    118,
+                    1219
+                ]
+            ],
+            "rec_score": 0.999910831451416
+        },
+        {
+            "content": "守る為だけではな",
+            "det_score": 0.8876353572773678,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2718,
+                    1173
+                ],
+                [
+                    2999,
+                    1173
+                ],
+                [
+                    2999,
+                    1217
+                ],
+                [
+                    2718,
+                    1217
+                ]
+            ],
+            "rec_score": 0.9996955990791321
+        },
+        {
+            "content": "援を拡充し、各地",
+            "det_score": 0.8603526483977205,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    1153
+                ],
+                [
+                    2434,
+                    1153
+                ],
+                [
+                    2434,
+                    1188
+                ],
+                [
+                    2156,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9897999167442322
+        },
+        {
+            "content": "す。先端技術·スタートアップ支援",
+            "det_score": 0.895106510674379,
+            "direction": "horizontal",
+            "points": [
+                [
+                    683,
+                    1150
+                ],
+                [
+                    1164,
+                    1150
+                ],
+                [
+                    1164,
+                    1176
+                ],
+                [
+                    683,
+                    1176
+                ]
+            ],
+            "rec_score": 0.9975902438163757
+        },
+        {
+            "content": "設備を導入しやすくな",
+            "det_score": 0.915518254788508,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1147
+                ],
+                [
+                    427,
+                    1147
+                ],
+                [
+                    427,
+                    1182
+                ],
+                [
+                    118,
+                    1182
+                ]
+            ],
+            "rec_score": 0.999914288520813
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8321140107253323,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1962,
+                    1136
+                ],
+                [
+                    2026,
+                    1136
+                ],
+                [
+                    2026,
+                    1173
+                ],
+                [
+                    1962,
+                    1173
+                ]
+            ],
+            "rec_score": 0.9999297857284546
+        },
+        {
+            "content": "政策",
+            "det_score": 0.7859744256734849,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1768,
+                    1136
+                ],
+                [
+                    1833,
+                    1136
+                ],
+                [
+                    1833,
+                    1176
+                ],
+                [
+                    1768,
+                    1176
+                ]
+            ],
+            "rec_score": 0.9998514652252197
+        },
+        {
+            "content": "政策",
+            "det_score": 0.825491805523634,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1568,
+                    1136
+                ],
+                [
+                    1639,
+                    1136
+                ],
+                [
+                    1639,
+                    1176
+                ],
+                [
+                    1568,
+                    1176
+                ]
+            ],
+            "rec_score": 0.999714732170105
+        },
+        {
+            "content": "政策",
+            "det_score": 0.7849619473281659,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1377,
+                    1136
+                ],
+                [
+                    1445,
+                    1136
+                ],
+                [
+                    1445,
+                    1173
+                ],
+                [
+                    1377,
+                    1173
+                ]
+            ],
+            "rec_score": 0.9999749660491943
+        },
+        {
+            "content": "住民の安心安全を",
+            "det_score": 0.8652290254141445,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2718,
+                    1130
+                ],
+                [
+                    2999,
+                    1130
+                ],
+                [
+                    2999,
+                    1173
+                ],
+                [
+                    2718,
+                    1173
+                ]
+            ],
+            "rec_score": 0.9998767375946045
+        },
+        {
+            "content": "私たちも応援しています",
+            "det_score": 0.8287960127433319,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3333,
+                    1115
+                ],
+                [
+                    3800,
+                    1115
+                ],
+                [
+                    3800,
+                    1159
+                ],
+                [
+                    3333,
+                    1159
+                ]
+            ],
+            "rec_score": 0.9976316690444946
+        },
+        {
+            "content": "など未来への戦略投資を推進しま",
+            "det_score": 0.8773281825844541,
+            "direction": "horizontal",
+            "points": [
+                [
+                    680,
+                    1112
+                ],
+                [
+                    1169,
+                    1112
+                ],
+                [
+                    1169,
+                    1138
+                ],
+                [
+                    680,
+                    1138
+                ]
+            ],
+            "rec_score": 0.9958901405334473
+        },
+        {
+            "content": "受けた中小·小規模事業者が、新しい",
+            "det_score": 0.8524036320103775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    121,
+                    1112
+                ],
+                [
+                    607,
+                    1112
+                ],
+                [
+                    607,
+                    1138
+                ],
+                [
+                    121,
+                    1138
+                ]
+            ],
+            "rec_score": 0.9175638556480408
+        },
+        {
+            "content": "必要です。今後農業従事者の支",
+            "det_score": 0.8139790523935247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    1107
+                ],
+                [
+                    2645,
+                    1107
+                ],
+                [
+                    2645,
+                    1141
+                ],
+                [
+                    2156,
+                    1141
+                ]
+            ],
+            "rec_score": 0.9995453953742981
+        },
+        {
+            "content": "ワークにしています。治水事業は、",
+            "det_score": 0.7679343230452021,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    1092
+                ],
+                [
+                    3204,
+                    1092
+                ],
+                [
+                    3204,
+                    1127
+                ],
+                [
+                    2721,
+                    1127
+                ]
+            ],
+            "rec_score": 0.9984287023544312
+        },
+        {
+            "content": "熊谷市",
+            "det_score": 0.9211054056309738,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1301,
+                    1075
+                ],
+                [
+                    1433,
+                    1075
+                ],
+                [
+                    1433,
+                    1121
+                ],
+                [
+                    1301,
+                    1121
+                ]
+            ],
+            "rec_score": 0.9999890327453613
+        },
+        {
+            "content": "加須市",
+            "det_score": 0.8587957983519755,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1880,
+                    1069
+                ],
+                [
+                    2015,
+                    1069
+                ],
+                [
+                    2015,
+                    1124
+                ],
+                [
+                    1880,
+                    1124
+                ]
+            ],
+            "rec_score": 0.9999289512634277
+        },
+        {
+            "content": "羽生市",
+            "det_score": 0.826268172904149,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1686,
+                    1069
+                ],
+                [
+                    1824,
+                    1069
+                ],
+                [
+                    1824,
+                    1124
+                ],
+                [
+                    1686,
+                    1124
+                ]
+            ],
+            "rec_score": 0.999969482421875
+        },
+        {
+            "content": "行田市",
+            "det_score": 0.8500774288701701,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1490,
+                    1066
+                ],
+                [
+                    1633,
+                    1066
+                ],
+                [
+                    1633,
+                    1130
+                ],
+                [
+                    1490,
+                    1130
+                ]
+            ],
+            "rec_score": 0.9997589588165283
+        },
+        {
+            "content": "宙戦略、国土強靭化、サイバー対策",
+            "det_score": 0.8566080815814975,
+            "direction": "horizontal",
+            "points": [
+                [
+                    677,
+                    1072
+                ],
+                [
+                    1172,
+                    1072
+                ],
+                [
+                    1172,
+                    1107
+                ],
+                [
+                    677,
+                    1107
+                ]
+            ],
+            "rec_score": 0.8926924467086792
+        },
+        {
+            "content": "る支援をしていきます。また、影響を",
+            "det_score": 0.8682283367877617,
+            "direction": "horizontal",
+            "points": [
+                [
+                    121,
+                    1072
+                ],
+                [
+                    607,
+                    1072
+                ],
+                [
+                    607,
+                    1107
+                ],
+                [
+                    121,
+                    1107
+                ]
+            ],
+            "rec_score": 0.9999239444732666
+        },
+        {
+            "content": "生産基盤の整備や担い手対策力",
+            "det_score": 0.7734883844102028,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    1058
+                ],
+                [
+                    2645,
+                    1058
+                ],
+                [
+                    2645,
+                    1092
+                ],
+                [
+                    2156,
+                    1092
+                ]
+            ],
+            "rec_score": 0.5923694372177124
+        },
+        {
+            "content": "守るため、長年治水対策をライフ",
+            "det_score": 0.8704094834574337,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    1052
+                ],
+                [
+                    3207,
+                    1052
+                ],
+                [
+                    3207,
+                    1086
+                ],
+                [
+                    2721,
+                    1086
+                ]
+            ],
+            "rec_score": 0.9978549480438232
+        },
+        {
+            "content": "4.330億円を計上し、Al·半導体、宇",
+            "det_score": 0.8694005400253302,
+            "direction": "horizontal",
+            "points": [
+                [
+                    680,
+                    1037
+                ],
+                [
+                    1166,
+                    1037
+                ],
+                [
+                    1166,
+                    1063
+                ],
+                [
+                    680,
+                    1063
+                ]
+            ],
+            "rec_score": 0.651255190372467
+        },
+        {
+            "content": "業に対して、資金のやりくりを助け",
+            "det_score": 0.8723152251566116,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1034
+                ],
+                [
+                    607,
+                    1034
+                ],
+                [
+                    607,
+                    1069
+                ],
+                [
+                    118,
+                    1069
+                ]
+            ],
+            "rec_score": 0.9988416433334351
+        },
+        {
+            "content": "Q 検索",
+            "det_score": 0.7941231285508775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3567,
+                    1023
+                ],
+                [
+                    3679,
+                    1023
+                ],
+                [
+                    3679,
+                    1069
+                ],
+                [
+                    3567,
+                    1069
+                ]
+            ],
+            "rec_score": 0.997374415397644
+        },
+        {
+            "content": "野中あつし",
+            "det_score": 0.9288555849674185,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3319,
+                    1023
+                ],
+                [
+                    3536,
+                    1023
+                ],
+                [
+                    3536,
+                    1072
+                ],
+                [
+                    3319,
+                    1072
+                ]
+            ],
+            "rec_score": 0.9984866380691528
+        },
+        {
+            "content": "れる加須や能谷 行田 羽生では",
+            "det_score": 0.9564495072553033,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2159,
+                    1017
+                ],
+                [
+                    2642,
+                    1017
+                ],
+                [
+                    2642,
+                    1043
+                ],
+                [
+                    2159,
+                    1043
+                ]
+            ],
+            "rec_score": 0.48217055201530457
+        },
+        {
+            "content": "発化する自然災害から地元(国)を",
+            "det_score": 0.7871162082597087,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    1006
+                ],
+                [
+                    3207,
+                    1006
+                ],
+                [
+                    3207,
+                    1040
+                ],
+                [
+                    2721,
+                    1040
+                ]
+            ],
+            "rec_score": 0.8619694113731384
+        },
+        {
+            "content": "2025年度補正予算で約6兆",
+            "det_score": 0.8760357655976948,
+            "direction": "horizontal",
+            "points": [
+                [
+                    677,
+                    997
+                ],
+                [
+                    1169,
+                    997
+                ],
+                [
+                    1169,
+                    1032
+                ],
+                [
+                    677,
+                    1032
+                ]
+            ],
+            "rec_score": 0.9949798583984375
+        },
+        {
+            "content": "米国との関税の影響を受ける中小企",
+            "det_score": 0.8749415360998224,
+            "direction": "horizontal",
+            "points": [
+                [
+                    118,
+                    1000
+                ],
+                [
+                    607,
+                    1000
+                ],
+                [
+                    607,
+                    1026
+                ],
+                [
+                    118,
+                    1026
+                ]
+            ],
+            "rec_score": 0.9208234548568726
+        },
+        {
+            "content": "野中あつし公式ホームページ",
+            "det_score": 0.8603036672582288,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3305,
+                    971
+                ],
+                [
+                    3679,
+                    971
+                ],
+                [
+                    3679,
+                    1006
+                ],
+                [
+                    3305,
+                    1006
+                ]
+            ],
+            "rec_score": 0.9993401765823364
+        },
+        {
+            "content": "埼玉県有数の米麦の産地と知ら",
+            "det_score": 0.8911348607908802,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2153,
+                    971
+                ],
+                [
+                    2642,
+                    971
+                ],
+                [
+                    2642,
+                    1006
+                ],
+                [
+                    2153,
+                    1006
+                ]
+            ],
+            "rec_score": 0.9901705384254456
+        },
+        {
+            "content": "近年の気候変動による激甚化、頻",
+            "det_score": 0.8597934326181164,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    965
+                ],
+                [
+                    3210,
+                    965
+                ],
+                [
+                    3210,
+                    1000
+                ],
+                [
+                    2721,
+                    1000
+                ]
+            ],
+            "rec_score": 0.9395951628684998
+        },
+        {
+            "content": "未来への投資をする",
+            "det_score": 0.8104342302013178,
+            "direction": "horizontal",
+            "points": [
+                [
+                    739,
+                    916
+                ],
+                [
+                    1186,
+                    916
+                ],
+                [
+                    1186,
+                    968
+                ],
+                [
+                    739,
+                    968
+                ]
+            ],
+            "rec_score": 0.9990557432174683
+        },
+        {
+            "content": "地域企業を支援",
+            "det_score": 0.8954452808328809,
+            "direction": "horizontal",
+            "points": [
+                [
+                    216,
+                    913
+                ],
+                [
+                    579,
+                    913
+                ],
+                [
+                    579,
+                    965
+                ],
+                [
+                    216,
+                    965
+                ]
+            ],
+            "rec_score": 0.9999256134033203
+        },
+        {
+            "content": "自民党ケアラー議員連盟幹事長",
+            "det_score": 0.8675343345224693,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3294,
+                    910
+                ],
+                [
+                    3763,
+                    910
+                ],
+                [
+                    3763,
+                    945
+                ],
+                [
+                    3294,
+                    945
+                ]
+            ],
+            "rec_score": 0.9972023963928223
+        },
+        {
+            "content": "治 水",
+            "det_score": 0.8694141626769505,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2875,
+                    881
+                ],
+                [
+                    3066,
+                    881
+                ],
+                [
+                    3066,
+                    954
+                ],
+                [
+                    2875,
+                    954
+                ]
+            ],
+            "rec_score": 0.998809278011322
+        },
+        {
+            "content": "農 業",
+            "det_score": 0.8906666605770588,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2308,
+                    878
+                ],
+                [
+                    2496,
+                    878
+                ],
+                [
+                    2496,
+                    951
+                ],
+                [
+                    2308,
+                    951
+                ]
+            ],
+            "rec_score": 0.9957350492477417
+        },
+        {
+            "content": "重点支援地方交付金",
+            "det_score": 0.875842287074922,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1391,
+                    884
+                ],
+                [
+                    1922,
+                    884
+                ],
+                [
+                    1922,
+                    945
+                ],
+                [
+                    1391,
+                    945
+                ]
+            ],
+            "rec_score": 0.999294638633728
+        },
+        {
+            "content": "利根川治水同盟副会長",
+            "det_score": 0.872534825067435,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3294,
+                    864
+                ],
+                [
+                    3629,
+                    864
+                ],
+                [
+                    3629,
+                    899
+                ],
+                [
+                    3294,
+                    899
+                ]
+            ],
+            "rec_score": 0.9809494018554688
+        },
+        {
+            "content": "じゅうてんしえんちほうこうふきん",
+            "det_score": 0.7438083718475114,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1462,
+                    855
+                ],
+                [
+                    1866,
+                    855
+                ],
+                [
+                    1866,
+                    890
+                ],
+                [
+                    1462,
+                    890
+                ]
+            ],
+            "rec_score": 0.977130651473999
+        },
+        {
+            "content": "代までの子どもを対象に、各自治体を通じて支給を行います。",
+            "det_score": 0.8029036814301642,
+            "direction": "horizontal",
+            "points": [
+                [
+                    360,
+                    835
+                ],
+                [
+                    1155,
+                    835
+                ],
+                [
+                    1155,
+                    870
+                ],
+                [
+                    360,
+                    870
+                ]
+            ],
+            "rec_score": 0.9989687204360962
+        },
+        {
+            "content": "一律2万円",
+            "det_score": 0.7888595645157797,
+            "direction": "horizontal",
+            "points": [
+                [
+                    129,
+                    829
+                ],
+                [
+                    292,
+                    829
+                ],
+                [
+                    292,
+                    873
+                ],
+                [
+                    129,
+                    873
+                ]
+            ],
+            "rec_score": 0.9980449080467224
+        },
+        {
+            "content": "自民党副幹事長 等歴任",
+            "det_score": 0.8640014701482535,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3294,
+                    815
+                ],
+                [
+                    3640,
+                    815
+                ],
+                [
+                    3640,
+                    850
+                ],
+                [
+                    3294,
+                    850
+                ]
+            ],
+            "rec_score": 0.9978657364845276
+        },
+        {
+            "content": "点から、「物価高子育て応援手当」を支給いたします。高校生年",
+            "det_score": 0.8164941889689108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    360,
+                    798
+                ],
+                [
+                    1172,
+                    798
+                ],
+                [
+                    1172,
+                    832
+                ],
+                [
+                    360,
+                    832
+                ]
+            ],
+            "rec_score": 0.9418321251869202
+        },
+        {
+            "content": "こども1人当たり",
+            "det_score": 0.7642135769528294,
+            "direction": "horizontal",
+            "points": [
+                [
+                    96,
+                    789
+                ],
+                [
+                    329,
+                    789
+                ],
+                [
+                    329,
+                    844
+                ],
+                [
+                    96,
+                    844
+                ]
+            ],
+            "rec_score": 0.9966461062431335
+        },
+        {
+            "content": "継続してまいります。",
+            "det_score": 0.8384000791571818,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2715,
+                    789
+                ],
+                [
+                    3024,
+                    789
+                ],
+                [
+                    3024,
+                    832
+                ],
+                [
+                    2715,
+                    832
+                ]
+            ],
+            "rec_score": 0.9999171495437622
+        },
+        {
+            "content": "してまいります。",
+            "det_score": 0.8044944804647695,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    789
+                ],
+                [
+                    2414,
+                    789
+                ],
+                [
+                    2414,
+                    832
+                ],
+                [
+                    2156,
+                    832
+                ]
+            ],
+            "rec_score": 0.999921441078186
+        },
+        {
+            "content": "1999",
+            "det_score": 0.5286173290900282,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2586,
+                    789
+                ],
+                [
+                    2656,
+                    789
+                ],
+                [
+                    2656,
+                    826
+                ],
+                [
+                    2586,
+                    826
+                ]
+            ],
+            "rec_score": 0.3338666558265686
+        },
+        {
+            "content": "衆議院農林水産委員長",
+            "det_score": 0.8710238506587653,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3288,
+                    760
+                ],
+                [
+                    3629,
+                    760
+                ],
+                [
+                    3629,
+                    803
+                ],
+                [
+                    3288,
+                    803
+                ]
+            ],
+            "rec_score": 0.999874472618103
+        },
+        {
+            "content": "給付額",
+            "det_score": 0.8472142169341683,
+            "direction": "horizontal",
+            "points": [
+                [
+                    155,
+                    766
+                ],
+                [
+                    264,
+                    766
+                ],
+                [
+                    264,
+                    803
+                ],
+                [
+                    155,
+                    803
+                ]
+            ],
+            "rec_score": 0.9999570846557617
+        },
+        {
+            "content": "とともに、我が国の子どもたちの健やかな成長を後押しする観",
+            "det_score": 0.8014995957837511,
+            "direction": "horizontal",
+            "points": [
+                [
+                    363,
+                    760
+                ],
+                [
+                    1172,
+                    760
+                ],
+                [
+                    1172,
+                    795
+                ],
+                [
+                    363,
+                    795
+                ]
+            ],
+            "rec_score": 0.9980804324150085
+        },
+        {
+            "content": "四日田",
+            "det_score": 0.5020603421661589,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2600,
+                    754
+                ],
+                [
+                    2648,
+                    754
+                ],
+                [
+                    2648,
+                    786
+                ],
+                [
+                    2600,
+                    786
+                ]
+            ],
+            "rec_score": 0.018250375986099243
+        },
+        {
+            "content": "て、実現に向けた要望を",
+            "det_score": 0.8079609196093749,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2721,
+                    743
+                ],
+                [
+                    3061,
+                    743
+                ],
+                [
+                    3061,
+                    786
+                ],
+                [
+                    2721,
+                    786
+                ]
+            ],
+            "rec_score": 0.9995097517967224
+        },
+        {
+            "content": "ながら整備を推進",
+            "det_score": 0.8468303755713316,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2153,
+                    743
+                ],
+                [
+                    2434,
+                    743
+                ],
+                [
+                    2434,
+                    786
+                ],
+                [
+                    2153,
+                    786
+                ]
+            ],
+            "rec_score": 0.9988090991973877
+        },
+        {
+            "content": "政策は争力が",
+            "det_score": 0.7015184817493156,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1759,
+                    711
+                ],
+                [
+                    2097,
+                    711
+                ],
+                [
+                    2097,
+                    792
+                ],
+                [
+                    1759,
+                    792
+                ]
+            ],
+            "rec_score": 0.34560760855674744
+        },
+        {
+            "content": "物価高の影響を強く受けている子育て世代を力強く支援する",
+            "det_score": 0.7959401510434059,
+            "direction": "horizontal",
+            "points": [
+                [
+                    360,
+                    722
+                ],
+                [
+                    1172,
+                    722
+                ],
+                [
+                    1172,
+                    757
+                ],
+                [
+                    360,
+                    757
+                ]
+            ],
+            "rec_score": 0.9993353486061096
+        },
+        {
+            "content": ": 予算",
+            "det_score": 0.6493385767707458,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1544,
+                    715
+                ],
+                [
+                    1630,
+                    706
+                ],
+                [
+                    1634,
+                    756
+                ],
+                [
+                    1549,
+                    764
+                ]
+            ],
+            "rec_score": 0.8072708249092102
+        },
+        {
+            "content": "文部科学副大臣 農林水産副大臣",
+            "det_score": 0.8440595980009382,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3291,
+                    708
+                ],
+                [
+                    3837,
+                    708
+                ],
+                [
+                    3837,
+                    743
+                ],
+                [
+                    3291,
+                    743
+                ]
+            ],
+            "rec_score": 0.9563500881195068
+        },
+        {
+            "content": "いう大きな希望に向け",
+            "det_score": 0.8664092727551946,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2723,
+                    702
+                ],
+                [
+                    3058,
+                    702
+                ],
+                [
+                    3058,
+                    737
+                ],
+                [
+                    2723,
+                    737
+                ]
+            ],
+            "rec_score": 0.9999641180038452
+        },
+        {
+            "content": "通省と連携を深め",
+            "det_score": 0.9193369591850871,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    702
+                ],
+                [
+                    2428,
+                    702
+                ],
+                [
+                    2428,
+                    737
+                ],
+                [
+                    2156,
+                    737
+                ]
+            ],
+            "rec_score": 0.9989621043205261
+        },
+        {
+            "content": "た。今後は「県北に高速道路を」と",
+            "det_score": 0.8113051542996494,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2723,
+                    656
+                ],
+                [
+                    3210,
+                    656
+                ],
+                [
+                    3210,
+                    691
+                ],
+                [
+                    2723,
+                    691
+                ]
+            ],
+            "rec_score": 0.9993928670883179
+        },
+        {
+            "content": "をキーポイントとして、国土交",
+            "det_score": 0.8272453006356955,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    656
+                ],
+                [
+                    2645,
+                    656
+                ],
+                [
+                    2645,
+                    691
+                ],
+                [
+                    2156,
+                    691
+                ]
+            ],
+            "rec_score": 0.9994480609893799
+        },
+        {
+            "content": "平成24年衆議院選初当選(5期)",
+            "det_score": 0.8216804343784971,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3291,
+                    650
+                ],
+                [
+                    3769,
+                    650
+                ],
+                [
+                    3769,
+                    685
+                ],
+                [
+                    3291,
+                    685
+                ]
+            ],
+            "rec_score": 0.997876763343811
+        },
+        {
+            "content": "子育て応援手当2万円",
+            "det_score": 0.8343523688867046,
+            "direction": "horizontal",
+            "points": [
+                [
+                    565,
+                    644
+                ],
+                [
+                    1065,
+                    644
+                ],
+                [
+                    1065,
+                    696
+                ],
+                [
+                    565,
+                    696
+                ]
+            ],
+            "rec_score": 0.9997786283493042
+        },
+        {
+            "content": "予算は国が",
+            "det_score": 0.7499676361594144,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1788,
+                    639
+                ],
+                [
+                    2066,
+                    639
+                ],
+                [
+                    2066,
+                    702
+                ],
+                [
+                    1788,
+                    702
+                ]
+            ],
+            "rec_score": 0.6017661690711975
+        },
+        {
+            "content": "野中",
+            "det_score": 0.6600055383925674,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4073,
+                    516
+                ],
+                [
+                    4481,
+                    538
+                ],
+                [
+                    4443,
+                    1276
+                ],
+                [
+                    4035,
+                    1253
+                ]
+            ],
+            "rec_score": 0.7423717975616455
+        },
+        {
+            "content": "と連携して要望を行ってきまし",
+            "det_score": 0.828148628046918,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2723,
+                    610
+                ],
+                [
+                    3210,
+                    610
+                ],
+                [
+                    3210,
+                    644
+                ],
+                [
+                    2723,
+                    644
+                ]
+            ],
+            "rec_score": 0.9999210834503174
+        },
+        {
+            "content": "至る利根川右岸の強化堤防延伸",
+            "det_score": 0.8239654981467475,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    610
+                ],
+                [
+                    2645,
+                    610
+                ],
+                [
+                    2645,
+                    644
+                ],
+                [
+                    2156,
+                    644
+                ]
+            ],
+            "rec_score": 0.9932161569595337
+        },
+        {
+            "content": "自民党公認",
+            "det_score": 0.8209212404724319,
+            "direction": "vertical",
+            "points": [
+                [
+                    3926,
+                    555
+                ],
+                [
+                    4118,
+                    555
+                ],
+                [
+                    4118,
+                    1338
+                ],
+                [
+                    3926,
+                    1338
+                ]
+            ],
+            "rec_score": 0.9982929229736328
+        },
+        {
+            "content": "埼玉県議会議員(2期)",
+            "det_score": 0.7988681178164962,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3288,
+                    598
+                ],
+                [
+                    3620,
+                    598
+                ],
+                [
+                    3620,
+                    641
+                ],
+                [
+                    3288,
+                    641
+                ]
+            ],
+            "rec_score": 0.9998109340667725
+        },
+        {
+            "content": "上尾道路の整備については近隣市",
+            "det_score": 0.7885163162176202,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2726,
+                    563
+                ],
+                [
+                    3210,
+                    563
+                ],
+                [
+                    3210,
+                    598
+                ],
+                [
+                    2726,
+                    598
+                ]
+            ],
+            "rec_score": 0.9993693232536316
+        },
+        {
+            "content": "行田市酒巻から熊谷市間々田に",
+            "det_score": 0.81126301465691,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    563
+                ],
+                [
+                    2642,
+                    563
+                ],
+                [
+                    2642,
+                    598
+                ],
+                [
+                    2156,
+                    598
+                ]
+            ],
+            "rec_score": 0.9906059503555298
+        },
+        {
+            "content": "慶應義塾大学卒業",
+            "det_score": 0.9196853357959877,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3294,
+                    555
+                ],
+                [
+                    3561,
+                    555
+                ],
+                [
+                    3561,
+                    589
+                ],
+                [
+                    3294,
+                    589
+                ]
+            ],
+            "rec_score": 0.9995709657669067
+        },
+        {
+            "content": "上尾道路全線の開通および新大宮",
+            "det_score": 0.8308471371401225,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2726,
+                    517
+                ],
+                [
+                    3210,
+                    517
+                ],
+                [
+                    3210,
+                    552
+                ],
+                [
+                    2726,
+                    552
+                ]
+            ],
+            "rec_score": 0.9915114641189575
+        },
+        {
+            "content": "利根川新橋の早期完成に向け、",
+            "det_score": 0.8045156072825194,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2156,
+                    514
+                ],
+                [
+                    2639,
+                    514
+                ],
+                [
+                    2639,
+                    549
+                ],
+                [
+                    2156,
+                    549
+                ]
+            ],
+            "rec_score": 0.9724052548408508
+        },
+        {
+            "content": "昭和51年11月17日生まれ",
+            "det_score": 0.8080674922802079,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3291,
+                    503
+                ],
+                [
+                    3713,
+                    503
+                ],
+                [
+                    3713,
+                    537
+                ],
+                [
+                    3291,
+                    537
+                ]
+            ],
+            "rec_score": 0.997315526008606
+        },
+        {
+            "content": "物価高応費で生活を守る",
+            "det_score": 0.9135511316853332,
+            "direction": "horizontal",
+            "points": [
+                [
+                    152,
+                    428
+                ],
+                [
+                    2043,
+                    428
+                ],
+                [
+                    2043,
+                    584
+                ],
+                [
+                    152,
+                    584
+                ]
+            ],
+            "rec_score": 0.036020565778017044
+        },
+        {
+            "content": "道路整備",
+            "det_score": 0.847614002040052,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2850,
+                    433
+                ],
+                [
+                    3094,
+                    433
+                ],
+                [
+                    3094,
+                    497
+                ],
+                [
+                    2850,
+                    497
+                ]
+            ],
+            "rec_score": 0.9997841119766235
+        },
+        {
+            "content": "利根川新橋",
+            "det_score": 0.8694915461265829,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2246,
+                    433
+                ],
+                [
+                    2552,
+                    433
+                ],
+                [
+                    2552,
+                    497
+                ],
+                [
+                    2246,
+                    497
+                ]
+            ],
+            "rec_score": 0.9998525381088257
+        },
+        {
+            "content": "プロフィール",
+            "det_score": 0.8636671029237796,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3291,
+                    425
+                ],
+                [
+                    3544,
+                    425
+                ],
+                [
+                    3544,
+                    477
+                ],
+                [
+                    3291,
+                    477
+                ]
+            ],
+            "rec_score": 0.9999290704727173
+        },
+        {
+            "content": "地域をめぐり地域の声をかたちにする",
+            "det_score": 0.8784025039528932,
+            "direction": "horizontal",
+            "points": [
+                [
+                    79,
+                    58
+                ],
+                [
+                    3890,
+                    64
+                ],
+                [
+                    3890,
+                    396
+                ],
+                [
+                    79,
+                    390
+                ]
+            ],
+            "rec_score": 0.9976086020469666
+        }
+    ]
+}

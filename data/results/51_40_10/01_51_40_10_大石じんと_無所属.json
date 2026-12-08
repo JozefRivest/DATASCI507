@@ -1,0 +1,1040 @@
+{
+    "figures": [
+        {
+            "box": [
+                33,
+                1645,
+                339,
+                1947
+            ],
+            "direction": "horizontal",
+            "order": 10,
+            "paragraphs": [
+                {
+                    "box": [
+                        136,
+                        1773,
+                        241,
+                        1820
+                    ],
+                    "contents": "LINE",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2412,
+                75,
+                2726,
+                489
+            ],
+            "direction": "horizontal",
+            "order": 24,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2371,
+                569,
+                2804,
+                1954
+            ],
+            "direction": "vertical",
+            "order": 25,
+            "paragraphs": [
+                {
+                    "box": [
+                        2370,
+                        562,
+                        2803,
+                        1950
+                    ],
+                    "contents": "じんと",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": "section_headings"
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                71,
+                68,
+                2281,
+                298
+            ],
+            "contents": "高市総理を支持します",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                141,
+                380,
+                2209,
+                655
+            ],
+            "contents": "美しい日本を守るために戦う政治家が\n今、絶対に必要だと思いませんか?",
+            "direction": "horizontal",
+            "order": 1,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                221,
+                712,
+                1037,
+                819
+            ],
+            "contents": "国民の生命を守る",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                306,
+                860,
+                949,
+                948
+            ],
+            "contents": "<主権と防衛力>",
+            "direction": "horizontal",
+            "order": 3,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                239,
+                976,
+                917,
+                1036
+            ],
+            "contents": "· 国を守るための方針 1",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                241,
+                1049,
+                1025,
+                1111
+            ],
+            "contents": "·抑止力強化前提の憲法改正 他",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                226,
+                1179,
+                1035,
+                1287
+            ],
+            "contents": "日本人の心を守る",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                196,
+                1325,
+                999,
+                1415
+            ],
+            "contents": "<道徳·家族·文化>",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                199,
+                1437,
+                1038,
+                1499
+            ],
+            "contents": "·日本人としての道徳心と文化承継",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                199,
+                1511,
+                1002,
+                1574
+            ],
+            "contents": "· 国家の根幹「教育の質」向上他",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                386,
+                1639,
+                1198,
+                1696
+            ],
+            "contents": "■北九州市小倉北区出身/三月の父",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                388,
+                1702,
+                1295,
+                1759
+            ],
+            "contents": "■小倉高等学校卒/広島大学教育学部卒",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                388,
+                1764,
+                1195,
+                1821
+            ],
+            "contents": "■ 元高校教師/元北九州市議会議員",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                1332,
+                713,
+                2135,
+                819
+            ],
+            "contents": "日本の独立を守る",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                1366,
+                860,
+                2087,
+                948
+            ],
+            "contents": "<安全保障と自立>",
+            "direction": "horizontal",
+            "order": 15,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1312,
+                976,
+                2171,
+                1036
+            ],
+            "contents": "·農地水源等「外資買収の適正規制」",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                1313,
+                1050,
+                2098,
+                1111
+            ],
+            "contents": "· 自給率向上と国内産業強化 他",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                1330,
+                1180,
+                2135,
+                1287
+            ],
+            "contents": "日本の誇りを守る",
+            "direction": "horizontal",
+            "order": 18,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1452,
+                1327,
+                2013,
+                1414
+            ],
+            "contents": "<秩序と誇り>",
+            "direction": "horizontal",
+            "order": 19,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1307,
+                1439,
+                1988,
+                1498
+            ],
+            "contents": "·スパイ防止法の早急な制定",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                1307,
+                1511,
+                2218,
+                1573
+            ],
+            "contents": "· 国旗損壊に対する明確な法的措置 他",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                423,
+                1844,
+                1339,
+                1945
+            ],
+            "contents": "保守系無所属(40歳)",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1452,
+                1644,
+                2284,
+                1947
+            ],
+            "contents": "他国に日本を売り渡す\n己の利のため国民を危険に晒す\nそんな政治家は要らない!\nそう思いませんか?",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "そう思いませんか?",
+            "det_score": 0.893699831456471,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1758,
+                    1887
+                ],
+                [
+                    2270,
+                    1887
+                ],
+                [
+                    2270,
+                    1941
+                ],
+                [
+                    1758,
+                    1941
+                ]
+            ],
+            "rec_score": 0.9961618781089783
+        },
+        {
+            "content": "保守系無所属(40歳)",
+            "det_score": 0.8957876977286966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    423,
+                    1851
+                ],
+                [
+                    1332,
+                    1847
+                ],
+                [
+                    1333,
+                    1936
+                ],
+                [
+                    424,
+                    1940
+                ]
+            ],
+            "rec_score": 0.9306655526161194
+        },
+        {
+            "content": "そんな政治家は要らない!",
+            "det_score": 0.8940517292279448,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1581,
+                    1809
+                ],
+                [
+                    2263,
+                    1809
+                ],
+                [
+                    2263,
+                    1863
+                ],
+                [
+                    1581,
+                    1863
+                ]
+            ],
+            "rec_score": 0.9789234399795532
+        },
+        {
+            "content": "LINE",
+            "det_score": 0.7028569981524472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    136,
+                    1773
+                ],
+                [
+                    241,
+                    1773
+                ],
+                [
+                    241,
+                    1820
+                ],
+                [
+                    136,
+                    1820
+                ]
+            ],
+            "rec_score": 0.999860405921936
+        },
+        {
+            "content": "■ 元高校教師/元北九州市議会議員",
+            "det_score": 0.8750747731416135,
+            "direction": "horizontal",
+            "points": [
+                [
+                    392,
+                    1769
+                ],
+                [
+                    1191,
+                    1769
+                ],
+                [
+                    1191,
+                    1818
+                ],
+                [
+                    392,
+                    1818
+                ]
+            ],
+            "rec_score": 0.9529690146446228
+        },
+        {
+            "content": "己の利のため国民を危険に晒す",
+            "det_score": 0.8921247288983997,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1456,
+                    1727
+                ],
+                [
+                    2280,
+                    1727
+                ],
+                [
+                    2280,
+                    1787
+                ],
+                [
+                    1456,
+                    1787
+                ]
+            ],
+            "rec_score": 0.714773416519165
+        },
+        {
+            "content": "■小倉高等学校卒/広島大学教育学部卒",
+            "det_score": 0.8956497084682092,
+            "direction": "horizontal",
+            "points": [
+                [
+                    392,
+                    1707
+                ],
+                [
+                    1290,
+                    1706
+                ],
+                [
+                    1290,
+                    1751
+                ],
+                [
+                    392,
+                    1753
+                ]
+            ],
+            "rec_score": 0.9521722793579102
+        },
+        {
+            "content": "他国に日本を売り渡す",
+            "det_score": 0.9077550343437595,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1694,
+                    1648
+                ],
+                [
+                    2280,
+                    1648
+                ],
+                [
+                    2280,
+                    1707
+                ],
+                [
+                    1694,
+                    1707
+                ]
+            ],
+            "rec_score": 0.9995983839035034
+        },
+        {
+            "content": "■北九州市小倉北区出身/三月の父",
+            "det_score": 0.833854974468657,
+            "direction": "horizontal",
+            "points": [
+                [
+                    388,
+                    1646
+                ],
+                [
+                    1192,
+                    1646
+                ],
+                [
+                    1192,
+                    1689
+                ],
+                [
+                    388,
+                    1689
+                ]
+            ],
+            "rec_score": 0.7598885893821716
+        },
+        {
+            "content": "· 国旗損壊に対する明確な法的措置 他",
+            "det_score": 0.8851345848119039,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1311,
+                    1517
+                ],
+                [
+                    2211,
+                    1517
+                ],
+                [
+                    2211,
+                    1566
+                ],
+                [
+                    1311,
+                    1566
+                ]
+            ],
+            "rec_score": 0.8838553428649902
+        },
+        {
+            "content": "· 国家の根幹「教育の質」向上他",
+            "det_score": 0.8910780797389585,
+            "direction": "horizontal",
+            "points": [
+                [
+                    206,
+                    1517
+                ],
+                [
+                    994,
+                    1517
+                ],
+                [
+                    994,
+                    1566
+                ],
+                [
+                    206,
+                    1566
+                ]
+            ],
+            "rec_score": 0.715916633605957
+        },
+        {
+            "content": "·スパイ防止法の早急な制定",
+            "det_score": 0.8995637255551073,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1308,
+                    1443
+                ],
+                [
+                    1981,
+                    1441
+                ],
+                [
+                    1981,
+                    1492
+                ],
+                [
+                    1308,
+                    1494
+                ]
+            ],
+            "rec_score": 0.9521370530128479
+        },
+        {
+            "content": "·日本人としての道徳心と文化承継",
+            "det_score": 0.8852877608988149,
+            "direction": "horizontal",
+            "points": [
+                [
+                    200,
+                    1441
+                ],
+                [
+                    1035,
+                    1441
+                ],
+                [
+                    1035,
+                    1495
+                ],
+                [
+                    200,
+                    1495
+                ]
+            ],
+            "rec_score": 0.993991494178772
+        },
+        {
+            "content": "<秩序と誇り>",
+            "det_score": 0.8983375316996599,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1458,
+                    1332
+                ],
+                [
+                    2009,
+                    1332
+                ],
+                [
+                    2009,
+                    1410
+                ],
+                [
+                    1458,
+                    1410
+                ]
+            ],
+            "rec_score": 0.992226779460907
+        },
+        {
+            "content": "<道徳·家族·文化>",
+            "det_score": 0.9155115403208539,
+            "direction": "horizontal",
+            "points": [
+                [
+                    202,
+                    1332
+                ],
+                [
+                    992,
+                    1332
+                ],
+                [
+                    992,
+                    1408
+                ],
+                [
+                    202,
+                    1408
+                ]
+            ],
+            "rec_score": 0.9336038827896118
+        },
+        {
+            "content": "日本の誇りを守る",
+            "det_score": 0.8969702827767353,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1338,
+                    1185
+                ],
+                [
+                    2132,
+                    1185
+                ],
+                [
+                    2132,
+                    1280
+                ],
+                [
+                    1338,
+                    1280
+                ]
+            ],
+            "rec_score": 0.9986705183982849
+        },
+        {
+            "content": "日本人の心を守る",
+            "det_score": 0.8960843536626317,
+            "direction": "horizontal",
+            "points": [
+                [
+                    232,
+                    1184
+                ],
+                [
+                    1031,
+                    1184
+                ],
+                [
+                    1031,
+                    1283
+                ],
+                [
+                    232,
+                    1283
+                ]
+            ],
+            "rec_score": 0.9995431900024414
+        },
+        {
+            "content": "· 自給率向上と国内産業強化 他",
+            "det_score": 0.8788723487974843,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1318,
+                    1055
+                ],
+                [
+                    2091,
+                    1055
+                ],
+                [
+                    2091,
+                    1104
+                ],
+                [
+                    1318,
+                    1104
+                ]
+            ],
+            "rec_score": 0.9629510045051575
+        },
+        {
+            "content": "·抑止力強化前提の憲法改正 他",
+            "det_score": 0.8852993616595056,
+            "direction": "horizontal",
+            "points": [
+                [
+                    241,
+                    1051
+                ],
+                [
+                    1024,
+                    1048
+                ],
+                [
+                    1024,
+                    1107
+                ],
+                [
+                    241,
+                    1111
+                ]
+            ],
+            "rec_score": 0.9899172782897949
+        },
+        {
+            "content": "· 国を守るための方針 1",
+            "det_score": 0.9019434053343781,
+            "direction": "horizontal",
+            "points": [
+                [
+                    246,
+                    984
+                ],
+                [
+                    911,
+                    984
+                ],
+                [
+                    911,
+                    1028
+                ],
+                [
+                    246,
+                    1028
+                ]
+            ],
+            "rec_score": 0.020527800545096397
+        },
+        {
+            "content": "·農地水源等「外資買収の適正規制」",
+            "det_score": 0.8967084369771864,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1315,
+                    979
+                ],
+                [
+                    2167,
+                    979
+                ],
+                [
+                    2167,
+                    1033
+                ],
+                [
+                    1315,
+                    1033
+                ]
+            ],
+            "rec_score": 0.9237207770347595
+        },
+        {
+            "content": "<安全保障と自立>",
+            "det_score": 0.8848516175710801,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1371,
+                    865
+                ],
+                [
+                    2082,
+                    861
+                ],
+                [
+                    2082,
+                    939
+                ],
+                [
+                    1372,
+                    943
+                ]
+            ],
+            "rec_score": 0.9827749133110046
+        },
+        {
+            "content": "<主権と防衛力>",
+            "det_score": 0.8840721646998589,
+            "direction": "horizontal",
+            "points": [
+                [
+                    317,
+                    866
+                ],
+                [
+                    941,
+                    866
+                ],
+                [
+                    941,
+                    939
+                ],
+                [
+                    317,
+                    939
+                ]
+            ],
+            "rec_score": 0.9433470368385315
+        },
+        {
+            "content": "日本の独立を守る",
+            "det_score": 0.9035793644094566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1338,
+                    720
+                ],
+                [
+                    2132,
+                    720
+                ],
+                [
+                    2132,
+                    814
+                ],
+                [
+                    1338,
+                    814
+                ]
+            ],
+            "rec_score": 0.9949472546577454
+        },
+        {
+            "content": "国民の生命を守る",
+            "det_score": 0.9023113915327153,
+            "direction": "horizontal",
+            "points": [
+                [
+                    236,
+                    718
+                ],
+                [
+                    1031,
+                    718
+                ],
+                [
+                    1031,
+                    812
+                ],
+                [
+                    236,
+                    812
+                ]
+            ],
+            "rec_score": 0.9991149306297302
+        },
+        {
+            "content": "じんと",
+            "det_score": 0.7437531996626138,
+            "direction": "vertical",
+            "points": [
+                [
+                    2181,
+                    359
+                ],
+                [
+                    2835,
+                    359
+                ],
+                [
+                    2835,
+                    1972
+                ],
+                [
+                    2181,
+                    1972
+                ]
+            ],
+            "rec_score": 0.5780723690986633
+        },
+        {
+            "content": "今、絶対に必要だと思いませんか?",
+            "det_score": 0.9070837593693627,
+            "direction": "horizontal",
+            "points": [
+                [
+                    205,
+                    524
+                ],
+                [
+                    2121,
+                    520
+                ],
+                [
+                    2121,
+                    645
+                ],
+                [
+                    206,
+                    649
+                ]
+            ],
+            "rec_score": 0.9997354745864868
+        },
+        {
+            "content": "美しい日本を守るために戦う政治家が",
+            "det_score": 0.9093205418469796,
+            "direction": "horizontal",
+            "points": [
+                [
+                    145,
+                    382
+                ],
+                [
+                    2202,
+                    382
+                ],
+                [
+                    2202,
+                    508
+                ],
+                [
+                    145,
+                    508
+                ]
+            ],
+            "rec_score": 0.9994861483573914
+        },
+        {
+            "content": "高市総理を支持します",
+            "det_score": 0.8983144804584763,
+            "direction": "horizontal",
+            "points": [
+                [
+                    35,
+                    42
+                ],
+                [
+                    2305,
+                    38
+                ],
+                [
+                    2305,
+                    324
+                ],
+                [
+                    36,
+                    328
+                ]
+            ],
+            "rec_score": 0.9954306483268738
+        }
+    ]
+}

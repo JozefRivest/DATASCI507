@@ -1,0 +1,2647 @@
+{
+    "figures": [
+        {
+            "box": [
+                3738,
+                256,
+                4094,
+                1266
+            ],
+            "direction": "vertical",
+            "order": 6,
+            "paragraphs": [
+                {
+                    "box": [
+                        3768,
+                        265,
+                        4090,
+                        1255
+                    ],
+                    "contents": "東とおる",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3735,
+                        315,
+                        3798,
+                        501
+                    ],
+                    "contents": "あずま",
+                    "direction": "vertical",
+                    "order": 1,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3264,
+                344,
+                3693,
+                972
+            ],
+            "direction": "horizontal",
+            "order": 13,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1149,
+                1159,
+                1398,
+                1369
+            ],
+            "direction": "horizontal",
+            "order": 52,
+            "paragraphs": []
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                2873,
+                44,
+                4258,
+                208
+            ],
+            "contents": "大阪から日本を変える。",
+            "direction": "horizontal",
+            "order": 0,
+            "role": null
+        },
+        {
+            "box": [
+                1247,
+                38,
+                2692,
+                176
+            ],
+            "contents": "東とおる。5つの取り組み",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                724,
+                46,
+                1055,
+                208
+            ],
+            "contents": "日本維新の会\n主な実績",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                237,
+                94,
+                584,
+                246
+            ],
+            "contents": "東とおるさんを\n推薦します!",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                4163,
+                259,
+                4275,
+                986
+            ],
+            "contents": "日本維新の会公認",
+            "direction": "vertical",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                4129,
+                1036,
+                4307,
+                1165
+            ],
+            "contents": "公式SNSで\n最新情報\n発信中",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                2884,
+                221,
+                3671,
+                312
+            ],
+            "contents": "「副首都·大阪」の実現",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                2624,
+                222,
+                2689,
+                316
+            ],
+            "contents": "1",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                2264,
+                231,
+                2334,
+                304
+            ],
+            "contents": "2",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1891,
+                219,
+                1976,
+                313
+            ],
+            "contents": "3",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1547,
+                222,
+                1634,
+                313
+            ],
+            "contents": "4",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1248,
+                219,
+                1332,
+                313
+            ],
+            "contents": "5",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                2920,
+                435,
+                3120,
+                924
+            ],
+            "contents": "大阪維新の会\n創設メンバー",
+            "direction": "vertical",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                2883,
+                962,
+                3119,
+                999
+            ],
+            "contents": "PROFILE",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                3362,
+                1030,
+                3647,
+                1063
+            ],
+            "contents": "<衆議院所属委員会>",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                2868,
+                1022,
+                2985,
+                1066
+            ],
+            "contents": "<学歴>",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                3354,
+                1066,
+                3577,
+                1108
+            ],
+            "contents": "·経済産業委員会",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                2874,
+                1069,
+                3324,
+                1102
+            ],
+            "contents": "·近畿大学 法学部 経営法学科 卒業",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                2491,
+                335,
+                2779,
+                1099
+            ],
+            "contents": "「副首都·大阪」の実現\n東京一極集中を是正し、災害や危機の際にも政\n治·行政·経済が止まらないよう、中枢機能を分\n散。大阪を日本の成長エンジンとして位置付け、\n国全体の競争力を高める構想",
+            "direction": "vertical",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                3357,
+                1108,
+                3788,
+                1149
+            ],
+            "contents": "·北朝鮮による拉致問題等に関する",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                3363,
+                1217,
+                3733,
+                1251
+            ],
+            "contents": "<衆議院議員 社会福祉士>",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                2871,
+                1213,
+                2988,
+                1249
+            ],
+            "contents": "<職歴>",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                3607,
+                1155,
+                3788,
+                1208
+            ],
+            "contents": "資格取得済み",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                3365,
+                1143,
+                3599,
+                1194
+            ],
+            "contents": "特別委員会(理事)",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                2877,
+                1111,
+                3319,
+                1144
+            ],
+            "contents": "·東洋大学大学院 福祉社会システム",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                2885,
+                1152,
+                3069,
+                1185
+            ],
+            "contents": "専攻課程 修了",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                3354,
+                1293,
+                3935,
+                1338
+            ],
+            "contents": "·2013年 参議院議員 初当選(以後2期連続)",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                3351,
+                1252,
+                3748,
+                1296
+            ],
+            "contents": "·2024年 衆議院議員 初当選",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                2871,
+                1252,
+                3316,
+                1291
+            ],
+            "contents": "·大和団地(株)(現 大和ハウス工業(株)",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2630,
+                1221,
+                2735,
+                1274
+            ],
+            "contents": "副首都",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2356,
+                332,
+                2429,
+                1238
+            ],
+            "contents": "食料品の消費税2年間ゼロ",
+            "direction": "vertical",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2137,
+                340,
+                2332,
+                1102
+            ],
+            "contents": "物価高対策として、特に価格上昇が著しく国民\n生活に直結する生活必需品である食料品につい\nて、消費税を2年間ゼロ(免税)とし、家計の負担\nを軽減し生活の安心安定を確保します。",
+            "direction": "vertical",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                1986,
+                330,
+                2066,
+                1092
+            ],
+            "contents": "外国人移住の徹底管理",
+            "direction": "vertical",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                1924,
+                338,
+                1965,
+                839
+            ],
+            "contents": "·医療費未払いなどに厳格対応",
+            "direction": "vertical",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                1870,
+                335,
+                1919,
+                964
+            ],
+            "contents": "·偽装滞在/不法滞在「移住ビジネス」",
+            "direction": "vertical",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                1821,
+                352,
+                1870,
+                690
+            ],
+            "contents": "への取り締まり強化",
+            "direction": "vertical",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                1775,
+                346,
+                1815,
+                917
+            ],
+            "contents": "·不動産取得の実態把握と規制強化",
+            "direction": "vertical",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                1464,
+                333,
+                1708,
+                1130
+            ],
+            "contents": "競争力のある日本経済\nAl、半導体、造船、エネルギー、医療などの重要\n分野に投資し、国内産業の競争力を高め、世界で\n戦える持続的な経済成長を実現します。",
+            "direction": "vertical",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                1323,
+                331,
+                1409,
+                806
+            ],
+            "contents": "議員定数削減",
+            "direction": "vertical",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                1161,
+                336,
+                1305,
+                1131
+            ],
+            "contents": "改革の先頭に立つ政治家として自分たちの身分·\n待遇にこだわらず改革を進める姿勢を明確に示\nすため衆議院議員定数1割削減を目指します。",
+            "direction": "vertical",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                725,
+                269,
+                1055,
+                377
+            ],
+            "contents": "大成功をおさめた\n「大阪·関西万博」",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                762,
+                464,
+                1018,
+                570
+            ],
+            "contents": "ガソリン暫定\n税率の廃止",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                454,
+                320,
+                564,
+                547
+            ],
+            "contents": "日本維新の会\n代表",
+            "direction": "vertical",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                252,
+                320,
+                363,
+                547
+            ],
+            "contents": "日本維新の会\n副代表",
+            "direction": "vertical",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                748,
+                845,
+                1033,
+                951
+            ],
+            "contents": "電気·ガス料金\n補助",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                775,
+                1040,
+                1007,
+                1146
+            ],
+            "contents": "高校生扶養\n控除の維持",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                753,
+                655,
+                1029,
+                762
+            ],
+            "contents": "私立高校\n授業料無償化",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                2871,
+                1293,
+                3159,
+                1335
+            ],
+            "contents": "·高齢者福祉施設 職員",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                3360,
+                1341,
+                3975,
+                1377
+            ],
+            "contents": "·2003年 大阪府議会議員 初当選(以後3期連続",
+            "direction": "horizontal",
+            "order": 50,
+            "role": null
+        },
+        {
+            "box": [
+                2876,
+                1339,
+                3311,
+                1375
+            ],
+            "contents": "·大阪保健福祉専門学校 副学科長",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                755,
+                1232,
+                1030,
+                1339
+            ],
+            "contents": "公立小学校\n給食の無償化",
+            "direction": "horizontal",
+            "order": 53,
+            "role": null
+        },
+        {
+            "box": [
+                40,
+                557,
+                614,
+                1380
+            ],
+            "contents": "吉村洋文\n横山ひでゆき\n比例代表も「日本維新の会」へ",
+            "direction": "vertical",
+            "order": 54,
+            "role": null
+        },
+        {
+            "box": [
+                42,
+                132,
+                151,
+                1329
+            ],
+            "contents": "比例代表も「日本維新の会」へ",
+            "direction": "vertical",
+            "order": 55,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "·2003年 大阪府議会議員 初当選(以後3期連続",
+            "det_score": 0.9046904918418002,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3362,
+                    1346
+                ],
+                [
+                    3968,
+                    1346
+                ],
+                [
+                    3968,
+                    1371
+                ],
+                [
+                    3362,
+                    1371
+                ]
+            ],
+            "rec_score": 0.7943583130836487
+        },
+        {
+            "content": "·大阪保健福祉専門学校 副学科長",
+            "det_score": 0.7923543140213325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2874,
+                    1340
+                ],
+                [
+                    3305,
+                    1340
+                ],
+                [
+                    3305,
+                    1374
+                ],
+                [
+                    2874,
+                    1374
+                ]
+            ],
+            "rec_score": 0.9951268434524536
+        },
+        {
+            "content": "·2013年 参議院議員 初当選(以後2期連続)",
+            "det_score": 0.8760077420820073,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3354,
+                    1296
+                ],
+                [
+                    3935,
+                    1293
+                ],
+                [
+                    3935,
+                    1335
+                ],
+                [
+                    3354,
+                    1338
+                ]
+            ],
+            "rec_score": 0.9959089159965515
+        },
+        {
+            "content": "·高齢者福祉施設 職員",
+            "det_score": 0.8369819073635106,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2871,
+                    1293
+                ],
+                [
+                    3159,
+                    1293
+                ],
+                [
+                    3159,
+                    1335
+                ],
+                [
+                    2871,
+                    1335
+                ]
+            ],
+            "rec_score": 0.9944813251495361
+        },
+        {
+            "content": "給食の無償化",
+            "det_score": 0.8810986175989415,
+            "direction": "horizontal",
+            "points": [
+                [
+                    746,
+                    1288
+                ],
+                [
+                    1028,
+                    1282
+                ],
+                [
+                    1029,
+                    1335
+                ],
+                [
+                    747,
+                    1341
+                ]
+            ],
+            "rec_score": 0.9997162818908691
+        },
+        {
+            "content": "·2024年 衆議院議員 初当選",
+            "det_score": 0.885325486059767,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3351,
+                    1255
+                ],
+                [
+                    3748,
+                    1252
+                ],
+                [
+                    3748,
+                    1293
+                ],
+                [
+                    3352,
+                    1296
+                ]
+            ],
+            "rec_score": 0.9941403269767761
+        },
+        {
+            "content": "·大和団地(株)(現 大和ハウス工業(株)",
+            "det_score": 0.9120945357165094,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2871,
+                    1255
+                ],
+                [
+                    3316,
+                    1252
+                ],
+                [
+                    3316,
+                    1288
+                ],
+                [
+                    2871,
+                    1291
+                ]
+            ],
+            "rec_score": 0.9965639114379883
+        },
+        {
+            "content": "公立小学校",
+            "det_score": 0.899887242347233,
+            "direction": "horizontal",
+            "points": [
+                [
+                    776,
+                    1230
+                ],
+                [
+                    1007,
+                    1230
+                ],
+                [
+                    1007,
+                    1280
+                ],
+                [
+                    776,
+                    1280
+                ]
+            ],
+            "rec_score": 0.9999520778656006
+        },
+        {
+            "content": "副首都",
+            "det_score": 0.801238808207787,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2630,
+                    1221
+                ],
+                [
+                    2735,
+                    1221
+                ],
+                [
+                    2735,
+                    1274
+                ],
+                [
+                    2630,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9913375973701477
+        },
+        {
+            "content": "<衆議院議員 社会福祉士>",
+            "det_score": 0.8157988634353247,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3357,
+                    1213
+                ],
+                [
+                    3740,
+                    1213
+                ],
+                [
+                    3740,
+                    1255
+                ],
+                [
+                    3357,
+                    1255
+                ]
+            ],
+            "rec_score": 0.9984685182571411
+        },
+        {
+            "content": "<職歴>",
+            "det_score": 0.8550102758520054,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2871,
+                    1213
+                ],
+                [
+                    2988,
+                    1213
+                ],
+                [
+                    2988,
+                    1249
+                ],
+                [
+                    2871,
+                    1249
+                ]
+            ],
+            "rec_score": 0.9959567189216614
+        },
+        {
+            "content": "資格取得済み",
+            "det_score": 0.7671762550898019,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3607,
+                    1155
+                ],
+                [
+                    3788,
+                    1155
+                ],
+                [
+                    3788,
+                    1208
+                ],
+                [
+                    3607,
+                    1208
+                ]
+            ],
+            "rec_score": 0.9911695122718811
+        },
+        {
+            "content": "特別委員会(理事)",
+            "det_score": 0.8428800969943404,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3366,
+                    1143
+                ],
+                [
+                    3599,
+                    1150
+                ],
+                [
+                    3598,
+                    1194
+                ],
+                [
+                    3365,
+                    1188
+                ]
+            ],
+            "rec_score": 0.9997514486312866
+        },
+        {
+            "content": "専攻課程 修了",
+            "det_score": 0.9268584605863325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2885,
+                    1152
+                ],
+                [
+                    3069,
+                    1152
+                ],
+                [
+                    3069,
+                    1185
+                ],
+                [
+                    2885,
+                    1185
+                ]
+            ],
+            "rec_score": 0.9957042932510376
+        },
+        {
+            "content": "発信中",
+            "det_score": 0.8681572676347248,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4163,
+                    1124
+                ],
+                [
+                    4280,
+                    1124
+                ],
+                [
+                    4280,
+                    1169
+                ],
+                [
+                    4163,
+                    1169
+                ]
+            ],
+            "rec_score": 0.9998033046722412
+        },
+        {
+            "content": "·北朝鮮による拉致問題等に関する",
+            "det_score": 0.8957165136862256,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3357,
+                    1108
+                ],
+                [
+                    3788,
+                    1108
+                ],
+                [
+                    3788,
+                    1149
+                ],
+                [
+                    3357,
+                    1149
+                ]
+            ],
+            "rec_score": 0.9995412826538086
+        },
+        {
+            "content": "·東洋大学大学院 福祉社会システム",
+            "det_score": 0.7742111309586713,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2877,
+                    1111
+                ],
+                [
+                    3319,
+                    1111
+                ],
+                [
+                    3319,
+                    1144
+                ],
+                [
+                    2877,
+                    1144
+                ]
+            ],
+            "rec_score": 0.9993309378623962
+        },
+        {
+            "content": "控除の維持",
+            "det_score": 0.8674386058093912,
+            "direction": "horizontal",
+            "points": [
+                [
+                    773,
+                    1094
+                ],
+                [
+                    1004,
+                    1094
+                ],
+                [
+                    1004,
+                    1147
+                ],
+                [
+                    773,
+                    1147
+                ]
+            ],
+            "rec_score": 0.9998137950897217
+        },
+        {
+            "content": "最新情報",
+            "det_score": 0.8234799979130427,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4144,
+                    1077
+                ],
+                [
+                    4299,
+                    1077
+                ],
+                [
+                    4299,
+                    1122
+                ],
+                [
+                    4144,
+                    1122
+                ]
+            ],
+            "rec_score": 0.9999558925628662
+        },
+        {
+            "content": "·経済産業委員会",
+            "det_score": 0.8849464839066916,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3354,
+                    1066
+                ],
+                [
+                    3577,
+                    1066
+                ],
+                [
+                    3577,
+                    1108
+                ],
+                [
+                    3354,
+                    1108
+                ]
+            ],
+            "rec_score": 0.9888982176780701
+        },
+        {
+            "content": "·近畿大学 法学部 経営法学科 卒業",
+            "det_score": 0.8198704225432341,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2874,
+                    1069
+                ],
+                [
+                    3324,
+                    1069
+                ],
+                [
+                    3324,
+                    1102
+                ],
+                [
+                    2874,
+                    1102
+                ]
+            ],
+            "rec_score": 0.9959035515785217
+        },
+        {
+            "content": "高校生扶養",
+            "det_score": 0.8250268684700132,
+            "direction": "horizontal",
+            "points": [
+                [
+                    776,
+                    1036
+                ],
+                [
+                    1004,
+                    1036
+                ],
+                [
+                    1004,
+                    1088
+                ],
+                [
+                    776,
+                    1088
+                ]
+            ],
+            "rec_score": 0.9996845126152039
+        },
+        {
+            "content": "公式SNSで",
+            "det_score": 0.8678877384373636,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4128,
+                    1033
+                ],
+                [
+                    4318,
+                    1033
+                ],
+                [
+                    4318,
+                    1075
+                ],
+                [
+                    4128,
+                    1075
+                ]
+            ],
+            "rec_score": 0.9993218183517456
+        },
+        {
+            "content": "<衆議院所属委員会>",
+            "det_score": 0.8238923024462195,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3357,
+                    1025
+                ],
+                [
+                    3650,
+                    1025
+                ],
+                [
+                    3650,
+                    1066
+                ],
+                [
+                    3357,
+                    1066
+                ]
+            ],
+            "rec_score": 0.9995404481887817
+        },
+        {
+            "content": "<学歴>",
+            "det_score": 0.829375271195484,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2868,
+                    1022
+                ],
+                [
+                    2985,
+                    1022
+                ],
+                [
+                    2985,
+                    1066
+                ],
+                [
+                    2868,
+                    1066
+                ]
+            ],
+            "rec_score": 0.9988129138946533
+        },
+        {
+            "content": "PROFILE",
+            "det_score": 0.8280595399792354,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2879,
+                    958
+                ],
+                [
+                    3118,
+                    958
+                ],
+                [
+                    3118,
+                    1000
+                ],
+                [
+                    2879,
+                    1000
+                ]
+            ],
+            "rec_score": 0.9714107513427734
+        },
+        {
+            "content": "補助",
+            "det_score": 0.8485564885204404,
+            "direction": "horizontal",
+            "points": [
+                [
+                    836,
+                    895
+                ],
+                [
+                    942,
+                    895
+                ],
+                [
+                    942,
+                    958
+                ],
+                [
+                    836,
+                    958
+                ]
+            ],
+            "rec_score": 0.9999170303344727
+        },
+        {
+            "content": "電気·ガス料金",
+            "det_score": 0.8816661481614128,
+            "direction": "horizontal",
+            "points": [
+                [
+                    742,
+                    836
+                ],
+                [
+                    1032,
+                    842
+                ],
+                [
+                    1031,
+                    895
+                ],
+                [
+                    740,
+                    889
+                ]
+            ],
+            "rec_score": 0.9920803904533386
+        },
+        {
+            "content": "授業料無償化",
+            "det_score": 0.8686208623591103,
+            "direction": "horizontal",
+            "points": [
+                [
+                    749,
+                    712
+                ],
+                [
+                    1029,
+                    712
+                ],
+                [
+                    1029,
+                    762
+                ],
+                [
+                    749,
+                    762
+                ]
+            ],
+            "rec_score": 0.9997305870056152
+        },
+        {
+            "content": "私立高校",
+            "det_score": 0.8334527621387664,
+            "direction": "horizontal",
+            "points": [
+                [
+                    795,
+                    651
+                ],
+                [
+                    985,
+                    651
+                ],
+                [
+                    985,
+                    703
+                ],
+                [
+                    795,
+                    703
+                ]
+            ],
+            "rec_score": 0.9999517202377319
+        },
+        {
+            "content": "横山ひでゆき",
+            "det_score": 0.8648620114942833,
+            "direction": "vertical",
+            "points": [
+                [
+                    212,
+                    557
+                ],
+                [
+                    404,
+                    557
+                ],
+                [
+                    404,
+                    1388
+                ],
+                [
+                    212,
+                    1388
+                ]
+            ],
+            "rec_score": 0.9848769903182983
+        },
+        {
+            "content": "吉村洋文",
+            "det_score": 0.843951274979227,
+            "direction": "vertical",
+            "points": [
+                [
+                    407,
+                    551
+                ],
+                [
+                    611,
+                    551
+                ],
+                [
+                    611,
+                    1374
+                ],
+                [
+                    407,
+                    1374
+                ]
+            ],
+            "rec_score": 0.9959842562675476
+        },
+        {
+            "content": "税率の廃止",
+            "det_score": 0.9168262961901538,
+            "direction": "horizontal",
+            "points": [
+                [
+                    773,
+                    521
+                ],
+                [
+                    1007,
+                    521
+                ],
+                [
+                    1007,
+                    571
+                ],
+                [
+                    773,
+                    571
+                ]
+            ],
+            "rec_score": 0.9998941421508789
+        },
+        {
+            "content": "ガソリン暫定",
+            "det_score": 0.8219017638627676,
+            "direction": "horizontal",
+            "points": [
+                [
+                    760,
+                    460
+                ],
+                [
+                    1018,
+                    460
+                ],
+                [
+                    1018,
+                    512
+                ],
+                [
+                    760,
+                    512
+                ]
+            ],
+            "rec_score": 0.9986343383789062
+        },
+        {
+            "content": "創設メンバー",
+            "det_score": 0.8677749910872233,
+            "direction": "vertical",
+            "points": [
+                [
+                    2920,
+                    429
+                ],
+                [
+                    3020,
+                    429
+                ],
+                [
+                    3020,
+                    919
+                ],
+                [
+                    2920,
+                    919
+                ]
+            ],
+            "rec_score": 0.9978689551353455
+        },
+        {
+            "content": "大阪維新の会",
+            "det_score": 0.8679634550385814,
+            "direction": "vertical",
+            "points": [
+                [
+                    3024,
+                    423
+                ],
+                [
+                    3124,
+                    425
+                ],
+                [
+                    3118,
+                    925
+                ],
+                [
+                    3017,
+                    924
+                ]
+            ],
+            "rec_score": 0.9995325803756714
+        },
+        {
+            "content": "への取り締まり強化",
+            "det_score": 0.7808466103867949,
+            "direction": "vertical",
+            "points": [
+                [
+                    1821,
+                    352
+                ],
+                [
+                    1870,
+                    352
+                ],
+                [
+                    1870,
+                    690
+                ],
+                [
+                    1821,
+                    690
+                ]
+            ],
+            "rec_score": 0.9992203116416931
+        },
+        {
+            "content": "「副首都·大阪」の実現",
+            "det_score": 0.849219725196002,
+            "direction": "vertical",
+            "points": [
+                [
+                    2703,
+                    330
+                ],
+                [
+                    2792,
+                    330
+                ],
+                [
+                    2792,
+                    1039
+                ],
+                [
+                    2703,
+                    1039
+                ]
+            ],
+            "rec_score": 0.9601771235466003
+        },
+        {
+            "content": "·不動産取得の実態把握と規制強化",
+            "det_score": 0.7937680499761232,
+            "direction": "vertical",
+            "points": [
+                [
+                    1775,
+                    346
+                ],
+                [
+                    1815,
+                    346
+                ],
+                [
+                    1815,
+                    917
+                ],
+                [
+                    1775,
+                    917
+                ]
+            ],
+            "rec_score": 0.9761525988578796
+        },
+        {
+            "content": "食料品の消費税2年間ゼロ",
+            "det_score": 0.8710767174222329,
+            "direction": "vertical",
+            "points": [
+                [
+                    2356,
+                    332
+                ],
+                [
+                    2429,
+                    332
+                ],
+                [
+                    2429,
+                    1238
+                ],
+                [
+                    2356,
+                    1238
+                ]
+            ],
+            "rec_score": 0.9983085989952087
+        },
+        {
+            "content": "外国人移住の徹底管理",
+            "det_score": 0.8720555347248894,
+            "direction": "vertical",
+            "points": [
+                [
+                    1986,
+                    330
+                ],
+                [
+                    2068,
+                    330
+                ],
+                [
+                    2068,
+                    1088
+                ],
+                [
+                    1986,
+                    1088
+                ]
+            ],
+            "rec_score": 0.9991934299468994
+        },
+        {
+            "content": "競争力のある日本経済",
+            "det_score": 0.8669881129358503,
+            "direction": "vertical",
+            "points": [
+                [
+                    1628,
+                    330
+                ],
+                [
+                    1710,
+                    330
+                ],
+                [
+                    1710,
+                    1091
+                ],
+                [
+                    1628,
+                    1091
+                ]
+            ],
+            "rec_score": 0.9900850653648376
+        },
+        {
+            "content": "議員定数削減",
+            "det_score": 0.8798515046149527,
+            "direction": "vertical",
+            "points": [
+                [
+                    1319,
+                    327
+                ],
+                [
+                    1411,
+                    327
+                ],
+                [
+                    1411,
+                    809
+                ],
+                [
+                    1319,
+                    809
+                ]
+            ],
+            "rec_score": 0.9996194839477539
+        },
+        {
+            "content": "治·行政·経済が止まらないよう、中枢機能を分",
+            "det_score": 0.8318161701395252,
+            "direction": "vertical",
+            "points": [
+                [
+                    2597,
+                    341
+                ],
+                [
+                    2638,
+                    341
+                ],
+                [
+                    2638,
+                    1100
+                ],
+                [
+                    2597,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9940454959869385
+        },
+        {
+            "content": "散。大阪を日本の成長エンジンとして位置付け、",
+            "det_score": 0.8139069064719868,
+            "direction": "vertical",
+            "points": [
+                [
+                    2545,
+                    341
+                ],
+                [
+                    2586,
+                    341
+                ],
+                [
+                    2586,
+                    1094
+                ],
+                [
+                    2545,
+                    1094
+                ]
+            ],
+            "rec_score": 0.9678354263305664
+        },
+        {
+            "content": "国全体の競争力を高める構想",
+            "det_score": 0.8328754436912923,
+            "direction": "vertical",
+            "points": [
+                [
+                    2497,
+                    341
+                ],
+                [
+                    2537,
+                    341
+                ],
+                [
+                    2537,
+                    825
+                ],
+                [
+                    2497,
+                    825
+                ]
+            ],
+            "rec_score": 0.979637622833252
+        },
+        {
+            "content": "て、消費税を2年間ゼロ(免税)とし、家計の負担",
+            "det_score": 0.8339388913833178,
+            "direction": "vertical",
+            "points": [
+                [
+                    2187,
+                    341
+                ],
+                [
+                    2228,
+                    341
+                ],
+                [
+                    2228,
+                    1100
+                ],
+                [
+                    2187,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9932565093040466
+        },
+        {
+            "content": "を軽減し生活の安心安定を確保します。",
+            "det_score": 0.7938200184094009,
+            "direction": "vertical",
+            "points": [
+                [
+                    2138,
+                    341
+                ],
+                [
+                    2179,
+                    341
+                ],
+                [
+                    2179,
+                    967
+                ],
+                [
+                    2138,
+                    967
+                ]
+            ],
+            "rec_score": 0.9981204867362976
+        },
+        {
+            "content": "Al、半導体、造船、エネルギー、医療などの重要",
+            "det_score": 0.7781204760668207,
+            "direction": "vertical",
+            "points": [
+                [
+                    1566,
+                    341
+                ],
+                [
+                    1607,
+                    341
+                ],
+                [
+                    1607,
+                    1130
+                ],
+                [
+                    1566,
+                    1130
+                ]
+            ],
+            "rec_score": 0.35290804505348206
+        },
+        {
+            "content": "分野に投資し、国内産業の競争力を高め、世界で",
+            "det_score": 0.7980614652483596,
+            "direction": "vertical",
+            "points": [
+                [
+                    1517,
+                    341
+                ],
+                [
+                    1558,
+                    341
+                ],
+                [
+                    1558,
+                    1130
+                ],
+                [
+                    1517,
+                    1130
+                ]
+            ],
+            "rec_score": 0.9993967413902283
+        },
+        {
+            "content": "戦える持続的な経済成長を実現します。",
+            "det_score": 0.8290503825437793,
+            "direction": "vertical",
+            "points": [
+                [
+                    1460,
+                    338
+                ],
+                [
+                    1509,
+                    338
+                ],
+                [
+                    1509,
+                    980
+                ],
+                [
+                    1460,
+                    980
+                ]
+            ],
+            "rec_score": 0.9986891150474548
+        },
+        {
+            "content": "東京一極集中を是正し、災害や危機の際にも政",
+            "det_score": 0.8028691465928878,
+            "direction": "vertical",
+            "points": [
+                [
+                    2646,
+                    338
+                ],
+                [
+                    2687,
+                    338
+                ],
+                [
+                    2687,
+                    1097
+                ],
+                [
+                    2646,
+                    1097
+                ]
+            ],
+            "rec_score": 0.7768336534500122
+        },
+        {
+            "content": "物価高対策として、特に価格上昇が著しく国民",
+            "det_score": 0.8102825169184753,
+            "direction": "vertical",
+            "points": [
+                [
+                    2288,
+                    338
+                ],
+                [
+                    2328,
+                    338
+                ],
+                [
+                    2328,
+                    1100
+                ],
+                [
+                    2288,
+                    1100
+                ]
+            ],
+            "rec_score": 0.9996286630630493
+        },
+        {
+            "content": "生活に直結する生活必需品である食料品につい",
+            "det_score": 0.8212050075030833,
+            "direction": "vertical",
+            "points": [
+                [
+                    2242,
+                    341
+                ],
+                [
+                    2274,
+                    341
+                ],
+                [
+                    2274,
+                    1094
+                ],
+                [
+                    2242,
+                    1094
+                ]
+            ],
+            "rec_score": 0.955898642539978
+        },
+        {
+            "content": "·医療費未払いなどに厳格対応",
+            "det_score": 0.7995883283836771,
+            "direction": "vertical",
+            "points": [
+                [
+                    1924,
+                    338
+                ],
+                [
+                    1965,
+                    338
+                ],
+                [
+                    1965,
+                    839
+                ],
+                [
+                    1924,
+                    839
+                ]
+            ],
+            "rec_score": 0.9790170192718506
+        },
+        {
+            "content": "·偽装滞在/不法滞在「移住ビジネス」",
+            "det_score": 0.779072909234593,
+            "direction": "vertical",
+            "points": [
+                [
+                    1870,
+                    335
+                ],
+                [
+                    1919,
+                    335
+                ],
+                [
+                    1919,
+                    964
+                ],
+                [
+                    1870,
+                    964
+                ]
+            ],
+            "rec_score": 0.9867300391197205
+        },
+        {
+            "content": "改革の先頭に立つ政治家として自分たちの身分·",
+            "det_score": 0.7974702722762591,
+            "direction": "vertical",
+            "points": [
+                [
+                    1262,
+                    338
+                ],
+                [
+                    1303,
+                    338
+                ],
+                [
+                    1303,
+                    1130
+                ],
+                [
+                    1262,
+                    1130
+                ]
+            ],
+            "rec_score": 0.9803469181060791
+        },
+        {
+            "content": "待遇にこだわらず改革を進める姿勢を明確に示",
+            "det_score": 0.8075927013020384,
+            "direction": "vertical",
+            "points": [
+                [
+                    1208,
+                    335
+                ],
+                [
+                    1251,
+                    335
+                ],
+                [
+                    1254,
+                    1130
+                ],
+                [
+                    1210,
+                    1130
+                ]
+            ],
+            "rec_score": 0.9984909892082214
+        },
+        {
+            "content": "すため衆議院議員定数1割削減を目指します。",
+            "det_score": 0.8211255484683947,
+            "direction": "vertical",
+            "points": [
+                [
+                    1159,
+                    332
+                ],
+                [
+                    1208,
+                    332
+                ],
+                [
+                    1205,
+                    1119
+                ],
+                [
+                    1156,
+                    1119
+                ]
+            ],
+            "rec_score": 0.9915809035301208
+        },
+        {
+            "content": "「大阪·関西万博」",
+            "det_score": 0.8516681707456668,
+            "direction": "horizontal",
+            "points": [
+                [
+                    727,
+                    327
+                ],
+                [
+                    1048,
+                    327
+                ],
+                [
+                    1048,
+                    377
+                ],
+                [
+                    727,
+                    377
+                ]
+            ],
+            "rec_score": 0.9973294734954834
+        },
+        {
+            "content": "日本維新の会",
+            "det_score": 0.8072422213761913,
+            "direction": "vertical",
+            "points": [
+                [
+                    513,
+                    318
+                ],
+                [
+                    562,
+                    318
+                ],
+                [
+                    562,
+                    551
+                ],
+                [
+                    513,
+                    551
+                ]
+            ],
+            "rec_score": 0.9996088743209839
+        },
+        {
+            "content": "日本維新の会",
+            "det_score": 0.8313679834527354,
+            "direction": "vertical",
+            "points": [
+                [
+                    312,
+                    318
+                ],
+                [
+                    361,
+                    318
+                ],
+                [
+                    361,
+                    551
+                ],
+                [
+                    312,
+                    551
+                ]
+            ],
+            "rec_score": 0.9996541142463684
+        },
+        {
+            "content": "副代表",
+            "det_score": 0.8208625677325563,
+            "direction": "vertical",
+            "points": [
+                [
+                    247,
+                    313
+                ],
+                [
+                    318,
+                    313
+                ],
+                [
+                    318,
+                    465
+                ],
+                [
+                    247,
+                    465
+                ]
+            ],
+            "rec_score": 0.9995595812797546
+        },
+        {
+            "content": "東とおる",
+            "det_score": 0.8628668328732183,
+            "direction": "vertical",
+            "points": [
+                [
+                    3783,
+                    227
+                ],
+                [
+                    4106,
+                    227
+                ],
+                [
+                    4106,
+                    1288
+                ],
+                [
+                    3783,
+                    1288
+                ]
+            ],
+            "rec_score": 0.9829352498054504
+        },
+        {
+            "content": "代表",
+            "det_score": 0.8501983508742603,
+            "direction": "horizontal",
+            "points": [
+                [
+                    450,
+                    313
+                ],
+                [
+                    516,
+                    313
+                ],
+                [
+                    516,
+                    424
+                ],
+                [
+                    450,
+                    424
+                ]
+            ],
+            "rec_score": 0.9994707107543945
+        },
+        {
+            "content": "あずま",
+            "det_score": 0.7764319065745203,
+            "direction": "vertical",
+            "points": [
+                [
+                    3725,
+                    297
+                ],
+                [
+                    3820,
+                    303
+                ],
+                [
+                    3809,
+                    514
+                ],
+                [
+                    3714,
+                    509
+                ]
+            ],
+            "rec_score": 0.9978699684143066
+        },
+        {
+            "content": "日本維新の会公認",
+            "det_score": 0.8607015366526289,
+            "direction": "vertical",
+            "points": [
+                [
+                    4174,
+                    255
+                ],
+                [
+                    4266,
+                    255
+                ],
+                [
+                    4266,
+                    978
+                ],
+                [
+                    4174,
+                    978
+                ]
+            ],
+            "rec_score": 0.9720130562782288
+        },
+        {
+            "content": "大成功をおさめた",
+            "det_score": 0.9161305765383434,
+            "direction": "horizontal",
+            "points": [
+                [
+                    719,
+                    266
+                ],
+                [
+                    1050,
+                    266
+                ],
+                [
+                    1050,
+                    316
+                ],
+                [
+                    719,
+                    316
+                ]
+            ],
+            "rec_score": 0.9989194273948669
+        },
+        {
+            "content": "「副首都·大阪」の実現",
+            "det_score": 0.8853463175571175,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2874,
+                    222
+                ],
+                [
+                    3669,
+                    222
+                ],
+                [
+                    3669,
+                    305
+                ],
+                [
+                    2874,
+                    305
+                ]
+            ],
+            "rec_score": 0.7446585297584534
+        },
+        {
+            "content": "4",
+            "det_score": 0.7818189226375281,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1547,
+                    222
+                ],
+                [
+                    1634,
+                    222
+                ],
+                [
+                    1634,
+                    313
+                ],
+                [
+                    1547,
+                    313
+                ]
+            ],
+            "rec_score": 0.9982007741928101
+        },
+        {
+            "content": "1",
+            "det_score": 0.7222919973504284,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2624,
+                    222
+                ],
+                [
+                    2689,
+                    222
+                ],
+                [
+                    2689,
+                    316
+                ],
+                [
+                    2624,
+                    316
+                ]
+            ],
+            "rec_score": 0.9968723058700562
+        },
+        {
+            "content": "2",
+            "det_score": 0.8129718815548378,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2255,
+                    219
+                ],
+                [
+                    2342,
+                    219
+                ],
+                [
+                    2342,
+                    313
+                ],
+                [
+                    2255,
+                    313
+                ]
+            ],
+            "rec_score": 0.9996288418769836
+        },
+        {
+            "content": "3",
+            "det_score": 0.8068727780635475,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1891,
+                    219
+                ],
+                [
+                    1976,
+                    219
+                ],
+                [
+                    1976,
+                    313
+                ],
+                [
+                    1891,
+                    313
+                ]
+            ],
+            "rec_score": 0.9982540011405945
+        },
+        {
+            "content": "5",
+            "det_score": 0.805577834542016,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1248,
+                    219
+                ],
+                [
+                    1332,
+                    219
+                ],
+                [
+                    1332,
+                    313
+                ],
+                [
+                    1248,
+                    313
+                ]
+            ],
+            "rec_score": 0.9899190664291382
+        },
+        {
+            "content": "推薦します!",
+            "det_score": 0.8650522653187812,
+            "direction": "horizontal",
+            "points": [
+                [
+                    242,
+                    174
+                ],
+                [
+                    575,
+                    174
+                ],
+                [
+                    575,
+                    244
+                ],
+                [
+                    242,
+                    244
+                ]
+            ],
+            "rec_score": 0.925491988658905
+        },
+        {
+            "content": "比例代表も「日本維新の会」へ",
+            "det_score": 0.8704567266864837,
+            "direction": "vertical",
+            "points": [
+                [
+                    46,
+                    130
+                ],
+                [
+                    144,
+                    131
+                ],
+                [
+                    135,
+                    1316
+                ],
+                [
+                    38,
+                    1315
+                ]
+            ],
+            "rec_score": 0.9977250099182129
+        },
+        {
+            "content": "主な実績",
+            "det_score": 0.9013784283783679,
+            "direction": "horizontal",
+            "points": [
+                [
+                    722,
+                    108
+                ],
+                [
+                    1053,
+                    108
+                ],
+                [
+                    1053,
+                    213
+                ],
+                [
+                    722,
+                    213
+                ]
+            ],
+            "rec_score": 0.9832643866539001
+        },
+        {
+            "content": "東とおるさんを",
+            "det_score": 0.8908740397417654,
+            "direction": "horizontal",
+            "points": [
+                [
+                    239,
+                    94
+                ],
+                [
+                    583,
+                    94
+                ],
+                [
+                    583,
+                    163
+                ],
+                [
+                    239,
+                    163
+                ]
+            ],
+            "rec_score": 0.8692535758018494
+        },
+        {
+            "content": "大阪から日本を変える。",
+            "det_score": 0.8975638460720594,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2868,
+                    42
+                ],
+                [
+                    4258,
+                    42
+                ],
+                [
+                    4258,
+                    210
+                ],
+                [
+                    2868,
+                    210
+                ]
+            ],
+            "rec_score": 0.9848912954330444
+        },
+        {
+            "content": "東とおる。5つの取り組み",
+            "det_score": 0.9020102439045632,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1254,
+                    42
+                ],
+                [
+                    2684,
+                    36
+                ],
+                [
+                    2684,
+                    163
+                ],
+                [
+                    1254,
+                    169
+                ]
+            ],
+            "rec_score": 0.3058428466320038
+        },
+        {
+            "content": "日本維新の会",
+            "det_score": 0.8997691199440085,
+            "direction": "horizontal",
+            "points": [
+                [
+                    722,
+                    44
+                ],
+                [
+                    1053,
+                    44
+                ],
+                [
+                    1053,
+                    102
+                ],
+                [
+                    722,
+                    102
+                ]
+            ],
+            "rec_score": 0.9993337988853455
+        }
+    ]
+}

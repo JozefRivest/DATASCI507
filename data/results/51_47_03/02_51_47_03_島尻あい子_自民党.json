@@ -1,0 +1,2896 @@
+{
+    "figures": [
+        {
+            "box": [
+                61,
+                187,
+                703,
+                1039
+            ],
+            "direction": "horizontal",
+            "order": 1,
+            "paragraphs": [
+                {
+                    "box": [
+                        93,
+                        394,
+                        267,
+                        428
+                    ],
+                    "contents": "伊江村-C",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        152,
+                        435,
+                        246,
+                        469
+                    ],
+                    "contents": "本部町",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        92,
+                        570,
+                        183,
+                        603
+                    ],
+                    "contents": "恩納村",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        94,
+                        632,
+                        187,
+                        665
+                    ],
+                    "contents": "沖縄市",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        436,
+                        257,
+                        559,
+                        291
+                    ],
+                    "contents": "伊平屋村",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        358,
+                        306,
+                        484,
+                        340
+                    ],
+                    "contents": "伊是名村",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        333,
+                        368,
+                        455,
+                        399
+                    ],
+                    "contents": "今帰仁村",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        595,
+                        373,
+                        687,
+                        406
+                    ],
+                    "contents": "国頭村",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        564,
+                        423,
+                        686,
+                        455
+                    ],
+                    "contents": "大宜味村",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        563,
+                        467,
+                        624,
+                        500
+                    ],
+                    "contents": "東村",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        404,
+                        518,
+                        568,
+                        551
+                    ],
+                    "contents": "名護市",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                },
+                {
+                    "box": [
+                        427,
+                        562,
+                        549,
+                        594
+                    ],
+                    "contents": "宜野座村",
+                    "direction": "horizontal",
+                    "order": 11,
+                    "role": null
+                },
+                {
+                    "box": [
+                        422,
+                        601,
+                        509,
+                        633
+                    ],
+                    "contents": "金武町",
+                    "direction": "horizontal",
+                    "order": 12,
+                    "role": null
+                },
+                {
+                    "box": [
+                        423,
+                        640,
+                        543,
+                        674
+                    ],
+                    "contents": "うるま市",
+                    "direction": "horizontal",
+                    "order": 13,
+                    "role": null
+                },
+                {
+                    "box": [
+                        94,
+                        896,
+                        691,
+                        1031
+                    ],
+                    "contents": "OKINAWA3区\nMOVE STRONG GENTLY",
+                    "direction": "horizontal",
+                    "order": 14,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1894,
+                360,
+                2203,
+                602
+            ],
+            "direction": "horizontal",
+            "order": 7,
+            "paragraphs": [
+                {
+                    "box": [
+                        2127,
+                        387,
+                        2194,
+                        453
+                    ],
+                    "contents": "922",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2025,
+                745,
+                2202,
+                956
+            ],
+            "direction": "horizontal",
+            "order": 17,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                2007,
+                980,
+                2178,
+                1189
+            ],
+            "direction": "horizontal",
+            "order": 18,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                1854,
+                1238,
+                2182,
+                1401
+            ],
+            "direction": "horizontal",
+            "order": 19,
+            "paragraphs": [
+                {
+                    "box": [
+                        2084,
+                        1359,
+                        2142,
+                        1395
+                    ],
+                    "contents": "5",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                1833,
+                1558,
+                2190,
+                1772
+            ],
+            "direction": "horizontal",
+            "order": 24,
+            "paragraphs": [
+                {
+                    "box": [
+                        1845,
+                        1628,
+                        1941,
+                        1698
+                    ],
+                    "contents": "0.00",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3330,
+                617,
+                3738,
+                813
+            ],
+            "direction": "horizontal",
+            "order": 29,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3467,
+                1281,
+                3729,
+                1501
+            ],
+            "direction": "horizontal",
+            "order": 39,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3844,
+                22,
+                4393,
+                741
+            ],
+            "direction": "horizontal",
+            "order": 44,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3870,
+                806,
+                4374,
+                1841
+            ],
+            "direction": "horizontal",
+            "order": 45,
+            "paragraphs": [
+                {
+                    "box": [
+                        3863,
+                        823,
+                        3943,
+                        1249
+                    ],
+                    "contents": "●自民党公認",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3977,
+                        808,
+                        4269,
+                        1836
+                    ],
+                    "contents": "18SH\n島尻\nしまじり",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        4291,
+                        809,
+                        4371,
+                        1108
+                    ],
+                    "contents": "沖縄三区",
+                    "direction": "vertical",
+                    "order": 2,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                90,
+                73,
+                688,
+                148
+            ],
+            "contents": "選挙区 沖縄県第3区",
+            "direction": "horizontal",
+            "order": 0,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                187,
+                1149,
+                583,
+                1190
+            ],
+            "contents": "島尻あい子 プロフィール",
+            "direction": "horizontal",
+            "order": 2,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                78,
+                1218,
+                697,
+                1578
+            ],
+            "contents": "上智大学文学部新聞学科卒業/那覇市\n議会議員初当選/参議院議員選挙初当\n選/自民党女性局長就任/内閣府大臣\n政務官兼復興大臣政務官就任/自民党\n沖縄県支部連合会会長就任/内閣府特\n命担当大臣就任/内閣府大臣補佐官就\n任/第49回衆議院議員選挙初当選",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                81,
+                1622,
+                472,
+                1771
+            ],
+            "contents": "島尻あい子の\n活動はこちら",
+            "direction": "horizontal",
+            "order": 4,
+            "role": null
+        },
+        {
+            "box": [
+                945,
+                21,
+                3612,
+                222
+            ],
+            "contents": "こともの夢ががなラ沖縄はみんなにとっても幸せな沖縄だ。",
+            "direction": "horizontal",
+            "order": 5,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1590,
+                234,
+                2963,
+                334
+            ],
+            "contents": "つよく、やさしい、沖縄を創ります",
+            "direction": "horizontal",
+            "order": 6,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                859,
+                372,
+                1930,
+                431
+            ],
+            "contents": "こどもの貧困対策·ウェルビーイング実現に向けた取組",
+            "direction": "horizontal",
+            "order": 8,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                836,
+                467,
+                1859,
+                595
+            ],
+            "contents": "○ 沖縄の将来を担うこども達の深刻な貧困状況に対応するため、支\n援員の配置や居場所づくり、学習·就労支援の強化に向けた取組\n等への支援を実施。",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                838,
+                608,
+                2203,
+                737
+            ],
+            "contents": "○沖縄におけるこどものウェルビーイング実現を効果的にサポートするための政策研究や\n効果的な推進体制の検討、「教育」「医療」「福祉」等の関係するアカデミアによる分析調\n査研究を支援。",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                852,
+                760,
+                1128,
+                818
+            ],
+            "contents": "北部の振興",
+            "direction": "horizontal",
+            "order": 11,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                837,
+                854,
+                2001,
+                938
+            ],
+            "contents": "○ 県十の均衡ある発展を図るため、北部地域の産業振興や定住条件の整備\nを推進。",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                853,
+                968,
+                1640,
+                1028
+            ],
+            "contents": "沖縄科学技術大学院大学(OIST)",
+            "direction": "horizontal",
+            "order": 13,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                839,
+                1063,
+                1996,
+                1148
+            ],
+            "contents": "○研究力強化のための取組や更なる産学連携やスタートアップ創出に向けた施\n設設備の整備、教員の増員など学園運営及び施設整備に係る取組の支援。",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                850,
+                1177,
+                1525,
+                1237
+            ],
+            "contents": "社会資本整備(インフラ整備)",
+            "direction": "horizontal",
+            "order": 15,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                836,
+                1272,
+                1821,
+                1401
+            ],
+            "contents": "○ 道路、港湾、空港や、農林水産振興のための生産基盤などの社\n会資本を整備するとともに、学校施設の耐震化や災害に強い県\n十づくりなどを実施。また、首里城復元に向けた取組を実施。",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                856,
+                1434,
+                2207,
+                1490
+            ],
+            "contents": "「GW2050 PROJECTS」を始めとする駐留軍用地跡地の利用推進等",
+            "direction": "horizontal",
+            "order": 20,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                839,
+                1525,
+                1824,
+                1610
+            ],
+            "contents": "○ 駐留軍用地返還後の跡地利用を見据え、自治体の計画的·継\n続的な十地取得の取組を支援。",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                837,
+                1622,
+                1821,
+                1708
+            ],
+            "contents": "○GW2050 PROJECTSを始めとする跡地利用推進に向け、自\n治体の計画策定等の取組を支援。",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                835,
+                1720,
+                1819,
+                1805
+            ],
+            "contents": "○ 沖縄の航空関連産業クラスター形成を促進するため、航空機整\n備施設の整備に係る調査を支援。",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                2322,
+                374,
+                2596,
+                431
+            ],
+            "contents": "物価高対策",
+            "direction": "horizontal",
+            "order": 25,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2306,
+                468,
+                3730,
+                599
+            ],
+            "contents": "○賃上げと成長の好循環を軸に、家計·事業者の負担を和らげる多層的支援を進める。エネル\nギー·燃料価格の抑制、食料品や子育て世帯への支援、価格転嫁の円滑化と中小企業の生\n産性向上、物流·DX投資の促進を通じ、持続的な賃上げと生活安定を図る。",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                2320,
+                629,
+                2643,
+                684
+            ],
+            "contents": "強い沖縄経済",
+            "direction": "horizontal",
+            "order": 27,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2305,
+                722,
+                3311,
+                806
+            ],
+            "contents": "○ 観光関連産業における先進的DX実証の支援や、新たな観光サ\nビス創出に向けた調査を実施。",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                2306,
+                819,
+                3666,
+                860
+            ],
+            "contents": "○国際的な観光地にふさわしい「魅せる沿道景観」の整備、維持管理体制の構築等を支援。",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                2306,
+                872,
+                3536,
+                913
+            ],
+            "contents": "○沖縄の地理的不利性から生じる流通コストの負担を軽減するための取組を支援。",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                2302,
+                925,
+                3727,
+                1009
+            ],
+            "contents": "○ 県内農林水産業や食品製造業と観光産業等をつなぎ、県産農林水産物の域内流通の強化等\nを支援。",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2299,
+                1022,
+                3473,
+                1063
+            ],
+            "contents": "○ 沖縄における「オール光ネットワーク|技術の導入効果の検証や調査を実施。",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2303,
+                1075,
+                3730,
+                1160
+            ],
+            "contents": "○ 沖縄のものづくり事業者が行う設備投資や物流事業者が行うデジタル化による物流効率化\n等を支援。",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                2304,
+                1173,
+                3670,
+                1213
+            ],
+            "contents": "○先端医療技術等のシーズの掘り起こしや橋渡し等により、研究開発から社会実装を支援。",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2302,
+                1226,
+                3432,
+                1267
+            ],
+            "contents": "○クリーンエネルギーの導入や離島の再エネ化」に関する実証事業等を支援。",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                2320,
+                1287,
+                2593,
+                1345
+            ],
+            "contents": "離島の振興",
+            "direction": "horizontal",
+            "order": 37,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                2304,
+                1382,
+                3443,
+                1510
+            ],
+            "contents": "○ 沖縄の離島市町村が実施する条件不利性の克服·地域の持続可能性の\n維持向上に向けた事業等を支援するとともに、特に条件不利性の高い小\n規模離島町村を対象とした子育て支援を実施。",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                2302,
+                1522,
+                3728,
+                1607
+            ],
+            "contents": "○沖縄の小規模離島を結ぶ海底送電ケーブル(一部光ファイバー通信線を含む)の整備等の事\n業を支援。",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2302,
+                1620,
+                3315,
+                1661
+            ],
+            "contents": "○ 離島住民等の割高な核動費の負担を軽減するための取組を支援。",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                2303,
+                1673,
+                3728,
+                1758
+            ],
+            "contents": "○ 離島における無電柱化事業を円滑に行う際に、電線管理者を対象とした事業加速化に向け\nた支援を実施。",
+            "direction": "horizontal",
+            "order": 42,
+            "role": null
+        },
+        {
+            "box": [
+                2299,
+                1770,
+                3678,
+                1812
+            ],
+            "contents": "○ 高校のない離島における教育環境の向上のため、ICT等を活用した具体的な取組を支援。",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        }
+    ],
+    "tables": [],
+    "words": [
+        {
+            "content": "○ 高校のない離島における教育環境の向上のため、ICT等を活用した具体的な取組を支援。",
+            "det_score": 0.8384750386915123,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2302,
+                    1770
+                ],
+                [
+                    3673,
+                    1770
+                ],
+                [
+                    3673,
+                    1805
+                ],
+                [
+                    2302,
+                    1805
+                ]
+            ],
+            "rec_score": 0.5328284502029419
+        },
+        {
+            "content": "備施設の整備に係る調査を支援。",
+            "det_score": 0.8072837618215439,
+            "direction": "horizontal",
+            "points": [
+                [
+                    867,
+                    1767
+                ],
+                [
+                    1366,
+                    1767
+                ],
+                [
+                    1366,
+                    1802
+                ],
+                [
+                    867,
+                    1802
+                ]
+            ],
+            "rec_score": 0.9995771050453186
+        },
+        {
+            "content": "○ 沖縄の航空関連産業クラスター形成を促進するため、航空機整",
+            "det_score": 0.8929672908280626,
+            "direction": "horizontal",
+            "points": [
+                [
+                    839,
+                    1721
+                ],
+                [
+                    1820,
+                    1721
+                ],
+                [
+                    1820,
+                    1756
+                ],
+                [
+                    839,
+                    1756
+                ]
+            ],
+            "rec_score": 0.941359281539917
+        },
+        {
+            "content": "た支援を実施。",
+            "det_score": 0.8318498796886867,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1716
+                ],
+                [
+                    2554,
+                    1716
+                ],
+                [
+                    2554,
+                    1759
+                ],
+                [
+                    2324,
+                    1759
+                ]
+            ],
+            "rec_score": 0.9999407529830933
+        },
+        {
+            "content": "活動はこちら",
+            "det_score": 0.8851343174516932,
+            "direction": "horizontal",
+            "points": [
+                [
+                    78,
+                    1698
+                ],
+                [
+                    463,
+                    1698
+                ],
+                [
+                    463,
+                    1770
+                ],
+                [
+                    78,
+                    1770
+                ]
+            ],
+            "rec_score": 0.9997236132621765
+        },
+        {
+            "content": "○ 離島における無電柱化事業を円滑に行う際に、電線管理者を対象とした事業加速化に向け",
+            "det_score": 0.7947391330599786,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    1676
+                ],
+                [
+                    3723,
+                    1676
+                ],
+                [
+                    3723,
+                    1710
+                ],
+                [
+                    2305,
+                    1710
+                ]
+            ],
+            "rec_score": 0.9417938590049744
+        },
+        {
+            "content": "治体の計画策定等の取組を支援。",
+            "det_score": 0.8052911154570207,
+            "direction": "horizontal",
+            "points": [
+                [
+                    864,
+                    1670
+                ],
+                [
+                    1371,
+                    1670
+                ],
+                [
+                    1371,
+                    1704
+                ],
+                [
+                    864,
+                    1704
+                ]
+            ],
+            "rec_score": 0.9968332052230835
+        },
+        {
+            "content": "0.00",
+            "det_score": 0.6080934950782929,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1845,
+                    1638
+                ],
+                [
+                    1934,
+                    1628
+                ],
+                [
+                    1941,
+                    1688
+                ],
+                [
+                    1852,
+                    1698
+                ]
+            ],
+            "rec_score": 0.11687453091144562
+        },
+        {
+            "content": "島尻あい子の",
+            "det_score": 0.897205916745811,
+            "direction": "horizontal",
+            "points": [
+                [
+                    80,
+                    1621
+                ],
+                [
+                    463,
+                    1621
+                ],
+                [
+                    463,
+                    1693
+                ],
+                [
+                    80,
+                    1693
+                ]
+            ],
+            "rec_score": 0.9968239665031433
+        },
+        {
+            "content": "○ 離島住民等の割高な核動費の負担を軽減するための取組を支援。",
+            "det_score": 0.9176253159673942,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2307,
+                    1627
+                ],
+                [
+                    3310,
+                    1627
+                ],
+                [
+                    3310,
+                    1653
+                ],
+                [
+                    2307,
+                    1653
+                ]
+            ],
+            "rec_score": 0.44294077157974243
+        },
+        {
+            "content": "○GW2050 PROJECTSを始めとする跡地利用推進に向け、自",
+            "det_score": 0.8304450661228359,
+            "direction": "horizontal",
+            "points": [
+                [
+                    837,
+                    1624
+                ],
+                [
+                    1817,
+                    1624
+                ],
+                [
+                    1817,
+                    1658
+                ],
+                [
+                    837,
+                    1658
+                ]
+            ],
+            "rec_score": 0.6144412755966187
+        },
+        {
+            "content": "続的な十地取得の取組を支援。",
+            "det_score": 0.8068080908742966,
+            "direction": "horizontal",
+            "points": [
+                [
+                    864,
+                    1569
+                ],
+                [
+                    1330,
+                    1569
+                ],
+                [
+                    1330,
+                    1604
+                ],
+                [
+                    864,
+                    1604
+                ]
+            ],
+            "rec_score": 0.9470088481903076
+        },
+        {
+            "content": "業を支援。",
+            "det_score": 0.8260113483081098,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1564
+                ],
+                [
+                    2487,
+                    1564
+                ],
+                [
+                    2487,
+                    1610
+                ],
+                [
+                    2324,
+                    1610
+                ]
+            ],
+            "rec_score": 0.9999213218688965
+        },
+        {
+            "content": "任/第49回衆議院議員選挙初当選",
+            "det_score": 0.9301990524527445,
+            "direction": "horizontal",
+            "points": [
+                [
+                    86,
+                    1541
+                ],
+                [
+                    634,
+                    1541
+                ],
+                [
+                    634,
+                    1575
+                ],
+                [
+                    86,
+                    1575
+                ]
+            ],
+            "rec_score": 0.9944174289703369
+        },
+        {
+            "content": "○沖縄の小規模離島を結ぶ海底送電ケーブル(一部光ファイバー通信線を含む)の整備等の事",
+            "det_score": 0.9150695503903168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    1523
+                ],
+                [
+                    3723,
+                    1523
+                ],
+                [
+                    3723,
+                    1558
+                ],
+                [
+                    2305,
+                    1558
+                ]
+            ],
+            "rec_score": 0.3749823570251465
+        },
+        {
+            "content": "○ 駐留軍用地返還後の跡地利用を見据え、自治体の計画的·継",
+            "det_score": 0.9315411328453495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    839,
+                    1526
+                ],
+                [
+                    1817,
+                    1526
+                ],
+                [
+                    1817,
+                    1561
+                ],
+                [
+                    839,
+                    1561
+                ]
+            ],
+            "rec_score": 0.6807678937911987
+        },
+        {
+            "content": "命担当大臣就任/内閣府大臣補佐官就",
+            "det_score": 0.8500621623569015,
+            "direction": "horizontal",
+            "points": [
+                [
+                    86,
+                    1486
+                ],
+                [
+                    695,
+                    1486
+                ],
+                [
+                    695,
+                    1521
+                ],
+                [
+                    86,
+                    1521
+                ]
+            ],
+            "rec_score": 0.9829428195953369
+        },
+        {
+            "content": "規模離島町村を対象とした子育て支援を実施。",
+            "det_score": 0.8578308395926143,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2330,
+                    1469
+                ],
+                [
+                    3030,
+                    1469
+                ],
+                [
+                    3030,
+                    1503
+                ],
+                [
+                    2330,
+                    1503
+                ]
+            ],
+            "rec_score": 0.8545268774032593
+        },
+        {
+            "content": "「GW2050 PROJECTS」を始めとする駐留軍用地跡地の利用推進等",
+            "det_score": 0.8081041043278302,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    1440
+                ],
+                [
+                    2197,
+                    1440
+                ],
+                [
+                    2197,
+                    1483
+                ],
+                [
+                    859,
+                    1483
+                ]
+            ],
+            "rec_score": 0.3254561722278595
+        },
+        {
+            "content": "沖縄県支部連合会会長就任/内閣府特",
+            "det_score": 0.8447883225421833,
+            "direction": "horizontal",
+            "points": [
+                [
+                    80,
+                    1429
+                ],
+                [
+                    695,
+                    1429
+                ],
+                [
+                    695,
+                    1472
+                ],
+                [
+                    80,
+                    1472
+                ]
+            ],
+            "rec_score": 0.9946568012237549
+        },
+        {
+            "content": "維持向上に向けた事業等を支援するとともに、特に条件不利性の高い小",
+            "det_score": 0.852367378457098,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2330,
+                    1429
+                ],
+                [
+                    3443,
+                    1429
+                ],
+                [
+                    3443,
+                    1463
+                ],
+                [
+                    2330,
+                    1463
+                ]
+            ],
+            "rec_score": 0.994389533996582
+        },
+        {
+            "content": "○ 沖縄の離島市町村が実施する条件不利性の克服·地域の持続可能性の",
+            "det_score": 0.847157301185271,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    1383
+                ],
+                [
+                    3440,
+                    1383
+                ],
+                [
+                    3440,
+                    1417
+                ],
+                [
+                    2305,
+                    1417
+                ]
+            ],
+            "rec_score": 0.9678616523742676
+        },
+        {
+            "content": "政務官兼復興大臣政務官就任/自民党",
+            "det_score": 0.8278291012279521,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1380
+                ],
+                [
+                    692,
+                    1380
+                ],
+                [
+                    692,
+                    1414
+                ],
+                [
+                    83,
+                    1414
+                ]
+            ],
+            "rec_score": 0.9873645305633545
+        },
+        {
+            "content": "十づくりなどを実施。また、首里城復元に向けた取組を実施。",
+            "det_score": 0.7747718751849726,
+            "direction": "horizontal",
+            "points": [
+                [
+                    867,
+                    1363
+                ],
+                [
+                    1789,
+                    1363
+                ],
+                [
+                    1789,
+                    1397
+                ],
+                [
+                    867,
+                    1397
+                ]
+            ],
+            "rec_score": 0.883720338344574
+        },
+        {
+            "content": "5",
+            "det_score": 0.6220257390214472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2083,
+                    1354
+                ],
+                [
+                    2138,
+                    1354
+                ],
+                [
+                    2138,
+                    1397
+                ],
+                [
+                    2083,
+                    1397
+                ]
+            ],
+            "rec_score": 0.0641305223107338
+        },
+        {
+            "content": "選/自民党女性局長就任/内閣府大臣",
+            "det_score": 0.952528979577538,
+            "direction": "horizontal",
+            "points": [
+                [
+                    80,
+                    1323
+                ],
+                [
+                    695,
+                    1323
+                ],
+                [
+                    695,
+                    1366
+                ],
+                [
+                    80,
+                    1366
+                ]
+            ],
+            "rec_score": 0.9966049790382385
+        },
+        {
+            "content": "会資本を整備するとともに、学校施設の耐震化や災害に強い県",
+            "det_score": 0.9212031061681922,
+            "direction": "horizontal",
+            "points": [
+                [
+                    867,
+                    1317
+                ],
+                [
+                    1820,
+                    1317
+                ],
+                [
+                    1820,
+                    1351
+                ],
+                [
+                    867,
+                    1351
+                ]
+            ],
+            "rec_score": 0.868965744972229
+        },
+        {
+            "content": "離島の振興",
+            "det_score": 0.8801525060718207,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2321,
+                    1288
+                ],
+                [
+                    2593,
+                    1288
+                ],
+                [
+                    2593,
+                    1343
+                ],
+                [
+                    2321,
+                    1343
+                ]
+            ],
+            "rec_score": 0.9997714757919312
+        },
+        {
+            "content": "○ 道路、港湾、空港や、農林水産振興のための生産基盤などの社",
+            "det_score": 0.756825928201819,
+            "direction": "horizontal",
+            "points": [
+                [
+                    842,
+                    1274
+                ],
+                [
+                    1820,
+                    1274
+                ],
+                [
+                    1820,
+                    1308
+                ],
+                [
+                    842,
+                    1308
+                ]
+            ],
+            "rec_score": 0.7324323654174805
+        },
+        {
+            "content": "議会議員初当選/参議院議員選挙初当",
+            "det_score": 0.82572227344268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1274
+                ],
+                [
+                    692,
+                    1274
+                ],
+                [
+                    692,
+                    1308
+                ],
+                [
+                    83,
+                    1308
+                ]
+            ],
+            "rec_score": 0.47770506143569946
+        },
+        {
+            "content": "○クリーンエネルギーの導入や離島の再エネ化」に関する実証事業等を支援。",
+            "det_score": 0.7908359957219563,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    1228
+                ],
+                [
+                    3426,
+                    1228
+                ],
+                [
+                    3426,
+                    1262
+                ],
+                [
+                    2305,
+                    1262
+                ]
+            ],
+            "rec_score": 0.8761246800422668
+        },
+        {
+            "content": "上智大学文学部新聞学科卒業/那覇市",
+            "det_score": 0.8510836442361526,
+            "direction": "horizontal",
+            "points": [
+                [
+                    83,
+                    1217
+                ],
+                [
+                    695,
+                    1214
+                ],
+                [
+                    695,
+                    1257
+                ],
+                [
+                    83,
+                    1260
+                ]
+            ],
+            "rec_score": 0.9993811249732971
+        },
+        {
+            "content": "社会資本整備(インフラ整備)",
+            "det_score": 0.9029987101233956,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    1185
+                ],
+                [
+                    1521,
+                    1185
+                ],
+                [
+                    1521,
+                    1228
+                ],
+                [
+                    861,
+                    1228
+                ]
+            ],
+            "rec_score": 0.9426535367965698
+        },
+        {
+            "content": "○先端医療技術等のシーズの掘り起こしや橋渡し等により、研究開発から社会実装を支援。",
+            "det_score": 0.9202466281088254,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    1176
+                ],
+                [
+                    3665,
+                    1176
+                ],
+                [
+                    3665,
+                    1211
+                ],
+                [
+                    2305,
+                    1211
+                ]
+            ],
+            "rec_score": 0.6796724200248718
+        },
+        {
+            "content": "島尻あい子 プロフィール",
+            "det_score": 0.8236888679073138,
+            "direction": "horizontal",
+            "points": [
+                [
+                    188,
+                    1148
+                ],
+                [
+                    582,
+                    1148
+                ],
+                [
+                    582,
+                    1191
+                ],
+                [
+                    188,
+                    1191
+                ]
+            ],
+            "rec_score": 0.9744833111763
+        },
+        {
+            "content": "等を支援。",
+            "det_score": 0.8275975136931846,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2324,
+                    1116
+                ],
+                [
+                    2485,
+                    1116
+                ],
+                [
+                    2485,
+                    1162
+                ],
+                [
+                    2324,
+                    1162
+                ]
+            ],
+            "rec_score": 0.99996018409729
+        },
+        {
+            "content": "設設備の整備、教員の増員など学園運営及び施設整備に係る取組の支援。",
+            "det_score": 0.9220354089924964,
+            "direction": "horizontal",
+            "points": [
+                [
+                    864,
+                    1110
+                ],
+                [
+                    1969,
+                    1110
+                ],
+                [
+                    1969,
+                    1145
+                ],
+                [
+                    864,
+                    1145
+                ]
+            ],
+            "rec_score": 0.9964556097984314
+        },
+        {
+            "content": "○ 沖縄のものづくり事業者が行う設備投資や物流事業者が行うデジタル化による物流効率化",
+            "det_score": 0.9075471920133273,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2302,
+                    1073
+                ],
+                [
+                    3723,
+                    1076
+                ],
+                [
+                    3723,
+                    1113
+                ],
+                [
+                    2302,
+                    1110
+                ]
+            ],
+            "rec_score": 0.9831218123435974
+        },
+        {
+            "content": "○研究力強化のための取組や更なる産学連携やスタートアップ創出に向けた施",
+            "det_score": 0.8263989709791186,
+            "direction": "horizontal",
+            "points": [
+                [
+                    839,
+                    1064
+                ],
+                [
+                    1997,
+                    1064
+                ],
+                [
+                    1997,
+                    1099
+                ],
+                [
+                    839,
+                    1099
+                ]
+            ],
+            "rec_score": 0.900534451007843
+        },
+        {
+            "content": "18SH",
+            "det_score": 0.8240307014130178,
+            "direction": "vertical",
+            "points": [
+                [
+                    3942,
+                    938
+                ],
+                [
+                    4305,
+                    938
+                ],
+                [
+                    4305,
+                    1859
+                ],
+                [
+                    3942,
+                    1859
+                ]
+            ],
+            "rec_score": 0.27589353919029236
+        },
+        {
+            "content": "○ 沖縄における「オール光ネットワーク|技術の導入効果の検証や調査を実施。",
+            "det_score": 0.7640833109327186,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    1024
+                ],
+                [
+                    3471,
+                    1024
+                ],
+                [
+                    3471,
+                    1059
+                ],
+                [
+                    2305,
+                    1059
+                ]
+            ],
+            "rec_score": 0.9719459414482117
+        },
+        {
+            "content": "MOVE STRONG GENTLY",
+            "det_score": 0.7943044623124946,
+            "direction": "horizontal",
+            "points": [
+                [
+                    105,
+                    996
+                ],
+                [
+                    488,
+                    996
+                ],
+                [
+                    488,
+                    1030
+                ],
+                [
+                    105,
+                    1030
+                ]
+            ],
+            "rec_score": 0.9729834198951721
+        },
+        {
+            "content": "沖縄科学技術大学院大学(OIST)",
+            "det_score": 0.914867440699942,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    975
+                ],
+                [
+                    1634,
+                    975
+                ],
+                [
+                    1634,
+                    1019
+                ],
+                [
+                    861,
+                    1019
+                ]
+            ],
+            "rec_score": 0.5227706432342529
+        },
+        {
+            "content": "を支援。",
+            "det_score": 0.9226477183401585,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2327,
+                    970
+                ],
+                [
+                    2449,
+                    970
+                ],
+                [
+                    2449,
+                    1007
+                ],
+                [
+                    2327,
+                    1007
+                ]
+            ],
+            "rec_score": 0.99973464012146
+        },
+        {
+            "content": "○ 県内農林水産業や食品製造業と観光産業等をつなぎ、県産農林水産物の域内流通の強化等",
+            "det_score": 0.8136883157858202,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    924
+                ],
+                [
+                    3723,
+                    924
+                ],
+                [
+                    3723,
+                    958
+                ],
+                [
+                    2305,
+                    958
+                ]
+            ],
+            "rec_score": 0.7670402526855469
+        },
+        {
+            "content": "OKINAWA3区",
+            "det_score": 0.8533880013519196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    892
+                ],
+                [
+                    690,
+                    892
+                ],
+                [
+                    690,
+                    998
+                ],
+                [
+                    89,
+                    998
+                ]
+            ],
+            "rec_score": 0.31340110301971436
+        },
+        {
+            "content": "を推進。",
+            "det_score": 0.8239856424831574,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    895
+                ],
+                [
+                    986,
+                    895
+                ],
+                [
+                    986,
+                    941
+                ],
+                [
+                    861,
+                    941
+                ]
+            ],
+            "rec_score": 0.9999440908432007
+        },
+        {
+            "content": "島尻",
+            "det_score": 0.7768678870530767,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3964,
+                    832
+                ],
+                [
+                    4269,
+                    832
+                ],
+                [
+                    4269,
+                    1039
+                ],
+                [
+                    3964,
+                    1039
+                ]
+            ],
+            "rec_score": 0.9965186715126038
+        },
+        {
+            "content": "○沖縄の地理的不利性から生じる流通コストの負担を軽減するための取組を支援。",
+            "det_score": 0.9078591943481823,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    875
+                ],
+                [
+                    3532,
+                    875
+                ],
+                [
+                    3532,
+                    909
+                ],
+                [
+                    2305,
+                    909
+                ]
+            ],
+            "rec_score": 0.9600772261619568
+        },
+        {
+            "content": "○ 県十の均衡ある発展を図るため、北部地域の産業振興や定住条件の整備",
+            "det_score": 0.9199171756075447,
+            "direction": "horizontal",
+            "points": [
+                [
+                    842,
+                    861
+                ],
+                [
+                    1994,
+                    861
+                ],
+                [
+                    1994,
+                    887
+                ],
+                [
+                    842,
+                    887
+                ]
+            ],
+            "rec_score": 0.3819165527820587
+        },
+        {
+            "content": "●自民党公認",
+            "det_score": 0.8481297648824047,
+            "direction": "vertical",
+            "points": [
+                [
+                    3867,
+                    815
+                ],
+                [
+                    3944,
+                    815
+                ],
+                [
+                    3944,
+                    1251
+                ],
+                [
+                    3867,
+                    1251
+                ]
+            ],
+            "rec_score": 0.972468912601471
+        },
+        {
+            "content": "沖縄三区",
+            "det_score": 0.853230959583135,
+            "direction": "vertical",
+            "points": [
+                [
+                    4285,
+                    800
+                ],
+                [
+                    4379,
+                    800
+                ],
+                [
+                    4379,
+                    1116
+                ],
+                [
+                    4285,
+                    1116
+                ]
+            ],
+            "rec_score": 0.9984862208366394
+        },
+        {
+            "content": "○国際的な観光地にふさわしい「魅せる沿道景観」の整備、維持管理体制の構築等を支援。",
+            "det_score": 0.7592822992482753,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    821
+                ],
+                [
+                    3662,
+                    821
+                ],
+                [
+                    3662,
+                    855
+                ],
+                [
+                    2305,
+                    855
+                ]
+            ],
+            "rec_score": 0.9729891419410706
+        },
+        {
+            "content": "しまじり",
+            "det_score": 0.7799334701911738,
+            "direction": "horizontal",
+            "points": [
+                [
+                    4025,
+                    803
+                ],
+                [
+                    4210,
+                    803
+                ],
+                [
+                    4210,
+                    858
+                ],
+                [
+                    4025,
+                    858
+                ]
+            ],
+            "rec_score": 0.9970903396606445
+        },
+        {
+            "content": "ビス創出に向けた調査を実施。",
+            "det_score": 0.8802857709958635,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2330,
+                    763
+                ],
+                [
+                    2792,
+                    763
+                ],
+                [
+                    2792,
+                    806
+                ],
+                [
+                    2330,
+                    806
+                ]
+            ],
+            "rec_score": 0.9997522830963135
+        },
+        {
+            "content": "北部の振興",
+            "det_score": 0.9056712350427283,
+            "direction": "horizontal",
+            "points": [
+                [
+                    856,
+                    757
+                ],
+                [
+                    1130,
+                    757
+                ],
+                [
+                    1130,
+                    821
+                ],
+                [
+                    856,
+                    821
+                ]
+            ],
+            "rec_score": 0.9999493360519409
+        },
+        {
+            "content": "○ 観光関連産業における先進的DX実証の支援や、新たな観光サ",
+            "det_score": 0.7576838465013366,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    723
+                ],
+                [
+                    3282,
+                    723
+                ],
+                [
+                    3282,
+                    757
+                ],
+                [
+                    2305,
+                    757
+                ]
+            ],
+            "rec_score": 0.9167512059211731
+        },
+        {
+            "content": "査研究を支援。",
+            "det_score": 0.8397628324767553,
+            "direction": "horizontal",
+            "points": [
+                [
+                    859,
+                    691
+                ],
+                [
+                    1094,
+                    691
+                ],
+                [
+                    1094,
+                    743
+                ],
+                [
+                    859,
+                    743
+                ]
+            ],
+            "rec_score": 0.9994067549705505
+        },
+        {
+            "content": "効果的な推進体制の検討、「教育」「医療」「福祉」等の関係するアカデミアによる分析調",
+            "det_score": 0.9018429774431462,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    651
+                ],
+                [
+                    2202,
+                    651
+                ],
+                [
+                    2202,
+                    694
+                ],
+                [
+                    861,
+                    694
+                ]
+            ],
+            "rec_score": 0.9973030090332031
+        },
+        {
+            "content": "うるま市",
+            "det_score": 0.775364695421674,
+            "direction": "horizontal",
+            "points": [
+                [
+                    421,
+                    637
+                ],
+                [
+                    543,
+                    637
+                ],
+                [
+                    543,
+                    674
+                ],
+                [
+                    421,
+                    674
+                ]
+            ],
+            "rec_score": 0.9998782873153687
+        },
+        {
+            "content": "強い沖縄経済",
+            "det_score": 0.8481359350976448,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2318,
+                    625
+                ],
+                [
+                    2645,
+                    625
+                ],
+                [
+                    2645,
+                    686
+                ],
+                [
+                    2318,
+                    686
+                ]
+            ],
+            "rec_score": 0.9999241828918457
+        },
+        {
+            "content": "沖縄市",
+            "det_score": 0.8225309944083524,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    628
+                ],
+                [
+                    188,
+                    628
+                ],
+                [
+                    188,
+                    666
+                ],
+                [
+                    89,
+                    666
+                ]
+            ],
+            "rec_score": 0.9999798536300659
+        },
+        {
+            "content": "○沖縄におけるこどものウェルビーイング実現を効果的にサポートするための政策研究や",
+            "det_score": 0.9219888243663099,
+            "direction": "horizontal",
+            "points": [
+                [
+                    839,
+                    611
+                ],
+                [
+                    2199,
+                    611
+                ],
+                [
+                    2199,
+                    646
+                ],
+                [
+                    839,
+                    646
+                ]
+            ],
+            "rec_score": 0.9815807342529297
+        },
+        {
+            "content": "金武町",
+            "det_score": 0.8417787646887286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    418,
+                    597
+                ],
+                [
+                    507,
+                    597
+                ],
+                [
+                    507,
+                    634
+                ],
+                [
+                    418,
+                    634
+                ]
+            ],
+            "rec_score": 0.9994096159934998
+        },
+        {
+            "content": "恩納村",
+            "det_score": 0.8221919573383566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    568
+                ],
+                [
+                    186,
+                    568
+                ],
+                [
+                    186,
+                    605
+                ],
+                [
+                    89,
+                    605
+                ]
+            ],
+            "rec_score": 0.9999825954437256
+        },
+        {
+            "content": "産性向上、物流·DX投資の促進を通じ、持続的な賃上げと生活安定を図る。",
+            "det_score": 0.7480770658381922,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2332,
+                    559
+                ],
+                [
+                    3479,
+                    559
+                ],
+                [
+                    3479,
+                    594
+                ],
+                [
+                    2332,
+                    594
+                ]
+            ],
+            "rec_score": 0.9846429824829102
+        },
+        {
+            "content": "等への支援を実施。",
+            "det_score": 0.8325169525690889,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    554
+                ],
+                [
+                    1161,
+                    554
+                ],
+                [
+                    1161,
+                    597
+                ],
+                [
+                    861,
+                    597
+                ]
+            ],
+            "rec_score": 0.9999604225158691
+        },
+        {
+            "content": "宜野座村",
+            "det_score": 0.8013382387106065,
+            "direction": "horizontal",
+            "points": [
+                [
+                    421,
+                    554
+                ],
+                [
+                    551,
+                    554
+                ],
+                [
+                    551,
+                    600
+                ],
+                [
+                    421,
+                    600
+                ]
+            ],
+            "rec_score": 0.9998747110366821
+        },
+        {
+            "content": "ギー·燃料価格の抑制、食料品や子育て世帯への支援、価格転嫁の円滑化と中小企業の生",
+            "det_score": 0.9098508773312933,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2330,
+                    511
+                ],
+                [
+                    3723,
+                    514
+                ],
+                [
+                    3723,
+                    551
+                ],
+                [
+                    2330,
+                    548
+                ]
+            ],
+            "rec_score": 0.9162784218788147
+        },
+        {
+            "content": "援員の配置や居場所づくり、学習·就労支援の強化に向けた取組",
+            "det_score": 0.7640746630608074,
+            "direction": "horizontal",
+            "points": [
+                [
+                    867,
+                    514
+                ],
+                [
+                    1850,
+                    514
+                ],
+                [
+                    1850,
+                    548
+                ],
+                [
+                    867,
+                    548
+                ]
+            ],
+            "rec_score": 0.8281434178352356
+        },
+        {
+            "content": "名護市",
+            "det_score": 0.8244967790123838,
+            "direction": "horizontal",
+            "points": [
+                [
+                    474,
+                    511
+                ],
+                [
+                    573,
+                    511
+                ],
+                [
+                    573,
+                    557
+                ],
+                [
+                    474,
+                    557
+                ]
+            ],
+            "rec_score": 0.9998984336853027
+        },
+        {
+            "content": "○賃上げと成長の好循環を軸に、家計·事業者の負担を和らげる多層的支援を進める。エネル",
+            "det_score": 0.7609365823258969,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2305,
+                    471
+                ],
+                [
+                    3723,
+                    471
+                ],
+                [
+                    3723,
+                    505
+                ],
+                [
+                    2305,
+                    505
+                ]
+            ],
+            "rec_score": 0.8214654326438904
+        },
+        {
+            "content": "○ 沖縄の将来を担うこども達の深刻な貧困状況に対応するため、支",
+            "det_score": 0.9248496448555954,
+            "direction": "horizontal",
+            "points": [
+                [
+                    839,
+                    468
+                ],
+                [
+                    1853,
+                    468
+                ],
+                [
+                    1853,
+                    502
+                ],
+                [
+                    839,
+                    502
+                ]
+            ],
+            "rec_score": 0.8444576859474182
+        },
+        {
+            "content": "東村",
+            "det_score": 0.8103390347401974,
+            "direction": "horizontal",
+            "points": [
+                [
+                    560,
+                    462
+                ],
+                [
+                    626,
+                    462
+                ],
+                [
+                    626,
+                    502
+                ],
+                [
+                    560,
+                    502
+                ]
+            ],
+            "rec_score": 0.9996292591094971
+        },
+        {
+            "content": "本部町",
+            "det_score": 0.7808648239141741,
+            "direction": "horizontal",
+            "points": [
+                [
+                    147,
+                    433
+                ],
+                [
+                    241,
+                    433
+                ],
+                [
+                    241,
+                    471
+                ],
+                [
+                    147,
+                    471
+                ]
+            ],
+            "rec_score": 0.999980092048645
+        },
+        {
+            "content": "大宜味村",
+            "det_score": 0.8998790591191023,
+            "direction": "horizontal",
+            "points": [
+                [
+                    556,
+                    420
+                ],
+                [
+                    688,
+                    412
+                ],
+                [
+                    691,
+                    458
+                ],
+                [
+                    558,
+                    466
+                ]
+            ],
+            "rec_score": 0.9999665021896362
+        },
+        {
+            "content": "922",
+            "det_score": 0.5325036616210478,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2127,
+                    387
+                ],
+                [
+                    2194,
+                    387
+                ],
+                [
+                    2194,
+                    453
+                ],
+                [
+                    2127,
+                    453
+                ]
+            ],
+            "rec_score": 0.09837056696414948
+        },
+        {
+            "content": "伊江村-C",
+            "det_score": 0.6728976798036495,
+            "direction": "horizontal",
+            "points": [
+                [
+                    89,
+                    387
+                ],
+                [
+                    271,
+                    387
+                ],
+                [
+                    271,
+                    430
+                ],
+                [
+                    89,
+                    430
+                ]
+            ],
+            "rec_score": 0.38353145122528076
+        },
+        {
+            "content": "こどもの貧困対策·ウェルビーイング実現に向けた取組",
+            "det_score": 0.8636616383774465,
+            "direction": "horizontal",
+            "points": [
+                [
+                    861,
+                    376
+                ],
+                [
+                    1925,
+                    376
+                ],
+                [
+                    1925,
+                    427
+                ],
+                [
+                    861,
+                    427
+                ]
+            ],
+            "rec_score": 0.9974775910377502
+        },
+        {
+            "content": "物価高対策",
+            "det_score": 0.8692721179218792,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2318,
+                    370
+                ],
+                [
+                    2598,
+                    370
+                ],
+                [
+                    2598,
+                    433
+                ],
+                [
+                    2318,
+                    433
+                ]
+            ],
+            "rec_score": 0.9995119571685791
+        },
+        {
+            "content": "国頭村",
+            "det_score": 0.8736608481034637,
+            "direction": "horizontal",
+            "points": [
+                [
+                    590,
+                    370
+                ],
+                [
+                    684,
+                    370
+                ],
+                [
+                    684,
+                    407
+                ],
+                [
+                    590,
+                    407
+                ]
+            ],
+            "rec_score": 0.9995625615119934
+        },
+        {
+            "content": "今帰仁村",
+            "det_score": 0.8042483447413695,
+            "direction": "horizontal",
+            "points": [
+                [
+                    332,
+                    364
+                ],
+                [
+                    460,
+                    364
+                ],
+                [
+                    460,
+                    402
+                ],
+                [
+                    332,
+                    402
+                ]
+            ],
+            "rec_score": 0.9999860525131226
+        },
+        {
+            "content": "伊是名村",
+            "det_score": 0.8245482098628587,
+            "direction": "horizontal",
+            "points": [
+                [
+                    360,
+                    304
+                ],
+                [
+                    485,
+                    304
+                ],
+                [
+                    485,
+                    341
+                ],
+                [
+                    360,
+                    341
+                ]
+            ],
+            "rec_score": 0.9999346733093262
+        },
+        {
+            "content": "つよく、やさしい、沖縄を創ります",
+            "det_score": 0.8766903439532622,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1593,
+                    241
+                ],
+                [
+                    2964,
+                    241
+                ],
+                [
+                    2964,
+                    327
+                ],
+                [
+                    1593,
+                    327
+                ]
+            ],
+            "rec_score": 0.9892354011535645
+        },
+        {
+            "content": "伊平屋村",
+            "det_score": 0.8015468874727616,
+            "direction": "horizontal",
+            "points": [
+                [
+                    435,
+                    255
+                ],
+                [
+                    560,
+                    255
+                ],
+                [
+                    560,
+                    293
+                ],
+                [
+                    435,
+                    293
+                ]
+            ],
+            "rec_score": 0.9999783039093018
+        },
+        {
+            "content": "選挙区 沖縄県第3区",
+            "det_score": 0.9014338594694168,
+            "direction": "horizontal",
+            "points": [
+                [
+                    94,
+                    80
+                ],
+                [
+                    681,
+                    80
+                ],
+                [
+                    681,
+                    141
+                ],
+                [
+                    94,
+                    141
+                ]
+            ],
+            "rec_score": 0.995110273361206
+        },
+        {
+            "content": "こともの夢ががなラ沖縄はみんなにとっても幸せな沖縄だ。",
+            "det_score": 0.8435626359870565,
+            "direction": "horizontal",
+            "points": [
+                [
+                    941,
+                    12
+                ],
+                [
+                    3627,
+                    0
+                ],
+                [
+                    3629,
+                    220
+                ],
+                [
+                    943,
+                    248
+                ]
+            ],
+            "rec_score": 0.23653745651245117
+        }
+    ]
+}
