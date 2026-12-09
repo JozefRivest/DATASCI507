@@ -231,7 +231,7 @@
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same} % disable monospaced font for URLs
 \hypersetup{
-  pdftitle={DATASCI507: Proposal},
+  pdftitle={DATASCI507: Final paper},
   pdfauthor={Jozef Rivest},
   pdfkeywords={IEEE, IEEEtran, journal, Quarto, Pandoc, template},
   colorlinks=true,
@@ -258,7 +258,7 @@
 % paper title
 % can use linebreaks \\ within to get better formatting as desired
 % Do not put math or special symbols in the title.
-\title{DATASCI507: Proposal}
+\title{DATASCI507: Final paper}
 
 \author{
 Jozef Rivest\orcidlink{0000-0002-3195-3838}%
@@ -454,11 +454,14 @@ observes \(\theta_d\); candidate \(d\) chooses \(x_d \in \mathcal{D}\).
 
 This project collects an original dataset using electoral bulletins in
 Japan for the 2024 and 2026 lower house elections. The pipeline is
-illustrated in Fig.~\ref{fig-pipeline}. We first collected a sample of
-electoral bulletins from 5 prefectures from the \texttt{go2senkyo}
-website. The website compiles all the election bulletins across all
-districts, retrieved from each prefecture's electoral commission. Once
-the files were downloaded, we used the Claude API to identify the
+illustrated in Fig.~\ref{fig-pipeline}. Using a crawler and and
+scrapper, I was able to retrieve the electoral bulletins for 17
+prefectures out of 47. The remaining we manually downloaded from the
+\texttt{go2senkyo} website. The website compiles all the election
+bulletins across all districts, retrieved from each prefecture's
+electoral commission.
+
+Once the files were downloaded, we used the Claude API to identify the
 boundaries of each candidate within the original file (see
 Section~\ref{sec-bulletin-ex} in \hyperref[sec-appendix]{the Appendix}
 for an example). Once the boundaries were identified, we used pymupdf to
@@ -504,7 +507,7 @@ parser.
 
 \centering{
 
-\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{../data/cleaned_bulletins/test/01_大西雅人_社民党.pdf}
+\includegraphics[width=0.9\linewidth,height=\textheight,keepaspectratio]{../data/cleaned_bulletins/test/01_大西雅人_社民党.pdf}
 
 }
 
@@ -543,7 +546,7 @@ of its text.
 
 \begin{figure}
 
-\begin{minipage}[t]{0.50\linewidth}
+\begin{minipage}[t]{\linewidth}
 
 \centering{
 
@@ -554,8 +557,8 @@ of its text.
 \subcaption{\label{fig-avg-char}Average number of characters}
 
 \end{minipage}%
-%
-\begin{minipage}[t]{0.50\linewidth}
+\newline
+\begin{minipage}[t]{\linewidth}
 
 \centering{
 
@@ -575,18 +578,7 @@ sample.}
 
 \end{figure}%
 
-\section{Deliverables}\label{sec-deliverable}
-
-For the rest of the semester, I will create a complete dataset covering
-the 2024 and 2026 lower house elections. I will try to finish the
-scraper that will download all the electoral bulletins from each
-prefectural electoral commission (weeks 1-2).\footnote{If this does not
-  work, I will complement it with, or fall back on, the
-  \texttt{go2senkyo} website.} Once they are downloaded, I can run the
-pipeline on all of these bulletins and complement the preliminary
-analyses with a larger sample of bulletins (weeks 3-4). Finally, I will
-complete further analyses of the text and of party centralization (weeks
-4-5).
+\section{Conclusion}\label{sec-conclusion}
 
 \section{References}\label{references}
 
@@ -664,7 +656,7 @@ Application, and Evaluation}, 2013. }
 
 \centering{
 
-\includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{../data/raw_bulletins/aichi/23_公報_第51回衆院選_愛知6区.pdf}
+\includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{../data/raw_bulletins/23_aichi/23_公報_第51回衆院選_愛知6区.pdf}
 
 }
 

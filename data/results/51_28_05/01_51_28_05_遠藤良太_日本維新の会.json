@@ -1,0 +1,3970 @@
+{
+    "figures": [
+        {
+            "box": [
+                44,
+                27,
+                1285,
+                1093
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        49,
+                        43,
+                        1212,
+                        640
+                    ],
+                    "contents": "チンジ'z\n政策!!\n世代交代\n遠藤良太の\n41:",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        119,
+                        626,
+                        1262,
+                        802
+                    ],
+                    "contents": "維新か動からもっとします",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        72,
+                        810,
+                        419,
+                        986
+                    ],
+                    "contents": "経済\nを動かす",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        104,
+                        1007,
+                        391,
+                        1083
+                    ],
+                    "contents": "日々の家計を支え、\n経済を動かしていく。",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        506,
+                        810,
+                        851,
+                        986
+                    ],
+                    "contents": "政治\nを動かす",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        504,
+                        1008,
+                        853,
+                        1083
+                    ],
+                    "contents": "約30年停滞しきって\nいた政治を動かしていく。",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        937,
+                        811,
+                        1246,
+                        985
+                    ],
+                    "contents": "日本\nを動かす",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        917,
+                        1006,
+                        1260,
+                        1082
+                    ],
+                    "contents": "日本列島を守り、秩序ある\n外国人政策を動かしていく。",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                2202,
+                858,
+                2814,
+                1095
+            ],
+            "direction": "horizontal",
+            "order": 42,
+            "paragraphs": [
+                {
+                    "box": [
+                        2207,
+                        861,
+                        2807,
+                        1094
+                    ],
+                    "contents": "1..5\n日本維新会",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        },
+        {
+            "box": [
+                3416,
+                21,
+                3810,
+                523
+            ],
+            "direction": "horizontal",
+            "order": 53,
+            "paragraphs": []
+        },
+        {
+            "box": [
+                3400,
+                570,
+                3823,
+                1506
+            ],
+            "direction": "vertical",
+            "order": 54,
+            "paragraphs": [
+                {
+                    "box": [
+                        3402,
+                        570,
+                        3822,
+                        1506
+                    ],
+                    "contents": "41歳\n日本維新の会 多\n通販祭\nりょうた",
+                    "direction": "vertical",
+                    "order": 0,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [
+        {
+            "box": [
+                75,
+                1155,
+                345,
+                1338
+            ],
+            "contents": "想い\n遠藤良太の",
+            "direction": "horizontal",
+            "order": 1,
+            "role": null
+        },
+        {
+            "box": [
+                370,
+                1146,
+                1094,
+                1185
+            ],
+            "contents": "給料は上がらず、物価だけが めにあるはずです。",
+            "direction": "horizontal",
+            "order": 2,
+            "role": null
+        },
+        {
+            "box": [
+                1353,
+                45,
+                2771,
+                254
+            ],
+            "contents": "日本維新の会は「身を切る改革」を貫き、政治家が覚\n悟を示すとともに、日本再起のための12本の矢を、\n自民党に提起し、共に実現してまいります。",
+            "direction": "horizontal",
+            "order": 3,
+            "role": null
+        },
+        {
+            "box": [
+                1355,
+                294,
+                1734,
+                353
+            ],
+            "contents": "7 経済財政政策",
+            "direction": "horizontal",
+            "order": 4,
+            "role": "section_headings"
+        },
+        {
+            "box": [
+                1350,
+                358,
+                1733,
+                490
+            ],
+            "contents": "●ガソリン暫定税率廃止\n●2年間食品消費税ゼロ 等\n日社会保障政策",
+            "direction": "horizontal",
+            "order": 5,
+            "role": null
+        },
+        {
+            "box": [
+                1355,
+                500,
+                1729,
+                567
+            ],
+            "contents": "●OTC類似薬の保険給付の\nあり方の見直し",
+            "direction": "horizontal",
+            "order": 6,
+            "role": null
+        },
+        {
+            "box": [
+                1355,
+                570,
+                1730,
+                603
+            ],
+            "contents": "●医療費の費用対効果分析 等",
+            "direction": "horizontal",
+            "order": 7,
+            "role": null
+        },
+        {
+            "box": [
+                1353,
+                621,
+                1738,
+                735
+            ],
+            "contents": "E 皇室·憲法改正\n家族制度等",
+            "direction": "horizontal",
+            "order": 8,
+            "role": null
+        },
+        {
+            "box": [
+                1354,
+                744,
+                1730,
+                814
+            ],
+            "contents": "●旧宮家の養子縁組に向けた皇\n室典範改正、憲法9条改正 等",
+            "direction": "horizontal",
+            "order": 9,
+            "role": null
+        },
+        {
+            "box": [
+                1357,
+                829,
+                1731,
+                944
+            ],
+            "contents": "· 外交安全保障\n政策",
+            "direction": "horizontal",
+            "order": 10,
+            "role": null
+        },
+        {
+            "box": [
+                1355,
+                951,
+                1660,
+                984
+            ],
+            "contents": "●戦略3文書改定前倒し",
+            "direction": "horizontal",
+            "order": 11,
+            "role": null
+        },
+        {
+            "box": [
+                1359,
+                986,
+                1745,
+                1019
+            ],
+            "contents": "●自衛隊の組織改革、国際標準化",
+            "direction": "horizontal",
+            "order": 12,
+            "role": null
+        },
+        {
+            "box": [
+                1357,
+                1022,
+                1542,
+                1054
+            ],
+            "contents": "●国営工廠 等",
+            "direction": "horizontal",
+            "order": 13,
+            "role": null
+        },
+        {
+            "box": [
+                374,
+                1189,
+                1585,
+                1227
+            ],
+            "contents": "上がり、将来への不安が広がり しかし現実には、前例、既得権、業界との癒着が優",
+            "direction": "horizontal",
+            "order": 14,
+            "role": null
+        },
+        {
+            "box": [
+                364,
+                1229,
+                567,
+                1274
+            ],
+            "contents": "続けています。",
+            "direction": "horizontal",
+            "order": 15,
+            "role": null
+        },
+        {
+            "box": [
+                369,
+                1279,
+                659,
+                1316
+            ],
+            "contents": "なぜ、こうなったのか",
+            "direction": "horizontal",
+            "order": 16,
+            "role": null
+        },
+        {
+            "box": [
+                372,
+                1324,
+                811,
+                1354
+            ],
+            "contents": "それは 国民のためではなくし",
+            "direction": "horizontal",
+            "order": 17,
+            "role": null
+        },
+        {
+            "box": [
+                842,
+                1234,
+                1356,
+                1272
+            ],
+            "contents": "先され、改革は先送りされてきました。",
+            "direction": "horizontal",
+            "order": 18,
+            "role": null
+        },
+        {
+            "box": [
+                842,
+                1277,
+                1585,
+                1314
+            ],
+            "contents": "そのツケを払わされているのが、今を生きる私たちであ",
+            "direction": "horizontal",
+            "order": 19,
+            "role": null
+        },
+        {
+            "box": [
+                837,
+                1322,
+                1173,
+                1359
+            ],
+            "contents": "り、これからの世代です。",
+            "direction": "horizontal",
+            "order": 20,
+            "role": null
+        },
+        {
+            "box": [
+                841,
+                1365,
+                1276,
+                1405
+            ],
+            "contents": "私は、この政治を終わらせます。",
+            "direction": "horizontal",
+            "order": 21,
+            "role": null
+        },
+        {
+            "box": [
+                1795,
+                294,
+                2324,
+                353
+            ],
+            "contents": "ロインテリジェンス政策",
+            "direction": "horizontal",
+            "order": 22,
+            "role": null
+        },
+        {
+            "box": [
+                1795,
+                359,
+                2333,
+                427
+            ],
+            "contents": "●インテリジェンスに関する国家機関の組織\n●スパイ防止法制定 等",
+            "direction": "horizontal",
+            "order": 23,
+            "role": null
+        },
+        {
+            "box": [
+                1800,
+                438,
+                2233,
+                496
+            ],
+            "contents": "日 エネルギー政策",
+            "direction": "horizontal",
+            "order": 24,
+            "role": null
+        },
+        {
+            "box": [
+                1796,
+                502,
+                2184,
+                570
+            ],
+            "contents": "●原子力発電所の再稼働\n●次世代型エネルギー開発 等",
+            "direction": "horizontal",
+            "order": 25,
+            "role": null
+        },
+        {
+            "box": [
+                1800,
+                581,
+                2308,
+                640
+            ],
+            "contents": "7 食料安保·国土政策",
+            "direction": "horizontal",
+            "order": 26,
+            "role": null
+        },
+        {
+            "box": [
+                1798,
+                645,
+                2302,
+                714
+            ],
+            "contents": "●食料安全保障対策投資\n●大規模太陽光発電所(メガソーラー)の規制 等",
+            "direction": "horizontal",
+            "order": 27,
+            "role": null
+        },
+        {
+            "box": [
+                1806,
+                727,
+                2181,
+                783
+            ],
+            "contents": "日 経済安保政策",
+            "direction": "horizontal",
+            "order": 28,
+            "role": null
+        },
+        {
+            "box": [
+                1798,
+                793,
+                2267,
+                862
+            ],
+            "contents": "●南西諸島における海底ケーブルの\n強靭性強化策推進 等",
+            "direction": "horizontal",
+            "order": 29,
+            "role": null
+        },
+        {
+            "box": [
+                1798,
+                877,
+                2148,
+                993
+            ],
+            "contents": "日 人口政策·\n外国人政策",
+            "direction": "horizontal",
+            "order": 30,
+            "role": null
+        },
+        {
+            "box": [
+                1798,
+                1001,
+                2180,
+                1071
+            ],
+            "contents": "●土地取得規制 等\n●外国人の移入管理の厳格化",
+            "direction": "horizontal",
+            "order": 31,
+            "role": null
+        },
+        {
+            "box": [
+                1611,
+                1147,
+                1962,
+                1185
+            ],
+            "contents": "取り戻すために戦います。",
+            "direction": "horizontal",
+            "order": 32,
+            "role": null
+        },
+        {
+            "box": [
+                2371,
+                295,
+                2653,
+                353
+            ],
+            "contents": "· 教育政策",
+            "direction": "horizontal",
+            "order": 33,
+            "role": null
+        },
+        {
+            "box": [
+                2368,
+                359,
+                2543,
+                391
+            ],
+            "contents": "●高校無償化",
+            "direction": "horizontal",
+            "order": 34,
+            "role": null
+        },
+        {
+            "box": [
+                2367,
+                394,
+                2765,
+                427
+            ],
+            "contents": "●小学校給食無償化の確実な実施",
+            "direction": "horizontal",
+            "order": 35,
+            "role": null
+        },
+        {
+            "box": [
+                2367,
+                431,
+                2747,
+                499
+            ],
+            "contents": "●科学技術立国復活のための\n投資等",
+            "direction": "horizontal",
+            "order": 36,
+            "role": null
+        },
+        {
+            "box": [
+                2374,
+                514,
+                2755,
+                644
+            ],
+            "contents": "77 統治機構改革\n●副首都関連法案の次期通常\n国会での成立 等",
+            "direction": "horizontal",
+            "order": 37,
+            "role": null
+        },
+        {
+            "box": [
+                2374,
+                662,
+                2651,
+                719
+            ],
+            "contents": "7日政治改革",
+            "direction": "horizontal",
+            "order": 38,
+            "role": null
+        },
+        {
+            "box": [
+                2372,
+                725,
+                2634,
+                757
+            ],
+            "contents": "●企業団体献金廃止",
+            "direction": "horizontal",
+            "order": 39,
+            "role": null
+        },
+        {
+            "box": [
+                2372,
+                762,
+                2576,
+                793
+            ],
+            "contents": "●議員定数削減",
+            "direction": "horizontal",
+            "order": 40,
+            "role": null
+        },
+        {
+            "box": [
+                2371,
+                797,
+                2616,
+                830
+            ],
+            "contents": "●選挙制度改革 等",
+            "direction": "horizontal",
+            "order": 41,
+            "role": null
+        },
+        {
+            "box": [
+                1608,
+                1188,
+                2409,
+                1273
+            ],
+            "contents": "そのために必要なのは、増税でも、将来世代への借金で\nもありません。",
+            "direction": "horizontal",
+            "order": 43,
+            "role": null
+        },
+        {
+            "box": [
+                1612,
+                1277,
+                2054,
+                1314
+            ],
+            "contents": "まずやるべきは、政治改革です。",
+            "direction": "horizontal",
+            "order": 44,
+            "role": null
+        },
+        {
+            "box": [
+                1612,
+                1319,
+                2411,
+                1404
+            ],
+            "contents": "税金のムダを徹底的に見直し 改革によって財源を生\nみ出す。",
+            "direction": "horizontal",
+            "order": 45,
+            "role": null
+        },
+        {
+            "box": [
+                67,
+                1364,
+                808,
+                1448
+            ],
+            "contents": "がらみだらけの古い政治家のための政治が長く続い\nてきたからです。",
+            "direction": "horizontal",
+            "order": 46,
+            "role": null
+        },
+        {
+            "box": [
+                68,
+                1406,
+                2407,
+                1495
+            ],
+            "contents": "てきたからです。\n物価高に苦しむ国民生活を立て直し、働けば報わ\nその財源を 子育て、教育 医療、そして日本の成長につ\n政治は本来、国民の暮らしを守り、未来を切り拓くた\nれ、挑戦すれば未来が開ける、成長する強い日本を\nながる分野へ未来への投資として振り向けていきます",
+            "direction": "horizontal",
+            "order": 47,
+            "role": null
+        },
+        {
+            "box": [
+                2867,
+                63,
+                3182,
+                100
+            ],
+            "contents": "遠藤良太プロフィール",
+            "direction": "horizontal",
+            "order": 48,
+            "role": null
+        },
+        {
+            "box": [
+                2851,
+                116,
+                3301,
+                202
+            ],
+            "contents": "1984年12月19日生(41歳)\n追手門学院大学経営学部 卒業",
+            "direction": "horizontal",
+            "order": 49,
+            "role": null
+        },
+        {
+            "box": [
+                2862,
+                968,
+                3189,
+                1064
+            ],
+            "contents": "M9XJ-900\nSNSで情報発信中 !!",
+            "direction": "horizontal",
+            "order": 51,
+            "role": null
+        },
+        {
+            "box": [
+                2448,
+                1136,
+                3292,
+                1495
+            ],
+            "contents": "改革を恐れず、実行する政治へ。チェンジ!世代交代。\n古い政治から、新しい政治へ。\n守るだけの政治から、前に進める政治へ。\nこの国を変える力は、政治家一人ではありません。\n主役は、国民一人ひとりです。\nどうか、力を貸してください。\n共に、日本を変えていきましょう。",
+            "direction": "horizontal",
+            "order": 52,
+            "role": null
+        }
+    ],
+    "tables": [
+        {
+            "box": [
+                2855,
+                221,
+                3351,
+                882
+            ],
+            "cells": [
+                {
+                    "box": [
+                        2860,
+                        221,
+                        3003,
+                        269
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "略 歴",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3004,
+                        221,
+                        3350,
+                        269
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "",
+                    "row": 1,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2856,
+                        269,
+                        3003,
+                        356
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2010年",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3004,
+                        269,
+                        3350,
+                        356
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "ハウステンボス株式会\n社入社。",
+                    "row": 2,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2855,
+                        341,
+                        3004,
+                        544
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2013年",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3004,
+                        321,
+                        3350,
+                        543
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "社入社。\nロングライフホールデ\nイング入社。中国で有\n料老人ホームの運営管\n理を経験。現地で起業。",
+                    "row": 3,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2855,
+                        543,
+                        3003,
+                        679
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2019年",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3004,
+                        544,
+                        3350,
+                        681
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "ロングライフグローパ\nルコンサルタント代表\n取締役社長に就任。",
+                    "row": 4,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2855,
+                        677,
+                        3003,
+                        772
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2021年",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3004,
+                        681,
+                        3350,
+                        771
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "衆議院議員選挙で初\n当選。",
+                    "row": 5,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        2855,
+                        771,
+                        3004,
+                        881
+                    ],
+                    "col": 1,
+                    "col_span": 1,
+                    "contents": "2024年",
+                    "row": 6,
+                    "row_span": 1
+                },
+                {
+                    "box": [
+                        3004,
+                        772,
+                        3350,
+                        880
+                    ],
+                    "col": 2,
+                    "col_span": 1,
+                    "contents": "衆議院兵庫5区選挙区\n支部長 就任。",
+                    "row": 6,
+                    "row_span": 1
+                }
+            ],
+            "n_col": 2,
+            "n_row": 6,
+            "order": 50
+        }
+    ],
+    "words": [
+        {
+            "content": "ながる分野へ未来への投資として振り向けていきます",
+            "det_score": 0.8711345581192637,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1612,
+                    1457
+                ],
+                [
+                    2362,
+                    1457
+                ],
+                [
+                    2362,
+                    1487
+                ],
+                [
+                    1612,
+                    1487
+                ]
+            ],
+            "rec_score": 0.6725978255271912
+        },
+        {
+            "content": "れ、挑戦すれば未来が開ける、成長する強い日本を",
+            "det_score": 0.86351648600841,
+            "direction": "horizontal",
+            "points": [
+                [
+                    837,
+                    1457
+                ],
+                [
+                    1588,
+                    1457
+                ],
+                [
+                    1588,
+                    1487
+                ],
+                [
+                    837,
+                    1487
+                ]
+            ],
+            "rec_score": 0.5070801377296448
+        },
+        {
+            "content": "政治は本来、国民の暮らしを守り、未来を切り拓くた",
+            "det_score": 0.864785277510638,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1452
+                ],
+                [
+                    818,
+                    1452
+                ],
+                [
+                    818,
+                    1489
+                ],
+                [
+                    70,
+                    1489
+                ]
+            ],
+            "rec_score": 0.9891021251678467
+        },
+        {
+            "content": "共に、日本を変えていきましょう。",
+            "det_score": 0.8720953575166187,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2452,
+                    1439
+                ],
+                [
+                    3222,
+                    1439
+                ],
+                [
+                    3222,
+                    1492
+                ],
+                [
+                    2452,
+                    1492
+                ]
+            ],
+            "rec_score": 0.9994635581970215
+        },
+        {
+            "content": "その財源を 子育て、教育 医療、そして日本の成長につ",
+            "det_score": 0.8555318922009704,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1614,
+                    1412
+                ],
+                [
+                    2403,
+                    1412
+                ],
+                [
+                    2403,
+                    1442
+                ],
+                [
+                    1614,
+                    1442
+                ]
+            ],
+            "rec_score": 0.5916188359260559
+        },
+        {
+            "content": "物価高に苦しむ国民生活を立て直し、働けば報わ",
+            "det_score": 0.8339893954197566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    842,
+                    1409
+                ],
+                [
+                    1585,
+                    1409
+                ],
+                [
+                    1585,
+                    1447
+                ],
+                [
+                    842,
+                    1447
+                ]
+            ],
+            "rec_score": 0.9985127449035645
+        },
+        {
+            "content": "てきたからです。",
+            "det_score": 0.8616421568738528,
+            "direction": "horizontal",
+            "points": [
+                [
+                    70,
+                    1409
+                ],
+                [
+                    290,
+                    1409
+                ],
+                [
+                    290,
+                    1447
+                ],
+                [
+                    70,
+                    1447
+                ]
+            ],
+            "rec_score": 0.999654233455658
+        },
+        {
+            "content": "どうか、力を貸してください。",
+            "det_score": 0.838945860514945,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2454,
+                    1387
+                ],
+                [
+                    2915,
+                    1387
+                ],
+                [
+                    2915,
+                    1424
+                ],
+                [
+                    2454,
+                    1424
+                ]
+            ],
+            "rec_score": 0.9947080612182617
+        },
+        {
+            "content": "私は、この政治を終わらせます。",
+            "det_score": 0.8944928520659349,
+            "direction": "horizontal",
+            "points": [
+                [
+                    840,
+                    1364
+                ],
+                [
+                    1274,
+                    1364
+                ],
+                [
+                    1274,
+                    1402
+                ],
+                [
+                    840,
+                    1402
+                ]
+            ],
+            "rec_score": 0.9429023861885071
+        },
+        {
+            "content": "がらみだらけの古い政治家のための政治が長く続い",
+            "det_score": 0.8363948783341042,
+            "direction": "horizontal",
+            "points": [
+                [
+                    68,
+                    1364
+                ],
+                [
+                    818,
+                    1364
+                ],
+                [
+                    818,
+                    1402
+                ],
+                [
+                    68,
+                    1402
+                ]
+            ],
+            "rec_score": 0.9192636013031006
+        },
+        {
+            "content": "み出す。",
+            "det_score": 0.8680556032135293,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1610,
+                    1359
+                ],
+                [
+                    1733,
+                    1359
+                ],
+                [
+                    1733,
+                    1407
+                ],
+                [
+                    1610,
+                    1407
+                ]
+            ],
+            "rec_score": 0.9996100664138794
+        },
+        {
+            "content": "主役は、国民一人ひとりです。",
+            "det_score": 0.8487893406682545,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2452,
+                    1337
+                ],
+                [
+                    2927,
+                    1337
+                ],
+                [
+                    2927,
+                    1374
+                ],
+                [
+                    2452,
+                    1374
+                ]
+            ],
+            "rec_score": 0.9964871406555176
+        },
+        {
+            "content": "税金のムダを徹底的に見直し 改革によって財源を生",
+            "det_score": 0.8735421037479262,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1617,
+                    1324
+                ],
+                [
+                    2403,
+                    1324
+                ],
+                [
+                    2403,
+                    1354
+                ],
+                [
+                    1617,
+                    1354
+                ]
+            ],
+            "rec_score": 0.3589816689491272
+        },
+        {
+            "content": "り、これからの世代です。",
+            "det_score": 0.8209878586661544,
+            "direction": "horizontal",
+            "points": [
+                [
+                    837,
+                    1322
+                ],
+                [
+                    1173,
+                    1322
+                ],
+                [
+                    1173,
+                    1359
+                ],
+                [
+                    837,
+                    1359
+                ]
+            ],
+            "rec_score": 0.9997529983520508
+        },
+        {
+            "content": "それは 国民のためではなくし",
+            "det_score": 0.8687113032511303,
+            "direction": "horizontal",
+            "points": [
+                [
+                    372,
+                    1324
+                ],
+                [
+                    811,
+                    1324
+                ],
+                [
+                    811,
+                    1354
+                ],
+                [
+                    372,
+                    1354
+                ]
+            ],
+            "rec_score": 0.6527043581008911
+        },
+        {
+            "content": "この国を変える力は、政治家一人ではありません。",
+            "det_score": 0.8747029223962342,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2454,
+                    1287
+                ],
+                [
+                    3260,
+                    1287
+                ],
+                [
+                    3260,
+                    1324
+                ],
+                [
+                    2454,
+                    1324
+                ]
+            ],
+            "rec_score": 0.9781906008720398
+        },
+        {
+            "content": "まずやるべきは、政治改革です。",
+            "det_score": 0.8311252819750593,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1612,
+                    1277
+                ],
+                [
+                    2054,
+                    1277
+                ],
+                [
+                    2054,
+                    1314
+                ],
+                [
+                    1612,
+                    1314
+                ]
+            ],
+            "rec_score": 0.9979259967803955
+        },
+        {
+            "content": "そのツケを払わされているのが、今を生きる私たちであ",
+            "det_score": 0.8284019313276015,
+            "direction": "horizontal",
+            "points": [
+                [
+                    842,
+                    1277
+                ],
+                [
+                    1585,
+                    1277
+                ],
+                [
+                    1585,
+                    1314
+                ],
+                [
+                    842,
+                    1314
+                ]
+            ],
+            "rec_score": 0.9497913718223572
+        },
+        {
+            "content": "なぜ、こうなったのか",
+            "det_score": 0.8361300884652744,
+            "direction": "horizontal",
+            "points": [
+                [
+                    367,
+                    1274
+                ],
+                [
+                    659,
+                    1274
+                ],
+                [
+                    659,
+                    1312
+                ],
+                [
+                    367,
+                    1312
+                ]
+            ],
+            "rec_score": 0.35342520475387573
+        },
+        {
+            "content": "41歳",
+            "det_score": 0.619847418830945,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3670,
+                    1234
+                ],
+                [
+                    3825,
+                    1234
+                ],
+                [
+                    3825,
+                    1512
+                ],
+                [
+                    3670,
+                    1512
+                ]
+            ],
+            "rec_score": 0.8628169894218445
+        },
+        {
+            "content": "りょうた",
+            "det_score": 0.50168120354067,
+            "direction": "vertical",
+            "points": [
+                [
+                    3422,
+                    1244
+                ],
+                [
+                    3499,
+                    1244
+                ],
+                [
+                    3499,
+                    1499
+                ],
+                [
+                    3422,
+                    1499
+                ]
+            ],
+            "rec_score": 0.5480221509933472
+        },
+        {
+            "content": "想い",
+            "det_score": 0.8970109127029161,
+            "direction": "horizontal",
+            "points": [
+                [
+                    63,
+                    1214
+                ],
+                [
+                    306,
+                    1214
+                ],
+                [
+                    306,
+                    1344
+                ],
+                [
+                    63,
+                    1344
+                ]
+            ],
+            "rec_score": 0.9959362149238586
+        },
+        {
+            "content": "守るだけの政治から、前に進める政治へ。",
+            "det_score": 0.8530376003519313,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2452,
+                    1237
+                ],
+                [
+                    3118,
+                    1237
+                ],
+                [
+                    3118,
+                    1274
+                ],
+                [
+                    2452,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9019947648048401
+        },
+        {
+            "content": "もありません。",
+            "det_score": 0.9152628816565405,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1612,
+                    1234
+                ],
+                [
+                    1786,
+                    1234
+                ],
+                [
+                    1786,
+                    1272
+                ],
+                [
+                    1612,
+                    1272
+                ]
+            ],
+            "rec_score": 0.9995209574699402
+        },
+        {
+            "content": "先され、改革は先送りされてきました。",
+            "det_score": 0.7808803502156074,
+            "direction": "horizontal",
+            "points": [
+                [
+                    842,
+                    1234
+                ],
+                [
+                    1356,
+                    1234
+                ],
+                [
+                    1356,
+                    1272
+                ],
+                [
+                    842,
+                    1272
+                ]
+            ],
+            "rec_score": 0.9907495975494385
+        },
+        {
+            "content": "続けています。",
+            "det_score": 0.8889824826966275,
+            "direction": "horizontal",
+            "points": [
+                [
+                    364,
+                    1229
+                ],
+                [
+                    567,
+                    1229
+                ],
+                [
+                    567,
+                    1274
+                ],
+                [
+                    364,
+                    1274
+                ]
+            ],
+            "rec_score": 0.9999755620956421
+        },
+        {
+            "content": "そのために必要なのは、増税でも、将来世代への借金で",
+            "det_score": 0.820619748251841,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1612,
+                    1189
+                ],
+                [
+                    2408,
+                    1189
+                ],
+                [
+                    2408,
+                    1227
+                ],
+                [
+                    1612,
+                    1227
+                ]
+            ],
+            "rec_score": 0.9988977909088135
+        },
+        {
+            "content": "上がり、将来への不安が広がり しかし現実には、前例、既得権、業界との癒着が優",
+            "det_score": 0.8269157242286718,
+            "direction": "horizontal",
+            "points": [
+                [
+                    374,
+                    1189
+                ],
+                [
+                    1585,
+                    1189
+                ],
+                [
+                    1585,
+                    1227
+                ],
+                [
+                    374,
+                    1227
+                ]
+            ],
+            "rec_score": 0.9358839392662048
+        },
+        {
+            "content": "古い政治から、新しい政治へ。",
+            "det_score": 0.8669835826142507,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2449,
+                    1184
+                ],
+                [
+                    2932,
+                    1187
+                ],
+                [
+                    2932,
+                    1227
+                ],
+                [
+                    2449,
+                    1224
+                ]
+            ],
+            "rec_score": 0.9945435523986816
+        },
+        {
+            "content": "遠藤良太の",
+            "det_score": 0.881323216794417,
+            "direction": "horizontal",
+            "points": [
+                [
+                    71,
+                    1146
+                ],
+                [
+                    355,
+                    1152
+                ],
+                [
+                    354,
+                    1222
+                ],
+                [
+                    70,
+                    1216
+                ]
+            ],
+            "rec_score": 0.9994691014289856
+        },
+        {
+            "content": "取り戻すために戦います。",
+            "det_score": 0.8111402209060213,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1612,
+                    1147
+                ],
+                [
+                    1962,
+                    1147
+                ],
+                [
+                    1962,
+                    1184
+                ],
+                [
+                    1612,
+                    1184
+                ]
+            ],
+            "rec_score": 0.9996210932731628
+        },
+        {
+            "content": "給料は上がらず、物価だけが めにあるはずです。",
+            "det_score": 0.7753951476939196,
+            "direction": "horizontal",
+            "points": [
+                [
+                    369,
+                    1147
+                ],
+                [
+                    1098,
+                    1147
+                ],
+                [
+                    1098,
+                    1184
+                ],
+                [
+                    369,
+                    1184
+                ]
+            ],
+            "rec_score": 0.9974617958068848
+        },
+        {
+            "content": "改革を恐れず、実行する政治へ。チェンジ!世代交代。",
+            "det_score": 0.8721835976381095,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2449,
+                    1136
+                ],
+                [
+                    3294,
+                    1136
+                ],
+                [
+                    3294,
+                    1174
+                ],
+                [
+                    2449,
+                    1174
+                ]
+            ],
+            "rec_score": 0.9858227372169495
+        },
+        {
+            "content": "外国人政策を動かしていく。",
+            "det_score": 0.8689312085790454,
+            "direction": "horizontal",
+            "points": [
+                [
+                    917,
+                    1049
+                ],
+                [
+                    1267,
+                    1049
+                ],
+                [
+                    1267,
+                    1079
+                ],
+                [
+                    917,
+                    1079
+                ]
+            ],
+            "rec_score": 0.97513347864151
+        },
+        {
+            "content": "いた政治を動かしていく。",
+            "det_score": 0.8493242924816387,
+            "direction": "horizontal",
+            "points": [
+                [
+                    507,
+                    1049
+                ],
+                [
+                    857,
+                    1049
+                ],
+                [
+                    857,
+                    1079
+                ],
+                [
+                    507,
+                    1079
+                ]
+            ],
+            "rec_score": 0.9485518932342529
+        },
+        {
+            "content": "経済を動かしていく。",
+            "det_score": 0.8880538609785708,
+            "direction": "horizontal",
+            "points": [
+                [
+                    99,
+                    1041
+                ],
+                [
+                    393,
+                    1044
+                ],
+                [
+                    393,
+                    1084
+                ],
+                [
+                    99,
+                    1081
+                ]
+            ],
+            "rec_score": 0.9990186095237732
+        },
+        {
+            "content": "●土地取得規制 等",
+            "det_score": 0.7681060397570286,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    1034
+                ],
+                [
+                    2044,
+                    1034
+                ],
+                [
+                    2044,
+                    1071
+                ],
+                [
+                    1798,
+                    1071
+                ]
+            ],
+            "rec_score": 0.994864821434021
+        },
+        {
+            "content": "SNSで情報発信中 !!",
+            "det_score": 0.821816837372958,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2860,
+                    1019
+                ],
+                [
+                    3193,
+                    1019
+                ],
+                [
+                    3193,
+                    1064
+                ],
+                [
+                    2860,
+                    1064
+                ]
+            ],
+            "rec_score": 0.8723053336143494
+        },
+        {
+            "content": "●国営工廠 等",
+            "det_score": 0.8639148456208846,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1351,
+                    1019
+                ],
+                [
+                    1540,
+                    1019
+                ],
+                [
+                    1540,
+                    1056
+                ],
+                [
+                    1351,
+                    1056
+                ]
+            ],
+            "rec_score": 0.398286372423172
+        },
+        {
+            "content": "日本列島を守り、秩序ある",
+            "det_score": 0.880874615843082,
+            "direction": "horizontal",
+            "points": [
+                [
+                    929,
+                    1006
+                ],
+                [
+                    1260,
+                    1006
+                ],
+                [
+                    1260,
+                    1044
+                ],
+                [
+                    929,
+                    1044
+                ]
+            ],
+            "rec_score": 0.9988242983818054
+        },
+        {
+            "content": "約30年停滞しきって",
+            "det_score": 0.8478151532514981,
+            "direction": "horizontal",
+            "points": [
+                [
+                    528,
+                    1006
+                ],
+                [
+                    835,
+                    1006
+                ],
+                [
+                    835,
+                    1044
+                ],
+                [
+                    528,
+                    1044
+                ]
+            ],
+            "rec_score": 0.9615024328231812
+        },
+        {
+            "content": "日々の家計を支え、",
+            "det_score": 0.8039588230711064,
+            "direction": "horizontal",
+            "points": [
+                [
+                    113,
+                    1006
+                ],
+                [
+                    381,
+                    1006
+                ],
+                [
+                    381,
+                    1044
+                ],
+                [
+                    113,
+                    1044
+                ]
+            ],
+            "rec_score": 0.9726424813270569
+        },
+        {
+            "content": "●外国人の移入管理の厳格化",
+            "det_score": 0.8184865710505268,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    999
+                ],
+                [
+                    2179,
+                    999
+                ],
+                [
+                    2179,
+                    1036
+                ],
+                [
+                    1798,
+                    1036
+                ]
+            ],
+            "rec_score": 0.99277263879776
+        },
+        {
+            "content": "●自衛隊の組織改革、国際標準化",
+            "det_score": 0.7793358627292845,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1349,
+                    984
+                ],
+                [
+                    1745,
+                    981
+                ],
+                [
+                    1745,
+                    1019
+                ],
+                [
+                    1349,
+                    1021
+                ]
+            ],
+            "rec_score": 0.9992958903312683
+        },
+        {
+            "content": "M9XJ-900",
+            "det_score": 0.8363591318561386,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2862,
+                    966
+                ],
+                [
+                    3195,
+                    966
+                ],
+                [
+                    3195,
+                    1019
+                ],
+                [
+                    2862,
+                    1019
+                ]
+            ],
+            "rec_score": 0.048271242529153824
+        },
+        {
+            "content": "●戦略3文書改定前倒し",
+            "det_score": 0.813890937368075,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1354,
+                    951
+                ],
+                [
+                    1663,
+                    951
+                ],
+                [
+                    1663,
+                    981
+                ],
+                [
+                    1354,
+                    981
+                ]
+            ],
+            "rec_score": 0.9486073851585388
+        },
+        {
+            "content": "外国人政策",
+            "det_score": 0.9008689771150675,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1868,
+                    934
+                ],
+                [
+                    2148,
+                    934
+                ],
+                [
+                    2148,
+                    996
+                ],
+                [
+                    1868,
+                    996
+                ]
+            ],
+            "rec_score": 0.9996134042739868
+        },
+        {
+            "content": "を動かす",
+            "det_score": 0.8716533730911424,
+            "direction": "horizontal",
+            "points": [
+                [
+                    996,
+                    924
+                ],
+                [
+                    1249,
+                    918
+                ],
+                [
+                    1251,
+                    988
+                ],
+                [
+                    998,
+                    994
+                ]
+            ],
+            "rec_score": 0.9993617534637451
+        },
+        {
+            "content": "を動かす",
+            "det_score": 0.860295840263219,
+            "direction": "horizontal",
+            "points": [
+                [
+                    605,
+                    922
+                ],
+                [
+                    856,
+                    916
+                ],
+                [
+                    857,
+                    986
+                ],
+                [
+                    607,
+                    992
+                ]
+            ],
+            "rec_score": 0.9991291761398315
+        },
+        {
+            "content": "を動かす",
+            "det_score": 0.8549763621246346,
+            "direction": "horizontal",
+            "points": [
+                [
+                    164,
+                    921
+                ],
+                [
+                    417,
+                    921
+                ],
+                [
+                    417,
+                    991
+                ],
+                [
+                    164,
+                    991
+                ]
+            ],
+            "rec_score": 0.9988552927970886
+        },
+        {
+            "content": "1..5",
+            "det_score": 0.8016984274250795,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2140,
+                    846
+                ],
+                [
+                    2845,
+                    826
+                ],
+                [
+                    2853,
+                    1134
+                ],
+                [
+                    2148,
+                    1154
+                ]
+            ],
+            "rec_score": 0.010519512929022312
+        },
+        {
+            "content": "政策",
+            "det_score": 0.8646995577555482,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1409,
+                    879
+                ],
+                [
+                    1537,
+                    879
+                ],
+                [
+                    1537,
+                    954
+                ],
+                [
+                    1409,
+                    954
+                ]
+            ],
+            "rec_score": 0.9992606043815613
+        },
+        {
+            "content": "日 人口政策·",
+            "det_score": 0.8349081297863775,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    879
+                ],
+                [
+                    2114,
+                    879
+                ],
+                [
+                    2114,
+                    934
+                ],
+                [
+                    1798,
+                    934
+                ]
+            ],
+            "rec_score": 0.3201182782649994
+        },
+        {
+            "content": "日本維新会",
+            "det_score": 0.8699855636160665,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2309,
+                    861
+                ],
+                [
+                    2594,
+                    861
+                ],
+                [
+                    2594,
+                    939
+                ],
+                [
+                    2309,
+                    939
+                ]
+            ],
+            "rec_score": 0.4210183918476105
+        },
+        {
+            "content": "· 外交安全保障",
+            "det_score": 0.8839726603176663,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1349,
+                    824
+                ],
+                [
+                    1730,
+                    824
+                ],
+                [
+                    1730,
+                    884
+                ],
+                [
+                    1349,
+                    884
+                ]
+            ],
+            "rec_score": 0.2623588442802429
+        },
+        {
+            "content": "日本",
+            "det_score": 0.8693912228527909,
+            "direction": "horizontal",
+            "points": [
+                [
+                    910,
+                    798
+                ],
+                [
+                    1193,
+                    787
+                ],
+                [
+                    1199,
+                    942
+                ],
+                [
+                    916,
+                    953
+                ]
+            ],
+            "rec_score": 0.9996373653411865
+        },
+        {
+            "content": "政治",
+            "det_score": 0.8781403010327851,
+            "direction": "horizontal",
+            "points": [
+                [
+                    490,
+                    791
+                ],
+                [
+                    787,
+                    791
+                ],
+                [
+                    787,
+                    956
+                ],
+                [
+                    490,
+                    956
+                ]
+            ],
+            "rec_score": 0.9995407462120056
+        },
+        {
+            "content": "経済",
+            "det_score": 0.8913693658749696,
+            "direction": "horizontal",
+            "points": [
+                [
+                    45,
+                    794
+                ],
+                [
+                    353,
+                    775
+                ],
+                [
+                    363,
+                    951
+                ],
+                [
+                    55,
+                    969
+                ]
+            ],
+            "rec_score": 0.9997138977050781
+        },
+        {
+            "content": "強靭性強化策推進 等",
+            "det_score": 0.8016438857653913,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1817,
+                    826
+                ],
+                [
+                    2095,
+                    826
+                ],
+                [
+                    2095,
+                    864
+                ],
+                [
+                    1817,
+                    864
+                ]
+            ],
+            "rec_score": 0.9988577365875244
+        },
+        {
+            "content": "支部長 就任。",
+            "det_score": 0.8578409067549548,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3009,
+                    819
+                ],
+                [
+                    3205,
+                    819
+                ],
+                [
+                    3205,
+                    864
+                ],
+                [
+                    3009,
+                    864
+                ]
+            ],
+            "rec_score": 0.9979885816574097
+        },
+        {
+            "content": "●選挙制度改革 等",
+            "det_score": 0.7870897135688263,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2370,
+                    794
+                ],
+                [
+                    2616,
+                    794
+                ],
+                [
+                    2616,
+                    831
+                ],
+                [
+                    2370,
+                    831
+                ]
+            ],
+            "rec_score": 0.9836887717247009
+        },
+        {
+            "content": "●南西諸島における海底ケーブルの",
+            "det_score": 0.8532173403441012,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    794
+                ],
+                [
+                    2266,
+                    794
+                ],
+                [
+                    2266,
+                    824
+                ],
+                [
+                    1798,
+                    824
+                ]
+            ],
+            "rec_score": 0.9619776606559753
+        },
+        {
+            "content": "室典範改正、憲法9条改正 等",
+            "det_score": 0.8341459786182983,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1378,
+                    781
+                ],
+                [
+                    1725,
+                    781
+                ],
+                [
+                    1725,
+                    811
+                ],
+                [
+                    1378,
+                    811
+                ]
+            ],
+            "rec_score": 0.8457614779472351
+        },
+        {
+            "content": "衆議院兵庫5区選挙区",
+            "det_score": 0.8188126191476793,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3007,
+                    774
+                ],
+                [
+                    3330,
+                    774
+                ],
+                [
+                    3330,
+                    811
+                ],
+                [
+                    3007,
+                    811
+                ]
+            ],
+            "rec_score": 0.9942871928215027
+        },
+        {
+            "content": "2024年",
+            "det_score": 0.8220635108951467,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2860,
+                    771
+                ],
+                [
+                    2995,
+                    771
+                ],
+                [
+                    2995,
+                    819
+                ],
+                [
+                    2860,
+                    819
+                ]
+            ],
+            "rec_score": 0.9992448687553406
+        },
+        {
+            "content": "●議員定数削減",
+            "det_score": 0.8807135518534936,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2370,
+                    758
+                ],
+                [
+                    2577,
+                    758
+                ],
+                [
+                    2577,
+                    796
+                ],
+                [
+                    2370,
+                    796
+                ]
+            ],
+            "rec_score": 0.9994893074035645
+        },
+        {
+            "content": "●旧宮家の養子縁組に向けた皇",
+            "det_score": 0.822558507827364,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1354,
+                    741
+                ],
+                [
+                    1733,
+                    741
+                ],
+                [
+                    1733,
+                    779
+                ],
+                [
+                    1354,
+                    779
+                ]
+            ],
+            "rec_score": 0.7821425199508667
+        },
+        {
+            "content": "日 経済安保政策",
+            "det_score": 0.8711374807867802,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    726
+                ],
+                [
+                    2181,
+                    726
+                ],
+                [
+                    2181,
+                    786
+                ],
+                [
+                    1798,
+                    786
+                ]
+            ],
+            "rec_score": 0.3338126838207245
+        },
+        {
+            "content": "当選。",
+            "det_score": 0.8757937848567963,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3004,
+                    723
+                ],
+                [
+                    3096,
+                    723
+                ],
+                [
+                    3096,
+                    774
+                ],
+                [
+                    3004,
+                    774
+                ]
+            ],
+            "rec_score": 0.9993606209754944
+        },
+        {
+            "content": "●企業団体献金廃止",
+            "det_score": 0.8687615612787859,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2370,
+                    723
+                ],
+                [
+                    2633,
+                    723
+                ],
+                [
+                    2633,
+                    761
+                ],
+                [
+                    2370,
+                    761
+                ]
+            ],
+            "rec_score": 0.9967039227485657
+        },
+        {
+            "content": "衆議院議員選挙で初",
+            "det_score": 0.9213345411331254,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3012,
+                    686
+                ],
+                [
+                    3337,
+                    686
+                ],
+                [
+                    3337,
+                    723
+                ],
+                [
+                    3012,
+                    723
+                ]
+            ],
+            "rec_score": 0.9992346167564392
+        },
+        {
+            "content": "2021年",
+            "det_score": 0.8585690850039257,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2862,
+                    681
+                ],
+                [
+                    2990,
+                    681
+                ],
+                [
+                    2990,
+                    721
+                ],
+                [
+                    2862,
+                    721
+                ]
+            ],
+            "rec_score": 0.9987273216247559
+        },
+        {
+            "content": "家族制度等",
+            "det_score": 0.8779314523492412,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1417,
+                    676
+                ],
+                [
+                    1670,
+                    676
+                ],
+                [
+                    1670,
+                    738
+                ],
+                [
+                    1417,
+                    738
+                ]
+            ],
+            "rec_score": 0.999875545501709
+        },
+        {
+            "content": "●大規模太陽光発電所(メガソーラー)の規制 等",
+            "det_score": 0.7961375760595973,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1800,
+                    681
+                ],
+                [
+                    2297,
+                    681
+                ],
+                [
+                    2297,
+                    711
+                ],
+                [
+                    1800,
+                    711
+                ]
+            ],
+            "rec_score": 0.9883421659469604
+        },
+        {
+            "content": "維新か動からもっとします",
+            "det_score": 0.8582382610601028,
+            "direction": "horizontal",
+            "points": [
+                [
+                    98,
+                    647
+                ],
+                [
+                    1257,
+                    619
+                ],
+                [
+                    1261,
+                    795
+                ],
+                [
+                    102,
+                    822
+                ]
+            ],
+            "rec_score": 0.0019805238116532564
+        },
+        {
+            "content": "7日政治改革",
+            "det_score": 0.8905180195674142,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2372,
+                    663
+                ],
+                [
+                    2650,
+                    663
+                ],
+                [
+                    2650,
+                    718
+                ],
+                [
+                    2372,
+                    718
+                ]
+            ],
+            "rec_score": 0.8741723895072937
+        },
+        {
+            "content": "●食料安全保障対策投資",
+            "det_score": 0.8027513809922044,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1795,
+                    643
+                ],
+                [
+                    2114,
+                    643
+                ],
+                [
+                    2114,
+                    673
+                ],
+                [
+                    1795,
+                    673
+                ]
+            ],
+            "rec_score": 0.998513400554657
+        },
+        {
+            "content": "取締役社長に就任。",
+            "det_score": 0.8293785169216745,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3012,
+                    638
+                ],
+                [
+                    3287,
+                    638
+                ],
+                [
+                    3287,
+                    676
+                ],
+                [
+                    3012,
+                    676
+                ]
+            ],
+            "rec_score": 0.9997689723968506
+        },
+        {
+            "content": "E 皇室·憲法改正",
+            "det_score": 0.8726237363121615,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1351,
+                    618
+                ],
+                [
+                    1740,
+                    618
+                ],
+                [
+                    1740,
+                    678
+                ],
+                [
+                    1351,
+                    678
+                ]
+            ],
+            "rec_score": 0.8448264598846436
+        },
+        {
+            "content": "通販祭",
+            "det_score": 0.8174419469256855,
+            "direction": "vertical",
+            "points": [
+                [
+                    3337,
+                    486
+                ],
+                [
+                    3805,
+                    486
+                ],
+                [
+                    3805,
+                    1522
+                ],
+                [
+                    3337,
+                    1522
+                ]
+            ],
+            "rec_score": 0.011904321610927582
+        },
+        {
+            "content": "国会での成立 等",
+            "det_score": 0.7827368206702746,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2389,
+                    608
+                ],
+                [
+                    2611,
+                    608
+                ],
+                [
+                    2611,
+                    646
+                ],
+                [
+                    2389,
+                    646
+                ]
+            ],
+            "rec_score": 0.9991756677627563
+        },
+        {
+            "content": "ルコンサルタント代表",
+            "det_score": 0.8745842850773874,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3009,
+                    593
+                ],
+                [
+                    3335,
+                    593
+                ],
+                [
+                    3335,
+                    631
+                ],
+                [
+                    3009,
+                    631
+                ]
+            ],
+            "rec_score": 0.9998632669448853
+        },
+        {
+            "content": "日本維新の会 多",
+            "det_score": 0.8102560919336467,
+            "direction": "vertical",
+            "points": [
+                [
+                    3743,
+                    576
+                ],
+                [
+                    3822,
+                    576
+                ],
+                [
+                    3822,
+                    1214
+                ],
+                [
+                    3743,
+                    1214
+                ]
+            ],
+            "rec_score": 0.005494274199008942
+        },
+        {
+            "content": "7 食料安保·国土政策",
+            "det_score": 0.8699005675807355,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    581
+                ],
+                [
+                    2307,
+                    581
+                ],
+                [
+                    2307,
+                    641
+                ],
+                [
+                    1798,
+                    641
+                ]
+            ],
+            "rec_score": 0.8222324252128601
+        },
+        {
+            "content": "●副首都関連法案の次期通常",
+            "det_score": 0.7865527572667325,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2372,
+                    573
+                ],
+                [
+                    2751,
+                    573
+                ],
+                [
+                    2751,
+                    611
+                ],
+                [
+                    2372,
+                    611
+                ]
+            ],
+            "rec_score": 0.9837177395820618
+        },
+        {
+            "content": "●医療費の費用対効果分析 等",
+            "det_score": 0.8384989307315882,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1356,
+                    571
+                ],
+                [
+                    1728,
+                    571
+                ],
+                [
+                    1728,
+                    601
+                ],
+                [
+                    1356,
+                    601
+                ]
+            ],
+            "rec_score": 0.9960201382637024
+        },
+        {
+            "content": "ロングライフグローパ",
+            "det_score": 0.9011430339329803,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3012,
+                    546
+                ],
+                [
+                    3335,
+                    546
+                ],
+                [
+                    3335,
+                    583
+                ],
+                [
+                    3012,
+                    583
+                ]
+            ],
+            "rec_score": 0.5091153979301453
+        },
+        {
+            "content": "2019年",
+            "det_score": 0.8929053603087441,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2864,
+                    546
+                ],
+                [
+                    2990,
+                    546
+                ],
+                [
+                    2990,
+                    586
+                ],
+                [
+                    2864,
+                    586
+                ]
+            ],
+            "rec_score": 0.9999071359634399
+        },
+        {
+            "content": "●次世代型エネルギー開発 等",
+            "det_score": 0.8109654335588808,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1798,
+                    536
+                ],
+                [
+                    2184,
+                    536
+                ],
+                [
+                    2184,
+                    573
+                ],
+                [
+                    1798,
+                    573
+                ]
+            ],
+            "rec_score": 0.9986631274223328
+        },
+        {
+            "content": "あり方の見直し",
+            "det_score": 0.877889182582334,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1378,
+                    536
+                ],
+                [
+                    1571,
+                    536
+                ],
+                [
+                    1571,
+                    566
+                ],
+                [
+                    1378,
+                    566
+                ]
+            ],
+            "rec_score": 0.9899763464927673
+        },
+        {
+            "content": "41:",
+            "det_score": 0.7657494715054223,
+            "direction": "horizontal",
+            "points": [
+                [
+                    191,
+                    488
+                ],
+                [
+                    437,
+                    503
+                ],
+                [
+                    428,
+                    656
+                ],
+                [
+                    182,
+                    641
+                ]
+            ],
+            "rec_score": 0.5765872597694397
+        },
+        {
+            "content": "77 統治機構改革",
+            "det_score": 0.8593036663274165,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2372,
+                    513
+                ],
+                [
+                    2756,
+                    513
+                ],
+                [
+                    2756,
+                    573
+                ],
+                [
+                    2372,
+                    573
+                ]
+            ],
+            "rec_score": 0.21551357209682465
+        },
+        {
+            "content": "理を経験。現地で起業。",
+            "det_score": 0.8755425761357464,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3009,
+                    496
+                ],
+                [
+                    3337,
+                    498
+                ],
+                [
+                    3337,
+                    543
+                ],
+                [
+                    3009,
+                    541
+                ]
+            ],
+            "rec_score": 0.9982624053955078
+        },
+        {
+            "content": "●原子力発電所の再稼働",
+            "det_score": 0.8554204815466488,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1795,
+                    498
+                ],
+                [
+                    2116,
+                    498
+                ],
+                [
+                    2116,
+                    536
+                ],
+                [
+                    1795,
+                    536
+                ]
+            ],
+            "rec_score": 0.9966713190078735
+        },
+        {
+            "content": "●OTC類似薬の保険給付の",
+            "det_score": 0.7675974927888894,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1354,
+                    496
+                ],
+                [
+                    1728,
+                    496
+                ],
+                [
+                    1728,
+                    533
+                ],
+                [
+                    1354,
+                    533
+                ]
+            ],
+            "rec_score": 0.9785959720611572
+        },
+        {
+            "content": "投資等",
+            "det_score": 0.8595340429520121,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2389,
+                    461
+                ],
+                [
+                    2498,
+                    461
+                ],
+                [
+                    2498,
+                    501
+                ],
+                [
+                    2389,
+                    501
+                ]
+            ],
+            "rec_score": 0.5974542498588562
+        },
+        {
+            "content": "料老人ホームの運営管",
+            "det_score": 0.815315307771906,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3007,
+                    448
+                ],
+                [
+                    3335,
+                    448
+                ],
+                [
+                    3335,
+                    493
+                ],
+                [
+                    3007,
+                    493
+                ]
+            ],
+            "rec_score": 0.9995853900909424
+        },
+        {
+            "content": "日 エネルギー政策",
+            "det_score": 0.8349046318682988,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1795,
+                    436
+                ],
+                [
+                    2232,
+                    436
+                ],
+                [
+                    2232,
+                    496
+                ],
+                [
+                    1795,
+                    496
+                ]
+            ],
+            "rec_score": 0.8558065295219421
+        },
+        {
+            "content": "日社会保障政策",
+            "det_score": 0.8488225150481497,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1351,
+                    431
+                ],
+                [
+                    1735,
+                    431
+                ],
+                [
+                    1735,
+                    493
+                ],
+                [
+                    1351,
+                    493
+                ]
+            ],
+            "rec_score": 0.9664530754089355
+        },
+        {
+            "content": "●科学技術立国復活のための",
+            "det_score": 0.810680890733472,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2370,
+                    431
+                ],
+                [
+                    2744,
+                    431
+                ],
+                [
+                    2744,
+                    461
+                ],
+                [
+                    2370,
+                    461
+                ]
+            ],
+            "rec_score": 0.9953814744949341
+        },
+        {
+            "content": "イング入社。中国で有",
+            "det_score": 0.8991674545326491,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3011,
+                    408
+                ],
+                [
+                    3335,
+                    405
+                ],
+                [
+                    3335,
+                    445
+                ],
+                [
+                    3012,
+                    448
+                ]
+            ],
+            "rec_score": 0.8923014402389526
+        },
+        {
+            "content": "●小学校給食無償化の確実な実施",
+            "det_score": 0.8516936398841239,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2370,
+                    396
+                ],
+                [
+                    2763,
+                    396
+                ],
+                [
+                    2763,
+                    426
+                ],
+                [
+                    2370,
+                    426
+                ]
+            ],
+            "rec_score": 0.9956767559051514
+        },
+        {
+            "content": "●スパイ防止法制定 等",
+            "det_score": 0.8578390081032463,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1795,
+                    396
+                ],
+                [
+                    2092,
+                    396
+                ],
+                [
+                    2092,
+                    426
+                ],
+                [
+                    1795,
+                    426
+                ]
+            ],
+            "rec_score": 0.9964885115623474
+        },
+        {
+            "content": "●2年間食品消費税ゼロ 等",
+            "det_score": 0.7974819609699728,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1349,
+                    391
+                ],
+                [
+                    1704,
+                    391
+                ],
+                [
+                    1704,
+                    428
+                ],
+                [
+                    1349,
+                    428
+                ]
+            ],
+            "rec_score": 0.997236430644989
+        },
+        {
+            "content": "ロングライフホールデ",
+            "det_score": 0.8686315233690025,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3012,
+                    363
+                ],
+                [
+                    3335,
+                    363
+                ],
+                [
+                    3335,
+                    401
+                ],
+                [
+                    3012,
+                    401
+                ]
+            ],
+            "rec_score": 0.9832302331924438
+        },
+        {
+            "content": "2013年",
+            "det_score": 0.8395939267498992,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2864,
+                    363
+                ],
+                [
+                    2990,
+                    363
+                ],
+                [
+                    2990,
+                    403
+                ],
+                [
+                    2864,
+                    403
+                ]
+            ],
+            "rec_score": 0.9999372959136963
+        },
+        {
+            "content": "●高校無償化",
+            "det_score": 0.8844580642790312,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2367,
+                    355
+                ],
+                [
+                    2546,
+                    355
+                ],
+                [
+                    2546,
+                    393
+                ],
+                [
+                    2367,
+                    393
+                ]
+            ],
+            "rec_score": 0.999424159526825
+        },
+        {
+            "content": "●インテリジェンスに関する国家機関の組織",
+            "det_score": 0.8422866274447035,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1793,
+                    355
+                ],
+                [
+                    2333,
+                    355
+                ],
+                [
+                    2333,
+                    393
+                ],
+                [
+                    1793,
+                    393
+                ]
+            ],
+            "rec_score": 0.9978811144828796
+        },
+        {
+            "content": "●ガソリン暫定税率廃止",
+            "det_score": 0.775811027532274,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1349,
+                    355
+                ],
+                [
+                    1660,
+                    355
+                ],
+                [
+                    1660,
+                    393
+                ],
+                [
+                    1349,
+                    393
+                ]
+            ],
+            "rec_score": 0.9985827207565308
+        },
+        {
+            "content": "遠藤良太の",
+            "det_score": 0.8822127850612796,
+            "direction": "horizontal",
+            "points": [
+                [
+                    60,
+                    388
+                ],
+                [
+                    538,
+                    311
+                ],
+                [
+                    560,
+                    459
+                ],
+                [
+                    82,
+                    536
+                ]
+            ],
+            "rec_score": 0.8397039771080017
+        },
+        {
+            "content": "社入社。",
+            "det_score": 0.8510386750408231,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3007,
+                    313
+                ],
+                [
+                    3130,
+                    313
+                ],
+                [
+                    3130,
+                    360
+                ],
+                [
+                    3007,
+                    360
+                ]
+            ],
+            "rec_score": 0.9977908134460449
+        },
+        {
+            "content": "ロインテリジェンス政策",
+            "det_score": 0.8905804133176474,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1795,
+                    298
+                ],
+                [
+                    2324,
+                    298
+                ],
+                [
+                    2324,
+                    350
+                ],
+                [
+                    1795,
+                    350
+                ]
+            ],
+            "rec_score": 0.7881098389625549
+        },
+        {
+            "content": "· 教育政策",
+            "det_score": 0.8156817738400645,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2362,
+                    290
+                ],
+                [
+                    2654,
+                    290
+                ],
+                [
+                    2654,
+                    360
+                ],
+                [
+                    2362,
+                    360
+                ]
+            ],
+            "rec_score": 0.33212071657180786
+        },
+        {
+            "content": "7 経済財政政策",
+            "det_score": 0.8442911028258917,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1346,
+                    296
+                ],
+                [
+                    1734,
+                    290
+                ],
+                [
+                    1735,
+                    353
+                ],
+                [
+                    1347,
+                    358
+                ]
+            ],
+            "rec_score": 0.9776325821876526
+        },
+        {
+            "content": "ハウステンボス株式会",
+            "det_score": 0.9393328443740884,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3012,
+                    273
+                ],
+                [
+                    3335,
+                    273
+                ],
+                [
+                    3335,
+                    310
+                ],
+                [
+                    3012,
+                    310
+                ]
+            ],
+            "rec_score": 0.9981275796890259
+        },
+        {
+            "content": "2010年",
+            "det_score": 0.8568597749816224,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2864,
+                    270
+                ],
+                [
+                    2990,
+                    270
+                ],
+                [
+                    2990,
+                    310
+                ],
+                [
+                    2864,
+                    310
+                ]
+            ],
+            "rec_score": 0.9998863935470581
+        },
+        {
+            "content": "政策!!",
+            "det_score": 0.7773555646734671,
+            "direction": "horizontal",
+            "points": [
+                [
+                    440,
+                    270
+                ],
+                [
+                    1208,
+                    127
+                ],
+                [
+                    1276,
+                    519
+                ],
+                [
+                    509,
+                    663
+                ]
+            ],
+            "rec_score": 0.3064860701560974
+        },
+        {
+            "content": "略 歴",
+            "det_score": 0.8036978229647502,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2862,
+                    225
+                ],
+                [
+                    2985,
+                    225
+                ],
+                [
+                    2985,
+                    265
+                ],
+                [
+                    2862,
+                    265
+                ]
+            ],
+            "rec_score": 0.1775563806295395
+        },
+        {
+            "content": "自民党に提起し、共に実現してまいります。",
+            "det_score": 0.8525106599988156,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1351,
+                    190
+                ],
+                [
+                    2481,
+                    190
+                ],
+                [
+                    2481,
+                    250
+                ],
+                [
+                    1351,
+                    250
+                ]
+            ],
+            "rec_score": 0.9976216554641724
+        },
+        {
+            "content": "追手門学院大学経営学部 卒業",
+            "det_score": 0.8311907448884169,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2852,
+                    163
+                ],
+                [
+                    3296,
+                    163
+                ],
+                [
+                    3296,
+                    200
+                ],
+                [
+                    2852,
+                    200
+                ]
+            ],
+            "rec_score": 0.82896488904953
+        },
+        {
+            "content": "悟を示すとともに、日本再起のための12本の矢を、",
+            "det_score": 0.8562092464077906,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1356,
+                    118
+                ],
+                [
+                    2749,
+                    118
+                ],
+                [
+                    2749,
+                    178
+                ],
+                [
+                    1356,
+                    178
+                ]
+            ],
+            "rec_score": 0.9759569764137268
+        },
+        {
+            "content": "1984年12月19日生(41歳)",
+            "det_score": 0.8676814590954808,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2855,
+                    118
+                ],
+                [
+                    3275,
+                    118
+                ],
+                [
+                    3275,
+                    155
+                ],
+                [
+                    2855,
+                    155
+                ]
+            ],
+            "rec_score": 0.9990501403808594
+        },
+        {
+            "content": "チンジ'z",
+            "det_score": 0.8127620332647667,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2,
+                    70
+                ],
+                [
+                    820,
+                    0
+                ],
+                [
+                    860,
+                    315
+                ],
+                [
+                    41,
+                    416
+                ]
+            ],
+            "rec_score": 0.14280039072036743
+        },
+        {
+            "content": "世代交代",
+            "det_score": 0.8096461134144513,
+            "direction": "horizontal",
+            "points": [
+                [
+                    752,
+                    66
+                ],
+                [
+                    1158,
+                    34
+                ],
+                [
+                    1169,
+                    186
+                ],
+                [
+                    763,
+                    219
+                ]
+            ],
+            "rec_score": 0.9635694026947021
+        },
+        {
+            "content": "遠藤良太プロフィール",
+            "det_score": 0.8479656224129261,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2864,
+                    63
+                ],
+                [
+                    3178,
+                    63
+                ],
+                [
+                    3178,
+                    100
+                ],
+                [
+                    2864,
+                    100
+                ]
+            ],
+            "rec_score": 0.9991127848625183
+        },
+        {
+            "content": "日本維新の会は「身を切る改革」を貫き、政治家が覚",
+            "det_score": 0.8853620893248384,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1366,
+                    50
+                ],
+                [
+                    2763,
+                    50
+                ],
+                [
+                    2763,
+                    110
+                ],
+                [
+                    1366,
+                    110
+                ]
+            ],
+            "rec_score": 0.9864629507064819
+        }
+    ]
+}

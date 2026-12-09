@@ -246,7 +246,7 @@ Hugging Face website.^[The maintainer's Hugging Face page is available at
 [https://huggingface.co/KotaroKinoshita](https://huggingface.co/KotaroKinoshita).]
 
 ```{mermaid}
-%%| fig-width: 80%
+%%| fig-width: 90%
 %%| fig-cap: Pipeline of the project and future extension
 %%| label: fig-pipeline
 %%| file: flowchart.mmd
@@ -267,7 +267,7 @@ candidate; images and layout tended to have more influence on the parsing,
 potentially due to their size relative to the text; and some aspects
 of the layout tended to be overlooked by the parser.
 
-![Political candidate in Aichi prefecture](../data/cleaned_bulletins/test/01_大西雅人_社民党.pdf){#fig-candidate-example width="80%"}
+![Political candidate in Aichi prefecture](../data/cleaned_bulletins/test/01_大西雅人_社民党.pdf){#fig-candidate-example width="90%"}
 
 # Results {#sec-results}
 
@@ -294,7 +294,7 @@ associated with greater deviation from the mean. Finally, I used
 Claude Code to help me revise and debug my code. I also used it to
 correct the grammar of this proposal, but not to generate any of its text.
 
-::: {#fig-prelim-results layout-ncol=2 fig-cap="Descriptive statistics about the electoral bulletins by political party. Points represent means, and horizontal bars are 95\% confidence intervals. The Liberal and Hoshuto parties do not have CIs, as they only have one candidate each in our sample."}
+::: {#fig-prelim-results layout-nrow=2 fig-cap="Descriptive statistics about the electoral bulletins by political party. Points represent means, and horizontal bars are 95\% confidence intervals. The Liberal and Hoshuto parties do not have CIs, as they only have one candidate each in our sample."}
 ![Average number of characters](figures/avg_char.pdf){#fig-avg-char height="30%"}
 
 ![Average number of paragraphs](figures/avg_par.pdf){#fig-avg-par height="30%"}
@@ -315,4 +315,4 @@ correct the grammar of this proposal, but not to generate any of its text.
 
 ## Example of electoral bulletin {#sec-bulletin-ex}
 
-![Electoral bulletin example](../data/raw_bulletins/aichi/23_公報_第51回衆院選_愛知6区.pdf){#fig-bulletin-ex width=70%}
+![Electoral bulletin example](../data/raw_bulletins/23_aichi/23_公報_第51回衆院選_愛知6区.pdf){#fig-bulletin-ex width=70%}
