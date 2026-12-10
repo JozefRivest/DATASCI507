@@ -1,15 +1,22 @@
-pymupdf
-yomitoku
-cv2
-pandas
-json
-anthropic
-dotenv
-bs4
-requests
-os
-base64
-json
-PIL
-seaborn
-matplotlib.pyplot
+# Install with: pip install -r requirements.txt   (tested with Python 3.14)
+
+# 00_scrapper.py
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# 01_splitting.py
+anthropic==2.3.0
+python-dotenv==1.2.4
+pymupdf==2.0
+pillow==13.0.0
+
+# 02_extract_text.py (also installs torch and opencv)
+yomitoku==0.4.1
+
+# 03_make_dataset.py, 04_ocr_accuracy.py, 05_party_alignment.py, 99_exploration.py
+pandas==3.1.0
+numpy==2.5.4
+matplotlib==3.11.2
+seaborn==0.13.2
+sentence-transformers==6.3.0
+scikit-learn==1.10.0
