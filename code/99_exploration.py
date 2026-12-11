@@ -66,6 +66,9 @@ data["party_en"] = data["party_en"].fillna("Unknown")
 
 data["party_en"].value_counts()
 
+
+data.to_csv("data/clean_data/clean_data.csv")
+
 # Plotting
 
 avg_char = sns.pointplot(

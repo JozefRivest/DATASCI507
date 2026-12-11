@@ -21,7 +21,8 @@ Steps
 
 Outputs
   data/clean_data/party_alignment.csv   one row per candidate
-  paper/figures/h1_alignment.pdf        figure for the paper
+  paper/figures/h1_dispersion.pdf       dispersion by party (with 95% CIs)
+  paper/figures/h1_alignment.pdf        own minus closest-other similarity
   printed tables (party summary, permutation test)
 """
 
@@ -44,7 +45,8 @@ CHUNK_CHARS = 400  # ~ well under 512 tokens for Japanese text
 N_PERM = 1000
 SEED = 507
 CACHE = Path("data/clean_data/embeddings_e5.npy")  # embedding is the slow part
-FIG = Path("paper/figures/h1_alignment.pdf")
+FIG_DISPERSION = Path("paper/figures/h1_dispersion.pdf")
+FIG_ALIGNMENT = Path("paper/figures/h1_alignment.pdf")
 
 
 def chunks(text, size=CHUNK_CHARS):
@@ -174,21 +176,30 @@ if __name__ == "__main__":
     out.to_csv("data/clean_data/party_alignment.csv", index=False,
                encoding="utf-8-sig")
 
-    # Figure: dispersion by party (left), alignment distribution (right)
-    fig, axes = plt.subplots(1, 2, figsize=(7, 3), sharey=True)
+    # Two figures, same party order (most to least cohesive)
     order = summary["party"].tolist()
-    axes[0].errorbar(summary["dispersion"], range(len(summary)),
-                     xerr=[summary["dispersion"] - summary["ci_low"],
-                           summary["ci_high"] - summary["dispersion"]],
-                     fmt="o", color="black", capsize=2)
-    axes[0].set_yticks(range(len(order)), order)
-    axes[0].set_xlabel("Dispersion from party centroid")
-    sns.boxplot(data=data, x="alignment_e5", y="party_en", order=order,
-                ax=axes[1], color="lightgray", fliersize=2)
-    axes[1].axvline(0, color="black", linestyle="--", linewidth=0.8)
-    axes[1].set_xlabel("Own minus closest other party")
-    axes[1].set_ylabel("")
+    FIG_DISPERSION.parent.mkdir(parents=True, exist_ok=True)
+
+    # 1. Dispersion by party, with bootstrap 95% CIs
+    fig, ax = plt.subplots(figsize=(3.5, 3))
+    ax.errorbar(summary["dispersion"], range(len(summary)),
+                xerr=[summary["dispersion"] - summary["ci_low"],
+                      summary["ci_high"] - summary["dispersion"]],
+                fmt="o", color="black", capsize=2)
+    ax.set_yticks(range(len(order)), order)
+    ax.invert_yaxis()  # most cohesive party on top
+    ax.set_xlabel("Dispersion from party centroid")
     fig.tight_layout()
-    FIG.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(FIG)
-    print("\nsaved", FIG)
+    fig.savefig(FIG_DISPERSION)
+    print("\nsaved", FIG_DISPERSION)
+
+    # 2. Alignment: own-party minus closest-other-party similarity
+    fig, ax = plt.subplots(figsize=(3.5, 3))
+    sns.boxplot(data=data, x="alignment_e5", y="party_en", order=order,
+                ax=ax, color="lightgray", fliersize=2)
+    ax.axvline(0, color="black", linestyle="--", linewidth=0.8)
+    ax.set_xlabel("Own minus closest other party")
+    ax.set_ylabel("")
+    fig.tight_layout()
+    fig.savefig(FIG_ALIGNMENT)
+    print("saved", FIG_ALIGNMENT)

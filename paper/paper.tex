@@ -46,7 +46,7 @@
 % draft mode.
 %
 \documentclass[
-  journal,
+  conference,
 ]{IEEEtran}%
 % If IEEEtran.cls has not been installed into the LaTeX system files,
 % manually specify the path to it like:
@@ -166,6 +166,8 @@
  
 
 
+\usepackage{CJKutf8}
+\AtBeginDocument{\author{\IEEEauthorblockN{Jozef Rivest}\IEEEauthorblockA{Department of Political Science\\University of Michigan\\Ann Arbor, United States\\jrivest@umich.edu}}}
 \usepackage{physics}
 \usepackage[version=3]{mhchem}
 \usepackage{orcidlink}
@@ -233,7 +235,7 @@
 \hypersetup{
   pdftitle={DATASCI507: Final paper},
   pdfauthor={Jozef Rivest},
-  pdfkeywords={IEEE, IEEEtran, journal, Quarto, Pandoc, template},
+  pdfkeywords={Political parties, Japan, Dataset, Electoral bulletins},
   colorlinks=true,
   linkcolor={blue},
   filecolor={Maroon},
@@ -280,11 +282,27 @@ Michigan, Ann Arbor, 48109 United States%
 % As a general rule, do not put math, special symbols or citations
 % in the abstract or keywords.
 \begin{abstract}
-\textbf{Placeholder}
+When do political parties decide to campaign on national (vs.~local)
+platforms? This question about party centrality requires careful
+attention to the settings under which party leaders decide to delegate
+or centralize electoral campaigns. We formalize this idea through a
+delegation game. Party leaders need to decide how much leverage to give
+to their local candidates, given that the candidates have better
+information about the local needs of their district, and it is very
+costly for the leader to focus on both national and local issues. To
+study this question, I introduce a new dataset from Japan that includes
+the universe of candidate level electoral bulletins from the 2026 lower
+house election for the single member district seats. This corresponds to
+1,114 candidates across 289 districts. This paper introduces the
+pipeline and presents preliminary results to showcase the utility of
+this new dataset and the information that can be produced from it. The
+character error rate of the text extraction is 2.4\% on a validation
+subset, and 92\% of candidates' bulletins are closer to their own party
+than to any other (permutation test, p = 0.001).
 \end{abstract}
 % Note that keywords are not normally used for peerreview papers.
 \begin{IEEEkeywords}
-IEEE, IEEEtran, journal, Quarto, Pandoc, template
+Political parties, Japan, Dataset, Electoral bulletins
 \end{IEEEkeywords}
 
 % For peer review papers, you can put extra information on the cover
@@ -298,7 +316,7 @@ IEEE, IEEEtran, journal, Quarto, Pandoc, template
 % \IEEEpeerreviewmaketitle
 
 
-\section{Background and Motivations}\label{background-and-motivations}
+\section{Introduction}\label{introduction}
 
 This project sets up the pipeline for the construction of a novel
 dataset to study Japanese politics. The main motivation is that previous
@@ -307,19 +325,19 @@ questions about elections and parties in Japan. The most comprehensive
 dataset at the moment is the one from
 \citeproc{ref-smith_reed18}{{[}1{]}}, which contains a lot of
 information about individual candidates, but no information about their
-electoral bulletins, and it stops at 2018. The most similar dataset that
+electoral bulletins, and it stops in 2014. The most similar dataset that
 exists is the one from \citeproc{ref-catalinac18}{{[}2{]}}. However, the
 dataset does not contain the text from the electoral bulletins, and
 stops at 2009. The new dataset built by this project will be a new and
 updated ``merge'' of the Smith and Reed and Catalinac datasets. For this
 semester, I will focus on the text extraction as it is the most
 challenging part of the construction of this dataset. To build the
-pipeline, I will focus on the last two lower house elections (2024 and
-2026). I will introduce this dataset using a substantive question from
-political science to illustrate why this dataset is important and how it
-can be useful.
+pipeline, I will focus on the 2026 lower house election. I will
+introduce this dataset using a substantive question from political
+science to illustrate why this dataset is important and how it can be
+useful.
 
-\section{Literature}\label{sec-literature}
+\subsection{Literature}\label{sec-literature}
 
 Why do political parties decide to (de)centralize their political
 campaigns? Arguably, the answer to this question depends on many
@@ -390,14 +408,14 @@ appears to be associated with worse electoral results and a loss of
 power for the LDP, it is important to see how the party responded to
 this defeat. The fundamental question is whether it returned to a more
 decentralized campaign, leaving more discretion to its candidates. This
-could potentially explain why the party has not lost another election
-since returning to power in 2012.
+could potentially explain the party's electoral success from 2012 until
+2024, when the LDP-led coalition lost its lower house majority.
 
 \begin{itemize}
 \item[\textbf{H3}]: Within-party candidate dispersion increases post-2009.
 \end{itemize}
 
-\section{Model}\label{sec-model}
+\subsection{Model}\label{sec-model}
 
 The setup is as follows. A national party \(P\) seeks to gain as many
 votes as possible in order to win an election. To achieve this, it has
@@ -450,35 +468,58 @@ The game follows this timing: \(L\) commits to a set of permitted
 platforms \(\mathcal{D}\); Nature draws \(\theta_d\); candidate \(d\)
 observes \(\theta_d\); candidate \(d\) chooses \(x_d \in \mathcal{D}\).
 
-\section{Data}\label{data}
+\section{Method}\label{method}
 
-This project collects an original dataset using electoral bulletins in
-Japan for the 2024 and 2026 lower house elections. The pipeline is
-illustrated in Fig.~\ref{fig-pipeline}. Using a crawler and and
-scrapper, I was able to retrieve the electoral bulletins for 17
-prefectures out of 47. The remaining we manually downloaded from the
+This project collected an original dataset using electoral bulletins in
+Japan for the 2026 lower house election. It focused on the single member
+district (SMD) portion of the seats following the model from
+Section~\ref{sec-model}. I did not include the proportional
+representation lists because those candidates run in regional blocks
+rather than districts, which changes their incentives in ways the model
+does not consider. To gather the dataset, I was able to retrieve 17
+prefectures' bulletins out of 47 using a web crawler and a scraper, but
+most of the bulletins had to be manually downloaded. I got them from the
 \texttt{go2senkyo} website. The website compiles all the election
 bulletins across all districts, retrieved from each prefecture's
-electoral commission.
+electoral commission. Fig.~\ref{fig-pipeline} presents the complete
+process from the gathering of the bulletins to the analyses.
 
-Once the files were downloaded, we used the Claude API to identify the
-boundaries of each candidate within the original file (see
-Section~\ref{sec-bulletin-ex} in \hyperref[sec-appendix]{the Appendix}
-for an example). Once the boundaries were identified, we used pymupdf to
-segment the district file into separate candidate files, such as
-Fig.~\ref{fig-candidate-example}. From there, we used
+The pipeline proceeds as follows. Once the files were downloaded, we
+used the Claude API to identify the boundaries of each candidate within
+the original file (see Section~\ref{sec-bulletin-ex} in
+\hyperref[sec-appendix]{the Appendix} for an example). I decided to
+split the bulletins per candidate before parsing them to optimize the
+OCR text extraction.\footnote{The main challenge is to find an efficient
+  way to extract the content of each candidate's bulletin.
+  Fig.~\ref{fig-bulletin-ex} shows an example of the structure of the
+  PDF files containing all the candidates within a district. Some tests
+  with Yomitoku on the complete PDF, like Fig.~\ref{fig-bulletin-ex},
+  introduced parsing errors: some text was attributed to the wrong
+  candidate; images and layout tended to have more influence on the
+  parsing, potentially due to their size relative to the text; and some
+  aspects of the layout tended to be overlooked by the parser.} Once the
+boundaries were identified, we used Pillow to segment the district file
+into separate candidate files, such as Fig.~\ref{fig-candidate-example}.
+From there, we used
 \href{https://kotaro-kinoshita.github.io/yomitoku/en/}{Yomitoku}, a
 Python library optimized for Japanese text and documents, to parse and
 OCR the individual bulletins, such as Fig.~\ref{fig-candidate-example}.
 Yomitoku's models are all available on the Hugging Face
 website.\footnote{The maintainer's Hugging Face page is available at
-  \url{https://huggingface.co/KotaroKinoshita}.}
+  \url{https://huggingface.co/KotaroKinoshita}.} To estimate the
+accuracy of the OCR, I compared its output with the text embedded in the
+PDF files. Only 18 candidates, in 9 districts, had usable embedded text,
+and 13 of them are from Okayama prefecture. This is therefore not a
+random sample. The character error rate (CER) on these bulletins is
+2.4\% (11,556 characters), or roughly 97-98\% accuracy. The analyses
+assume that the accuracy is similar for the other bulletins, which will
+need to be tested in future iterations of this project.
 
 \begin{figure}
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{paper_files/figure-latex/mermaid-figure-1.png}}
+\includegraphics[width=2.9in,height=4.32in]{paper_files/figure-latex/mermaid-figure-1.png}
 
 }
 
@@ -489,19 +530,8 @@ extension}
 
 Once the parsing is done, we store the information in a Pandas
 dataframe. Each candidate (row) has the following information attached:
-1) the text of their election bulletin, 2) the number of paragraphs, 3)
-the number of headings, and 4) the total number of characters (including
-both Kanji and Kana).
-
-The main challenge is to find an efficient way to extract the content of
-each candidate's bulletin. Fig.~\ref{fig-bulletin-ex} shows an example
-of the structure of the PDF files containing all the candidates within a
-district. Some tests with Yomitoku on the complete PDF, like
-Fig.~\ref{fig-bulletin-ex}, introduced parsing errors: some text was
-attributed to the wrong candidate; images and layout tended to have more
-influence on the parsing, potentially due to their size relative to the
-text; and some aspects of the layout tended to be overlooked by the
-parser.
+1) the text of their election bulletin, 2) the number of paragraphs, and
+3) the total number of characters (including both Kanji and Kana).
 
 \begin{figure}
 
@@ -518,31 +548,28 @@ prefecture}
 
 \section{Results}\label{sec-results}
 
-This section presents some preliminary results from running the pipeline
-described above on the sample of electoral bulletins.
-Fig.~\ref{fig-prelim-results} presents preliminary descriptive results.
-It plots the average number of characters and paragraphs within parties.
-I used seaborn to make the graphs. The horizontal bars are 95\%
-confidence intervals. We can see that there is fair variation between
-parties on both of these metrics. It is still too early to answer the
-question; these results serve primarily to show what the dataset will
-allow us to do. After randomly selecting a few bulletins and manually
-comparing them with the pymupdf cropping and the Yomitoku OCR output,
-the extraction appears to work very well and is quite accurate (above
-95\%). Later on, I also want to perform structural topic modeling
-\citeproc{ref-roberts_etal13}{{[}8{]}} using individual-level covariates
-of the candidates and district-level covariates to study centralization
-and how different characteristics are associated with the presence or
-absence of certain topics. This method allows us to use covariates, such
-as candidates' and districts' characteristics, to predict the prevalence
-of certain words and/or topics. Coupled with
-\citeproc{ref-catalinac18}{{[}2{]}}'s approach of using variance to
-measure how dispersed candidates are relative to the mean of their
-party, this will allow us to identify if certain individual
-characteristics are associated with greater deviation from the mean.
-Finally, I used Claude Code to help me revise and debug my code. I also
-used it to correct the grammar of this proposal, but not to generate any
-of its text.
+\subsection{Descriptive results}\label{descriptive-results}
+
+This section presents some descriptive results from running the pipeline
+described above on the electoral bulletins from the 2026 lower house
+election for the candidates running in single member districts.
+Fig.~\ref{fig-prelim-results} presents descriptive results. It plots the
+average number of characters and paragraphs within parties. I used
+seaborn to make the graphs. The horizontal bars are 95\% confidence
+intervals. We can see that there is fair variation between parties on
+both of these metrics. These results serve primarily to show what the
+dataset will allow us to do. Later on, I also want to perform structural
+topic modeling \citeproc{ref-roberts_etal13}{{[}8{]}} using
+individual-level covariates of the candidates and district-level
+covariates to study centralization and how different characteristics are
+associated with the presence or absence of certain topics. This method
+allows us to use covariates, such as candidates' and districts'
+characteristics, to predict the prevalence of certain words and/or
+topics. Coupled with \citeproc{ref-catalinac18}{{[}2{]}}'s approach of
+using variance to measure how dispersed candidates are relative to the
+mean of their party, this will allow us to identify if certain
+individual characteristics are associated with greater deviation from
+the mean. These will require more work, and are left for future steps.
 
 \begin{figure}
 
@@ -572,13 +599,159 @@ of its text.
 
 \caption{\label{fig-prelim-results}Descriptive statistics about the
 electoral bulletins by political party. Points represent means, and
-horizontal bars are 95\% confidence intervals. The Liberal and Hoshuto
-parties do not have CIs, as they only have one candidate each in our
-sample.}
+horizontal bars are 95\% confidence intervals. The Komeito has no CI as
+there's only one candidate who ran under the banner.}
+
+\end{figure}%
+
+\subsection{Testing H1: party
+alignment}\label{testing-h1-party-alignment}
+
+To test the first hypothesis, I used the
+\texttt{intfloat/multilingual-e5-base} model
+\citeproc{ref-wang2024multilingual}{{[}9{]}}. Grouping the candidates by
+their party, and removing parties that had less than 5 candidates, the
+model transformed the text into a normalized vector for each candidate.
+Then, the party centroid is the average across the candidates within
+party, and the dispersion is one minus the average cosine similarity.
+The parties can be compared by using the standardized vectors and
+computing the cosine between them. This indicates how similar parties'
+electoral bulletins are. Fig.~\ref{fig-h1} presents some results. These
+results are preliminary. One issue with this model is that it reads at
+most 512 tokens at once, which is shorter than many bulletins. I
+therefore split each bulletin into segments of at most 400 characters
+and averaged their vectors. All the text is used, but the model cannot
+capture connections across segments. Future iterations of this project
+could use a model with a longer limit.
+
+\begin{figure}
+
+\begin{minipage}[t]{\linewidth}
+
+\centering{
+
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{figures/h1_dispersion.pdf}
+
+}
+
+\subcaption{\label{fig-dispersion}Dispersion}
+
+\end{minipage}%
+\newline
+\begin{minipage}[t]{\linewidth}
+
+\centering{
+
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{figures/h1_alignment.pdf}
+
+}
+
+\subcaption{\label{fig-alignment}Alignment}
+
+\end{minipage}%
+
+\caption{\label{fig-h1}Dispersion and alignment plots. These plots aim
+to provide some evidence to test, informally, hypothesis 1.}
+
+\end{figure}%
+
+Fig.~\ref{fig-dispersion} presents the average dispersion within
+parties. Points closer to 0 represent more ``homogeneous'' and similar
+bulletins within party, and points further from 0 show more
+``heterogeneous'' and less similar bulletins within party. This figure
+suggests that parties in Japan vary in how much room they leave to their
+candidates. Parties like Sanseitō seem to leave almost no room for their
+candidates to select their platform, while the Social Democratic Party
+(Shamintō) seems more flexible, although it only has 8 candidates.
+
+Fig.~\ref{fig-alignment} shows the distribution of the candidates within
+each party and how aligned they are with their party. The distribution
+is estimated by comparing how similar they are to their own party
+(within deviation) minus how similar they are to the closest other party
+(between deviation). Positive values indicate more aligned with their
+own party while negative values indicate more similar to another party.
+Overall, 92\% of candidates are closer to their own party than to any
+other. Bulletins are also more similar within than between parties, a
+gap larger than in all 1,000 random shuffles of the party labels
+(permutation test, \(p = 0.001\)). This provides evidence supporting the
+first hypothesis: individual candidates' bulletins are aligned with the
+party (little discretionary power). However, for many parties, such as
+Chudo, the LDP, and Ishin, the median of the candidates' distribution is
+not very far from zero. Further investigation will be required to
+understand these distributions, and explain both the within party
+variation and the between party variation.
+
+Finally, to provide some preliminary evidence for H2, I made a very
+simple list of national and local terms. Details can be found in
+Section~\ref{sec-word-list}. This is purely exploratory, and future
+analysis will require a more thorough list and careful selection of
+words in each list. For the moment, I computed the share of national
+words as follows:
+
+\begin{equation}\protect\phantomsection\label{eq-national-share}{
+S_i = \frac{\sum_{w \in \mathcal{N}} c_{iw}}
+           {\sum_{w \in \mathcal{N}} c_{iw} + \sum_{w \in \mathcal{L}} c_{iw}},
+\qquad
+\bar{S}_p = \frac{1}{|\mathcal{C}_p|} \sum_{i \in \mathcal{C}_p} S_i
+}\end{equation}
+
+where \(c_{iw}\) is the number of times word \(w\) appears in candidate
+\(i\)'s bulletin, \(\mathcal{N}\) and \(\mathcal{L}\) are the national
+and local word lists, and \(\mathcal{C}_p\) is the set of candidates of
+party \(p\) with at least one matching word. I excluded Komeito (one
+candidate), candidates from very small parties, and those whose bulletin
+shows no party affiliation. Fig.~\ref{fig-national-share} presents the
+result. We can see that the LDP is the party with the lowest share of
+national terms. This provides some exploratory evidence for the doubts
+raised about H2: LDP candidates might still benefit from their local
+networks and campaign more on local issues than candidates from other
+parties. Yet, the LDP remains fairly national (0.61).
+
+\begin{figure}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{figures/national_share.pdf}}
+
+}
+
+\caption{\label{fig-national-share}The Figure plots the share of
+national theme words within party. The horizontal bars are 95\%
+confidence intervals.}
 
 \end{figure}%
 
 \section{Conclusion}\label{sec-conclusion}
+
+This project aimed to develop a pipeline to build a dataset from the
+electoral bulletins in Japan. We tested it on the 2026 lower house
+election, for the 1,114 candidates running in the 289 single-member
+districts. This pipeline will still need some small improvements, but so
+far it worked well to extract the text of these bulletins, with a CER of
+2.4\% on the validation subset. The preliminary results support H1: 92\%
+of candidates are closer to their own party than to any other. They also
+show that the LDP has the lowest share of national terms among parties
+(0.61), but a single election cannot tell whether campaigns are becoming
+more national (H2). These results have other limitations: the OCR
+validation sample is small and not random, the list of terms is
+exploratory, and some parties have very few candidates. The third
+hypothesis will be tested in the future as it requires a complete
+dataset of all elections since 2009. In the meantime, I contacted Amy
+Catalinac, and she shared with me all the bulletins she collected for
+her paper see \citeproc{ref-catalinac18}{{[}2{]}}. Therefore, I now
+simply need the elections since 2009, and to extend the
+\citeproc{ref-smith_reed18}{{[}1{]}} dataset to the elections after
+2014. While this project still requires some work, I was able to develop
+a solid foundation through this assignment and explore potential
+results.
+
+\section{Acknowledgement}\label{acknowledgement}
+
+I used generative AI (Claude Code) to help with the code. Some parts
+were written in collaboration, and others were written by Claude
+including the OCR validation and the scripts to test H1. I also used it
+to draft the list of terms and Equation (\ref{eq-national-share}), to
+write or revise short passages of this paper, and for copyediting.
 
 \section{References}\label{references}
 
@@ -644,6 +817,12 @@ Airoldi, {``The {Structural Topic Model} and {Applied Social
 Science},''} \emph{NIPS 2013 Workshop on Topic Models: Computation,
 Application, and Evaluation}, 2013. }
 
+\bibitem[\citeproctext]{ref-wang2024multilingual}
+\CSLLeftMargin{{[}9{]} }%
+\CSLRightInline{L. Wang, N. Yang, X. Huang, L. Yang, R. Majumder, and F.
+Wei, {``Multilingual E5 text embeddings: A technical report,''}
+\emph{arXiv preprint arXiv:2402.05672}, 2024. }
+
 \end{CSLReferences}
 
 \pagebreak
@@ -663,6 +842,40 @@ Application, and Evaluation}, 2013. }
 \caption{\label{fig-bulletin-ex}Electoral bulletin example}
 
 \end{figure}%
+
+\subsection{List of local and national terms}\label{sec-word-list}
+
+\begin{CJK}{UTF8}{ipxm}
+\noindent\begin{tabular}{@{}ll@{}}
+\hline
+\multicolumn{2}{@{}l}{\textbf{Local terms}}\\
+\hline
+地元 & local area / hometown base \\
+地域 & region, community \\
+ふるさと & hometown \\
+道路 & roads \\
+鉄道 & railways \\
+公共交通 & public transport \\
+観光 & tourism \\
+まちづくり & town development \\
+地場産業 & local industry \\
+河川 & rivers (flood works) \\
+\hline
+\multicolumn{2}{@{}l}{\textbf{National terms}}\\
+\hline
+外交 & foreign policy \\
+防衛 & defence \\
+憲法 & constitution \\
+安全保障 & security \\
+日米 & Japan-US relations \\
+社会保障 & social security \\
+年金 & pensions \\
+消費税 & consumption tax \\
+物価高 & rising prices \\
+外国人 & foreign nationals / immigration \\
+\hline
+\end{tabular}
+\end{CJK}
 
 
 % Can use something like this to put references on a page

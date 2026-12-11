@@ -12,14 +12,14 @@ config:
     edgeLabelBackground: '#ffffff'
   flowchart:
     curve: basis
-    nodeSpacing: 40
-    rankSpacing: 50
+    nodeSpacing: 15
+    rankSpacing: 18
 ---
-flowchart LR
-    A[(Raw electoral<br/>bulletins · PDF)] -->|Claude API| B[Identify candidate's<br/>bulletin coordinates<br/> · JSON]
-    B -->|PuMuPDF & PIL| C[Crop each district pdf at the candidate level]
-    C -->|Yomitoku OCR| D[Extract metadata<br/>and text]
-    D --> E[(Pandas<br/>dataframe)]
+flowchart TB
+    A[(Raw electoral bulletins · PDF)] -->|Claude API| B[Identify candidate bulletin coordinates · JSON]
+    B -->|PyMuPDF & Pillow| C[Crop each district pdf at the candidate level]
+    C -->|Yomitoku OCR| D[Extract metadata and text]
+    D --> E[(Pandas dataframe)]
     E --> F([Text complexity<br/>measures])
     E --> G([Structural topic<br/>model])
     E --> H([Party centrality<br/> measure])

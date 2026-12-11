@@ -16,7 +16,7 @@ Run every script from the repository root, in this order.
 | 2 | `code/02_extract_text.py` | `data/crops/` | `data/results/<district>/*.json` (OCR) + `data/ocr_check/` (visual check of 8 random districts) |
 | 3 | `code/03_make_dataset.py` | `data/results/` | `data/clean_data/candidates_proposal.csv` |
 | 4 | `code/04_ocr_accuracy.py` | hand transcriptions in `data/ocr_eval/*.txt` | character error rate (CER) |
-| 5 | `code/05_party_alignment.py` | the dataset | H1 tests, `paper/figures/h1_alignment.pdf` |
+| 5 | `code/05_party_alignment.py` | the dataset | H1 tests, `paper/figures/h1_dispersion.pdf`, `h1_alignment.pdf` |
 | – | `code/99_exploration.py` | the dataset | descriptive figures |
 
 - **Step 0** only found bulletins for 17 prefectures; many commissions delete
