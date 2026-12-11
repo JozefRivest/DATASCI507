@@ -1,9 +1,7 @@
 import csv
 import textwrap
 
-import matplotlib.pyplot as plt
 import pandas as pd
-import seaborn as sns
 
 data = pd.read_csv("data/clean_data/candidates_proposal.csv")
 
@@ -68,39 +66,3 @@ data["party_en"].value_counts()
 
 
 data.to_csv("data/clean_data/clean_data.csv")
-
-# Plotting
-
-avg_char = sns.pointplot(
-    data=data,
-    estimator="mean",
-    y="party_en",
-    x="n_chars",
-    errorbar="ci",
-    join=False,
-)
-sns.set_theme(context="paper", style="white")
-avg_char.set_ylabel("Parties", fontsize=14)
-avg_char.set_xlabel("Average number of character per bulletin", fontsize=14)
-avg_char.tick_params(axis="both", labelsize=12)
-plt.savefig("paper/figures/avg_char.pdf", bbox_inches="tight")
-plt.show()
-plt.close("all")
-
-filtered_data = data[data["party_en"] != "Other"]
-
-avg_par = sns.pointplot(
-    data=filtered_data,
-    estimator="mean",
-    y="party_en",
-    x="n_paragraphs",
-    errorbar="ci",
-    join=False,
-)
-avg_par.set_ylabel("Parties", fontsize=14)
-avg_par.set_xlabel("Average number of paragraphs per bulletins", fontsize=14)
-sns.set_theme(context="paper", style="white")
-avg_par.tick_params(axis="both", labelsize=12)
-plt.savefig("paper/figures/avg_par.pdf", bbox_inches="tight")
-plt.show()
-plt.close("all")

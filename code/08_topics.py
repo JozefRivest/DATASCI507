@@ -30,8 +30,6 @@ NATIONAL = [
     "外国人",  # foreign nationals / immigration
 ]
 
-data.columns
-
 text = data["text"].str.replace(r"\s", "", regex=True)
 
 data["n_local"] = text.str.count("|".join(LOCAL))
@@ -45,21 +43,25 @@ data["national_share"].isna().sum()
 
 data.groupby("party_en")["national_share"].mean().sort_values()
 
-
 drop = ["Komeito", "Unknown", "Other"]
 plot_data = data[~data["party_en"].isin(drop)]
 
 order = plot_data.groupby("party_en")["national_share"].mean().sort_values().index
 
+fig, ax = plt.subplots(figsize=(3.5, 3))
 ax = sns.pointplot(
     data=plot_data,
     x="national_share",
     y="party_en",
+    color="black",
     order=order,
     errorbar="ci",
     linestyle="none",
 )
-ax.set(xlabel="National share of theme words", ylabel="")
+ax.set_xlabel("National share of theme words")
+ax.set_ylabel(" ")
+ax.tick_params(axis="both")
 plt.tight_layout()
 plt.savefig("paper/figures/national_share.pdf")
+plt.show()
 plt.close("all")
